@@ -1,0 +1,656 @@
+{
+  "image_path": "data/test/X51005230659.jpg",
+  "text": "SWC ENTERPRISE SDN BHD (1125830-V) NO. 5-7, JALAN MAHAGONI 7/1, SEKYSEN 4, BANDAR UTAMA, 44300 BATANG KALI, SELANGOR. TEL : 03-6057 1377 TAX INVOICE (GST ID NO. : 002017808384) 08/01/2018 11:07:06 CASHIER: 123 NO:0100080332 ITEM/DESC. 20X30 BEG 1KG91X30) 20X30 1KG TOTAL QTY : 1 1 8.00 8.00 TOTAL QTY : TOTAL AMOUNT CASH CHANGE 8.00 10.00 2.00 G 0.45 THANK YOU ! PLEASE COME AGAIN ! GOODS SOLD ONLY EXCHANGABLE WITHIN 3 DAYS ! QTY PRICE AMT. 6% INCLUDED IN TOTAL",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SWC",
+      "left": 58,
+      "bottom": 813,
+      "right": 516,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 58,
+      "bottom": 813,
+      "right": 516,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 58,
+      "bottom": 813,
+      "right": 516,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 58,
+      "bottom": 813,
+      "right": 516,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "(1125830-V)",
+      "left": 206,
+      "bottom": 780,
+      "right": 368,
+      "top": 809,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 74,
+      "bottom": 734,
+      "right": 494,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "5-7,",
+      "left": 74,
+      "bottom": 734,
+      "right": 494,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 74,
+      "bottom": 734,
+      "right": 494,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "MAHAGONI",
+      "left": 74,
+      "bottom": 734,
+      "right": 494,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "7/1,",
+      "left": 74,
+      "bottom": 734,
+      "right": 494,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "SEKYSEN",
+      "left": 61,
+      "bottom": 699,
+      "right": 515,
+      "top": 730,
+      "page": 0
+    },
+    {
+      "text": "4,",
+      "left": 61,
+      "bottom": 699,
+      "right": 515,
+      "top": 730,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 61,
+      "bottom": 699,
+      "right": 515,
+      "top": 730,
+      "page": 0
+    },
+    {
+      "text": "UTAMA,",
+      "left": 61,
+      "bottom": 699,
+      "right": 515,
+      "top": 730,
+      "page": 0
+    },
+    {
+      "text": "44300",
+      "left": 61,
+      "bottom": 699,
+      "right": 515,
+      "top": 730,
+      "page": 0
+    },
+    {
+      "text": "BATANG",
+      "left": 119,
+      "bottom": 669,
+      "right": 450,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "KALI,",
+      "left": 119,
+      "bottom": 669,
+      "right": 450,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR.",
+      "left": 119,
+      "bottom": 669,
+      "right": 450,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 151,
+      "bottom": 638,
+      "right": 425,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 151,
+      "bottom": 638,
+      "right": 425,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "03-6057",
+      "left": 151,
+      "bottom": 638,
+      "right": 425,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "1377",
+      "left": 151,
+      "bottom": 638,
+      "right": 425,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 227,
+      "bottom": 599,
+      "right": 390,
+      "top": 625,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 227,
+      "bottom": 599,
+      "right": 390,
+      "top": 625,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 89,
+      "bottom": 563,
+      "right": 487,
+      "top": 593,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 89,
+      "bottom": 563,
+      "right": 487,
+      "top": 593,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 89,
+      "bottom": 563,
+      "right": 487,
+      "top": 593,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 89,
+      "bottom": 563,
+      "right": 487,
+      "top": 593,
+      "page": 0
+    },
+    {
+      "text": "002017808384)",
+      "left": 89,
+      "bottom": 563,
+      "right": 487,
+      "top": 593,
+      "page": 0
+    },
+    {
+      "text": "08/01/2018",
+      "left": 36,
+      "bottom": 525,
+      "right": 191,
+      "top": 551,
+      "page": 0
+    },
+    {
+      "text": "11:07:06",
+      "left": 39,
+      "bottom": 490,
+      "right": 160,
+      "top": 514,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 354,
+      "bottom": 525,
+      "right": 536,
+      "top": 551,
+      "page": 0
+    },
+    {
+      "text": "123",
+      "left": 354,
+      "bottom": 525,
+      "right": 536,
+      "top": 551,
+      "page": 0
+    },
+    {
+      "text": "NO:0100080332",
+      "left": 338,
+      "bottom": 489,
+      "right": 538,
+      "top": 515,
+      "page": 0
+    },
+    {
+      "text": "ITEM/DESC.",
+      "left": 39,
+      "bottom": 439,
+      "right": 188,
+      "top": 466,
+      "page": 0
+    },
+    {
+      "text": "20X30",
+      "left": 39,
+      "bottom": 391,
+      "right": 325,
+      "top": 422,
+      "page": 0
+    },
+    {
+      "text": "BEG",
+      "left": 39,
+      "bottom": 391,
+      "right": 325,
+      "top": 422,
+      "page": 0
+    },
+    {
+      "text": "1KG91X30)",
+      "left": 39,
+      "bottom": 391,
+      "right": 325,
+      "top": 422,
+      "page": 0
+    },
+    {
+      "text": "20X30",
+      "left": 38,
+      "bottom": 358,
+      "right": 178,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "1KG",
+      "left": 38,
+      "bottom": 358,
+      "right": 178,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 69,
+      "bottom": 313,
+      "right": 234,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 69,
+      "bottom": 313,
+      "right": 234,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 69,
+      "bottom": 313,
+      "right": 234,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 279,
+      "bottom": 359,
+      "right": 296,
+      "top": 381,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 310,
+      "bottom": 319,
+      "right": 325,
+      "top": 342,
+      "page": 0
+    },
+    {
+      "text": "8.00",
+      "left": 353,
+      "bottom": 358,
+      "right": 417,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "8.00",
+      "left": 472,
+      "bottom": 357,
+      "right": 536,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 69,
+      "bottom": 313,
+      "right": 234,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 69,
+      "bottom": 313,
+      "right": 234,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 69,
+      "bottom": 313,
+      "right": 234,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 36,
+      "bottom": 261,
+      "right": 273,
+      "top": 289,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 36,
+      "bottom": 261,
+      "right": 273,
+      "top": 289,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 37,
+      "bottom": 226,
+      "right": 119,
+      "top": 251,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 36,
+      "bottom": 180,
+      "right": 175,
+      "top": 209,
+      "page": 0
+    },
+    {
+      "text": "8.00",
+      "left": 473,
+      "bottom": 265,
+      "right": 536,
+      "top": 290,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 460,
+      "bottom": 228,
+      "right": 536,
+      "top": 252,
+      "page": 0
+    },
+    {
+      "text": "2.00",
+      "left": 470,
+      "bottom": 181,
+      "right": 537,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "G",
+      "left": 36,
+      "bottom": 133,
+      "right": 60,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "0.45",
+      "left": 472,
+      "bottom": 135,
+      "right": 536,
+      "top": 161,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 52,
+      "bottom": 89,
+      "right": 518,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 52,
+      "bottom": 89,
+      "right": 518,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "!",
+      "left": 52,
+      "bottom": 89,
+      "right": 518,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 52,
+      "bottom": 89,
+      "right": 518,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 52,
+      "bottom": 89,
+      "right": 518,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 52,
+      "bottom": 89,
+      "right": 518,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "!",
+      "left": 52,
+      "bottom": 89,
+      "right": 518,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 83,
+      "bottom": 58,
+      "right": 492,
+      "top": 87,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 83,
+      "bottom": 58,
+      "right": 492,
+      "top": 87,
+      "page": 0
+    },
+    {
+      "text": "ONLY",
+      "left": 83,
+      "bottom": 58,
+      "right": 492,
+      "top": 87,
+      "page": 0
+    },
+    {
+      "text": "EXCHANGABLE",
+      "left": 83,
+      "bottom": 58,
+      "right": 492,
+      "top": 87,
+      "page": 0
+    },
+    {
+      "text": "WITHIN",
+      "left": 171,
+      "bottom": 24,
+      "right": 398,
+      "top": 53,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 171,
+      "bottom": 24,
+      "right": 398,
+      "top": 53,
+      "page": 0
+    },
+    {
+      "text": "DAYS",
+      "left": 171,
+      "bottom": 24,
+      "right": 398,
+      "top": 53,
+      "page": 0
+    },
+    {
+      "text": "!",
+      "left": 171,
+      "bottom": 24,
+      "right": 398,
+      "top": 53,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 246,
+      "bottom": 435,
+      "right": 295,
+      "top": 464,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 336,
+      "bottom": 438,
+      "right": 414,
+      "top": 464,
+      "page": 0
+    },
+    {
+      "text": "AMT.",
+      "left": 471,
+      "bottom": 438,
+      "right": 531,
+      "top": 464,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 118,
+      "bottom": 133,
+      "right": 354,
+      "top": 157,
+      "page": 0
+    },
+    {
+      "text": "INCLUDED",
+      "left": 118,
+      "bottom": 133,
+      "right": 354,
+      "top": 157,
+      "page": 0
+    },
+    {
+      "text": "IN",
+      "left": 118,
+      "bottom": 133,
+      "right": 354,
+      "top": 157,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 118,
+      "bottom": 133,
+      "right": 354,
+      "top": 157,
+      "page": 0
+    }
+  ]
+}

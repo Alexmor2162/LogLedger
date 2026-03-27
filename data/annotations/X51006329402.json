@@ -1,0 +1,776 @@
+{
+  "image_path": "train/X51006329402.jpg",
+  "text": "REF NO: 0 00696305041961 GOODS SOLD AR NOT RETURNABLE. TQ SEGI CASH & CARRY SDN. BHD. PT17920 SEK U9, SHAH ALAM GST REG NO : 001951645696 05/SE200209/42193 06/04/17 11:43AM MIGHTY MARK DISHWASH 11L 2 X 11.50 23.00 S MIGHTY MARK BLEACH 10L 2 X 11.50 23.00 S GARDENIA SOMMERSET COTTAGE 300G 1 X 4.45 4.45 S NO OF ITEMS: 5 TOTAL INCL. GST:RM 50.45 MASTER XXXXXXXXXXXX9113: 50.45 CHANGE:RM 0.00 MISSED POINT TODAY: 47 SERVED BY ASHOK KUMAR GST SUMMARY GST CODE AMOUNT(RM) TAX(RM) S @6.0% 47.60 2.85 REF NO: 00600696305042193 GOODS SOLD ARE NOT RETURNABLE. TQ",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "REF",
+      "left": 151,
+      "bottom": 1344,
+      "right": 289,
+      "top": 1373,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 151,
+      "bottom": 1344,
+      "right": 289,
+      "top": 1373,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 151,
+      "bottom": 1344,
+      "right": 289,
+      "top": 1373,
+      "page": 0
+    },
+    {
+      "text": "00696305041961",
+      "left": 319,
+      "bottom": 1350,
+      "right": 530,
+      "top": 1377,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 91,
+      "bottom": 1305,
+      "right": 594,
+      "top": 1336,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 91,
+      "bottom": 1305,
+      "right": 594,
+      "top": 1336,
+      "page": 0
+    },
+    {
+      "text": "AR",
+      "left": 91,
+      "bottom": 1305,
+      "right": 594,
+      "top": 1336,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 91,
+      "bottom": 1305,
+      "right": 594,
+      "top": 1336,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE.",
+      "left": 91,
+      "bottom": 1305,
+      "right": 594,
+      "top": 1336,
+      "page": 0
+    },
+    {
+      "text": "TQ",
+      "left": 91,
+      "bottom": 1305,
+      "right": 594,
+      "top": 1336,
+      "page": 0
+    },
+    {
+      "text": "SEGI",
+      "left": 136,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 136,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 136,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "CARRY",
+      "left": 136,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "SDN.",
+      "left": 136,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "BHD.",
+      "left": 136,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "PT17920",
+      "left": 150,
+      "bottom": 1015,
+      "right": 528,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": "SEK",
+      "left": 150,
+      "bottom": 1015,
+      "right": 528,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": "U9,",
+      "left": 150,
+      "bottom": 1015,
+      "right": 528,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 150,
+      "bottom": 1015,
+      "right": 528,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": "ALAM",
+      "left": 150,
+      "bottom": 1015,
+      "right": 528,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 151,
+      "bottom": 970,
+      "right": 530,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 151,
+      "bottom": 970,
+      "right": 530,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 151,
+      "bottom": 970,
+      "right": 530,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 151,
+      "bottom": 970,
+      "right": 530,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "001951645696",
+      "left": 151,
+      "bottom": 970,
+      "right": 530,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "05/SE200209/42193",
+      "left": 45,
+      "bottom": 896,
+      "right": 302,
+      "top": 924,
+      "page": 0
+    },
+    {
+      "text": "06/04/17",
+      "left": 408,
+      "bottom": 898,
+      "right": 650,
+      "top": 925,
+      "page": 0
+    },
+    {
+      "text": "11:43AM",
+      "left": 408,
+      "bottom": 898,
+      "right": 650,
+      "top": 925,
+      "page": 0
+    },
+    {
+      "text": "MIGHTY",
+      "left": 47,
+      "bottom": 817,
+      "right": 347,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "MARK",
+      "left": 47,
+      "bottom": 817,
+      "right": 347,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "DISHWASH",
+      "left": 47,
+      "bottom": 817,
+      "right": 347,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "11L",
+      "left": 380,
+      "bottom": 818,
+      "right": 421,
+      "top": 842,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 47,
+      "bottom": 778,
+      "right": 181,
+      "top": 803,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 47,
+      "bottom": 778,
+      "right": 181,
+      "top": 803,
+      "page": 0
+    },
+    {
+      "text": "11.50",
+      "left": 47,
+      "bottom": 778,
+      "right": 181,
+      "top": 803,
+      "page": 0
+    },
+    {
+      "text": "23.00",
+      "left": 546,
+      "bottom": 779,
+      "right": 651,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 546,
+      "bottom": 779,
+      "right": 651,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "MIGHTY",
+      "left": 46,
+      "bottom": 739,
+      "right": 376,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "MARK",
+      "left": 46,
+      "bottom": 739,
+      "right": 376,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "BLEACH",
+      "left": 46,
+      "bottom": 739,
+      "right": 376,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "10L",
+      "left": 46,
+      "bottom": 739,
+      "right": 376,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 47,
+      "bottom": 698,
+      "right": 180,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 47,
+      "bottom": 698,
+      "right": 180,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "11.50",
+      "left": 47,
+      "bottom": 698,
+      "right": 180,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "23.00",
+      "left": 546,
+      "bottom": 699,
+      "right": 650,
+      "top": 726,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 546,
+      "bottom": 699,
+      "right": 650,
+      "top": 726,
+      "page": 0
+    },
+    {
+      "text": "GARDENIA",
+      "left": 48,
+      "bottom": 656,
+      "right": 514,
+      "top": 683,
+      "page": 0
+    },
+    {
+      "text": "SOMMERSET",
+      "left": 48,
+      "bottom": 656,
+      "right": 514,
+      "top": 683,
+      "page": 0
+    },
+    {
+      "text": "COTTAGE",
+      "left": 48,
+      "bottom": 656,
+      "right": 514,
+      "top": 683,
+      "page": 0
+    },
+    {
+      "text": "300G",
+      "left": 48,
+      "bottom": 656,
+      "right": 514,
+      "top": 683,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 49,
+      "bottom": 616,
+      "right": 168,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 49,
+      "bottom": 616,
+      "right": 168,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "4.45",
+      "left": 49,
+      "bottom": 616,
+      "right": 168,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "4.45",
+      "left": 562,
+      "bottom": 617,
+      "right": 652,
+      "top": 644,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 562,
+      "bottom": 617,
+      "right": 652,
+      "top": 644,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 45,
+      "bottom": 535,
+      "right": 257,
+      "top": 563,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 45,
+      "bottom": 535,
+      "right": 257,
+      "top": 563,
+      "page": 0
+    },
+    {
+      "text": "ITEMS:",
+      "left": 45,
+      "bottom": 535,
+      "right": 257,
+      "top": 563,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 45,
+      "bottom": 535,
+      "right": 257,
+      "top": 563,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 227,
+      "bottom": 494,
+      "right": 500,
+      "top": 521,
+      "page": 0
+    },
+    {
+      "text": "INCL.",
+      "left": 227,
+      "bottom": 494,
+      "right": 500,
+      "top": 521,
+      "page": 0
+    },
+    {
+      "text": "GST:RM",
+      "left": 227,
+      "bottom": 494,
+      "right": 500,
+      "top": 521,
+      "page": 0
+    },
+    {
+      "text": "50.45",
+      "left": 575,
+      "bottom": 496,
+      "right": 649,
+      "top": 522,
+      "page": 0
+    },
+    {
+      "text": "MASTER",
+      "left": 136,
+      "bottom": 454,
+      "right": 496,
+      "top": 480,
+      "page": 0
+    },
+    {
+      "text": "XXXXXXXXXXXX9113:",
+      "left": 136,
+      "bottom": 454,
+      "right": 496,
+      "top": 480,
+      "page": 0
+    },
+    {
+      "text": "50.45",
+      "left": 575,
+      "bottom": 455,
+      "right": 649,
+      "top": 482,
+      "page": 0
+    },
+    {
+      "text": "CHANGE:RM",
+      "left": 362,
+      "bottom": 410,
+      "right": 499,
+      "top": 444,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 589,
+      "bottom": 415,
+      "right": 650,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "MISSED",
+      "left": 46,
+      "bottom": 372,
+      "right": 377,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": "POINT",
+      "left": 46,
+      "bottom": 372,
+      "right": 377,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": "TODAY:",
+      "left": 46,
+      "bottom": 372,
+      "right": 377,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": "47",
+      "left": 46,
+      "bottom": 372,
+      "right": 377,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": "SERVED",
+      "left": 48,
+      "bottom": 335,
+      "right": 361,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 48,
+      "bottom": 335,
+      "right": 361,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "ASHOK",
+      "left": 48,
+      "bottom": 335,
+      "right": 361,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "KUMAR",
+      "left": 48,
+      "bottom": 335,
+      "right": 361,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 273,
+      "bottom": 248,
+      "right": 437,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 273,
+      "bottom": 248,
+      "right": 437,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 46,
+      "bottom": 214,
+      "right": 166,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 46,
+      "bottom": 214,
+      "right": 166,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 364,
+      "bottom": 210,
+      "right": 510,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 546,
+      "bottom": 206,
+      "right": 648,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 48,
+      "bottom": 174,
+      "right": 151,
+      "top": 201,
+      "page": 0
+    },
+    {
+      "text": "@6.0%",
+      "left": 48,
+      "bottom": 174,
+      "right": 151,
+      "top": 201,
+      "page": 0
+    },
+    {
+      "text": "47.60",
+      "left": 441,
+      "bottom": 172,
+      "right": 514,
+      "top": 197,
+      "page": 0
+    },
+    {
+      "text": "2.85",
+      "left": 592,
+      "bottom": 172,
+      "right": 651,
+      "top": 198,
+      "page": 0
+    },
+    {
+      "text": "REF",
+      "left": 152,
+      "bottom": 56,
+      "right": 530,
+      "top": 84,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 152,
+      "bottom": 56,
+      "right": 530,
+      "top": 84,
+      "page": 0
+    },
+    {
+      "text": "00600696305042193",
+      "left": 152,
+      "bottom": 56,
+      "right": 530,
+      "top": 84,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 91,
+      "bottom": 12,
+      "right": 592,
+      "top": 43,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 91,
+      "bottom": 12,
+      "right": 592,
+      "top": 43,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 91,
+      "bottom": 12,
+      "right": 592,
+      "top": 43,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 91,
+      "bottom": 12,
+      "right": 592,
+      "top": 43,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE.",
+      "left": 91,
+      "bottom": 12,
+      "right": 592,
+      "top": 43,
+      "page": 0
+    },
+    {
+      "text": "TQ",
+      "left": 91,
+      "bottom": 12,
+      "right": 592,
+      "top": 43,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "image_path": "train/X51006349086.jpg",
+  "text": "AMPANG 210 FIRST CITY PARKING SDN BHD (961394-X) A-09-10 PRIMA AVENUE THE TUBE, 1/39, DATARAN PRIMA 47301 PETALING JAYA SELANGOR DE (GST ID NO : 001656262656) TEL : 03-7887 2622 TAX INVOICE /S #03 A INV-NO.2003160418000001 /D #22 TICKET NO.071811 ENTRY TIME 16/04/2018 (MON) 8:21 PAID TIME 16/04/2018 (MON) 9:49 PARKING TIME 1:28 PARKING FEE RATE A RM7.00 AMOUNT RM6.60 ST(INCLUDED) RM0.40 TOTAL RM7.00 PAID RM7.00 CHANGE RM0.00 INCLUSIVE 6% GST THANK YOU 6.00 %",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "AMPANG",
+      "left": 169,
+      "bottom": 904,
+      "right": 362,
+      "top": 935,
+      "page": 0
+    },
+    {
+      "text": "210",
+      "left": 169,
+      "bottom": 904,
+      "right": 362,
+      "top": 935,
+      "page": 0
+    },
+    {
+      "text": "FIRST",
+      "left": 71,
+      "bottom": 865,
+      "right": 468,
+      "top": 898,
+      "page": 0
+    },
+    {
+      "text": "CITY",
+      "left": 71,
+      "bottom": 865,
+      "right": 468,
+      "top": 898,
+      "page": 0
+    },
+    {
+      "text": "PARKING",
+      "left": 71,
+      "bottom": 865,
+      "right": 468,
+      "top": 898,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 71,
+      "bottom": 865,
+      "right": 468,
+      "top": 898,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 71,
+      "bottom": 865,
+      "right": 468,
+      "top": 898,
+      "page": 0
+    },
+    {
+      "text": "(961394-X)",
+      "left": 203,
+      "bottom": 834,
+      "right": 330,
+      "top": 863,
+      "page": 0
+    },
+    {
+      "text": "A-09-10",
+      "left": 108,
+      "bottom": 769,
+      "right": 392,
+      "top": 793,
+      "page": 0
+    },
+    {
+      "text": "PRIMA",
+      "left": 108,
+      "bottom": 769,
+      "right": 392,
+      "top": 793,
+      "page": 0
+    },
+    {
+      "text": "AVENUE",
+      "left": 108,
+      "bottom": 769,
+      "right": 392,
+      "top": 793,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 52,
+      "bottom": 738,
+      "right": 463,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "TUBE,",
+      "left": 52,
+      "bottom": 738,
+      "right": 463,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "1/39,",
+      "left": 52,
+      "bottom": 738,
+      "right": 463,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "DATARAN",
+      "left": 52,
+      "bottom": 738,
+      "right": 463,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "PRIMA",
+      "left": 52,
+      "bottom": 738,
+      "right": 463,
+      "top": 763,
+      "page": 0
+    },
+    {
+      "text": "47301",
+      "left": 108,
+      "bottom": 704,
+      "right": 380,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 108,
+      "bottom": 704,
+      "right": 380,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 108,
+      "bottom": 704,
+      "right": 380,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 164,
+      "bottom": 672,
+      "right": 324,
+      "top": 700,
+      "page": 0
+    },
+    {
+      "text": "DE",
+      "left": 164,
+      "bottom": 672,
+      "right": 324,
+      "top": 700,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 68,
+      "bottom": 643,
+      "right": 435,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 68,
+      "bottom": 643,
+      "right": 435,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 68,
+      "bottom": 643,
+      "right": 435,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 68,
+      "bottom": 643,
+      "right": 435,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "001656262656)",
+      "left": 68,
+      "bottom": 643,
+      "right": 435,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 122,
+      "bottom": 610,
+      "right": 380,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 122,
+      "bottom": 610,
+      "right": 380,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": "03-7887",
+      "left": 122,
+      "bottom": 610,
+      "right": 380,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": "2622",
+      "left": 122,
+      "bottom": 610,
+      "right": 380,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 95,
+      "bottom": 546,
+      "right": 410,
+      "top": 570,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 95,
+      "bottom": 546,
+      "right": 410,
+      "top": 570,
+      "page": 0
+    },
+    {
+      "text": "/S",
+      "left": 25,
+      "bottom": 480,
+      "right": 111,
+      "top": 507,
+      "page": 0
+    },
+    {
+      "text": "#03",
+      "left": 25,
+      "bottom": 480,
+      "right": 111,
+      "top": 507,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 135,
+      "bottom": 482,
+      "right": 153,
+      "top": 504,
+      "page": 0
+    },
+    {
+      "text": "INV-NO.2003160418000001",
+      "left": 167,
+      "bottom": 483,
+      "right": 491,
+      "top": 508,
+      "page": 0
+    },
+    {
+      "text": "/D",
+      "left": 25,
+      "bottom": 446,
+      "right": 110,
+      "top": 473,
+      "page": 0
+    },
+    {
+      "text": "#22",
+      "left": 25,
+      "bottom": 446,
+      "right": 110,
+      "top": 473,
+      "page": 0
+    },
+    {
+      "text": "TICKET",
+      "left": 265,
+      "bottom": 451,
+      "right": 492,
+      "top": 474,
+      "page": 0
+    },
+    {
+      "text": "NO.071811",
+      "left": 265,
+      "bottom": 451,
+      "right": 492,
+      "top": 474,
+      "page": 0
+    },
+    {
+      "text": "ENTRY",
+      "left": 25,
+      "bottom": 415,
+      "right": 154,
+      "top": 440,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 25,
+      "bottom": 415,
+      "right": 154,
+      "top": 440,
+      "page": 0
+    },
+    {
+      "text": "16/04/2018",
+      "left": 184,
+      "bottom": 418,
+      "right": 408,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "(MON)",
+      "left": 184,
+      "bottom": 418,
+      "right": 408,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "8:21",
+      "left": 436,
+      "bottom": 420,
+      "right": 492,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 26,
+      "bottom": 386,
+      "right": 139,
+      "top": 406,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 26,
+      "bottom": 386,
+      "right": 139,
+      "top": 406,
+      "page": 0
+    },
+    {
+      "text": "16/04/2018",
+      "left": 184,
+      "bottom": 387,
+      "right": 410,
+      "top": 411,
+      "page": 0
+    },
+    {
+      "text": "(MON)",
+      "left": 184,
+      "bottom": 387,
+      "right": 410,
+      "top": 411,
+      "page": 0
+    },
+    {
+      "text": "9:49",
+      "left": 436,
+      "bottom": 389,
+      "right": 494,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "PARKING",
+      "left": 26,
+      "bottom": 353,
+      "right": 183,
+      "top": 377,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 26,
+      "bottom": 353,
+      "right": 183,
+      "top": 377,
+      "page": 0
+    },
+    {
+      "text": "1:28",
+      "left": 439,
+      "bottom": 356,
+      "right": 494,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "PARKING",
+      "left": 27,
+      "bottom": 320,
+      "right": 169,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "FEE",
+      "left": 27,
+      "bottom": 320,
+      "right": 169,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "RATE",
+      "left": 235,
+      "bottom": 324,
+      "right": 327,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 235,
+      "bottom": 324,
+      "right": 327,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "RM7.00",
+      "left": 408,
+      "bottom": 324,
+      "right": 496,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 15,
+      "bottom": 257,
+      "right": 100,
+      "top": 283,
+      "page": 0
+    },
+    {
+      "text": "RM6.60",
+      "left": 408,
+      "bottom": 261,
+      "right": 496,
+      "top": 286,
+      "page": 0
+    },
+    {
+      "text": "ST(INCLUDED)",
+      "left": 27,
+      "bottom": 226,
+      "right": 200,
+      "top": 253,
+      "page": 0
+    },
+    {
+      "text": "RM0.40",
+      "left": 408,
+      "bottom": 227,
+      "right": 498,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 16,
+      "bottom": 161,
+      "right": 151,
+      "top": 189,
+      "page": 0
+    },
+    {
+      "text": "RM7.00",
+      "left": 367,
+      "bottom": 163,
+      "right": 493,
+      "top": 192,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 16,
+      "bottom": 127,
+      "right": 133,
+      "top": 154,
+      "page": 0
+    },
+    {
+      "text": "RM7.00",
+      "left": 364,
+      "bottom": 131,
+      "right": 495,
+      "top": 161,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 17,
+      "bottom": 93,
+      "right": 185,
+      "top": 120,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 366,
+      "bottom": 98,
+      "right": 494,
+      "top": 126,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 155,
+      "bottom": 64,
+      "right": 384,
+      "top": 90,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 155,
+      "bottom": 64,
+      "right": 384,
+      "top": 90,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 155,
+      "bottom": 64,
+      "right": 384,
+      "top": 90,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 211,
+      "bottom": 33,
+      "right": 344,
+      "top": 61,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 211,
+      "bottom": 33,
+      "right": 344,
+      "top": 61,
+      "page": 0
+    },
+    {
+      "text": "6.00",
+      "left": 239,
+      "bottom": 228,
+      "right": 325,
+      "top": 255,
+      "page": 0
+    },
+    {
+      "text": "%",
+      "left": 239,
+      "bottom": 228,
+      "right": 325,
+      "top": 255,
+      "page": 0
+    }
+  ]
+}

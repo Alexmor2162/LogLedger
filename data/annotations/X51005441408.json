@@ -1,0 +1,704 @@
+{
+  "image_path": "train/X51005441408.jpg",
+  "text": "32 PUB & BISTRO OWN BY CNU TRADING 78G, JALAN SS21/62, DAMANSARA UTAMA, 47400 PETALING JAYA. (GST REG. NO : 000416321536) TAX INVOICE TABLE 5 INV NO. 504233 PAX(S): 0 DATE : 10-03-2018 23:03:06 CASHIER: CHEN DESCRIPTION QTY U.PRICE TOTAL TAX HEINEKEN (5 BTL) 2 X 95.00 190.00 SR TOTAL (EXCLUDING GST): GST PAYABLE: 10.75 TOTAL (INCLUSIVE OF GST): 190.00 TOTAL: 190.00 CLOSED: 32 11-03-2018 00:32:02 SERVER: CHEN CASH : 200.00 CHANGE : 10.00 GST SUMMARY AMOUNT (RM) TAX (RM) SR (@ 6%) **** THANK YOU ****",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "32",
+      "left": 64,
+      "bottom": 1334,
+      "right": 519,
+      "top": 1363,
+      "page": 0
+    },
+    {
+      "text": "PUB",
+      "left": 64,
+      "bottom": 1334,
+      "right": 519,
+      "top": 1363,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 64,
+      "bottom": 1334,
+      "right": 519,
+      "top": 1363,
+      "page": 0
+    },
+    {
+      "text": "BISTRO",
+      "left": 64,
+      "bottom": 1334,
+      "right": 519,
+      "top": 1363,
+      "page": 0
+    },
+    {
+      "text": "OWN",
+      "left": 64,
+      "bottom": 1334,
+      "right": 519,
+      "top": 1363,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 64,
+      "bottom": 1334,
+      "right": 519,
+      "top": 1363,
+      "page": 0
+    },
+    {
+      "text": "CNU",
+      "left": 64,
+      "bottom": 1334,
+      "right": 519,
+      "top": 1363,
+      "page": 0
+    },
+    {
+      "text": "TRADING",
+      "left": 64,
+      "bottom": 1334,
+      "right": 519,
+      "top": 1363,
+      "page": 0
+    },
+    {
+      "text": "78G,",
+      "left": 158,
+      "bottom": 1301,
+      "right": 406,
+      "top": 1329,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 158,
+      "bottom": 1301,
+      "right": 406,
+      "top": 1329,
+      "page": 0
+    },
+    {
+      "text": "SS21/62,",
+      "left": 158,
+      "bottom": 1301,
+      "right": 406,
+      "top": 1329,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA",
+      "left": 184,
+      "bottom": 1267,
+      "right": 392,
+      "top": 1295,
+      "page": 0
+    },
+    {
+      "text": "UTAMA,",
+      "left": 184,
+      "bottom": 1267,
+      "right": 392,
+      "top": 1295,
+      "page": 0
+    },
+    {
+      "text": "47400",
+      "left": 156,
+      "bottom": 1235,
+      "right": 418,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 156,
+      "bottom": 1235,
+      "right": 418,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "JAYA.",
+      "left": 156,
+      "bottom": 1235,
+      "right": 418,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 108,
+      "bottom": 1200,
+      "right": 474,
+      "top": 1230,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 108,
+      "bottom": 1200,
+      "right": 474,
+      "top": 1230,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 108,
+      "bottom": 1200,
+      "right": 474,
+      "top": 1230,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 108,
+      "bottom": 1200,
+      "right": 474,
+      "top": 1230,
+      "page": 0
+    },
+    {
+      "text": "000416321536)",
+      "left": 108,
+      "bottom": 1200,
+      "right": 474,
+      "top": 1230,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 131,
+      "bottom": 1135,
+      "right": 424,
+      "top": 1163,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 131,
+      "bottom": 1135,
+      "right": 424,
+      "top": 1163,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 24,
+      "bottom": 1050,
+      "right": 212,
+      "top": 1098,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 24,
+      "bottom": 1050,
+      "right": 212,
+      "top": 1098,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 26,
+      "bottom": 980,
+      "right": 113,
+      "top": 1007,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 26,
+      "bottom": 980,
+      "right": 113,
+      "top": 1007,
+      "page": 0
+    },
+    {
+      "text": "504233",
+      "left": 144,
+      "bottom": 981,
+      "right": 226,
+      "top": 1007,
+      "page": 0
+    },
+    {
+      "text": "PAX(S):",
+      "left": 369,
+      "bottom": 979,
+      "right": 492,
+      "top": 1007,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 369,
+      "bottom": 979,
+      "right": 492,
+      "top": 1007,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 24,
+      "bottom": 949,
+      "right": 79,
+      "top": 974,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 121,
+      "bottom": 948,
+      "right": 398,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "10-03-2018",
+      "left": 121,
+      "bottom": 948,
+      "right": 398,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "23:03:06",
+      "left": 121,
+      "bottom": 948,
+      "right": 398,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 24,
+      "bottom": 915,
+      "right": 199,
+      "top": 941,
+      "page": 0
+    },
+    {
+      "text": "CHEN",
+      "left": 24,
+      "bottom": 915,
+      "right": 199,
+      "top": 941,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 24,
+      "bottom": 848,
+      "right": 173,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 223,
+      "bottom": 847,
+      "right": 266,
+      "top": 874,
+      "page": 0
+    },
+    {
+      "text": "U.PRICE",
+      "left": 316,
+      "bottom": 846,
+      "right": 412,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 436,
+      "bottom": 849,
+      "right": 558,
+      "top": 874,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 436,
+      "bottom": 849,
+      "right": 558,
+      "top": 874,
+      "page": 0
+    },
+    {
+      "text": "HEINEKEN",
+      "left": 23,
+      "bottom": 783,
+      "right": 233,
+      "top": 809,
+      "page": 0
+    },
+    {
+      "text": "(5",
+      "left": 23,
+      "bottom": 783,
+      "right": 233,
+      "top": 809,
+      "page": 0
+    },
+    {
+      "text": "BTL)",
+      "left": 23,
+      "bottom": 783,
+      "right": 233,
+      "top": 809,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 209,
+      "bottom": 752,
+      "right": 253,
+      "top": 778,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 209,
+      "bottom": 752,
+      "right": 253,
+      "top": 778,
+      "page": 0
+    },
+    {
+      "text": "95.00",
+      "left": 317,
+      "bottom": 753,
+      "right": 384,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "190.00",
+      "left": 424,
+      "bottom": 751,
+      "right": 505,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 529,
+      "bottom": 752,
+      "right": 557,
+      "top": 776,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 24,
+      "bottom": 685,
+      "right": 315,
+      "top": 712,
+      "page": 0
+    },
+    {
+      "text": "(EXCLUDING",
+      "left": 24,
+      "bottom": 685,
+      "right": 315,
+      "top": 712,
+      "page": 0
+    },
+    {
+      "text": "GST):",
+      "left": 24,
+      "bottom": 685,
+      "right": 315,
+      "top": 712,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 24,
+      "bottom": 653,
+      "right": 181,
+      "top": 681,
+      "page": 0
+    },
+    {
+      "text": "PAYABLE:",
+      "left": 24,
+      "bottom": 653,
+      "right": 181,
+      "top": 681,
+      "page": 0
+    },
+    {
+      "text": "10.75",
+      "left": 491,
+      "bottom": 653,
+      "right": 557,
+      "top": 678,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 24,
+      "bottom": 619,
+      "right": 356,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "(INCLUSIVE",
+      "left": 24,
+      "bottom": 619,
+      "right": 356,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 24,
+      "bottom": 619,
+      "right": 356,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "GST):",
+      "left": 24,
+      "bottom": 619,
+      "right": 356,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "190.00",
+      "left": 478,
+      "bottom": 621,
+      "right": 559,
+      "top": 645,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 25,
+      "bottom": 531,
+      "right": 176,
+      "top": 580,
+      "page": 0
+    },
+    {
+      "text": "190.00",
+      "left": 400,
+      "bottom": 531,
+      "right": 557,
+      "top": 578,
+      "page": 0
+    },
+    {
+      "text": "CLOSED:",
+      "left": 24,
+      "bottom": 464,
+      "right": 159,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "32",
+      "left": 24,
+      "bottom": 464,
+      "right": 159,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "11-03-2018",
+      "left": 278,
+      "bottom": 464,
+      "right": 411,
+      "top": 489,
+      "page": 0
+    },
+    {
+      "text": "00:32:02",
+      "left": 450,
+      "bottom": 464,
+      "right": 557,
+      "top": 489,
+      "page": 0
+    },
+    {
+      "text": "SERVER:",
+      "left": 24,
+      "bottom": 432,
+      "right": 186,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "CHEN",
+      "left": 24,
+      "bottom": 432,
+      "right": 186,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 24,
+      "bottom": 367,
+      "right": 103,
+      "top": 391,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 24,
+      "bottom": 367,
+      "right": 103,
+      "top": 391,
+      "page": 0
+    },
+    {
+      "text": "200.00",
+      "left": 476,
+      "bottom": 366,
+      "right": 558,
+      "top": 391,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 24,
+      "bottom": 334,
+      "right": 129,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 24,
+      "bottom": 334,
+      "right": 129,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 491,
+      "bottom": 333,
+      "right": 558,
+      "top": 358,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 24,
+      "bottom": 237,
+      "right": 173,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 24,
+      "bottom": 237,
+      "right": 173,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 289,
+      "bottom": 237,
+      "right": 420,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 289,
+      "bottom": 237,
+      "right": 420,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 462,
+      "bottom": 236,
+      "right": 553,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 462,
+      "bottom": 236,
+      "right": 553,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 24,
+      "bottom": 206,
+      "right": 53,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "(@",
+      "left": 161,
+      "bottom": 205,
+      "right": 234,
+      "top": 230,
+      "page": 0
+    },
+    {
+      "text": "6%)",
+      "left": 161,
+      "bottom": 205,
+      "right": 234,
+      "top": 230,
+      "page": 0
+    },
+    {
+      "text": "****",
+      "left": 157,
+      "bottom": 45,
+      "right": 413,
+      "top": 70,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 157,
+      "bottom": 45,
+      "right": 413,
+      "top": 70,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 157,
+      "bottom": 45,
+      "right": 413,
+      "top": 70,
+      "page": 0
+    },
+    {
+      "text": "****",
+      "left": 157,
+      "bottom": 45,
+      "right": 413,
+      "top": 70,
+      "page": 0
+    }
+  ]
+}

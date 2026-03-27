@@ -1,0 +1,656 @@
+{
+  "image_path": "train/X51006414679.jpg",
+  "text": "DE MAXIMUM THAI EXPRESS SDN BHD 1241045-D BLK 2, UNIT G1 & G2, BESTARI TERRACE, LOT PTD 182908 & PTD 143216, JALAN DANGA, TAMAN NUSA BESTARI, 81300 TAX INVOICE NO 8 5664 DATE: 14/04/2018 11:28:59 PM CASHIER: WAITER: ANJO QTY CODE/DESC UNIT PRICE TOTAL RM 1 D15 8.90 8.90 THAI ICE TEA 1 FR01 12.90 12.90 BELACAN FRIED RICE TOTAL AMOUNT: 21.80 ROUNDING ADJ: 0.00 TOTAL AMOUNT: 21.80 TOTAL: RM 21.80 TYPE 2 QTY: 2 14/04/2018 ...XPOSMART WIFIPOS SINCE 1985... S201",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "DE",
+      "left": 1855,
+      "bottom": 5606,
+      "right": 3292,
+      "top": 5688,
+      "page": 0
+    },
+    {
+      "text": "MAXIMUM",
+      "left": 1855,
+      "bottom": 5606,
+      "right": 3292,
+      "top": 5688,
+      "page": 0
+    },
+    {
+      "text": "THAI",
+      "left": 1855,
+      "bottom": 5606,
+      "right": 3292,
+      "top": 5688,
+      "page": 0
+    },
+    {
+      "text": "EXPRESS",
+      "left": 1855,
+      "bottom": 5606,
+      "right": 3292,
+      "top": 5688,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 1855,
+      "bottom": 5606,
+      "right": 3292,
+      "top": 5688,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 1855,
+      "bottom": 5606,
+      "right": 3292,
+      "top": 5688,
+      "page": 0
+    },
+    {
+      "text": "1241045-D",
+      "left": 2409,
+      "bottom": 5500,
+      "right": 2752,
+      "top": 5563,
+      "page": 0
+    },
+    {
+      "text": "BLK",
+      "left": 2026,
+      "bottom": 5390,
+      "right": 3121,
+      "top": 5465,
+      "page": 0
+    },
+    {
+      "text": "2,",
+      "left": 2026,
+      "bottom": 5390,
+      "right": 3121,
+      "top": 5465,
+      "page": 0
+    },
+    {
+      "text": "UNIT",
+      "left": 2026,
+      "bottom": 5390,
+      "right": 3121,
+      "top": 5465,
+      "page": 0
+    },
+    {
+      "text": "G1",
+      "left": 2026,
+      "bottom": 5390,
+      "right": 3121,
+      "top": 5465,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 2026,
+      "bottom": 5390,
+      "right": 3121,
+      "top": 5465,
+      "page": 0
+    },
+    {
+      "text": "G2,",
+      "left": 2026,
+      "bottom": 5390,
+      "right": 3121,
+      "top": 5465,
+      "page": 0
+    },
+    {
+      "text": "BESTARI",
+      "left": 2026,
+      "bottom": 5390,
+      "right": 3121,
+      "top": 5465,
+      "page": 0
+    },
+    {
+      "text": "TERRACE,",
+      "left": 2026,
+      "bottom": 5390,
+      "right": 3121,
+      "top": 5465,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 2091,
+      "bottom": 5293,
+      "right": 3060,
+      "top": 5362,
+      "page": 0
+    },
+    {
+      "text": "PTD",
+      "left": 2091,
+      "bottom": 5293,
+      "right": 3060,
+      "top": 5362,
+      "page": 0
+    },
+    {
+      "text": "182908",
+      "left": 2091,
+      "bottom": 5293,
+      "right": 3060,
+      "top": 5362,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 2091,
+      "bottom": 5293,
+      "right": 3060,
+      "top": 5362,
+      "page": 0
+    },
+    {
+      "text": "PTD",
+      "left": 2091,
+      "bottom": 5293,
+      "right": 3060,
+      "top": 5362,
+      "page": 0
+    },
+    {
+      "text": "143216,",
+      "left": 2091,
+      "bottom": 5293,
+      "right": 3060,
+      "top": 5362,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 1941,
+      "bottom": 5179,
+      "right": 3196,
+      "top": 5261,
+      "page": 0
+    },
+    {
+      "text": "DANGA,",
+      "left": 1941,
+      "bottom": 5179,
+      "right": 3196,
+      "top": 5261,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 1941,
+      "bottom": 5179,
+      "right": 3196,
+      "top": 5261,
+      "page": 0
+    },
+    {
+      "text": "NUSA",
+      "left": 1941,
+      "bottom": 5179,
+      "right": 3196,
+      "top": 5261,
+      "page": 0
+    },
+    {
+      "text": "BESTARI,",
+      "left": 1941,
+      "bottom": 5179,
+      "right": 3196,
+      "top": 5261,
+      "page": 0
+    },
+    {
+      "text": "81300",
+      "left": 1941,
+      "bottom": 5179,
+      "right": 3196,
+      "top": 5261,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 1824,
+      "bottom": 4893,
+      "right": 2494,
+      "top": 4975,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1824,
+      "bottom": 4893,
+      "right": 2494,
+      "top": 4975,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 1824,
+      "bottom": 4893,
+      "right": 2494,
+      "top": 4975,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 2884,
+      "bottom": 4864,
+      "right": 2966,
+      "top": 4987,
+      "page": 0
+    },
+    {
+      "text": "5664",
+      "left": 1818,
+      "bottom": 4760,
+      "right": 2022,
+      "top": 4839,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 1817,
+      "bottom": 4632,
+      "right": 2758,
+      "top": 4705,
+      "page": 0
+    },
+    {
+      "text": "14/04/2018",
+      "left": 1817,
+      "bottom": 4632,
+      "right": 2758,
+      "top": 4705,
+      "page": 0
+    },
+    {
+      "text": "11:28:59",
+      "left": 1817,
+      "bottom": 4632,
+      "right": 2758,
+      "top": 4705,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 1817,
+      "bottom": 4632,
+      "right": 2758,
+      "top": 4705,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 1808,
+      "bottom": 4513,
+      "right": 2096,
+      "top": 4584,
+      "page": 0
+    },
+    {
+      "text": "WAITER:",
+      "left": 1808,
+      "bottom": 4412,
+      "right": 2274,
+      "top": 4485,
+      "page": 0
+    },
+    {
+      "text": "ANJO",
+      "left": 1808,
+      "bottom": 4412,
+      "right": 2274,
+      "top": 4485,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1841,
+      "bottom": 4293,
+      "right": 2333,
+      "top": 4369,
+      "page": 0
+    },
+    {
+      "text": "CODE/DESC",
+      "left": 1841,
+      "bottom": 4293,
+      "right": 2333,
+      "top": 4369,
+      "page": 0
+    },
+    {
+      "text": "UNIT",
+      "left": 2590,
+      "bottom": 4308,
+      "right": 2883,
+      "top": 4381,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 2590,
+      "bottom": 4308,
+      "right": 2883,
+      "top": 4381,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 3001,
+      "bottom": 4315,
+      "right": 3270,
+      "top": 4386,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 3001,
+      "bottom": 4315,
+      "right": 3270,
+      "top": 4386,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1881,
+      "bottom": 4159,
+      "right": 1909,
+      "top": 4225,
+      "page": 0
+    },
+    {
+      "text": "D15",
+      "left": 1994,
+      "bottom": 4164,
+      "right": 2122,
+      "top": 4228,
+      "page": 0
+    },
+    {
+      "text": "8.90",
+      "left": 2751,
+      "bottom": 4169,
+      "right": 2888,
+      "top": 4228,
+      "page": 0
+    },
+    {
+      "text": "8.90",
+      "left": 3148,
+      "bottom": 4166,
+      "right": 3295,
+      "top": 4232,
+      "page": 0
+    },
+    {
+      "text": "THAI",
+      "left": 1997,
+      "bottom": 4050,
+      "right": 2460,
+      "top": 4121,
+      "page": 0
+    },
+    {
+      "text": "ICE",
+      "left": 1997,
+      "bottom": 4050,
+      "right": 2460,
+      "top": 4121,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 1997,
+      "bottom": 4050,
+      "right": 2460,
+      "top": 4121,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1881,
+      "bottom": 3960,
+      "right": 1909,
+      "top": 4029,
+      "page": 0
+    },
+    {
+      "text": "FR01",
+      "left": 1992,
+      "bottom": 3963,
+      "right": 2162,
+      "top": 4034,
+      "page": 0
+    },
+    {
+      "text": "12.90",
+      "left": 2722,
+      "bottom": 3968,
+      "right": 2887,
+      "top": 4034,
+      "page": 0
+    },
+    {
+      "text": "12.90",
+      "left": 3105,
+      "bottom": 3967,
+      "right": 3299,
+      "top": 4036,
+      "page": 0
+    },
+    {
+      "text": "BELACAN",
+      "left": 1994,
+      "bottom": 3854,
+      "right": 2769,
+      "top": 3927,
+      "page": 0
+    },
+    {
+      "text": "FRIED",
+      "left": 1994,
+      "bottom": 3854,
+      "right": 2769,
+      "top": 3927,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 1994,
+      "bottom": 3854,
+      "right": 2769,
+      "top": 3927,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1817,
+      "bottom": 3712,
+      "right": 2292,
+      "top": 3788,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT:",
+      "left": 1817,
+      "bottom": 3712,
+      "right": 2292,
+      "top": 3788,
+      "page": 0
+    },
+    {
+      "text": "21.80",
+      "left": 3100,
+      "bottom": 3727,
+      "right": 3294,
+      "top": 3793,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 1808,
+      "bottom": 3556,
+      "right": 2300,
+      "top": 3639,
+      "page": 0
+    },
+    {
+      "text": "ADJ:",
+      "left": 1808,
+      "bottom": 3556,
+      "right": 2300,
+      "top": 3639,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 3145,
+      "bottom": 3565,
+      "right": 3289,
+      "top": 3634,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1815,
+      "bottom": 3410,
+      "right": 2276,
+      "top": 3488,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT:",
+      "left": 1815,
+      "bottom": 3410,
+      "right": 2276,
+      "top": 3488,
+      "page": 0
+    },
+    {
+      "text": "21.80",
+      "left": 3103,
+      "bottom": 3417,
+      "right": 3290,
+      "top": 3488,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 1815,
+      "bottom": 3154,
+      "right": 2122,
+      "top": 3230,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2850,
+      "bottom": 3143,
+      "right": 3282,
+      "top": 3235,
+      "page": 0
+    },
+    {
+      "text": "21.80",
+      "left": 2850,
+      "bottom": 3143,
+      "right": 3282,
+      "top": 3235,
+      "page": 0
+    },
+    {
+      "text": "TYPE",
+      "left": 1810,
+      "bottom": 2984,
+      "right": 2046,
+      "top": 3067,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 1810,
+      "bottom": 2984,
+      "right": 2046,
+      "top": 3067,
+      "page": 0
+    },
+    {
+      "text": "QTY:",
+      "left": 2214,
+      "bottom": 2989,
+      "right": 2434,
+      "top": 3074,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 2214,
+      "bottom": 2989,
+      "right": 2434,
+      "top": 3074,
+      "page": 0
+    },
+    {
+      "text": "14/04/2018",
+      "left": 2926,
+      "bottom": 3017,
+      "right": 3259,
+      "top": 3086,
+      "page": 0
+    },
+    {
+      "text": "...XPOSMART",
+      "left": 2009,
+      "bottom": 2781,
+      "right": 3082,
+      "top": 2850,
+      "page": 0
+    },
+    {
+      "text": "WIFIPOS",
+      "left": 2009,
+      "bottom": 2781,
+      "right": 3082,
+      "top": 2850,
+      "page": 0
+    },
+    {
+      "text": "SINCE",
+      "left": 2009,
+      "bottom": 2781,
+      "right": 3082,
+      "top": 2850,
+      "page": 0
+    },
+    {
+      "text": "1985...",
+      "left": 2009,
+      "bottom": 2781,
+      "right": 3082,
+      "top": 2850,
+      "page": 0
+    },
+    {
+      "text": "S201",
+      "left": 2150,
+      "bottom": 4526,
+      "right": 2318,
+      "top": 4587,
+      "page": 0
+    }
+  ]
+}

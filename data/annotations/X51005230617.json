@@ -1,0 +1,976 @@
+{
+  "image_path": "train/X51005230617.jpg",
+  "text": "1950 GERBANG ALAF RESTAURANTS SDN BHD (65351-M) FORMERLY KNOWN AS GOLDEN ARCHES RESTAURANTS SDN BHD LICENSEE OF MCDONALD'S LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR (GST ID NO: 000504664064) MCDONALD'S BHP TAMAN MELAWATI(#328) TEL NO. 03-4162-2318 TAX INVOICE MFY SIDE 1 INV# 003281900229170 ORD #50 -REG #19- 18/01/2018 10:27:03 QTY ITEM 2 CHICMCMUFFIN 1 M PORRIDGE 1 BM 2HOTCAKES 1 L COKE TAKEOUT TOTAL (INCL GST) TOTAL ROUNDED CASH TENDERED CHANGE TOTAL INCLUDES 6% GST TOTAL 11.00 5.60 10.00 26.60 26.60 100.00 73.40 1.51 WE'D LOVE TO HEAR YOUR FEEDBACK SIT WWW.MCDFEEDBACK.COM.MY OR DOWNLOAD MY MCD FEEDBACK FROM GOOGLE PLAY/APP STORE TO SHARE YOUR EXPERIENCE THANK YOU AND PLEASE COME AGAIN. CUSTOMER SERVICE HOTLINE : 03-2726-5600",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "1950",
+      "left": 223,
+      "bottom": 1551,
+      "right": 331,
+      "top": 1604,
+      "page": 0
+    },
+    {
+      "text": "GERBANG",
+      "left": 45,
+      "bottom": 1492,
+      "right": 477,
+      "top": 1519,
+      "page": 0
+    },
+    {
+      "text": "ALAF",
+      "left": 45,
+      "bottom": 1492,
+      "right": 477,
+      "top": 1519,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANTS",
+      "left": 45,
+      "bottom": 1492,
+      "right": 477,
+      "top": 1519,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 45,
+      "bottom": 1492,
+      "right": 477,
+      "top": 1519,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 45,
+      "bottom": 1492,
+      "right": 477,
+      "top": 1519,
+      "page": 0
+    },
+    {
+      "text": "(65351-M)",
+      "left": 192,
+      "bottom": 1458,
+      "right": 316,
+      "top": 1487,
+      "page": 0
+    },
+    {
+      "text": "FORMERLY",
+      "left": 140,
+      "bottom": 1428,
+      "right": 369,
+      "top": 1455,
+      "page": 0
+    },
+    {
+      "text": "KNOWN",
+      "left": 140,
+      "bottom": 1428,
+      "right": 369,
+      "top": 1455,
+      "page": 0
+    },
+    {
+      "text": "AS",
+      "left": 140,
+      "bottom": 1428,
+      "right": 369,
+      "top": 1455,
+      "page": 0
+    },
+    {
+      "text": "GOLDEN",
+      "left": 31,
+      "bottom": 1396,
+      "right": 478,
+      "top": 1423,
+      "page": 0
+    },
+    {
+      "text": "ARCHES",
+      "left": 31,
+      "bottom": 1396,
+      "right": 478,
+      "top": 1423,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANTS",
+      "left": 31,
+      "bottom": 1396,
+      "right": 478,
+      "top": 1423,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 31,
+      "bottom": 1396,
+      "right": 478,
+      "top": 1423,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 31,
+      "bottom": 1396,
+      "right": 478,
+      "top": 1423,
+      "page": 0
+    },
+    {
+      "text": "LICENSEE",
+      "left": 111,
+      "bottom": 1362,
+      "right": 409,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 111,
+      "bottom": 1362,
+      "right": 409,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "MCDONALD'S",
+      "left": 111,
+      "bottom": 1362,
+      "right": 409,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 6,
+      "bottom": 1327,
+      "right": 530,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "6,",
+      "left": 6,
+      "bottom": 1327,
+      "right": 530,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "BANGUNAN",
+      "left": 6,
+      "bottom": 1327,
+      "right": 530,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "TH,",
+      "left": 6,
+      "bottom": 1327,
+      "right": 530,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA",
+      "left": 6,
+      "bottom": 1327,
+      "right": 530,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "UPTOWN3",
+      "left": 6,
+      "bottom": 1327,
+      "right": 530,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "NO.3,",
+      "left": 6,
+      "bottom": 1294,
+      "right": 529,
+      "top": 1326,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 6,
+      "bottom": 1294,
+      "right": 529,
+      "top": 1326,
+      "page": 0
+    },
+    {
+      "text": "SS21/39,47400",
+      "left": 6,
+      "bottom": 1294,
+      "right": 529,
+      "top": 1326,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 6,
+      "bottom": 1294,
+      "right": 529,
+      "top": 1326,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 6,
+      "bottom": 1294,
+      "right": 529,
+      "top": 1326,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 204,
+      "bottom": 1264,
+      "right": 316,
+      "top": 1293,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 99,
+      "bottom": 1229,
+      "right": 436,
+      "top": 1262,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 99,
+      "bottom": 1229,
+      "right": 436,
+      "top": 1262,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 99,
+      "bottom": 1229,
+      "right": 436,
+      "top": 1262,
+      "page": 0
+    },
+    {
+      "text": "000504664064)",
+      "left": 99,
+      "bottom": 1229,
+      "right": 436,
+      "top": 1262,
+      "page": 0
+    },
+    {
+      "text": "MCDONALD'S",
+      "left": 31,
+      "bottom": 1199,
+      "right": 500,
+      "top": 1229,
+      "page": 0
+    },
+    {
+      "text": "BHP",
+      "left": 31,
+      "bottom": 1199,
+      "right": 500,
+      "top": 1229,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 31,
+      "bottom": 1199,
+      "right": 500,
+      "top": 1229,
+      "page": 0
+    },
+    {
+      "text": "MELAWATI(#328)",
+      "left": 31,
+      "bottom": 1199,
+      "right": 500,
+      "top": 1229,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 126,
+      "bottom": 1168,
+      "right": 409,
+      "top": 1197,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 126,
+      "bottom": 1168,
+      "right": 409,
+      "top": 1197,
+      "page": 0
+    },
+    {
+      "text": "03-4162-2318",
+      "left": 126,
+      "bottom": 1168,
+      "right": 409,
+      "top": 1197,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 192,
+      "bottom": 1135,
+      "right": 341,
+      "top": 1164,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 192,
+      "bottom": 1135,
+      "right": 341,
+      "top": 1164,
+      "page": 0
+    },
+    {
+      "text": "MFY",
+      "left": 205,
+      "bottom": 1071,
+      "right": 341,
+      "top": 1098,
+      "page": 0
+    },
+    {
+      "text": "SIDE",
+      "left": 205,
+      "bottom": 1071,
+      "right": 341,
+      "top": 1098,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 205,
+      "bottom": 1071,
+      "right": 341,
+      "top": 1098,
+      "page": 0
+    },
+    {
+      "text": "INV#",
+      "left": 6,
+      "bottom": 1006,
+      "right": 275,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "003281900229170",
+      "left": 6,
+      "bottom": 1006,
+      "right": 275,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "ORD",
+      "left": 4,
+      "bottom": 972,
+      "right": 501,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "#50",
+      "left": 4,
+      "bottom": 972,
+      "right": 501,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "-REG",
+      "left": 4,
+      "bottom": 972,
+      "right": 501,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "#19-",
+      "left": 4,
+      "bottom": 972,
+      "right": 501,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "18/01/2018",
+      "left": 4,
+      "bottom": 972,
+      "right": 501,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "10:27:03",
+      "left": 4,
+      "bottom": 972,
+      "right": 501,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 5,
+      "bottom": 943,
+      "right": 116,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 5,
+      "bottom": 943,
+      "right": 116,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 30,
+      "bottom": 908,
+      "right": 224,
+      "top": 937,
+      "page": 0
+    },
+    {
+      "text": "CHICMCMUFFIN",
+      "left": 30,
+      "bottom": 908,
+      "right": 224,
+      "top": 937,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 32,
+      "bottom": 872,
+      "right": 196,
+      "top": 903,
+      "page": 0
+    },
+    {
+      "text": "M",
+      "left": 32,
+      "bottom": 872,
+      "right": 196,
+      "top": 903,
+      "page": 0
+    },
+    {
+      "text": "PORRIDGE",
+      "left": 32,
+      "bottom": 872,
+      "right": 196,
+      "top": 903,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 33,
+      "bottom": 843,
+      "right": 222,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "BM",
+      "left": 33,
+      "bottom": 843,
+      "right": 222,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "2HOTCAKES",
+      "left": 33,
+      "bottom": 843,
+      "right": 222,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 59,
+      "bottom": 809,
+      "right": 169,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "L",
+      "left": 59,
+      "bottom": 809,
+      "right": 169,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "COKE",
+      "left": 59,
+      "bottom": 809,
+      "right": 169,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "TAKEOUT",
+      "left": 3,
+      "bottom": 743,
+      "right": 327,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 3,
+      "bottom": 743,
+      "right": 327,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "(INCL",
+      "left": 3,
+      "bottom": 743,
+      "right": 327,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 3,
+      "bottom": 743,
+      "right": 327,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 3,
+      "bottom": 713,
+      "right": 183,
+      "top": 742,
+      "page": 0
+    },
+    {
+      "text": "ROUNDED",
+      "left": 3,
+      "bottom": 713,
+      "right": 183,
+      "top": 742,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 4,
+      "bottom": 680,
+      "right": 180,
+      "top": 709,
+      "page": 0
+    },
+    {
+      "text": "TENDERED",
+      "left": 4,
+      "bottom": 680,
+      "right": 180,
+      "top": 709,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 3,
+      "bottom": 645,
+      "right": 88,
+      "top": 676,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 5,
+      "bottom": 581,
+      "right": 288,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "INCLUDES",
+      "left": 5,
+      "bottom": 581,
+      "right": 288,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 5,
+      "bottom": 581,
+      "right": 288,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 5,
+      "bottom": 581,
+      "right": 288,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 456,
+      "bottom": 939,
+      "right": 528,
+      "top": 968,
+      "page": 0
+    },
+    {
+      "text": "11.00",
+      "left": 459,
+      "bottom": 906,
+      "right": 529,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "5.60",
+      "left": 469,
+      "bottom": 874,
+      "right": 528,
+      "top": 900,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 457,
+      "bottom": 842,
+      "right": 530,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "26.60",
+      "left": 457,
+      "bottom": 744,
+      "right": 527,
+      "top": 771,
+      "page": 0
+    },
+    {
+      "text": "26.60",
+      "left": 456,
+      "bottom": 712,
+      "right": 528,
+      "top": 739,
+      "page": 0
+    },
+    {
+      "text": "100.00",
+      "left": 444,
+      "bottom": 678,
+      "right": 527,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "73.40",
+      "left": 458,
+      "bottom": 646,
+      "right": 526,
+      "top": 673,
+      "page": 0
+    },
+    {
+      "text": "1.51",
+      "left": 471,
+      "bottom": 579,
+      "right": 524,
+      "top": 606,
+      "page": 0
+    },
+    {
+      "text": "WE'D",
+      "left": 42,
+      "bottom": 483,
+      "right": 457,
+      "top": 514,
+      "page": 0
+    },
+    {
+      "text": "LOVE",
+      "left": 42,
+      "bottom": 483,
+      "right": 457,
+      "top": 514,
+      "page": 0
+    },
+    {
+      "text": "TO",
+      "left": 42,
+      "bottom": 483,
+      "right": 457,
+      "top": 514,
+      "page": 0
+    },
+    {
+      "text": "HEAR",
+      "left": 42,
+      "bottom": 483,
+      "right": 457,
+      "top": 514,
+      "page": 0
+    },
+    {
+      "text": "YOUR",
+      "left": 42,
+      "bottom": 483,
+      "right": 457,
+      "top": 514,
+      "page": 0
+    },
+    {
+      "text": "FEEDBACK",
+      "left": 42,
+      "bottom": 483,
+      "right": 457,
+      "top": 514,
+      "page": 0
+    },
+    {
+      "text": "SIT",
+      "left": 101,
+      "bottom": 415,
+      "right": 446,
+      "top": 445,
+      "page": 0
+    },
+    {
+      "text": "WWW.MCDFEEDBACK.COM.MY",
+      "left": 101,
+      "bottom": 415,
+      "right": 446,
+      "top": 445,
+      "page": 0
+    },
+    {
+      "text": "OR",
+      "left": 243,
+      "bottom": 386,
+      "right": 274,
+      "top": 412,
+      "page": 0
+    },
+    {
+      "text": "DOWNLOAD",
+      "left": 69,
+      "bottom": 351,
+      "right": 459,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "MY",
+      "left": 69,
+      "bottom": 351,
+      "right": 459,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "MCD",
+      "left": 69,
+      "bottom": 351,
+      "right": 459,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "FEEDBACK",
+      "left": 69,
+      "bottom": 351,
+      "right": 459,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "FROM",
+      "left": 69,
+      "bottom": 351,
+      "right": 459,
+      "top": 382,
+      "page": 0
+    },
+    {
+      "text": "GOOGLE",
+      "left": 122,
+      "bottom": 317,
+      "right": 405,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "PLAY/APP",
+      "left": 122,
+      "bottom": 317,
+      "right": 405,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "STORE",
+      "left": 122,
+      "bottom": 317,
+      "right": 405,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "TO",
+      "left": 95,
+      "bottom": 251,
+      "right": 419,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "SHARE",
+      "left": 95,
+      "bottom": 251,
+      "right": 419,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "YOUR",
+      "left": 95,
+      "bottom": 251,
+      "right": 419,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "EXPERIENCE",
+      "left": 95,
+      "bottom": 251,
+      "right": 419,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 27,
+      "bottom": 186,
+      "right": 456,
+      "top": 219,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 27,
+      "bottom": 186,
+      "right": 456,
+      "top": 219,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 27,
+      "bottom": 186,
+      "right": 456,
+      "top": 219,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 27,
+      "bottom": 186,
+      "right": 456,
+      "top": 219,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 27,
+      "bottom": 186,
+      "right": 456,
+      "top": 219,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 27,
+      "bottom": 186,
+      "right": 456,
+      "top": 219,
+      "page": 0
+    },
+    {
+      "text": "CUSTOMER",
+      "left": 2,
+      "bottom": 154,
+      "right": 525,
+      "top": 186,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 2,
+      "bottom": 154,
+      "right": 525,
+      "top": 186,
+      "page": 0
+    },
+    {
+      "text": "HOTLINE",
+      "left": 2,
+      "bottom": 154,
+      "right": 525,
+      "top": 186,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2,
+      "bottom": 154,
+      "right": 525,
+      "top": 186,
+      "page": 0
+    },
+    {
+      "text": "03-2726-5600",
+      "left": 2,
+      "bottom": 154,
+      "right": 525,
+      "top": 186,
+      "page": 0
+    }
+  ]
+}

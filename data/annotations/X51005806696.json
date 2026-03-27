@@ -1,0 +1,664 @@
+{
+  "image_path": "data/test/X51005806696.jpg",
+  "text": "IMAGE PRINTEC (M) SDN BHD REG NO: 416123-U GST: 001241862144 NO. 12A-G, JALAN WANGSA DELIMA 11, D'WANGSA WANGSA MAJU, 53300 KUALA LUMPUR. T: +(603) 4141 9822 F:+(603) 4141 9722 TAX INVOICE CB#: 23/02/2018 7:44:16 SALESPERSON: QTY DESC PRICE TOTAL 2 COLOR COPY A4 1.00 2.00 SR 2 PHOTOCOPY A4 0.10 0.20 SR 2 LAMINATE A4 2.50 5.00 SR 6 TYPE: 3 SUBTOTAL: 7.20 GST 6% 0.43 ROUNDING ADJ: 0.02 NET TOTAL: 7.65 CASH 10.00 CHANGE: 2.35 THANK YOU. PLEASE COME AGAIN. 61967",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "IMAGE",
+      "left": 91,
+      "bottom": 1042,
+      "right": 586,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "PRINTEC",
+      "left": 91,
+      "bottom": 1042,
+      "right": 586,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "(M)",
+      "left": 91,
+      "bottom": 1042,
+      "right": 586,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 91,
+      "bottom": 1042,
+      "right": 586,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 91,
+      "bottom": 1042,
+      "right": 586,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 238,
+      "bottom": 1001,
+      "right": 436,
+      "top": 1029,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 238,
+      "bottom": 1001,
+      "right": 436,
+      "top": 1029,
+      "page": 0
+    },
+    {
+      "text": "416123-U",
+      "left": 238,
+      "bottom": 1001,
+      "right": 436,
+      "top": 1029,
+      "page": 0
+    },
+    {
+      "text": "GST:",
+      "left": 225,
+      "bottom": 966,
+      "right": 448,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "001241862144",
+      "left": 225,
+      "bottom": 966,
+      "right": 448,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 107,
+      "bottom": 917,
+      "right": 567,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "12A-G,",
+      "left": 107,
+      "bottom": 917,
+      "right": 567,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 107,
+      "bottom": 917,
+      "right": 567,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "WANGSA",
+      "left": 107,
+      "bottom": 917,
+      "right": 567,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "DELIMA",
+      "left": 107,
+      "bottom": 917,
+      "right": 567,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "11,",
+      "left": 107,
+      "bottom": 917,
+      "right": 567,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "D'WANGSA",
+      "left": 186,
+      "bottom": 879,
+      "right": 492,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "WANGSA",
+      "left": 186,
+      "bottom": 879,
+      "right": 492,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "MAJU,",
+      "left": 186,
+      "bottom": 879,
+      "right": 492,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "53300",
+      "left": 204,
+      "bottom": 845,
+      "right": 473,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 204,
+      "bottom": 845,
+      "right": 473,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR.",
+      "left": 204,
+      "bottom": 845,
+      "right": 473,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "T:",
+      "left": 84,
+      "bottom": 802,
+      "right": 602,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "+(603)",
+      "left": 84,
+      "bottom": 802,
+      "right": 602,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "4141",
+      "left": 84,
+      "bottom": 802,
+      "right": 602,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "9822",
+      "left": 84,
+      "bottom": 802,
+      "right": 602,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "F:+(603)",
+      "left": 84,
+      "bottom": 802,
+      "right": 602,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "4141",
+      "left": 84,
+      "bottom": 802,
+      "right": 602,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "9722",
+      "left": 84,
+      "bottom": 802,
+      "right": 602,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 217,
+      "bottom": 759,
+      "right": 461,
+      "top": 788,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 217,
+      "bottom": 759,
+      "right": 461,
+      "top": 788,
+      "page": 0
+    },
+    {
+      "text": "CB#:",
+      "left": 61,
+      "bottom": 706,
+      "right": 129,
+      "top": 729,
+      "page": 0
+    },
+    {
+      "text": "23/02/2018",
+      "left": 381,
+      "bottom": 706,
+      "right": 626,
+      "top": 734,
+      "page": 0
+    },
+    {
+      "text": "7:44:16",
+      "left": 381,
+      "bottom": 706,
+      "right": 626,
+      "top": 734,
+      "page": 0
+    },
+    {
+      "text": "SALESPERSON:",
+      "left": 61,
+      "bottom": 659,
+      "right": 230,
+      "top": 689,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 62,
+      "bottom": 619,
+      "right": 111,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "DESC",
+      "left": 149,
+      "bottom": 627,
+      "right": 214,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 438,
+      "bottom": 629,
+      "right": 503,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 561,
+      "bottom": 629,
+      "right": 623,
+      "top": 657,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 116,
+      "bottom": 580,
+      "right": 372,
+      "top": 607,
+      "page": 0
+    },
+    {
+      "text": "COLOR",
+      "left": 116,
+      "bottom": 580,
+      "right": 372,
+      "top": 607,
+      "page": 0
+    },
+    {
+      "text": "COPY",
+      "left": 116,
+      "bottom": 580,
+      "right": 372,
+      "top": 607,
+      "page": 0
+    },
+    {
+      "text": "A4",
+      "left": 116,
+      "bottom": 580,
+      "right": 372,
+      "top": 607,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 452,
+      "bottom": 583,
+      "right": 505,
+      "top": 606,
+      "page": 0
+    },
+    {
+      "text": "2.00",
+      "left": 569,
+      "bottom": 582,
+      "right": 672,
+      "top": 608,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 569,
+      "bottom": 582,
+      "right": 672,
+      "top": 608,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 116,
+      "bottom": 540,
+      "right": 361,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "PHOTOCOPY",
+      "left": 116,
+      "bottom": 540,
+      "right": 361,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "A4",
+      "left": 116,
+      "bottom": 540,
+      "right": 361,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "0.10",
+      "left": 451,
+      "bottom": 542,
+      "right": 504,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "0.20",
+      "left": 568,
+      "bottom": 543,
+      "right": 674,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 568,
+      "bottom": 543,
+      "right": 674,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 114,
+      "bottom": 500,
+      "right": 323,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "LAMINATE",
+      "left": 114,
+      "bottom": 500,
+      "right": 323,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "A4",
+      "left": 114,
+      "bottom": 500,
+      "right": 323,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 451,
+      "bottom": 502,
+      "right": 505,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 570,
+      "bottom": 503,
+      "right": 673,
+      "top": 531,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 570,
+      "bottom": 503,
+      "right": 673,
+      "top": 531,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 88,
+      "bottom": 456,
+      "right": 104,
+      "top": 481,
+      "page": 0
+    },
+    {
+      "text": "TYPE:",
+      "left": 156,
+      "bottom": 452,
+      "right": 227,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 271,
+      "bottom": 457,
+      "right": 295,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL:",
+      "left": 69,
+      "bottom": 403,
+      "right": 186,
+      "top": 429,
+      "page": 0
+    },
+    {
+      "text": "7.20",
+      "left": 573,
+      "bottom": 408,
+      "right": 628,
+      "top": 434,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 67,
+      "bottom": 354,
+      "right": 175,
+      "top": 381,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 67,
+      "bottom": 354,
+      "right": 175,
+      "top": 381,
+      "page": 0
+    },
+    {
+      "text": "0.43",
+      "left": 572,
+      "bottom": 360,
+      "right": 627,
+      "top": 386,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 69,
+      "bottom": 295,
+      "right": 251,
+      "top": 329,
+      "page": 0
+    },
+    {
+      "text": "ADJ:",
+      "left": 69,
+      "bottom": 295,
+      "right": 251,
+      "top": 329,
+      "page": 0
+    },
+    {
+      "text": "0.02",
+      "left": 574,
+      "bottom": 303,
+      "right": 629,
+      "top": 331,
+      "page": 0
+    },
+    {
+      "text": "NET",
+      "left": 71,
+      "bottom": 250,
+      "right": 229,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 71,
+      "bottom": 250,
+      "right": 229,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "7.65",
+      "left": 575,
+      "bottom": 258,
+      "right": 630,
+      "top": 283,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 72,
+      "bottom": 212,
+      "right": 149,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 561,
+      "bottom": 219,
+      "right": 631,
+      "top": 245,
+      "page": 0
+    },
+    {
+      "text": "CHANGE:",
+      "left": 72,
+      "bottom": 158,
+      "right": 176,
+      "top": 189,
+      "page": 0
+    },
+    {
+      "text": "2.35",
+      "left": 578,
+      "bottom": 168,
+      "right": 633,
+      "top": 195,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 254,
+      "bottom": 99,
+      "right": 443,
+      "top": 137,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 254,
+      "bottom": 99,
+      "right": 443,
+      "top": 137,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 183,
+      "bottom": 56,
+      "right": 515,
+      "top": 94,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 183,
+      "bottom": 56,
+      "right": 515,
+      "top": 94,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 183,
+      "bottom": 56,
+      "right": 515,
+      "top": 94,
+      "page": 0
+    },
+    {
+      "text": "61967",
+      "left": 147,
+      "bottom": 708,
+      "right": 224,
+      "top": 732,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "image_path": "data/test/X51005711444.jpg",
+  "text": "RESTORAN WAN SHENG 002043319-W NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR GST REG NO: 001335787520 TAX INVOICE INV NO.: 1054250 CASHIER: THANDAR DATE : 21-03-2018 11:42:20 DESCRIPTION QTY U.PRICE TOTAL TAX CHAM (B) 2 X 2.20 4.40 SR TAKE AWAY 2 X 0.20 0.40 SR TATAL QTY:4 TOTAL (EXCLUDING GST): 4.54 GST PAYABLE (6%): 0.26 TOTAL (INCLUSIVE OF GST): 4.80 TOTAL: 4.80 CASH: 4.80 GST SUMMARY AMOUNT (RM) TAX (RM) SR (@ 6%) 4.54 0.26",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "RESTORAN",
+      "left": 230,
+      "bottom": 1393,
+      "right": 575,
+      "top": 1427,
+      "page": 0
+    },
+    {
+      "text": "WAN",
+      "left": 230,
+      "bottom": 1393,
+      "right": 575,
+      "top": 1427,
+      "page": 0
+    },
+    {
+      "text": "SHENG",
+      "left": 230,
+      "bottom": 1393,
+      "right": 575,
+      "top": 1427,
+      "page": 0
+    },
+    {
+      "text": "002043319-W",
+      "left": 285,
+      "bottom": 1347,
+      "right": 490,
+      "top": 1381,
+      "page": 0
+    },
+    {
+      "text": "NO.2,",
+      "left": 146,
+      "bottom": 1301,
+      "right": 650,
+      "top": 1343,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 146,
+      "bottom": 1301,
+      "right": 650,
+      "top": 1343,
+      "page": 0
+    },
+    {
+      "text": "TEMENGGUNG",
+      "left": 146,
+      "bottom": 1301,
+      "right": 650,
+      "top": 1343,
+      "page": 0
+    },
+    {
+      "text": "19/9,",
+      "left": 146,
+      "bottom": 1301,
+      "right": 650,
+      "top": 1343,
+      "page": 0
+    },
+    {
+      "text": "SEKSYEN",
+      "left": 109,
+      "bottom": 1258,
+      "right": 703,
+      "top": 1300,
+      "page": 0
+    },
+    {
+      "text": "9,",
+      "left": 109,
+      "bottom": 1258,
+      "right": 703,
+      "top": 1300,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 109,
+      "bottom": 1258,
+      "right": 703,
+      "top": 1300,
+      "page": 0
+    },
+    {
+      "text": "MAHKOTA",
+      "left": 109,
+      "bottom": 1258,
+      "right": 703,
+      "top": 1300,
+      "page": 0
+    },
+    {
+      "text": "CHERAS,",
+      "left": 109,
+      "bottom": 1258,
+      "right": 703,
+      "top": 1300,
+      "page": 0
+    },
+    {
+      "text": "43200",
+      "left": 203,
+      "bottom": 1215,
+      "right": 594,
+      "top": 1253,
+      "page": 0
+    },
+    {
+      "text": "CHERAS,",
+      "left": 203,
+      "bottom": 1215,
+      "right": 594,
+      "top": 1253,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 203,
+      "bottom": 1215,
+      "right": 594,
+      "top": 1253,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 178,
+      "bottom": 1174,
+      "right": 624,
+      "top": 1210,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 178,
+      "bottom": 1174,
+      "right": 624,
+      "top": 1210,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 178,
+      "bottom": 1174,
+      "right": 624,
+      "top": 1210,
+      "page": 0
+    },
+    {
+      "text": "001335787520",
+      "left": 178,
+      "bottom": 1174,
+      "right": 624,
+      "top": 1210,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 180,
+      "bottom": 1090,
+      "right": 575,
+      "top": 1130,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 180,
+      "bottom": 1090,
+      "right": 575,
+      "top": 1130,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 42,
+      "bottom": 1004,
+      "right": 333,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 42,
+      "bottom": 1004,
+      "right": 333,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "1054250",
+      "left": 42,
+      "bottom": 1004,
+      "right": 333,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 354,
+      "bottom": 998,
+      "right": 653,
+      "top": 1042,
+      "page": 0
+    },
+    {
+      "text": "THANDAR",
+      "left": 354,
+      "bottom": 998,
+      "right": 653,
+      "top": 1042,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 46,
+      "bottom": 960,
+      "right": 117,
+      "top": 1000,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 171,
+      "bottom": 954,
+      "right": 553,
+      "top": 997,
+      "page": 0
+    },
+    {
+      "text": "21-03-2018",
+      "left": 171,
+      "bottom": 954,
+      "right": 553,
+      "top": 997,
+      "page": 0
+    },
+    {
+      "text": "11:42:20",
+      "left": 171,
+      "bottom": 954,
+      "right": 553,
+      "top": 997,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 44,
+      "bottom": 875,
+      "right": 247,
+      "top": 917,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 312,
+      "bottom": 871,
+      "right": 364,
+      "top": 917,
+      "page": 0
+    },
+    {
+      "text": "U.PRICE",
+      "left": 429,
+      "bottom": 873,
+      "right": 561,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 594,
+      "bottom": 867,
+      "right": 684,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 695,
+      "bottom": 877,
+      "right": 758,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "CHAM",
+      "left": 40,
+      "bottom": 779,
+      "right": 184,
+      "top": 829,
+      "page": 0
+    },
+    {
+      "text": "(B)",
+      "left": 40,
+      "bottom": 779,
+      "right": 184,
+      "top": 829,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 287,
+      "bottom": 747,
+      "right": 358,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 287,
+      "bottom": 747,
+      "right": 358,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "2.20",
+      "left": 446,
+      "bottom": 745,
+      "right": 525,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "4.40",
+      "left": 605,
+      "bottom": 751,
+      "right": 684,
+      "top": 787,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 711,
+      "bottom": 741,
+      "right": 761,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "TAKE",
+      "left": 40,
+      "bottom": 701,
+      "right": 212,
+      "top": 747,
+      "page": 0
+    },
+    {
+      "text": "AWAY",
+      "left": 40,
+      "bottom": 701,
+      "right": 212,
+      "top": 747,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 285,
+      "bottom": 659,
+      "right": 352,
+      "top": 709,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 285,
+      "bottom": 659,
+      "right": 352,
+      "top": 709,
+      "page": 0
+    },
+    {
+      "text": "0.20",
+      "left": 442,
+      "bottom": 661,
+      "right": 526,
+      "top": 707,
+      "page": 0
+    },
+    {
+      "text": "0.40",
+      "left": 596,
+      "bottom": 659,
+      "right": 682,
+      "top": 711,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 716,
+      "bottom": 663,
+      "right": 760,
+      "top": 707,
+      "page": 0
+    },
+    {
+      "text": "TATAL",
+      "left": 42,
+      "bottom": 576,
+      "right": 266,
+      "top": 624,
+      "page": 0
+    },
+    {
+      "text": "QTY:4",
+      "left": 42,
+      "bottom": 576,
+      "right": 266,
+      "top": 624,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 42,
+      "bottom": 538,
+      "right": 438,
+      "top": 578,
+      "page": 0
+    },
+    {
+      "text": "(EXCLUDING",
+      "left": 42,
+      "bottom": 538,
+      "right": 438,
+      "top": 578,
+      "page": 0
+    },
+    {
+      "text": "GST):",
+      "left": 42,
+      "bottom": 538,
+      "right": 438,
+      "top": 578,
+      "page": 0
+    },
+    {
+      "text": "4.54",
+      "left": 674,
+      "bottom": 537,
+      "right": 756,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 42,
+      "bottom": 490,
+      "right": 354,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "PAYABLE",
+      "left": 42,
+      "bottom": 490,
+      "right": 354,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "(6%):",
+      "left": 42,
+      "bottom": 490,
+      "right": 354,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "0.26",
+      "left": 672,
+      "bottom": 496,
+      "right": 756,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 44,
+      "bottom": 446,
+      "right": 490,
+      "top": 496,
+      "page": 0
+    },
+    {
+      "text": "(INCLUSIVE",
+      "left": 44,
+      "bottom": 446,
+      "right": 490,
+      "top": 496,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 44,
+      "bottom": 446,
+      "right": 490,
+      "top": 496,
+      "page": 0
+    },
+    {
+      "text": "GST):",
+      "left": 44,
+      "bottom": 446,
+      "right": 490,
+      "top": 496,
+      "page": 0
+    },
+    {
+      "text": "4.80",
+      "left": 678,
+      "bottom": 450,
+      "right": 772,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 42,
+      "bottom": 404,
+      "right": 264,
+      "top": 456,
+      "page": 0
+    },
+    {
+      "text": "4.80",
+      "left": 605,
+      "bottom": 410,
+      "right": 754,
+      "top": 452,
+      "page": 0
+    },
+    {
+      "text": "CASH:",
+      "left": 44,
+      "bottom": 330,
+      "right": 153,
+      "top": 366,
+      "page": 0
+    },
+    {
+      "text": "4.80",
+      "left": 676,
+      "bottom": 322,
+      "right": 758,
+      "top": 368,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 46,
+      "bottom": 197,
+      "right": 247,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 46,
+      "bottom": 197,
+      "right": 247,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 398,
+      "bottom": 197,
+      "right": 570,
+      "top": 239,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 398,
+      "bottom": 197,
+      "right": 570,
+      "top": 239,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 624,
+      "bottom": 195,
+      "right": 754,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 624,
+      "bottom": 195,
+      "right": 754,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 44,
+      "bottom": 157,
+      "right": 82,
+      "top": 201,
+      "page": 0
+    },
+    {
+      "text": "(@",
+      "left": 224,
+      "bottom": 159,
+      "right": 333,
+      "top": 201,
+      "page": 0
+    },
+    {
+      "text": "6%)",
+      "left": 224,
+      "bottom": 159,
+      "right": 333,
+      "top": 201,
+      "page": 0
+    },
+    {
+      "text": "4.54",
+      "left": 500,
+      "bottom": 155,
+      "right": 582,
+      "top": 195,
+      "page": 0
+    },
+    {
+      "text": "0.26",
+      "left": 678,
+      "bottom": 157,
+      "right": 757,
+      "top": 195,
+      "page": 0
+    }
+  ]
+}

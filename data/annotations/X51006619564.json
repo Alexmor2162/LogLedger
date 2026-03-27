@@ -1,0 +1,960 @@
+{
+  "image_path": "data/test/X51006619564.jpg",
+  "text": "99 SPEED MART S/B (519537-X) LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1605-TMN SRI BINTANG GST ID. NO : 000181747712 INVOICE NO : 17873/102/T0253 04:01PM 561752 06-12-16 967 ANCHOR SERBUK CUCI 4KG @4 X RM 8.90 739 PANTENE TTL DAMAGE CARE 886 DOVE CREAM BAR SOAP 100 RM9.65 S RM10.60 S @4 X RM 2.65 265 LEE KUM KEE SOS TIRAM C RM22.80 S @3 X RM 7.60 8019 MARIGOLD HL MILK 1L RM6.79 S TOTAL SALES (INCLUSIVE GST) RM ROUNDING ADJUSTMENT RM .01 ROUNDING RM CREDIT RM CHANGE RM GST SUMMARY AMOUNT(RM) TAX(RM) S = 6% 80.62 4.82 THANK YOU. PLEASE COME AGAIN KEEP THE INVOICE FOR APPLICABLE RETURNS RM35.60 S 85.44 85.45 85.45 .00",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "99",
+      "left": 155,
+      "bottom": 1754,
+      "right": 654,
+      "top": 1795,
+      "page": 0
+    },
+    {
+      "text": "SPEED",
+      "left": 155,
+      "bottom": 1754,
+      "right": 654,
+      "top": 1795,
+      "page": 0
+    },
+    {
+      "text": "MART",
+      "left": 155,
+      "bottom": 1754,
+      "right": 654,
+      "top": 1795,
+      "page": 0
+    },
+    {
+      "text": "S/B",
+      "left": 155,
+      "bottom": 1754,
+      "right": 654,
+      "top": 1795,
+      "page": 0
+    },
+    {
+      "text": "(519537-X)",
+      "left": 155,
+      "bottom": 1754,
+      "right": 654,
+      "top": 1795,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 172,
+      "bottom": 1699,
+      "right": 652,
+      "top": 1747,
+      "page": 0
+    },
+    {
+      "text": "P.T.",
+      "left": 172,
+      "bottom": 1699,
+      "right": 652,
+      "top": 1747,
+      "page": 0
+    },
+    {
+      "text": "2811,",
+      "left": 172,
+      "bottom": 1699,
+      "right": 652,
+      "top": 1747,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 172,
+      "bottom": 1699,
+      "right": 652,
+      "top": 1747,
+      "page": 0
+    },
+    {
+      "text": "ANGSA,",
+      "left": 172,
+      "bottom": 1699,
+      "right": 652,
+      "top": 1747,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 278,
+      "bottom": 1655,
+      "right": 534,
+      "top": 1694,
+      "page": 0
+    },
+    {
+      "text": "BERKELEY",
+      "left": 278,
+      "bottom": 1655,
+      "right": 534,
+      "top": 1694,
+      "page": 0
+    },
+    {
+      "text": "41150",
+      "left": 227,
+      "bottom": 1601,
+      "right": 606,
+      "top": 1642,
+      "page": 0
+    },
+    {
+      "text": "KLANG,",
+      "left": 227,
+      "bottom": 1601,
+      "right": 606,
+      "top": 1642,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 227,
+      "bottom": 1601,
+      "right": 606,
+      "top": 1642,
+      "page": 0
+    },
+    {
+      "text": "1605-TMN",
+      "left": 226,
+      "bottom": 1553,
+      "right": 587,
+      "top": 1592,
+      "page": 0
+    },
+    {
+      "text": "SRI",
+      "left": 226,
+      "bottom": 1553,
+      "right": 587,
+      "top": 1592,
+      "page": 0
+    },
+    {
+      "text": "BINTANG",
+      "left": 226,
+      "bottom": 1553,
+      "right": 587,
+      "top": 1592,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 190,
+      "bottom": 1501,
+      "right": 641,
+      "top": 1546,
+      "page": 0
+    },
+    {
+      "text": "ID.",
+      "left": 190,
+      "bottom": 1501,
+      "right": 641,
+      "top": 1546,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 190,
+      "bottom": 1501,
+      "right": 641,
+      "top": 1546,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 190,
+      "bottom": 1501,
+      "right": 641,
+      "top": 1546,
+      "page": 0
+    },
+    {
+      "text": "000181747712",
+      "left": 190,
+      "bottom": 1501,
+      "right": 641,
+      "top": 1546,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 171,
+      "bottom": 1401,
+      "right": 675,
+      "top": 1440,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 171,
+      "bottom": 1401,
+      "right": 675,
+      "top": 1440,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 171,
+      "bottom": 1401,
+      "right": 675,
+      "top": 1440,
+      "page": 0
+    },
+    {
+      "text": "17873/102/T0253",
+      "left": 171,
+      "bottom": 1401,
+      "right": 675,
+      "top": 1440,
+      "page": 0
+    },
+    {
+      "text": "04:01PM",
+      "left": 65,
+      "bottom": 1304,
+      "right": 197,
+      "top": 1343,
+      "page": 0
+    },
+    {
+      "text": "561752",
+      "left": 366,
+      "bottom": 1302,
+      "right": 479,
+      "top": 1339,
+      "page": 0
+    },
+    {
+      "text": "06-12-16",
+      "left": 631,
+      "bottom": 1297,
+      "right": 780,
+      "top": 1335,
+      "page": 0
+    },
+    {
+      "text": "967",
+      "left": 62,
+      "bottom": 1202,
+      "right": 532,
+      "top": 1240,
+      "page": 0
+    },
+    {
+      "text": "ANCHOR",
+      "left": 62,
+      "bottom": 1202,
+      "right": 532,
+      "top": 1240,
+      "page": 0
+    },
+    {
+      "text": "SERBUK",
+      "left": 62,
+      "bottom": 1202,
+      "right": 532,
+      "top": 1240,
+      "page": 0
+    },
+    {
+      "text": "CUCI",
+      "left": 62,
+      "bottom": 1202,
+      "right": 532,
+      "top": 1240,
+      "page": 0
+    },
+    {
+      "text": "4KG",
+      "left": 62,
+      "bottom": 1202,
+      "right": 532,
+      "top": 1240,
+      "page": 0
+    },
+    {
+      "text": "@4",
+      "left": 99,
+      "bottom": 1149,
+      "right": 334,
+      "top": 1192,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 99,
+      "bottom": 1149,
+      "right": 334,
+      "top": 1192,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 99,
+      "bottom": 1149,
+      "right": 334,
+      "top": 1192,
+      "page": 0
+    },
+    {
+      "text": "8.90",
+      "left": 99,
+      "bottom": 1149,
+      "right": 334,
+      "top": 1192,
+      "page": 0
+    },
+    {
+      "text": "739",
+      "left": 62,
+      "bottom": 1101,
+      "right": 548,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "PANTENE",
+      "left": 62,
+      "bottom": 1101,
+      "right": 548,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "TTL",
+      "left": 62,
+      "bottom": 1101,
+      "right": 548,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "DAMAGE",
+      "left": 62,
+      "bottom": 1101,
+      "right": 548,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "CARE",
+      "left": 62,
+      "bottom": 1101,
+      "right": 548,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "886",
+      "left": 67,
+      "bottom": 1050,
+      "right": 548,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "DOVE",
+      "left": 67,
+      "bottom": 1050,
+      "right": 548,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "CREAM",
+      "left": 67,
+      "bottom": 1050,
+      "right": 548,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "BAR",
+      "left": 67,
+      "bottom": 1050,
+      "right": 548,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "SOAP",
+      "left": 67,
+      "bottom": 1050,
+      "right": 548,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "100",
+      "left": 67,
+      "bottom": 1050,
+      "right": 548,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "RM9.65",
+      "left": 629,
+      "bottom": 1097,
+      "right": 779,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 629,
+      "bottom": 1097,
+      "right": 779,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "RM10.60",
+      "left": 614,
+      "bottom": 1047,
+      "right": 779,
+      "top": 1086,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 614,
+      "bottom": 1047,
+      "right": 779,
+      "top": 1086,
+      "page": 0
+    },
+    {
+      "text": "@4",
+      "left": 99,
+      "bottom": 999,
+      "right": 318,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 99,
+      "bottom": 999,
+      "right": 318,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 99,
+      "bottom": 999,
+      "right": 318,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "2.65",
+      "left": 99,
+      "bottom": 999,
+      "right": 318,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "265",
+      "left": 62,
+      "bottom": 949,
+      "right": 549,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "LEE",
+      "left": 62,
+      "bottom": 949,
+      "right": 549,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "KUM",
+      "left": 62,
+      "bottom": 949,
+      "right": 549,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "KEE",
+      "left": 62,
+      "bottom": 949,
+      "right": 549,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "SOS",
+      "left": 62,
+      "bottom": 949,
+      "right": 549,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "TIRAM",
+      "left": 62,
+      "bottom": 949,
+      "right": 549,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 62,
+      "bottom": 949,
+      "right": 549,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "RM22.80",
+      "left": 615,
+      "bottom": 946,
+      "right": 779,
+      "top": 984,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 615,
+      "bottom": 946,
+      "right": 779,
+      "top": 984,
+      "page": 0
+    },
+    {
+      "text": "@3",
+      "left": 101,
+      "bottom": 898,
+      "right": 316,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 101,
+      "bottom": 898,
+      "right": 316,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 101,
+      "bottom": 898,
+      "right": 316,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "7.60",
+      "left": 101,
+      "bottom": 898,
+      "right": 316,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "8019",
+      "left": 61,
+      "bottom": 845,
+      "right": 492,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "MARIGOLD",
+      "left": 61,
+      "bottom": 845,
+      "right": 492,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "HL",
+      "left": 61,
+      "bottom": 845,
+      "right": 492,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "MILK",
+      "left": 61,
+      "bottom": 845,
+      "right": 492,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "1L",
+      "left": 61,
+      "bottom": 845,
+      "right": 492,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "RM6.79",
+      "left": 631,
+      "bottom": 849,
+      "right": 777,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 631,
+      "bottom": 849,
+      "right": 777,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 62,
+      "bottom": 748,
+      "right": 604,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 62,
+      "bottom": 748,
+      "right": 604,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "(INCLUSIVE",
+      "left": 62,
+      "bottom": 748,
+      "right": 604,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 62,
+      "bottom": 748,
+      "right": 604,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 62,
+      "bottom": 748,
+      "right": 604,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 203,
+      "bottom": 695,
+      "right": 602,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 203,
+      "bottom": 695,
+      "right": 602,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 203,
+      "bottom": 695,
+      "right": 602,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": ".01",
+      "left": 677,
+      "bottom": 697,
+      "right": 748,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 401,
+      "bottom": 644,
+      "right": 603,
+      "top": 685,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 401,
+      "bottom": 644,
+      "right": 603,
+      "top": 685,
+      "page": 0
+    },
+    {
+      "text": "CREDIT",
+      "left": 436,
+      "bottom": 599,
+      "right": 602,
+      "top": 635,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 436,
+      "bottom": 599,
+      "right": 602,
+      "top": 635,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 436,
+      "bottom": 547,
+      "right": 602,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 436,
+      "bottom": 547,
+      "right": 602,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 59,
+      "bottom": 439,
+      "right": 262,
+      "top": 485,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 59,
+      "bottom": 439,
+      "right": 262,
+      "top": 485,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 346,
+      "bottom": 446,
+      "right": 526,
+      "top": 482,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 630,
+      "bottom": 444,
+      "right": 757,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 64,
+      "bottom": 396,
+      "right": 177,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 64,
+      "bottom": 396,
+      "right": 177,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 64,
+      "bottom": 396,
+      "right": 177,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "80.62",
+      "left": 436,
+      "bottom": 395,
+      "right": 532,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "4.82",
+      "left": 686,
+      "bottom": 397,
+      "right": 761,
+      "top": 433,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 153,
+      "bottom": 239,
+      "right": 654,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 153,
+      "bottom": 239,
+      "right": 654,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 153,
+      "bottom": 239,
+      "right": 654,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 153,
+      "bottom": 239,
+      "right": 654,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 153,
+      "bottom": 239,
+      "right": 654,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "KEEP",
+      "left": 65,
+      "bottom": 183,
+      "right": 765,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 65,
+      "bottom": 183,
+      "right": 765,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 65,
+      "bottom": 183,
+      "right": 765,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 65,
+      "bottom": 183,
+      "right": 765,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "APPLICABLE",
+      "left": 65,
+      "bottom": 183,
+      "right": 765,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "RETURNS",
+      "left": 65,
+      "bottom": 183,
+      "right": 765,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "RM35.60",
+      "left": 614,
+      "bottom": 1200,
+      "right": 779,
+      "top": 1236,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 614,
+      "bottom": 1200,
+      "right": 779,
+      "top": 1236,
+      "page": 0
+    },
+    {
+      "text": "85.44",
+      "left": 650,
+      "bottom": 746,
+      "right": 743,
+      "top": 784,
+      "page": 0
+    },
+    {
+      "text": "85.45",
+      "left": 650,
+      "bottom": 648,
+      "right": 743,
+      "top": 685,
+      "page": 0
+    },
+    {
+      "text": "85.45",
+      "left": 648,
+      "bottom": 595,
+      "right": 742,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": ".00",
+      "left": 685,
+      "bottom": 547,
+      "right": 744,
+      "top": 583,
+      "page": 0
+    }
+  ]
+}

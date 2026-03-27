@@ -1,0 +1,544 @@
+{
+  "image_path": "train/X51006387953.jpg",
+  "text": "AMANO MALAYSIA SDN BHD (682288-V) 12 JALAN PENGACARA U1/48 TEMASYA INDUSTRIAL PARK 40150 SHAH ALAM SELANGOR : 03-55695002/5003 ST ID: 001137704960) TAX INVOICE P/S #02 POSTED A INV-NO.0002300417000116 T/D #11 RM1.00 TICKET NO.029332 ENTRY TIME PAID TIME PARKING TIME TYPE 30/04/2017 (SUN) 20:22 30/04/2017 (SUN) 21:51 RM1.00 RM0.00 THANK YOU INCLUSIVE 6% GST 1:29 RM1.00 RATE A PARKING FEE GST(INCLUDED) 6.00 % RM0.94 RM0.06 TOTAL PAID CHANGE",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "AMANO",
+      "left": 8,
+      "bottom": 834,
+      "right": 480,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "MALAYSIA",
+      "left": 8,
+      "bottom": 834,
+      "right": 480,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 8,
+      "bottom": 834,
+      "right": 480,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 8,
+      "bottom": 834,
+      "right": 480,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "(682288-V)",
+      "left": 8,
+      "bottom": 834,
+      "right": 480,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "12",
+      "left": 69,
+      "bottom": 803,
+      "right": 407,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 69,
+      "bottom": 803,
+      "right": 407,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "PENGACARA",
+      "left": 69,
+      "bottom": 803,
+      "right": 407,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "U1/48",
+      "left": 69,
+      "bottom": 803,
+      "right": 407,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "TEMASYA",
+      "left": 67,
+      "bottom": 770,
+      "right": 395,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "INDUSTRIAL",
+      "left": 67,
+      "bottom": 770,
+      "right": 395,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "PARK",
+      "left": 67,
+      "bottom": 770,
+      "right": 395,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "40150",
+      "left": 66,
+      "bottom": 737,
+      "right": 408,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 66,
+      "bottom": 737,
+      "right": 408,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "ALAM",
+      "left": 66,
+      "bottom": 737,
+      "right": 408,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 66,
+      "bottom": 737,
+      "right": 408,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 125,
+      "bottom": 702,
+      "right": 380,
+      "top": 729,
+      "page": 0
+    },
+    {
+      "text": "03-55695002/5003",
+      "left": 125,
+      "bottom": 702,
+      "right": 380,
+      "top": 729,
+      "page": 0
+    },
+    {
+      "text": "ST",
+      "left": 111,
+      "bottom": 670,
+      "right": 393,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "ID:",
+      "left": 111,
+      "bottom": 670,
+      "right": 393,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "001137704960)",
+      "left": 111,
+      "bottom": 670,
+      "right": 393,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 96,
+      "bottom": 572,
+      "right": 407,
+      "top": 602,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 96,
+      "bottom": 572,
+      "right": 407,
+      "top": 602,
+      "page": 0
+    },
+    {
+      "text": "P/S",
+      "left": 9,
+      "bottom": 511,
+      "right": 110,
+      "top": 539,
+      "page": 0
+    },
+    {
+      "text": "#02",
+      "left": 9,
+      "bottom": 511,
+      "right": 110,
+      "top": 539,
+      "page": 0
+    },
+    {
+      "text": "POSTED",
+      "left": 300,
+      "bottom": 579,
+      "right": 522,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 137,
+      "bottom": 509,
+      "right": 153,
+      "top": 531,
+      "page": 0
+    },
+    {
+      "text": "INV-NO.0002300417000116",
+      "left": 166,
+      "bottom": 507,
+      "right": 494,
+      "top": 533,
+      "page": 0
+    },
+    {
+      "text": "T/D",
+      "left": 11,
+      "bottom": 478,
+      "right": 110,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "#11",
+      "left": 11,
+      "bottom": 478,
+      "right": 110,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "RM1.00",
+      "left": 362,
+      "bottom": 181,
+      "right": 488,
+      "top": 206,
+      "page": 0
+    },
+    {
+      "text": "TICKET",
+      "left": 265,
+      "bottom": 474,
+      "right": 493,
+      "top": 499,
+      "page": 0
+    },
+    {
+      "text": "NO.029332",
+      "left": 265,
+      "bottom": 474,
+      "right": 493,
+      "top": 499,
+      "page": 0
+    },
+    {
+      "text": "ENTRY",
+      "left": 9,
+      "bottom": 443,
+      "right": 153,
+      "top": 473,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 9,
+      "bottom": 443,
+      "right": 153,
+      "top": 473,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 7,
+      "bottom": 412,
+      "right": 138,
+      "top": 438,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 7,
+      "bottom": 412,
+      "right": 138,
+      "top": 438,
+      "page": 0
+    },
+    {
+      "text": "PARKING",
+      "left": 8,
+      "bottom": 376,
+      "right": 182,
+      "top": 407,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 8,
+      "bottom": 376,
+      "right": 182,
+      "top": 407,
+      "page": 0
+    },
+    {
+      "text": "TYPE",
+      "left": 10,
+      "bottom": 346,
+      "right": 69,
+      "top": 375,
+      "page": 0
+    },
+    {
+      "text": "30/04/2017",
+      "left": 178,
+      "bottom": 442,
+      "right": 495,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "(SUN)",
+      "left": 178,
+      "bottom": 442,
+      "right": 495,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "20:22",
+      "left": 178,
+      "bottom": 442,
+      "right": 495,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "30/04/2017",
+      "left": 180,
+      "bottom": 410,
+      "right": 491,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "(SUN)",
+      "left": 180,
+      "bottom": 410,
+      "right": 491,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "21:51",
+      "left": 180,
+      "bottom": 410,
+      "right": 491,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "RM1.00",
+      "left": 362,
+      "bottom": 149,
+      "right": 487,
+      "top": 172,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 363,
+      "bottom": 114,
+      "right": 488,
+      "top": 139,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 209,
+      "bottom": 81,
+      "right": 338,
+      "top": 108,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 209,
+      "bottom": 81,
+      "right": 338,
+      "top": 108,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 168,
+      "bottom": 51,
+      "right": 391,
+      "top": 74,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 168,
+      "bottom": 51,
+      "right": 391,
+      "top": 74,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 168,
+      "bottom": 51,
+      "right": 391,
+      "top": 74,
+      "page": 0
+    },
+    {
+      "text": "1:29",
+      "left": 439,
+      "bottom": 377,
+      "right": 493,
+      "top": 400,
+      "page": 0
+    },
+    {
+      "text": "RM1.00",
+      "left": 405,
+      "bottom": 345,
+      "right": 493,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "RATE",
+      "left": 236,
+      "bottom": 343,
+      "right": 322,
+      "top": 368,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 236,
+      "bottom": 343,
+      "right": 322,
+      "top": 368,
+      "page": 0
+    },
+    {
+      "text": "PARKING",
+      "left": 8,
+      "bottom": 277,
+      "right": 168,
+      "top": 309,
+      "page": 0
+    },
+    {
+      "text": "FEE",
+      "left": 8,
+      "bottom": 277,
+      "right": 168,
+      "top": 309,
+      "page": 0
+    },
+    {
+      "text": "GST(INCLUDED)",
+      "left": 9,
+      "bottom": 245,
+      "right": 196,
+      "top": 275,
+      "page": 0
+    },
+    {
+      "text": "6.00",
+      "left": 236,
+      "bottom": 245,
+      "right": 324,
+      "top": 270,
+      "page": 0
+    },
+    {
+      "text": "%",
+      "left": 236,
+      "bottom": 245,
+      "right": 324,
+      "top": 270,
+      "page": 0
+    },
+    {
+      "text": "RM0.94",
+      "left": 405,
+      "bottom": 279,
+      "right": 491,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "RM0.06",
+      "left": 405,
+      "bottom": 246,
+      "right": 493,
+      "top": 269,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 11,
+      "bottom": 182,
+      "right": 143,
+      "top": 211,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 10,
+      "bottom": 150,
+      "right": 127,
+      "top": 177,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 9,
+      "bottom": 114,
+      "right": 182,
+      "top": 143,
+      "page": 0
+    }
+  ]
+}

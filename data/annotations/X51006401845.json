@@ -1,0 +1,616 @@
+{
+  "image_path": "data/test/X51006401845.jpg",
+  "text": "BUY SELL TRADE SDN. BHD. 604412-X TAX INVOICE GST ID: 001869250560 2 & 2A, JALAN KASUARINA 1/KS 7, BANDAR BOTANIK, 41200 KLANG, SELANGOR CS NO.: 0007/0112423 04/02/2017 07:14PM SOLD TO: CASH DESCRIPTION AMOUNT(RM) TNL149/V070F/COOKING POT SR 1 X 26.90 26.90 DISCOUNT 0.00 %: 26.90 TOTAL QTY: 1 TOTAL SALES INCLUSIVE GST 26.90 CASH 27.00 VOUCHER 0.00 CHEQUE 0.00 CHANGE 0.10 GST SUMMARY AMOUNT(RM) TAX(RM) SR @ 6.00% 25.38 1.52 CASHIER: 435007 THANK YOU. PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "BUY",
+      "left": 187,
+      "bottom": 899,
+      "right": 560,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "SELL",
+      "left": 187,
+      "bottom": 899,
+      "right": 560,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "TRADE",
+      "left": 187,
+      "bottom": 899,
+      "right": 560,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "SDN.",
+      "left": 187,
+      "bottom": 899,
+      "right": 560,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "BHD.",
+      "left": 187,
+      "bottom": 899,
+      "right": 560,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "604412-X",
+      "left": 314,
+      "bottom": 870,
+      "right": 441,
+      "top": 893,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 290,
+      "bottom": 826,
+      "right": 456,
+      "top": 852,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 290,
+      "bottom": 826,
+      "right": 456,
+      "top": 852,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 223,
+      "bottom": 789,
+      "right": 525,
+      "top": 812,
+      "page": 0
+    },
+    {
+      "text": "ID:",
+      "left": 223,
+      "bottom": 789,
+      "right": 525,
+      "top": 812,
+      "page": 0
+    },
+    {
+      "text": "001869250560",
+      "left": 223,
+      "bottom": 789,
+      "right": 525,
+      "top": 812,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 139,
+      "bottom": 754,
+      "right": 605,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 139,
+      "bottom": 754,
+      "right": 605,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "2A,",
+      "left": 139,
+      "bottom": 754,
+      "right": 605,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 139,
+      "bottom": 754,
+      "right": 605,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "KASUARINA",
+      "left": 139,
+      "bottom": 754,
+      "right": 605,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "1/KS",
+      "left": 139,
+      "bottom": 754,
+      "right": 605,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "7,",
+      "left": 139,
+      "bottom": 754,
+      "right": 605,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 260,
+      "bottom": 727,
+      "right": 485,
+      "top": 754,
+      "page": 0
+    },
+    {
+      "text": "BOTANIK,",
+      "left": 260,
+      "bottom": 727,
+      "right": 485,
+      "top": 754,
+      "page": 0
+    },
+    {
+      "text": "41200",
+      "left": 218,
+      "bottom": 695,
+      "right": 532,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "KLANG,",
+      "left": 218,
+      "bottom": 695,
+      "right": 532,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 218,
+      "bottom": 695,
+      "right": 532,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "CS",
+      "left": 65,
+      "bottom": 627,
+      "right": 657,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 65,
+      "bottom": 627,
+      "right": 657,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "0007/0112423",
+      "left": 65,
+      "bottom": 627,
+      "right": 657,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "04/02/2017",
+      "left": 65,
+      "bottom": 627,
+      "right": 657,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "07:14PM",
+      "left": 65,
+      "bottom": 627,
+      "right": 657,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 65,
+      "bottom": 595,
+      "right": 265,
+      "top": 621,
+      "page": 0
+    },
+    {
+      "text": "TO:",
+      "left": 65,
+      "bottom": 595,
+      "right": 265,
+      "top": 621,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 65,
+      "bottom": 595,
+      "right": 265,
+      "top": 621,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 66,
+      "bottom": 554,
+      "right": 232,
+      "top": 583,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 504,
+      "bottom": 552,
+      "right": 653,
+      "top": 579,
+      "page": 0
+    },
+    {
+      "text": "TNL149/V070F/COOKING",
+      "left": 66,
+      "bottom": 516,
+      "right": 429,
+      "top": 545,
+      "page": 0
+    },
+    {
+      "text": "POT",
+      "left": 66,
+      "bottom": 516,
+      "right": 429,
+      "top": 545,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 97,
+      "bottom": 480,
+      "right": 124,
+      "top": 505,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 218,
+      "bottom": 481,
+      "right": 261,
+      "top": 504,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 218,
+      "bottom": 481,
+      "right": 261,
+      "top": 504,
+      "page": 0
+    },
+    {
+      "text": "26.90",
+      "left": 324,
+      "bottom": 479,
+      "right": 399,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "26.90",
+      "left": 579,
+      "bottom": 479,
+      "right": 653,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 188,
+      "bottom": 440,
+      "right": 518,
+      "top": 464,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 188,
+      "bottom": 440,
+      "right": 518,
+      "top": 464,
+      "page": 0
+    },
+    {
+      "text": "%:",
+      "left": 188,
+      "bottom": 440,
+      "right": 518,
+      "top": 464,
+      "page": 0
+    },
+    {
+      "text": "26.90",
+      "left": 188,
+      "bottom": 440,
+      "right": 518,
+      "top": 464,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 66,
+      "bottom": 399,
+      "right": 245,
+      "top": 427,
+      "page": 0
+    },
+    {
+      "text": "QTY:",
+      "left": 66,
+      "bottom": 399,
+      "right": 245,
+      "top": 427,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 66,
+      "bottom": 399,
+      "right": 245,
+      "top": 427,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 156,
+      "bottom": 364,
+      "right": 536,
+      "top": 389,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 156,
+      "bottom": 364,
+      "right": 536,
+      "top": 389,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 156,
+      "bottom": 364,
+      "right": 536,
+      "top": 389,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 156,
+      "bottom": 364,
+      "right": 536,
+      "top": 389,
+      "page": 0
+    },
+    {
+      "text": "26.90",
+      "left": 581,
+      "bottom": 364,
+      "right": 657,
+      "top": 385,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 473,
+      "bottom": 325,
+      "right": 534,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "27.00",
+      "left": 578,
+      "bottom": 326,
+      "right": 654,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "VOUCHER",
+      "left": 427,
+      "bottom": 287,
+      "right": 533,
+      "top": 311,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 594,
+      "bottom": 286,
+      "right": 655,
+      "top": 309,
+      "page": 0
+    },
+    {
+      "text": "CHEQUE",
+      "left": 444,
+      "bottom": 243,
+      "right": 533,
+      "top": 272,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 594,
+      "bottom": 248,
+      "right": 655,
+      "top": 272,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 444,
+      "bottom": 203,
+      "right": 537,
+      "top": 230,
+      "page": 0
+    },
+    {
+      "text": "0.10",
+      "left": 595,
+      "bottom": 208,
+      "right": 658,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 67,
+      "bottom": 139,
+      "right": 232,
+      "top": 168,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 67,
+      "bottom": 139,
+      "right": 232,
+      "top": 168,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 324,
+      "bottom": 141,
+      "right": 472,
+      "top": 166,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 548,
+      "bottom": 141,
+      "right": 653,
+      "top": 166,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 67,
+      "bottom": 113,
+      "right": 220,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 67,
+      "bottom": 113,
+      "right": 220,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "6.00%",
+      "left": 67,
+      "bottom": 113,
+      "right": 220,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "25.38",
+      "left": 399,
+      "bottom": 112,
+      "right": 474,
+      "top": 135,
+      "page": 0
+    },
+    {
+      "text": "1.52",
+      "left": 594,
+      "bottom": 110,
+      "right": 654,
+      "top": 136,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 65,
+      "bottom": 51,
+      "right": 296,
+      "top": 76,
+      "page": 0
+    },
+    {
+      "text": "435007",
+      "left": 65,
+      "bottom": 51,
+      "right": 296,
+      "top": 76,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 155,
+      "bottom": 1,
+      "right": 589,
+      "top": 24,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 155,
+      "bottom": 1,
+      "right": 589,
+      "top": 24,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 155,
+      "bottom": 1,
+      "right": 589,
+      "top": 24,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 155,
+      "bottom": 1,
+      "right": 589,
+      "top": 24,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 155,
+      "bottom": 1,
+      "right": 589,
+      "top": 24,
+      "page": 0
+    }
+  ]
+}

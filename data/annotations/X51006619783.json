@@ -1,0 +1,744 @@
+{
+  "image_path": "train/X51006619783.jpg",
+  "text": "A PIE THING FOUR QUARTERS SDN BHD (1079369-P) NO.128G JLN SS21/35 DAMANSARA UTAMA PETALING JAYA 47400 SELANGOR GST NO : 001716617216 TAX INVOICE ORDERNO#1106368 CASHIER : ALEX 06/07/16 1 1 1 SMORES PIE CHOCOLATE MINT PIE THE MASHACRE + SODA SET: CHICKEN+MUSHROOM P SET: LEMON LIME SODA 10.50 12.50 20.90 SR SR SR SR SR SUBTOTAL: TOTAL: TOTAL (EXCLUDING GST) 6%GST 43.90 43.90 41.42 2.48 PAYMENT DETAILS CASH CASH CHANGE 100.00 56.10 06/07/16 13:54 #001-1105624# ALEX GST SUMMARY AMOUNT(RM) TAX(RM) SR (@6%) 41.42 2.48 FOLLOW US ON FACEBOOK, INSTAGRAM & TWITTER @APIETHING",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "A",
+      "left": 379,
+      "bottom": 1765,
+      "right": 582,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "PIE",
+      "left": 379,
+      "bottom": 1765,
+      "right": 582,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "THING",
+      "left": 379,
+      "bottom": 1765,
+      "right": 582,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "FOUR",
+      "left": 172,
+      "bottom": 1717,
+      "right": 757,
+      "top": 1758,
+      "page": 0
+    },
+    {
+      "text": "QUARTERS",
+      "left": 172,
+      "bottom": 1717,
+      "right": 757,
+      "top": 1758,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 172,
+      "bottom": 1717,
+      "right": 757,
+      "top": 1758,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 172,
+      "bottom": 1717,
+      "right": 757,
+      "top": 1758,
+      "page": 0
+    },
+    {
+      "text": "(1079369-P)",
+      "left": 172,
+      "bottom": 1717,
+      "right": 757,
+      "top": 1758,
+      "page": 0
+    },
+    {
+      "text": "NO.128G",
+      "left": 288,
+      "bottom": 1672,
+      "right": 643,
+      "top": 1714,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 288,
+      "bottom": 1672,
+      "right": 643,
+      "top": 1714,
+      "page": 0
+    },
+    {
+      "text": "SS21/35",
+      "left": 288,
+      "bottom": 1672,
+      "right": 643,
+      "top": 1714,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA",
+      "left": 209,
+      "bottom": 1630,
+      "right": 727,
+      "top": 1668,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 209,
+      "bottom": 1630,
+      "right": 727,
+      "top": 1668,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 209,
+      "bottom": 1630,
+      "right": 727,
+      "top": 1668,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 209,
+      "bottom": 1630,
+      "right": 727,
+      "top": 1668,
+      "page": 0
+    },
+    {
+      "text": "47400",
+      "left": 336,
+      "bottom": 1586,
+      "right": 598,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 336,
+      "bottom": 1586,
+      "right": 598,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 277,
+      "bottom": 1543,
+      "right": 665,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 277,
+      "bottom": 1543,
+      "right": 665,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 277,
+      "bottom": 1543,
+      "right": 665,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": "001716617216",
+      "left": 277,
+      "bottom": 1543,
+      "right": 665,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 362,
+      "bottom": 1496,
+      "right": 560,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 362,
+      "bottom": 1496,
+      "right": 560,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": "ORDERNO#1106368",
+      "left": 37,
+      "bottom": 1409,
+      "right": 320,
+      "top": 1446,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 41,
+      "bottom": 1364,
+      "right": 295,
+      "top": 1402,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 41,
+      "bottom": 1364,
+      "right": 295,
+      "top": 1402,
+      "page": 0
+    },
+    {
+      "text": "ALEX",
+      "left": 41,
+      "bottom": 1364,
+      "right": 295,
+      "top": 1402,
+      "page": 0
+    },
+    {
+      "text": "06/07/16",
+      "left": 605,
+      "bottom": 1409,
+      "right": 754,
+      "top": 1449,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 46,
+      "bottom": 1278,
+      "right": 66,
+      "top": 1313,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 47,
+      "bottom": 1229,
+      "right": 65,
+      "top": 1267,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 45,
+      "bottom": 1188,
+      "right": 64,
+      "top": 1224,
+      "page": 0
+    },
+    {
+      "text": "SMORES",
+      "left": 133,
+      "bottom": 1275,
+      "right": 313,
+      "top": 1313,
+      "page": 0
+    },
+    {
+      "text": "PIE",
+      "left": 133,
+      "bottom": 1275,
+      "right": 313,
+      "top": 1313,
+      "page": 0
+    },
+    {
+      "text": "CHOCOLATE",
+      "left": 121,
+      "bottom": 1230,
+      "right": 464,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "MINT",
+      "left": 121,
+      "bottom": 1230,
+      "right": 464,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "PIE",
+      "left": 121,
+      "bottom": 1230,
+      "right": 464,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 132,
+      "bottom": 1187,
+      "right": 473,
+      "top": 1227,
+      "page": 0
+    },
+    {
+      "text": "MASHACRE",
+      "left": 132,
+      "bottom": 1187,
+      "right": 473,
+      "top": 1227,
+      "page": 0
+    },
+    {
+      "text": "+",
+      "left": 132,
+      "bottom": 1187,
+      "right": 473,
+      "top": 1227,
+      "page": 0
+    },
+    {
+      "text": "SODA",
+      "left": 132,
+      "bottom": 1187,
+      "right": 473,
+      "top": 1227,
+      "page": 0
+    },
+    {
+      "text": "SET:",
+      "left": 131,
+      "bottom": 1142,
+      "right": 541,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "CHICKEN+MUSHROOM",
+      "left": 131,
+      "bottom": 1142,
+      "right": 541,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "P",
+      "left": 131,
+      "bottom": 1142,
+      "right": 541,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "SET:",
+      "left": 131,
+      "bottom": 1096,
+      "right": 487,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "LEMON",
+      "left": 131,
+      "bottom": 1096,
+      "right": 487,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "LIME",
+      "left": 131,
+      "bottom": 1096,
+      "right": 487,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "SODA",
+      "left": 131,
+      "bottom": 1096,
+      "right": 487,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "10.50",
+      "left": 597,
+      "bottom": 1277,
+      "right": 683,
+      "top": 1311,
+      "page": 0
+    },
+    {
+      "text": "12.50",
+      "left": 589,
+      "bottom": 1227,
+      "right": 687,
+      "top": 1269,
+      "page": 0
+    },
+    {
+      "text": "20.90",
+      "left": 590,
+      "bottom": 1186,
+      "right": 684,
+      "top": 1224,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 713,
+      "bottom": 1276,
+      "right": 762,
+      "top": 1316,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 708,
+      "bottom": 1232,
+      "right": 762,
+      "top": 1267,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 716,
+      "bottom": 1186,
+      "right": 754,
+      "top": 1225,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 680,
+      "bottom": 1144,
+      "right": 719,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 677,
+      "bottom": 1097,
+      "right": 718,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL:",
+      "left": 40,
+      "bottom": 1010,
+      "right": 204,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 43,
+      "bottom": 892,
+      "right": 248,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 39,
+      "bottom": 848,
+      "right": 416,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "(EXCLUDING",
+      "left": 39,
+      "bottom": 848,
+      "right": 416,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 39,
+      "bottom": 848,
+      "right": 416,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "6%GST",
+      "left": 41,
+      "bottom": 809,
+      "right": 132,
+      "top": 847,
+      "page": 0
+    },
+    {
+      "text": "43.90",
+      "left": 658,
+      "bottom": 1010,
+      "right": 761,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "43.90",
+      "left": 569,
+      "bottom": 893,
+      "right": 758,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "41.42",
+      "left": 659,
+      "bottom": 848,
+      "right": 755,
+      "top": 888,
+      "page": 0
+    },
+    {
+      "text": "2.48",
+      "left": 673,
+      "bottom": 807,
+      "right": 757,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 235,
+      "bottom": 677,
+      "right": 504,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "DETAILS",
+      "left": 235,
+      "bottom": 677,
+      "right": 504,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 38,
+      "bottom": 632,
+      "right": 116,
+      "top": 670,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 40,
+      "bottom": 583,
+      "right": 246,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 40,
+      "bottom": 583,
+      "right": 246,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "100.00",
+      "left": 645,
+      "bottom": 631,
+      "right": 757,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "56.10",
+      "left": 661,
+      "bottom": 586,
+      "right": 757,
+      "top": 626,
+      "page": 0
+    },
+    {
+      "text": "06/07/16",
+      "left": 37,
+      "bottom": 498,
+      "right": 542,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": "13:54",
+      "left": 37,
+      "bottom": 498,
+      "right": 542,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": "#001-1105624#",
+      "left": 37,
+      "bottom": 498,
+      "right": 542,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": "ALEX",
+      "left": 37,
+      "bottom": 456,
+      "right": 119,
+      "top": 493,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 36,
+      "bottom": 323,
+      "right": 244,
+      "top": 360,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 36,
+      "bottom": 323,
+      "right": 244,
+      "top": 360,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 339,
+      "bottom": 324,
+      "right": 521,
+      "top": 361,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 624,
+      "bottom": 322,
+      "right": 750,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 40,
+      "bottom": 279,
+      "right": 84,
+      "top": 316,
+      "page": 0
+    },
+    {
+      "text": "(@6%)",
+      "left": 220,
+      "bottom": 276,
+      "right": 309,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "41.42",
+      "left": 428,
+      "bottom": 280,
+      "right": 525,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "2.48",
+      "left": 676,
+      "bottom": 279,
+      "right": 754,
+      "top": 318,
+      "page": 0
+    },
+    {
+      "text": "FOLLOW",
+      "left": 182,
+      "bottom": 100,
+      "right": 752,
+      "top": 147,
+      "page": 0
+    },
+    {
+      "text": "US",
+      "left": 182,
+      "bottom": 100,
+      "right": 752,
+      "top": 147,
+      "page": 0
+    },
+    {
+      "text": "ON",
+      "left": 182,
+      "bottom": 100,
+      "right": 752,
+      "top": 147,
+      "page": 0
+    },
+    {
+      "text": "FACEBOOK,",
+      "left": 182,
+      "bottom": 100,
+      "right": 752,
+      "top": 147,
+      "page": 0
+    },
+    {
+      "text": "INSTAGRAM",
+      "left": 182,
+      "bottom": 100,
+      "right": 752,
+      "top": 147,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 290,
+      "bottom": 57,
+      "right": 648,
+      "top": 98,
+      "page": 0
+    },
+    {
+      "text": "TWITTER",
+      "left": 290,
+      "bottom": 57,
+      "right": 648,
+      "top": 98,
+      "page": 0
+    },
+    {
+      "text": "@APIETHING",
+      "left": 290,
+      "bottom": 57,
+      "right": 648,
+      "top": 98,
+      "page": 0
+    }
+  ]
+}

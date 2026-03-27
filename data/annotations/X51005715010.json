@@ -1,0 +1,784 @@
+{
+  "image_path": "train/X51005715010.jpg",
+  "text": "3-1708032 WATSONS WATSON'S PERSONAL CARE STORES SDN BHD COMPANY REG NO.: 28982V GST REG NO. 000947339264 USJ SUMMIT, SUBANG (SS) 22241 WS CUT SCUSSORS 18.00 S 64542 QVS TEMPO TWEEZER 17.90 S 21434 WS BABY WIPES FRAG 7.90 S PWP LESS 30% MAR 18 -2.37 95448 WATSONS BASKET 0.00 Z SUBTOTAL (QTY 4) RM41.43 ROUNDING SUBTOTAL (QTY 4) RM41.45 CASH RM51.50 CHANGE CASH RN10.05 GST SUMMARY RATE NET(RM) GST(RM) TOTAL(RM) S 6.00% 39.09 2.34 41.43 STATEMENT LOYALTY ACC.NUMBER 9926016** DESCRIPTION TOTAL POINTS OPENING BALANCE 2264 EARNED POINTS 43 CLOSING BALANCE 2307 00440010036 25032018 13:11:54 0003 IKA RM0.02",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "3-1708032",
+      "left": 205,
+      "bottom": 1648,
+      "right": 460,
+      "top": 1696,
+      "page": 0
+    },
+    {
+      "text": "WATSONS",
+      "left": 156,
+      "bottom": 1547,
+      "right": 477,
+      "top": 1592,
+      "page": 0
+    },
+    {
+      "text": "WATSON'S",
+      "left": 71,
+      "bottom": 1494,
+      "right": 516,
+      "top": 1522,
+      "page": 0
+    },
+    {
+      "text": "PERSONAL",
+      "left": 71,
+      "bottom": 1494,
+      "right": 516,
+      "top": 1522,
+      "page": 0
+    },
+    {
+      "text": "CARE",
+      "left": 71,
+      "bottom": 1494,
+      "right": 516,
+      "top": 1522,
+      "page": 0
+    },
+    {
+      "text": "STORES",
+      "left": 71,
+      "bottom": 1494,
+      "right": 516,
+      "top": 1522,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 71,
+      "bottom": 1494,
+      "right": 516,
+      "top": 1522,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 71,
+      "bottom": 1494,
+      "right": 516,
+      "top": 1522,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 148,
+      "bottom": 1467,
+      "right": 440,
+      "top": 1494,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 148,
+      "bottom": 1467,
+      "right": 440,
+      "top": 1494,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 148,
+      "bottom": 1467,
+      "right": 440,
+      "top": 1494,
+      "page": 0
+    },
+    {
+      "text": "28982V",
+      "left": 148,
+      "bottom": 1467,
+      "right": 440,
+      "top": 1494,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 149,
+      "bottom": 1437,
+      "right": 445,
+      "top": 1468,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 149,
+      "bottom": 1437,
+      "right": 445,
+      "top": 1468,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 149,
+      "bottom": 1437,
+      "right": 445,
+      "top": 1468,
+      "page": 0
+    },
+    {
+      "text": "000947339264",
+      "left": 149,
+      "bottom": 1437,
+      "right": 445,
+      "top": 1468,
+      "page": 0
+    },
+    {
+      "text": "USJ",
+      "left": 155,
+      "bottom": 1410,
+      "right": 446,
+      "top": 1442,
+      "page": 0
+    },
+    {
+      "text": "SUMMIT,",
+      "left": 155,
+      "bottom": 1410,
+      "right": 446,
+      "top": 1442,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 155,
+      "bottom": 1410,
+      "right": 446,
+      "top": 1442,
+      "page": 0
+    },
+    {
+      "text": "(SS)",
+      "left": 155,
+      "bottom": 1410,
+      "right": 446,
+      "top": 1442,
+      "page": 0
+    },
+    {
+      "text": "22241",
+      "left": 53,
+      "bottom": 1362,
+      "right": 333,
+      "top": 1387,
+      "page": 0
+    },
+    {
+      "text": "WS",
+      "left": 53,
+      "bottom": 1362,
+      "right": 333,
+      "top": 1387,
+      "page": 0
+    },
+    {
+      "text": "CUT",
+      "left": 53,
+      "bottom": 1362,
+      "right": 333,
+      "top": 1387,
+      "page": 0
+    },
+    {
+      "text": "SCUSSORS",
+      "left": 53,
+      "bottom": 1362,
+      "right": 333,
+      "top": 1387,
+      "page": 0
+    },
+    {
+      "text": "18.00",
+      "left": 427,
+      "bottom": 1361,
+      "right": 494,
+      "top": 1386,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 505,
+      "bottom": 1358,
+      "right": 529,
+      "top": 1391,
+      "page": 0
+    },
+    {
+      "text": "64542",
+      "left": 61,
+      "bottom": 1337,
+      "right": 352,
+      "top": 1362,
+      "page": 0
+    },
+    {
+      "text": "QVS",
+      "left": 61,
+      "bottom": 1337,
+      "right": 352,
+      "top": 1362,
+      "page": 0
+    },
+    {
+      "text": "TEMPO",
+      "left": 61,
+      "bottom": 1337,
+      "right": 352,
+      "top": 1362,
+      "page": 0
+    },
+    {
+      "text": "TWEEZER",
+      "left": 61,
+      "bottom": 1337,
+      "right": 352,
+      "top": 1362,
+      "page": 0
+    },
+    {
+      "text": "17.90",
+      "left": 429,
+      "bottom": 1334,
+      "right": 488,
+      "top": 1362,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 508,
+      "bottom": 1334,
+      "right": 529,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "21434",
+      "left": 60,
+      "bottom": 1307,
+      "right": 367,
+      "top": 1331,
+      "page": 0
+    },
+    {
+      "text": "WS",
+      "left": 60,
+      "bottom": 1307,
+      "right": 367,
+      "top": 1331,
+      "page": 0
+    },
+    {
+      "text": "BABY",
+      "left": 60,
+      "bottom": 1307,
+      "right": 367,
+      "top": 1331,
+      "page": 0
+    },
+    {
+      "text": "WIPES",
+      "left": 60,
+      "bottom": 1307,
+      "right": 367,
+      "top": 1331,
+      "page": 0
+    },
+    {
+      "text": "FRAG",
+      "left": 60,
+      "bottom": 1307,
+      "right": 367,
+      "top": 1331,
+      "page": 0
+    },
+    {
+      "text": "7.90",
+      "left": 431,
+      "bottom": 1308,
+      "right": 491,
+      "top": 1336,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 506,
+      "bottom": 1309,
+      "right": 531,
+      "top": 1336,
+      "page": 0
+    },
+    {
+      "text": "PWP",
+      "left": 93,
+      "bottom": 1282,
+      "right": 320,
+      "top": 1310,
+      "page": 0
+    },
+    {
+      "text": "LESS",
+      "left": 93,
+      "bottom": 1282,
+      "right": 320,
+      "top": 1310,
+      "page": 0
+    },
+    {
+      "text": "30%",
+      "left": 93,
+      "bottom": 1282,
+      "right": 320,
+      "top": 1310,
+      "page": 0
+    },
+    {
+      "text": "MAR",
+      "left": 93,
+      "bottom": 1282,
+      "right": 320,
+      "top": 1310,
+      "page": 0
+    },
+    {
+      "text": "18",
+      "left": 93,
+      "bottom": 1282,
+      "right": 320,
+      "top": 1310,
+      "page": 0
+    },
+    {
+      "text": "-2.37",
+      "left": 428,
+      "bottom": 1281,
+      "right": 496,
+      "top": 1304,
+      "page": 0
+    },
+    {
+      "text": "95448",
+      "left": 53,
+      "bottom": 1255,
+      "right": 312,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "WATSONS",
+      "left": 53,
+      "bottom": 1255,
+      "right": 312,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "BASKET",
+      "left": 53,
+      "bottom": 1255,
+      "right": 312,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 440,
+      "bottom": 1255,
+      "right": 487,
+      "top": 1280,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 501,
+      "bottom": 1252,
+      "right": 528,
+      "top": 1288,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 109,
+      "bottom": 1202,
+      "right": 329,
+      "top": 1231,
+      "page": 0
+    },
+    {
+      "text": "(QTY",
+      "left": 109,
+      "bottom": 1202,
+      "right": 329,
+      "top": 1231,
+      "page": 0
+    },
+    {
+      "text": "4)",
+      "left": 109,
+      "bottom": 1202,
+      "right": 329,
+      "top": 1231,
+      "page": 0
+    },
+    {
+      "text": "RM41.43",
+      "left": 403,
+      "bottom": 1201,
+      "right": 495,
+      "top": 1230,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 108,
+      "bottom": 1173,
+      "right": 208,
+      "top": 1202,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 107,
+      "bottom": 1119,
+      "right": 326,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "(QTY",
+      "left": 107,
+      "bottom": 1119,
+      "right": 326,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "4)",
+      "left": 107,
+      "bottom": 1119,
+      "right": 326,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "RM41.45",
+      "left": 400,
+      "bottom": 1123,
+      "right": 495,
+      "top": 1151,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 101,
+      "bottom": 1095,
+      "right": 165,
+      "top": 1122,
+      "page": 0
+    },
+    {
+      "text": "RM51.50",
+      "left": 403,
+      "bottom": 1094,
+      "right": 496,
+      "top": 1121,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 104,
+      "bottom": 1062,
+      "right": 247,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 104,
+      "bottom": 1062,
+      "right": 247,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": "RN10.05",
+      "left": 401,
+      "bottom": 1067,
+      "right": 486,
+      "top": 1094,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 225,
+      "bottom": 988,
+      "right": 360,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 225,
+      "bottom": 988,
+      "right": 360,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "RATE",
+      "left": 52,
+      "bottom": 956,
+      "right": 111,
+      "top": 983,
+      "page": 0
+    },
+    {
+      "text": "NET(RM)",
+      "left": 195,
+      "bottom": 961,
+      "right": 280,
+      "top": 985,
+      "page": 0
+    },
+    {
+      "text": "GST(RM)",
+      "left": 307,
+      "bottom": 958,
+      "right": 392,
+      "top": 987,
+      "page": 0
+    },
+    {
+      "text": "TOTAL(RM)",
+      "left": 428,
+      "bottom": 957,
+      "right": 541,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 59,
+      "bottom": 933,
+      "right": 80,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "6.00%",
+      "left": 97,
+      "bottom": 934,
+      "right": 161,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "39.09",
+      "left": 188,
+      "bottom": 936,
+      "right": 251,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "2.34",
+      "left": 309,
+      "bottom": 936,
+      "right": 356,
+      "top": 961,
+      "page": 0
+    },
+    {
+      "text": "41.43",
+      "left": 424,
+      "bottom": 938,
+      "right": 493,
+      "top": 963,
+      "page": 0
+    },
+    {
+      "text": "STATEMENT",
+      "left": 247,
+      "bottom": 800,
+      "right": 359,
+      "top": 831,
+      "page": 0
+    },
+    {
+      "text": "LOYALTY",
+      "left": 68,
+      "bottom": 744,
+      "right": 291,
+      "top": 781,
+      "page": 0
+    },
+    {
+      "text": "ACC.NUMBER",
+      "left": 68,
+      "bottom": 744,
+      "right": 291,
+      "top": 781,
+      "page": 0
+    },
+    {
+      "text": "9926016**",
+      "left": 368,
+      "bottom": 750,
+      "right": 483,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 73,
+      "bottom": 719,
+      "right": 213,
+      "top": 746,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 370,
+      "bottom": 722,
+      "right": 513,
+      "top": 747,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 370,
+      "bottom": 722,
+      "right": 513,
+      "top": 747,
+      "page": 0
+    },
+    {
+      "text": "OPENING",
+      "left": 68,
+      "bottom": 690,
+      "right": 261,
+      "top": 718,
+      "page": 0
+    },
+    {
+      "text": "BALANCE",
+      "left": 68,
+      "bottom": 690,
+      "right": 261,
+      "top": 718,
+      "page": 0
+    },
+    {
+      "text": "2264",
+      "left": 437,
+      "bottom": 696,
+      "right": 488,
+      "top": 721,
+      "page": 0
+    },
+    {
+      "text": "EARNED",
+      "left": 73,
+      "bottom": 668,
+      "right": 230,
+      "top": 695,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 73,
+      "bottom": 668,
+      "right": 230,
+      "top": 695,
+      "page": 0
+    },
+    {
+      "text": "43",
+      "left": 457,
+      "bottom": 670,
+      "right": 500,
+      "top": 694,
+      "page": 0
+    },
+    {
+      "text": "CLOSING",
+      "left": 72,
+      "bottom": 638,
+      "right": 260,
+      "top": 666,
+      "page": 0
+    },
+    {
+      "text": "BALANCE",
+      "left": 72,
+      "bottom": 638,
+      "right": 260,
+      "top": 666,
+      "page": 0
+    },
+    {
+      "text": "2307",
+      "left": 437,
+      "bottom": 644,
+      "right": 486,
+      "top": 669,
+      "page": 0
+    },
+    {
+      "text": "00440010036",
+      "left": 62,
+      "bottom": 510,
+      "right": 193,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "25032018",
+      "left": 207,
+      "bottom": 512,
+      "right": 299,
+      "top": 535,
+      "page": 0
+    },
+    {
+      "text": "13:11:54",
+      "left": 315,
+      "bottom": 511,
+      "right": 406,
+      "top": 537,
+      "page": 0
+    },
+    {
+      "text": "0003",
+      "left": 415,
+      "bottom": 511,
+      "right": 466,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "IKA",
+      "left": 479,
+      "bottom": 507,
+      "right": 510,
+      "top": 538,
+      "page": 0
+    },
+    {
+      "text": "RM0.02",
+      "left": 415,
+      "bottom": 1173,
+      "right": 487,
+      "top": 1200,
+      "page": 0
+    }
+  ]
+}

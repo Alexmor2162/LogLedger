@@ -1,0 +1,728 @@
+{
+  "image_path": "data/test/X51005230605.jpg",
+  "text": "PETRON BKT LANJAN SB ALSERKAM ENTERPRISE TEL: 03-6156 8757 CO NO: 001083069-M KM 458.4 BKT LANJAN UTARA, L/RAYA UTARA SELATAN, SG BULOH 47000 SUNGAI BUL GST ID NO: 001210736640 TAX INVOICE TAX INVOICE NO: 19729058 POS: 1 STORE NO.: 129077 BABU 01/02/2018 4:43:17 PM A 2 DOUBLE ,MINT TE 3.00 A 1 SANDWICH VANILL 1.90 GST RM: 0.28 TOTAL RM INC.GST: 4.90 CASH 5.00 CHANGE 0.10 GST SUMMARY AMOUNT (RM) TAX (RM) A=6.00% 4.62 0.28 A TOTAL INCLUDES 6.00% GST USE 3000 PETRON MILES POINTS TO PAY FOR RM45 FUEL",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "PETRON",
+      "left": 153,
+      "bottom": 1195,
+      "right": 440,
+      "top": 1232,
+      "page": 0
+    },
+    {
+      "text": "BKT",
+      "left": 153,
+      "bottom": 1195,
+      "right": 440,
+      "top": 1232,
+      "page": 0
+    },
+    {
+      "text": "LANJAN",
+      "left": 153,
+      "bottom": 1195,
+      "right": 440,
+      "top": 1232,
+      "page": 0
+    },
+    {
+      "text": "SB",
+      "left": 153,
+      "bottom": 1195,
+      "right": 440,
+      "top": 1232,
+      "page": 0
+    },
+    {
+      "text": "ALSERKAM",
+      "left": 155,
+      "bottom": 1162,
+      "right": 423,
+      "top": 1193,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 155,
+      "bottom": 1162,
+      "right": 423,
+      "top": 1193,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 41,
+      "bottom": 1135,
+      "right": 273,
+      "top": 1163,
+      "page": 0
+    },
+    {
+      "text": "03-6156",
+      "left": 41,
+      "bottom": 1135,
+      "right": 273,
+      "top": 1163,
+      "page": 0
+    },
+    {
+      "text": "8757",
+      "left": 41,
+      "bottom": 1135,
+      "right": 273,
+      "top": 1163,
+      "page": 0
+    },
+    {
+      "text": "CO",
+      "left": 302,
+      "bottom": 1135,
+      "right": 570,
+      "top": 1161,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 302,
+      "bottom": 1135,
+      "right": 570,
+      "top": 1161,
+      "page": 0
+    },
+    {
+      "text": "001083069-M",
+      "left": 302,
+      "bottom": 1135,
+      "right": 570,
+      "top": 1161,
+      "page": 0
+    },
+    {
+      "text": "KM",
+      "left": 115,
+      "bottom": 1103,
+      "right": 466,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "458.4",
+      "left": 115,
+      "bottom": 1103,
+      "right": 466,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "BKT",
+      "left": 115,
+      "bottom": 1103,
+      "right": 466,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "LANJAN",
+      "left": 115,
+      "bottom": 1103,
+      "right": 466,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "UTARA,",
+      "left": 115,
+      "bottom": 1103,
+      "right": 466,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "L/RAYA",
+      "left": 92,
+      "bottom": 1071,
+      "right": 497,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "UTARA",
+      "left": 92,
+      "bottom": 1071,
+      "right": 497,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "SELATAN,",
+      "left": 92,
+      "bottom": 1071,
+      "right": 497,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "SG",
+      "left": 92,
+      "bottom": 1071,
+      "right": 497,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "BULOH",
+      "left": 92,
+      "bottom": 1071,
+      "right": 497,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "47000",
+      "left": 186,
+      "bottom": 1037,
+      "right": 399,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "SUNGAI",
+      "left": 186,
+      "bottom": 1037,
+      "right": 399,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "BUL",
+      "left": 186,
+      "bottom": 1037,
+      "right": 399,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 127,
+      "bottom": 974,
+      "right": 448,
+      "top": 1005,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 127,
+      "bottom": 974,
+      "right": 448,
+      "top": 1005,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 127,
+      "bottom": 974,
+      "right": 448,
+      "top": 1005,
+      "page": 0
+    },
+    {
+      "text": "001210736640",
+      "left": 127,
+      "bottom": 974,
+      "right": 448,
+      "top": 1005,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 209,
+      "bottom": 908,
+      "right": 373,
+      "top": 943,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 209,
+      "bottom": 908,
+      "right": 373,
+      "top": 943,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 31,
+      "bottom": 811,
+      "right": 356,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 31,
+      "bottom": 811,
+      "right": 356,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 31,
+      "bottom": 811,
+      "right": 356,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "19729058",
+      "left": 31,
+      "bottom": 811,
+      "right": 356,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "POS:",
+      "left": 23,
+      "bottom": 779,
+      "right": 86,
+      "top": 813,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 101,
+      "bottom": 782,
+      "right": 129,
+      "top": 814,
+      "page": 0
+    },
+    {
+      "text": "STORE",
+      "left": 21,
+      "bottom": 748,
+      "right": 165,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 21,
+      "bottom": 748,
+      "right": 165,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "129077",
+      "left": 189,
+      "bottom": 753,
+      "right": 279,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "BABU",
+      "left": 491,
+      "bottom": 753,
+      "right": 562,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "01/02/2018",
+      "left": 23,
+      "bottom": 718,
+      "right": 161,
+      "top": 752,
+      "page": 0
+    },
+    {
+      "text": "4:43:17",
+      "left": 198,
+      "bottom": 716,
+      "right": 347,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 198,
+      "bottom": 716,
+      "right": 347,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 25,
+      "bottom": 623,
+      "right": 48,
+      "top": 658,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 66,
+      "bottom": 619,
+      "right": 87,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "DOUBLE",
+      "left": 106,
+      "bottom": 625,
+      "right": 318,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": ",MINT",
+      "left": 106,
+      "bottom": 625,
+      "right": 318,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "TE",
+      "left": 106,
+      "bottom": 625,
+      "right": 318,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "3.00",
+      "left": 505,
+      "bottom": 627,
+      "right": 572,
+      "top": 661,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 23,
+      "bottom": 590,
+      "right": 52,
+      "top": 618,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 71,
+      "bottom": 594,
+      "right": 89,
+      "top": 623,
+      "page": 0
+    },
+    {
+      "text": "SANDWICH",
+      "left": 106,
+      "bottom": 593,
+      "right": 313,
+      "top": 621,
+      "page": 0
+    },
+    {
+      "text": "VANILL",
+      "left": 106,
+      "bottom": 593,
+      "right": 313,
+      "top": 621,
+      "page": 0
+    },
+    {
+      "text": "1.90",
+      "left": 503,
+      "bottom": 591,
+      "right": 564,
+      "top": 623,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 64,
+      "bottom": 531,
+      "right": 170,
+      "top": 563,
+      "page": 0
+    },
+    {
+      "text": "RM:",
+      "left": 64,
+      "bottom": 531,
+      "right": 170,
+      "top": 563,
+      "page": 0
+    },
+    {
+      "text": "0.28",
+      "left": 506,
+      "bottom": 529,
+      "right": 569,
+      "top": 564,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 63,
+      "bottom": 498,
+      "right": 299,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 63,
+      "bottom": 498,
+      "right": 299,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "INC.GST:",
+      "left": 63,
+      "bottom": 498,
+      "right": 299,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "4.90",
+      "left": 509,
+      "bottom": 497,
+      "right": 567,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 63,
+      "bottom": 433,
+      "right": 134,
+      "top": 462,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 502,
+      "bottom": 432,
+      "right": 566,
+      "top": 463,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 64,
+      "bottom": 393,
+      "right": 164,
+      "top": 431,
+      "page": 0
+    },
+    {
+      "text": "0.10",
+      "left": 505,
+      "bottom": 393,
+      "right": 571,
+      "top": 433,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 29,
+      "bottom": 333,
+      "right": 176,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 29,
+      "bottom": 333,
+      "right": 176,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 242,
+      "bottom": 331,
+      "right": 394,
+      "top": 371,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 242,
+      "bottom": 331,
+      "right": 394,
+      "top": 371,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 452,
+      "bottom": 337,
+      "right": 561,
+      "top": 371,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 452,
+      "bottom": 337,
+      "right": 561,
+      "top": 371,
+      "page": 0
+    },
+    {
+      "text": "A=6.00%",
+      "left": 18,
+      "bottom": 304,
+      "right": 136,
+      "top": 333,
+      "page": 0
+    },
+    {
+      "text": "4.62",
+      "left": 239,
+      "bottom": 305,
+      "right": 305,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "0.28",
+      "left": 448,
+      "bottom": 302,
+      "right": 515,
+      "top": 331,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 26,
+      "bottom": 241,
+      "right": 52,
+      "top": 273,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 110,
+      "bottom": 240,
+      "right": 423,
+      "top": 270,
+      "page": 0
+    },
+    {
+      "text": "INCLUDES",
+      "left": 110,
+      "bottom": 240,
+      "right": 423,
+      "top": 270,
+      "page": 0
+    },
+    {
+      "text": "6.00%",
+      "left": 110,
+      "bottom": 240,
+      "right": 423,
+      "top": 270,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 110,
+      "bottom": 240,
+      "right": 423,
+      "top": 270,
+      "page": 0
+    },
+    {
+      "text": "USE",
+      "left": 148,
+      "bottom": 141,
+      "right": 434,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "3000",
+      "left": 148,
+      "bottom": 141,
+      "right": 434,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "PETRON",
+      "left": 148,
+      "bottom": 141,
+      "right": 434,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "MILES",
+      "left": 148,
+      "bottom": 141,
+      "right": 434,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 167,
+      "bottom": 106,
+      "right": 409,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "TO",
+      "left": 167,
+      "bottom": 106,
+      "right": 409,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "PAY",
+      "left": 167,
+      "bottom": 106,
+      "right": 409,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 167,
+      "bottom": 106,
+      "right": 409,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "RM45",
+      "left": 219,
+      "bottom": 76,
+      "right": 362,
+      "top": 114,
+      "page": 0
+    },
+    {
+      "text": "FUEL",
+      "left": 219,
+      "bottom": 76,
+      "right": 362,
+      "top": 114,
+      "page": 0
+    }
+  ]
+}

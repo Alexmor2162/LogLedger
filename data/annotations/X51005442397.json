@@ -1,0 +1,472 @@
+{
+  "image_path": "train/X51005442397.jpg",
+  "text": "TRIPLE SIX POINT ENTERPRISE 666 NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY TEL : 016-7574666 RECEIPT NO: REC-0015016 DATE: 25-03-2018 09:42:19 AM PAYMENT TYPE: CASH RECEIPT (RECEIPT NO: REC.0015016) QTY ITEM PRICE TOTAL (RM) (RM) 2X HEY SONG 4.30 7.60 CAMELLIA GREEN TEA 580ML (DISC: 1.0000) DISCOUNT 1.00 TOTAL AMOUNT 7.60 TENDERED 10.00 CHANGE 2.40",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TRIPLE",
+      "left": 401,
+      "bottom": 1063,
+      "right": 641,
+      "top": 1082,
+      "page": 0
+    },
+    {
+      "text": "SIX",
+      "left": 401,
+      "bottom": 1063,
+      "right": 641,
+      "top": 1082,
+      "page": 0
+    },
+    {
+      "text": "POINT",
+      "left": 401,
+      "bottom": 1063,
+      "right": 641,
+      "top": 1082,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 401,
+      "bottom": 1063,
+      "right": 641,
+      "top": 1082,
+      "page": 0
+    },
+    {
+      "text": "666",
+      "left": 401,
+      "bottom": 1063,
+      "right": 641,
+      "top": 1082,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "14&",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "16",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "4/3",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "BARU",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "JAY",
+      "left": 343,
+      "bottom": 1044,
+      "right": 692,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 461,
+      "bottom": 1029,
+      "right": 580,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 461,
+      "bottom": 1029,
+      "right": 580,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": "016-7574666",
+      "left": 461,
+      "bottom": 1029,
+      "right": 580,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 447,
+      "bottom": 1010,
+      "right": 594,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 447,
+      "bottom": 1010,
+      "right": 594,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "REC-0015016",
+      "left": 447,
+      "bottom": 1010,
+      "right": 594,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 417,
+      "bottom": 994,
+      "right": 623,
+      "top": 1010,
+      "page": 0
+    },
+    {
+      "text": "25-03-2018",
+      "left": 417,
+      "bottom": 994,
+      "right": 623,
+      "top": 1010,
+      "page": 0
+    },
+    {
+      "text": "09:42:19",
+      "left": 417,
+      "bottom": 994,
+      "right": 623,
+      "top": 1010,
+      "page": 0
+    },
+    {
+      "text": "AM",
+      "left": 417,
+      "bottom": 994,
+      "right": 623,
+      "top": 1010,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 454,
+      "bottom": 974,
+      "right": 589,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "TYPE:",
+      "left": 454,
+      "bottom": 974,
+      "right": 589,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 454,
+      "bottom": 974,
+      "right": 589,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 484,
+      "bottom": 948,
+      "right": 556,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "(RECEIPT",
+      "left": 436,
+      "bottom": 930,
+      "right": 604,
+      "top": 945,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 436,
+      "bottom": 930,
+      "right": 604,
+      "top": 945,
+      "page": 0
+    },
+    {
+      "text": "REC.0015016)",
+      "left": 436,
+      "bottom": 930,
+      "right": 604,
+      "top": 945,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 327,
+      "bottom": 916,
+      "right": 392,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 327,
+      "bottom": 916,
+      "right": 392,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 522,
+      "bottom": 918,
+      "right": 566,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 586,
+      "bottom": 919,
+      "right": 626,
+      "top": 931,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 533,
+      "bottom": 901,
+      "right": 564,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 598,
+      "bottom": 903,
+      "right": 626,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "2X",
+      "left": 328,
+      "bottom": 878,
+      "right": 348,
+      "top": 894,
+      "page": 0
+    },
+    {
+      "text": "HEY",
+      "left": 363,
+      "bottom": 875,
+      "right": 440,
+      "top": 894,
+      "page": 0
+    },
+    {
+      "text": "SONG",
+      "left": 363,
+      "bottom": 875,
+      "right": 440,
+      "top": 894,
+      "page": 0
+    },
+    {
+      "text": "4.30",
+      "left": 525,
+      "bottom": 879,
+      "right": 560,
+      "top": 893,
+      "page": 0
+    },
+    {
+      "text": "7.60",
+      "left": 590,
+      "bottom": 878,
+      "right": 625,
+      "top": 894,
+      "page": 0
+    },
+    {
+      "text": "CAMELLIA",
+      "left": 362,
+      "bottom": 855,
+      "right": 480,
+      "top": 874,
+      "page": 0
+    },
+    {
+      "text": "GREEN",
+      "left": 362,
+      "bottom": 855,
+      "right": 480,
+      "top": 874,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 361,
+      "bottom": 838,
+      "right": 441,
+      "top": 852,
+      "page": 0
+    },
+    {
+      "text": "580ML",
+      "left": 361,
+      "bottom": 838,
+      "right": 441,
+      "top": 852,
+      "page": 0
+    },
+    {
+      "text": "(DISC:",
+      "left": 362,
+      "bottom": 810,
+      "right": 476,
+      "top": 829,
+      "page": 0
+    },
+    {
+      "text": "1.0000)",
+      "left": 362,
+      "bottom": 810,
+      "right": 476,
+      "top": 829,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 360,
+      "bottom": 784,
+      "right": 420,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 598,
+      "bottom": 783,
+      "right": 625,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 360,
+      "bottom": 756,
+      "right": 467,
+      "top": 773,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 360,
+      "bottom": 756,
+      "right": 467,
+      "top": 773,
+      "page": 0
+    },
+    {
+      "text": "7.60",
+      "left": 588,
+      "bottom": 758,
+      "right": 623,
+      "top": 772,
+      "page": 0
+    },
+    {
+      "text": "TENDERED",
+      "left": 360,
+      "bottom": 734,
+      "right": 437,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 579,
+      "bottom": 736,
+      "right": 624,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 360,
+      "bottom": 709,
+      "right": 423,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "2.40",
+      "left": 587,
+      "bottom": 714,
+      "right": 623,
+      "top": 727,
+      "page": 0
+    }
+  ]
+}

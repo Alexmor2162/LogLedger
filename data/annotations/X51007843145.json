@@ -1,0 +1,768 @@
+{
+  "image_path": "val/X51007843145.jpg",
+  "text": "TAX INVOICE BHPETROL PERMAS JAYA 2 LOT PTD 101051 JALAN PERMAS 10/10 81750 MASAI, JOHOR ESJAY FUEL ENTERPRISE CO. REG. NO: 001011128-T GST REG. NO: 000153358336 30-06-2018 09:09:49 CASHIER: 465 INVOICE NO: 1-642195 PREPAY CHIT NUMBER: 12091 ITEM U\\PRICE QNTY AMOUNT INF RON95 P3 2.200 22.73 50.00 R TOTAL SALES ROUNDING ADJ RM RM TOTAL AMOUNT PAYABLE CASH RM RM PREPAY DEPOSIT RM PREPAY REFUND RM GST SUMMARY R: RELIEF* AMOUNT RM 50.00 TAX RM 0.00 *RELIEF UNDER SECTION 56(3)(B)GST ACT 2014 THANK YOU FOR SHOPPING AT BHPETROMART CUSTOMER SERVICE 1-300-22-2828 50.00 50.00 50.00 0.00",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TAX",
+      "left": 2075,
+      "bottom": 5672,
+      "right": 2956,
+      "top": 5794,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 2075,
+      "bottom": 5672,
+      "right": 2956,
+      "top": 5794,
+      "page": 0
+    },
+    {
+      "text": "BHPETROL",
+      "left": 2078,
+      "bottom": 5488,
+      "right": 2966,
+      "top": 5594,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 2078,
+      "bottom": 5488,
+      "right": 2966,
+      "top": 5594,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 2078,
+      "bottom": 5488,
+      "right": 2966,
+      "top": 5594,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 2078,
+      "bottom": 5488,
+      "right": 2966,
+      "top": 5594,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 2232,
+      "bottom": 5385,
+      "right": 2792,
+      "top": 5491,
+      "page": 0
+    },
+    {
+      "text": "PTD",
+      "left": 2232,
+      "bottom": 5385,
+      "right": 2792,
+      "top": 5491,
+      "page": 0
+    },
+    {
+      "text": "101051",
+      "left": 2232,
+      "bottom": 5385,
+      "right": 2792,
+      "top": 5491,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 2161,
+      "bottom": 5298,
+      "right": 2888,
+      "top": 5401,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 2161,
+      "bottom": 5298,
+      "right": 2888,
+      "top": 5401,
+      "page": 0
+    },
+    {
+      "text": "10/10",
+      "left": 2161,
+      "bottom": 5298,
+      "right": 2888,
+      "top": 5401,
+      "page": 0
+    },
+    {
+      "text": "81750",
+      "left": 2165,
+      "bottom": 5199,
+      "right": 2892,
+      "top": 5292,
+      "page": 0
+    },
+    {
+      "text": "MASAI,",
+      "left": 2165,
+      "bottom": 5199,
+      "right": 2892,
+      "top": 5292,
+      "page": 0
+    },
+    {
+      "text": "JOHOR",
+      "left": 2165,
+      "bottom": 5199,
+      "right": 2892,
+      "top": 5292,
+      "page": 0
+    },
+    {
+      "text": "ESJAY",
+      "left": 2091,
+      "bottom": 4999,
+      "right": 2927,
+      "top": 5102,
+      "page": 0
+    },
+    {
+      "text": "FUEL",
+      "left": 2091,
+      "bottom": 4999,
+      "right": 2927,
+      "top": 5102,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 2091,
+      "bottom": 4999,
+      "right": 2927,
+      "top": 5102,
+      "page": 0
+    },
+    {
+      "text": "CO.",
+      "left": 2049,
+      "bottom": 4906,
+      "right": 3011,
+      "top": 5022,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 2049,
+      "bottom": 4906,
+      "right": 3011,
+      "top": 5022,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 2049,
+      "bottom": 4906,
+      "right": 3011,
+      "top": 5022,
+      "page": 0
+    },
+    {
+      "text": "001011128-T",
+      "left": 2049,
+      "bottom": 4906,
+      "right": 3011,
+      "top": 5022,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 2017,
+      "bottom": 4804,
+      "right": 3021,
+      "top": 4929,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 2017,
+      "bottom": 4804,
+      "right": 3021,
+      "top": 4929,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 2017,
+      "bottom": 4804,
+      "right": 3021,
+      "top": 4929,
+      "page": 0
+    },
+    {
+      "text": "000153358336",
+      "left": 2017,
+      "bottom": 4804,
+      "right": 3021,
+      "top": 4929,
+      "page": 0
+    },
+    {
+      "text": "30-06-2018",
+      "left": 1705,
+      "bottom": 4607,
+      "right": 2467,
+      "top": 4720,
+      "page": 0
+    },
+    {
+      "text": "09:09:49",
+      "left": 1705,
+      "bottom": 4607,
+      "right": 2467,
+      "top": 4720,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 2573,
+      "bottom": 4639,
+      "right": 3062,
+      "top": 4742,
+      "page": 0
+    },
+    {
+      "text": "465",
+      "left": 2573,
+      "bottom": 4639,
+      "right": 3062,
+      "top": 4742,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1708,
+      "bottom": 4504,
+      "right": 2499,
+      "top": 4620,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 1708,
+      "bottom": 4504,
+      "right": 2499,
+      "top": 4620,
+      "page": 0
+    },
+    {
+      "text": "1-642195",
+      "left": 1708,
+      "bottom": 4504,
+      "right": 2499,
+      "top": 4620,
+      "page": 0
+    },
+    {
+      "text": "PREPAY",
+      "left": 1708,
+      "bottom": 4408,
+      "right": 2699,
+      "top": 4527,
+      "page": 0
+    },
+    {
+      "text": "CHIT",
+      "left": 1708,
+      "bottom": 4408,
+      "right": 2699,
+      "top": 4527,
+      "page": 0
+    },
+    {
+      "text": "NUMBER:",
+      "left": 1708,
+      "bottom": 4408,
+      "right": 2699,
+      "top": 4527,
+      "page": 0
+    },
+    {
+      "text": "12091",
+      "left": 1708,
+      "bottom": 4408,
+      "right": 2699,
+      "top": 4527,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1714,
+      "bottom": 4217,
+      "right": 1881,
+      "top": 4301,
+      "page": 0
+    },
+    {
+      "text": "U\\PRICE",
+      "left": 2380,
+      "bottom": 4246,
+      "right": 2679,
+      "top": 4330,
+      "page": 0
+    },
+    {
+      "text": "QNTY",
+      "left": 2818,
+      "bottom": 4247,
+      "right": 2985,
+      "top": 4350,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 3017,
+      "bottom": 4260,
+      "right": 3274,
+      "top": 4356,
+      "page": 0
+    },
+    {
+      "text": "INF",
+      "left": 1708,
+      "bottom": 4028,
+      "right": 2078,
+      "top": 4118,
+      "page": 0
+    },
+    {
+      "text": "RON95",
+      "left": 1708,
+      "bottom": 4028,
+      "right": 2078,
+      "top": 4118,
+      "page": 0
+    },
+    {
+      "text": "P3",
+      "left": 2308,
+      "bottom": 4048,
+      "right": 2395,
+      "top": 4133,
+      "page": 0
+    },
+    {
+      "text": "2.200",
+      "left": 2470,
+      "bottom": 4061,
+      "right": 2678,
+      "top": 4136,
+      "page": 0
+    },
+    {
+      "text": "22.73",
+      "left": 2784,
+      "bottom": 4073,
+      "right": 2992,
+      "top": 4148,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 3059,
+      "bottom": 4085,
+      "right": 3269,
+      "top": 4160,
+      "page": 0
+    },
+    {
+      "text": "R",
+      "left": 3299,
+      "bottom": 4090,
+      "right": 3355,
+      "top": 4167,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2281,
+      "bottom": 3864,
+      "right": 2721,
+      "top": 3949,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 2281,
+      "bottom": 3864,
+      "right": 2721,
+      "top": 3949,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 2281,
+      "bottom": 3764,
+      "right": 2759,
+      "top": 3853,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 2281,
+      "bottom": 3764,
+      "right": 2759,
+      "top": 3853,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2907,
+      "bottom": 3885,
+      "right": 2996,
+      "top": 3957,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2909,
+      "bottom": 3790,
+      "right": 3003,
+      "top": 3862,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2286,
+      "bottom": 3567,
+      "right": 3091,
+      "top": 3676,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 2286,
+      "bottom": 3567,
+      "right": 3091,
+      "top": 3676,
+      "page": 0
+    },
+    {
+      "text": "PAYABLE",
+      "left": 2286,
+      "bottom": 3567,
+      "right": 3091,
+      "top": 3676,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 2293,
+      "bottom": 3370,
+      "right": 2455,
+      "top": 3459,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2914,
+      "bottom": 3497,
+      "right": 3003,
+      "top": 3577,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2922,
+      "bottom": 3403,
+      "right": 3009,
+      "top": 3478,
+      "page": 0
+    },
+    {
+      "text": "PREPAY",
+      "left": 2291,
+      "bottom": 3183,
+      "right": 2849,
+      "top": 3275,
+      "page": 0
+    },
+    {
+      "text": "DEPOSIT",
+      "left": 2291,
+      "bottom": 3183,
+      "right": 2849,
+      "top": 3275,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2924,
+      "bottom": 3200,
+      "right": 3016,
+      "top": 3282,
+      "page": 0
+    },
+    {
+      "text": "PREPAY",
+      "left": 2298,
+      "bottom": 3084,
+      "right": 2815,
+      "top": 3183,
+      "page": 0
+    },
+    {
+      "text": "REFUND",
+      "left": 2298,
+      "bottom": 3084,
+      "right": 2815,
+      "top": 3183,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2929,
+      "bottom": 3111,
+      "right": 3023,
+      "top": 3191,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1750,
+      "bottom": 2867,
+      "right": 2195,
+      "top": 2971,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 1750,
+      "bottom": 2867,
+      "right": 2195,
+      "top": 2971,
+      "page": 0
+    },
+    {
+      "text": "R:",
+      "left": 1786,
+      "bottom": 2775,
+      "right": 2197,
+      "top": 2867,
+      "page": 0
+    },
+    {
+      "text": "RELIEF*",
+      "left": 1786,
+      "bottom": 2775,
+      "right": 2197,
+      "top": 2867,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 2661,
+      "bottom": 2911,
+      "right": 3021,
+      "top": 3000,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2661,
+      "bottom": 2911,
+      "right": 3021,
+      "top": 3000,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 2818,
+      "bottom": 2819,
+      "right": 3026,
+      "top": 2896,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 3091,
+      "bottom": 2922,
+      "right": 3340,
+      "top": 3007,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 3091,
+      "bottom": 2922,
+      "right": 3340,
+      "top": 3007,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 3175,
+      "bottom": 2830,
+      "right": 3339,
+      "top": 2910,
+      "page": 0
+    },
+    {
+      "text": "*RELIEF",
+      "left": 1754,
+      "bottom": 2669,
+      "right": 3426,
+      "top": 2819,
+      "page": 0
+    },
+    {
+      "text": "UNDER",
+      "left": 1754,
+      "bottom": 2669,
+      "right": 3426,
+      "top": 2819,
+      "page": 0
+    },
+    {
+      "text": "SECTION",
+      "left": 1754,
+      "bottom": 2669,
+      "right": 3426,
+      "top": 2819,
+      "page": 0
+    },
+    {
+      "text": "56(3)(B)GST",
+      "left": 1754,
+      "bottom": 2669,
+      "right": 3426,
+      "top": 2819,
+      "page": 0
+    },
+    {
+      "text": "ACT",
+      "left": 1754,
+      "bottom": 2669,
+      "right": 3426,
+      "top": 2819,
+      "page": 0
+    },
+    {
+      "text": "2014",
+      "left": 1754,
+      "bottom": 2669,
+      "right": 3426,
+      "top": 2819,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 1841,
+      "bottom": 2393,
+      "right": 3315,
+      "top": 2519,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 1841,
+      "bottom": 2393,
+      "right": 3315,
+      "top": 2519,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 1841,
+      "bottom": 2393,
+      "right": 3315,
+      "top": 2519,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 1841,
+      "bottom": 2393,
+      "right": 3315,
+      "top": 2519,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 1841,
+      "bottom": 2393,
+      "right": 3315,
+      "top": 2519,
+      "page": 0
+    },
+    {
+      "text": "BHPETROMART",
+      "left": 1841,
+      "bottom": 2393,
+      "right": 3315,
+      "top": 2519,
+      "page": 0
+    },
+    {
+      "text": "CUSTOMER",
+      "left": 1991,
+      "bottom": 2294,
+      "right": 3197,
+      "top": 2420,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 1991,
+      "bottom": 2294,
+      "right": 3197,
+      "top": 2420,
+      "page": 0
+    },
+    {
+      "text": "1-300-22-2828",
+      "left": 1991,
+      "bottom": 2294,
+      "right": 3197,
+      "top": 2420,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 3081,
+      "bottom": 3498,
+      "right": 3282,
+      "top": 3585,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 3081,
+      "bottom": 3396,
+      "right": 3284,
+      "top": 3488,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 3086,
+      "bottom": 3212,
+      "right": 3287,
+      "top": 3292,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 3127,
+      "bottom": 3118,
+      "right": 3289,
+      "top": 3198,
+      "page": 0
+    }
+  ]
+}

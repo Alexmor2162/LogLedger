@@ -1,0 +1,584 @@
+{
+  "image_path": "train/X51007846357.jpg",
+  "text": "KEDAI RUNCIT ZBH NO.17,JALAN PERMAS 1/7, BANDAR BARU PERMAS JAYA, 81750, MASAI (GST:001019043840) TAX INVOICE #195360 01/06/2018 6:31 01 CLERK01 INVOICE NO : 052949 000000 *BILL* 2X 1.00 *RUNCIT 1X 7.80 *RUNCIT 4X 2.20 *RUNCIT 1X 1.80 *RUNCIT 2X 4.50 *RUNCIT 1X 14.00 *RUNCIT SUBTOTAL RM2.00 Z RM7.80 Z RM8.80 Z RM1.80 Z RM9.00 Z RM14.00 Z RM43.40 ZERO TAX AMT 0% Z Z ITEM AMT RM43.40 RM0.00 RM43.40 TTL CASH RM43.40",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "KEDAI",
+      "left": 2168,
+      "bottom": 5532,
+      "right": 2729,
+      "top": 5617,
+      "page": 0
+    },
+    {
+      "text": "RUNCIT",
+      "left": 2168,
+      "bottom": 5532,
+      "right": 2729,
+      "top": 5617,
+      "page": 0
+    },
+    {
+      "text": "ZBH",
+      "left": 2168,
+      "bottom": 5532,
+      "right": 2729,
+      "top": 5617,
+      "page": 0
+    },
+    {
+      "text": "NO.17,JALAN",
+      "left": 2016,
+      "bottom": 5450,
+      "right": 2838,
+      "top": 5531,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 2016,
+      "bottom": 5450,
+      "right": 2838,
+      "top": 5531,
+      "page": 0
+    },
+    {
+      "text": "1/7,",
+      "left": 2016,
+      "bottom": 5450,
+      "right": 2838,
+      "top": 5531,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 2030,
+      "bottom": 5360,
+      "right": 2860,
+      "top": 5443,
+      "page": 0
+    },
+    {
+      "text": "BARU",
+      "left": 2030,
+      "bottom": 5360,
+      "right": 2860,
+      "top": 5443,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 2030,
+      "bottom": 5360,
+      "right": 2860,
+      "top": 5443,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 2030,
+      "bottom": 5360,
+      "right": 2860,
+      "top": 5443,
+      "page": 0
+    },
+    {
+      "text": "81750,",
+      "left": 2237,
+      "bottom": 5267,
+      "right": 2636,
+      "top": 5352,
+      "page": 0
+    },
+    {
+      "text": "MASAI",
+      "left": 2237,
+      "bottom": 5267,
+      "right": 2636,
+      "top": 5352,
+      "page": 0
+    },
+    {
+      "text": "(GST:001019043840)",
+      "left": 2149,
+      "bottom": 5179,
+      "right": 2758,
+      "top": 5261,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 2067,
+      "bottom": 5089,
+      "right": 2842,
+      "top": 5173,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 2067,
+      "bottom": 5089,
+      "right": 2842,
+      "top": 5173,
+      "page": 0
+    },
+    {
+      "text": "#195360",
+      "left": 1924,
+      "bottom": 4889,
+      "right": 2176,
+      "top": 4974,
+      "page": 0
+    },
+    {
+      "text": "01/06/2018",
+      "left": 2276,
+      "bottom": 4897,
+      "right": 2628,
+      "top": 4978,
+      "page": 0
+    },
+    {
+      "text": "6:31",
+      "left": 2758,
+      "bottom": 4909,
+      "right": 2904,
+      "top": 4980,
+      "page": 0
+    },
+    {
+      "text": "01",
+      "left": 1920,
+      "bottom": 4799,
+      "right": 2274,
+      "top": 4876,
+      "page": 0
+    },
+    {
+      "text": "CLERK01",
+      "left": 1920,
+      "bottom": 4799,
+      "right": 2274,
+      "top": 4876,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1966,
+      "bottom": 4711,
+      "right": 2371,
+      "top": 4785,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 1966,
+      "bottom": 4711,
+      "right": 2371,
+      "top": 4785,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1966,
+      "bottom": 4711,
+      "right": 2371,
+      "top": 4785,
+      "page": 0
+    },
+    {
+      "text": "052949",
+      "left": 2411,
+      "bottom": 4721,
+      "right": 2635,
+      "top": 4790,
+      "page": 0
+    },
+    {
+      "text": "000000",
+      "left": 2766,
+      "bottom": 4815,
+      "right": 2982,
+      "top": 4896,
+      "page": 0
+    },
+    {
+      "text": "*BILL*",
+      "left": 2271,
+      "bottom": 4520,
+      "right": 2638,
+      "top": 4598,
+      "page": 0
+    },
+    {
+      "text": "2X",
+      "left": 1926,
+      "bottom": 4316,
+      "right": 2178,
+      "top": 4387,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 1926,
+      "bottom": 4316,
+      "right": 2178,
+      "top": 4387,
+      "page": 0
+    },
+    {
+      "text": "*RUNCIT",
+      "left": 1928,
+      "bottom": 4226,
+      "right": 2175,
+      "top": 4300,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1932,
+      "bottom": 4133,
+      "right": 2177,
+      "top": 4213,
+      "page": 0
+    },
+    {
+      "text": "7.80",
+      "left": 1932,
+      "bottom": 4133,
+      "right": 2177,
+      "top": 4213,
+      "page": 0
+    },
+    {
+      "text": "*RUNCIT",
+      "left": 1935,
+      "bottom": 4050,
+      "right": 2176,
+      "top": 4124,
+      "page": 0
+    },
+    {
+      "text": "4X",
+      "left": 1934,
+      "bottom": 3955,
+      "right": 2181,
+      "top": 4031,
+      "page": 0
+    },
+    {
+      "text": "2.20",
+      "left": 1934,
+      "bottom": 3955,
+      "right": 2181,
+      "top": 4031,
+      "page": 0
+    },
+    {
+      "text": "*RUNCIT",
+      "left": 1930,
+      "bottom": 3862,
+      "right": 2177,
+      "top": 3942,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1932,
+      "bottom": 3772,
+      "right": 2181,
+      "top": 3859,
+      "page": 0
+    },
+    {
+      "text": "1.80",
+      "left": 1932,
+      "bottom": 3772,
+      "right": 2181,
+      "top": 3859,
+      "page": 0
+    },
+    {
+      "text": "*RUNCIT",
+      "left": 1934,
+      "bottom": 3690,
+      "right": 2177,
+      "top": 3761,
+      "page": 0
+    },
+    {
+      "text": "2X",
+      "left": 1930,
+      "bottom": 3599,
+      "right": 2181,
+      "top": 3672,
+      "page": 0
+    },
+    {
+      "text": "4.50",
+      "left": 1930,
+      "bottom": 3599,
+      "right": 2181,
+      "top": 3672,
+      "page": 0
+    },
+    {
+      "text": "*RUNCIT",
+      "left": 1941,
+      "bottom": 3506,
+      "right": 2179,
+      "top": 3577,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1937,
+      "bottom": 3418,
+      "right": 2213,
+      "top": 3492,
+      "page": 0
+    },
+    {
+      "text": "14.00",
+      "left": 1937,
+      "bottom": 3418,
+      "right": 2213,
+      "top": 3492,
+      "page": 0
+    },
+    {
+      "text": "*RUNCIT",
+      "left": 1939,
+      "bottom": 3323,
+      "right": 2180,
+      "top": 3403,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 1935,
+      "bottom": 3234,
+      "right": 2213,
+      "top": 3314,
+      "page": 0
+    },
+    {
+      "text": "RM2.00",
+      "left": 2703,
+      "bottom": 4329,
+      "right": 2983,
+      "top": 4405,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 2703,
+      "bottom": 4329,
+      "right": 2983,
+      "top": 4405,
+      "page": 0
+    },
+    {
+      "text": "RM7.80",
+      "left": 2703,
+      "bottom": 4151,
+      "right": 2988,
+      "top": 4225,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 2703,
+      "bottom": 4151,
+      "right": 2988,
+      "top": 4225,
+      "page": 0
+    },
+    {
+      "text": "RM8.80",
+      "left": 2702,
+      "bottom": 3974,
+      "right": 2991,
+      "top": 4048,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 2702,
+      "bottom": 3974,
+      "right": 2991,
+      "top": 4048,
+      "page": 0
+    },
+    {
+      "text": "RM1.80",
+      "left": 2700,
+      "bottom": 3794,
+      "right": 2989,
+      "top": 3870,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 2700,
+      "bottom": 3794,
+      "right": 2989,
+      "top": 3870,
+      "page": 0
+    },
+    {
+      "text": "RM9.00",
+      "left": 2703,
+      "bottom": 3608,
+      "right": 2990,
+      "top": 3690,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 2703,
+      "bottom": 3608,
+      "right": 2990,
+      "top": 3690,
+      "page": 0
+    },
+    {
+      "text": "RM14.00",
+      "left": 2669,
+      "bottom": 3434,
+      "right": 2998,
+      "top": 3505,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 2669,
+      "bottom": 3434,
+      "right": 2998,
+      "top": 3505,
+      "page": 0
+    },
+    {
+      "text": "RM43.40",
+      "left": 1945,
+      "bottom": 3058,
+      "right": 2340,
+      "top": 3139,
+      "page": 0
+    },
+    {
+      "text": "ZERO",
+      "left": 1935,
+      "bottom": 3058,
+      "right": 2365,
+      "top": 3134,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 1935,
+      "bottom": 3058,
+      "right": 2365,
+      "top": 3134,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 1935,
+      "bottom": 3058,
+      "right": 2365,
+      "top": 3134,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 1937,
+      "bottom": 2967,
+      "right": 2075,
+      "top": 3038,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 1937,
+      "bottom": 2967,
+      "right": 2075,
+      "top": 3038,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 1937,
+      "bottom": 2875,
+      "right": 2286,
+      "top": 2951,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1937,
+      "bottom": 2875,
+      "right": 2286,
+      "top": 2951,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 1937,
+      "bottom": 2875,
+      "right": 2286,
+      "top": 2951,
+      "page": 0
+    },
+    {
+      "text": "RM43.40",
+      "left": 2531,
+      "bottom": 3069,
+      "right": 2783,
+      "top": 3145,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 2567,
+      "bottom": 2982,
+      "right": 2781,
+      "top": 3051,
+      "page": 0
+    },
+    {
+      "text": "RM43.40",
+      "left": 2531,
+      "bottom": 2888,
+      "right": 2785,
+      "top": 2964,
+      "page": 0
+    },
+    {
+      "text": "TTL",
+      "left": 1937,
+      "bottom": 2695,
+      "right": 2226,
+      "top": 2771,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 1937,
+      "bottom": 2695,
+      "right": 2226,
+      "top": 2771,
+      "page": 0
+    },
+    {
+      "text": "RM43.40",
+      "left": 2426,
+      "bottom": 2704,
+      "right": 2918,
+      "top": 2782,
+      "page": 0
+    }
+  ]
+}

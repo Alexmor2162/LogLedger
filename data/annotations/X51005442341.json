@@ -1,0 +1,224 @@
+{
+  "image_path": "train/X51005442341.jpg",
+  "text": "RESTAURANT SIN DU K3-113,JL IBRAHIM SULTAN 80300 JOHOR BAHRU JOHOR H/P: 019-7521215 016-7867868 09/03/2018 21:28 0001 000000#7259 CASHIER01 DPT.05 RM 149.00 DPT.04 RM 21.00 CASH RM 170.00",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "RESTAURANT",
+      "left": 358,
+      "bottom": 1119,
+      "right": 492,
+      "top": 1140,
+      "page": 0
+    },
+    {
+      "text": "SIN",
+      "left": 358,
+      "bottom": 1119,
+      "right": 492,
+      "top": 1140,
+      "page": 0
+    },
+    {
+      "text": "DU",
+      "left": 358,
+      "bottom": 1119,
+      "right": 492,
+      "top": 1140,
+      "page": 0
+    },
+    {
+      "text": "K3-113,JL",
+      "left": 335,
+      "bottom": 1100,
+      "right": 522,
+      "top": 1119,
+      "page": 0
+    },
+    {
+      "text": "IBRAHIM",
+      "left": 335,
+      "bottom": 1100,
+      "right": 522,
+      "top": 1119,
+      "page": 0
+    },
+    {
+      "text": "SULTAN",
+      "left": 335,
+      "bottom": 1100,
+      "right": 522,
+      "top": 1119,
+      "page": 0
+    },
+    {
+      "text": "80300",
+      "left": 364,
+      "bottom": 1081,
+      "right": 500,
+      "top": 1100,
+      "page": 0
+    },
+    {
+      "text": "JOHOR",
+      "left": 364,
+      "bottom": 1081,
+      "right": 500,
+      "top": 1100,
+      "page": 0
+    },
+    {
+      "text": "BAHRU",
+      "left": 364,
+      "bottom": 1081,
+      "right": 500,
+      "top": 1100,
+      "page": 0
+    },
+    {
+      "text": "JOHOR",
+      "left": 413,
+      "bottom": 1064,
+      "right": 451,
+      "top": 1079,
+      "page": 0
+    },
+    {
+      "text": "H/P:",
+      "left": 366,
+      "bottom": 1043,
+      "right": 491,
+      "top": 1062,
+      "page": 0
+    },
+    {
+      "text": "019-7521215",
+      "left": 366,
+      "bottom": 1043,
+      "right": 491,
+      "top": 1062,
+      "page": 0
+    },
+    {
+      "text": "016-7867868",
+      "left": 402,
+      "bottom": 1023,
+      "right": 491,
+      "top": 1042,
+      "page": 0
+    },
+    {
+      "text": "09/03/2018",
+      "left": 332,
+      "bottom": 987,
+      "right": 460,
+      "top": 1006,
+      "page": 0
+    },
+    {
+      "text": "21:28",
+      "left": 332,
+      "bottom": 987,
+      "right": 460,
+      "top": 1006,
+      "page": 0
+    },
+    {
+      "text": "0001",
+      "left": 486,
+      "bottom": 986,
+      "right": 517,
+      "top": 1003,
+      "page": 0
+    },
+    {
+      "text": "000000#7259",
+      "left": 333,
+      "bottom": 968,
+      "right": 495,
+      "top": 985,
+      "page": 0
+    },
+    {
+      "text": "CASHIER01",
+      "left": 333,
+      "bottom": 968,
+      "right": 495,
+      "top": 985,
+      "page": 0
+    },
+    {
+      "text": "DPT.05",
+      "left": 332,
+      "bottom": 930,
+      "right": 396,
+      "top": 949,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 424,
+      "bottom": 930,
+      "right": 441,
+      "top": 946,
+      "page": 0
+    },
+    {
+      "text": "149.00",
+      "left": 455,
+      "bottom": 928,
+      "right": 502,
+      "top": 946,
+      "page": 0
+    },
+    {
+      "text": "DPT.04",
+      "left": 332,
+      "bottom": 911,
+      "right": 394,
+      "top": 928,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 432,
+      "bottom": 910,
+      "right": 447,
+      "top": 928,
+      "page": 0
+    },
+    {
+      "text": "21.00",
+      "left": 464,
+      "bottom": 909,
+      "right": 503,
+      "top": 927,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 331,
+      "bottom": 874,
+      "right": 373,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 345,
+      "bottom": 853,
+      "right": 379,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "170.00",
+      "left": 411,
+      "bottom": 852,
+      "right": 500,
+      "top": 872,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "image_path": "train/X51005447839.jpg",
+  "text": "RESTAURANT JIAWEI JIAWEI HOUSE 002693074-K 13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI 57000 KL INVOICE INVOICE :9820 65.20 CASHIER : ADMIN POS NO : 1 DATE : 9/3/2018 20:54:50 TABLE : 16 ITEM QTY U/P (RM) DISC (%) AMT (RM) B. BEAN BITTERGROUND FISH HEAD (S) 1 35.00 0.00 F. HONG KONG SAUTEED (S) 1 16.00 0.00 STEAMED EGG (S) 1 10.00 0.00 CHINESE TEA 2 0.60 0.00 1.20 COLD RICE (B) 2 1.50 0.00 3 SUB TOTAL BEFORE DISCOUNT RM 65.20 SERVICE CHARGE RM 0.00 TOTAL SALES RM 65.20 ROUNDING ADJUSTMENT : RM 0.00 TOTAL RM",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "RESTAURANT",
+      "left": 257,
+      "bottom": 1551,
+      "right": 683,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "JIAWEI",
+      "left": 257,
+      "bottom": 1551,
+      "right": 683,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "JIAWEI",
+      "left": 316,
+      "bottom": 1507,
+      "right": 613,
+      "top": 1547,
+      "page": 0
+    },
+    {
+      "text": "HOUSE",
+      "left": 316,
+      "bottom": 1507,
+      "right": 613,
+      "top": 1547,
+      "page": 0
+    },
+    {
+      "text": "002693074-K",
+      "left": 337,
+      "bottom": 1453,
+      "right": 616,
+      "top": 1502,
+      "page": 0
+    },
+    {
+      "text": "13,",
+      "left": 235,
+      "bottom": 1413,
+      "right": 677,
+      "top": 1452,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 235,
+      "bottom": 1413,
+      "right": 677,
+      "top": 1452,
+      "page": 0
+    },
+    {
+      "text": "TASIK",
+      "left": 235,
+      "bottom": 1413,
+      "right": 677,
+      "top": 1452,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 235,
+      "bottom": 1413,
+      "right": 677,
+      "top": 1452,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 235,
+      "bottom": 1413,
+      "right": 677,
+      "top": 1452,
+      "page": 0
+    },
+    {
+      "text": "MEDAN",
+      "left": 193,
+      "bottom": 1370,
+      "right": 714,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "NIAGA",
+      "left": 193,
+      "bottom": 1370,
+      "right": 714,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "DAMAI",
+      "left": 193,
+      "bottom": 1370,
+      "right": 714,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "SG",
+      "left": 193,
+      "bottom": 1370,
+      "right": 714,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "BESI",
+      "left": 193,
+      "bottom": 1370,
+      "right": 714,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "57000",
+      "left": 365,
+      "bottom": 1326,
+      "right": 535,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "KL",
+      "left": 365,
+      "bottom": 1326,
+      "right": 535,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 390,
+      "bottom": 1258,
+      "right": 568,
+      "top": 1299,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 41,
+      "bottom": 1140,
+      "right": 305,
+      "top": 1178,
+      "page": 0
+    },
+    {
+      "text": ":9820",
+      "left": 41,
+      "bottom": 1140,
+      "right": 305,
+      "top": 1178,
+      "page": 0
+    },
+    {
+      "text": "65.20",
+      "left": 689,
+      "bottom": 102,
+      "right": 878,
+      "top": 159,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 448,
+      "bottom": 1135,
+      "right": 716,
+      "top": 1178,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 448,
+      "bottom": 1135,
+      "right": 716,
+      "top": 1178,
+      "page": 0
+    },
+    {
+      "text": "ADMIN",
+      "left": 448,
+      "bottom": 1135,
+      "right": 716,
+      "top": 1178,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 32,
+      "bottom": 1103,
+      "right": 202,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 32,
+      "bottom": 1103,
+      "right": 202,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 32,
+      "bottom": 1103,
+      "right": 202,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 32,
+      "bottom": 1103,
+      "right": 202,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 34,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1097,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 34,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1097,
+      "page": 0
+    },
+    {
+      "text": "9/3/2018",
+      "left": 34,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1097,
+      "page": 0
+    },
+    {
+      "text": "20:54:50",
+      "left": 34,
+      "bottom": 1056,
+      "right": 543,
+      "top": 1097,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 34,
+      "bottom": 985,
+      "right": 243,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 336,
+      "bottom": 983,
+      "right": 357,
+      "top": 1027,
+      "page": 0
+    },
+    {
+      "text": "16",
+      "left": 414,
+      "bottom": 983,
+      "right": 493,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 78,
+      "bottom": 897,
+      "right": 154,
+      "top": 927,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 282,
+      "bottom": 893,
+      "right": 345,
+      "top": 929,
+      "page": 0
+    },
+    {
+      "text": "U/P",
+      "left": 401,
+      "bottom": 895,
+      "right": 527,
+      "top": 927,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 401,
+      "bottom": 895,
+      "right": 527,
+      "top": 927,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 572,
+      "bottom": 892,
+      "right": 704,
+      "top": 931,
+      "page": 0
+    },
+    {
+      "text": "(%)",
+      "left": 572,
+      "bottom": 892,
+      "right": 704,
+      "top": 931,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 740,
+      "bottom": 894,
+      "right": 875,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 740,
+      "bottom": 894,
+      "right": 875,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "B.",
+      "left": 75,
+      "bottom": 812,
+      "right": 758,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "BEAN",
+      "left": 75,
+      "bottom": 812,
+      "right": 758,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "BITTERGROUND",
+      "left": 75,
+      "bottom": 812,
+      "right": 758,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "FISH",
+      "left": 75,
+      "bottom": 812,
+      "right": 758,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "HEAD",
+      "left": 75,
+      "bottom": 812,
+      "right": 758,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "(S)",
+      "left": 75,
+      "bottom": 812,
+      "right": 758,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 470,
+      "bottom": 773,
+      "right": 492,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "35.00",
+      "left": 570,
+      "bottom": 774,
+      "right": 676,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 777,
+      "bottom": 773,
+      "right": 861,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "F.",
+      "left": 75,
+      "bottom": 732,
+      "right": 547,
+      "top": 768,
+      "page": 0
+    },
+    {
+      "text": "HONG",
+      "left": 75,
+      "bottom": 732,
+      "right": 547,
+      "top": 768,
+      "page": 0
+    },
+    {
+      "text": "KONG",
+      "left": 75,
+      "bottom": 732,
+      "right": 547,
+      "top": 768,
+      "page": 0
+    },
+    {
+      "text": "SAUTEED",
+      "left": 75,
+      "bottom": 732,
+      "right": 547,
+      "top": 768,
+      "page": 0
+    },
+    {
+      "text": "(S)",
+      "left": 75,
+      "bottom": 732,
+      "right": 547,
+      "top": 768,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 472,
+      "bottom": 693,
+      "right": 489,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "16.00",
+      "left": 574,
+      "bottom": 693,
+      "right": 675,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 780,
+      "bottom": 693,
+      "right": 861,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "STEAMED",
+      "left": 75,
+      "bottom": 647,
+      "right": 364,
+      "top": 685,
+      "page": 0
+    },
+    {
+      "text": "EGG",
+      "left": 75,
+      "bottom": 647,
+      "right": 364,
+      "top": 685,
+      "page": 0
+    },
+    {
+      "text": "(S)",
+      "left": 75,
+      "bottom": 647,
+      "right": 364,
+      "top": 685,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 430,
+      "bottom": 611,
+      "right": 447,
+      "top": 641,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 537,
+      "bottom": 611,
+      "right": 644,
+      "top": 645,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 736,
+      "bottom": 610,
+      "right": 821,
+      "top": 642,
+      "page": 0
+    },
+    {
+      "text": "CHINESE",
+      "left": 77,
+      "bottom": 565,
+      "right": 305,
+      "top": 601,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 77,
+      "bottom": 565,
+      "right": 305,
+      "top": 601,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 325,
+      "bottom": 527,
+      "right": 346,
+      "top": 563,
+      "page": 0
+    },
+    {
+      "text": "0.60",
+      "left": 447,
+      "bottom": 526,
+      "right": 534,
+      "top": 558,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 634,
+      "bottom": 527,
+      "right": 717,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": "1.20",
+      "left": 801,
+      "bottom": 522,
+      "right": 884,
+      "top": 558,
+      "page": 0
+    },
+    {
+      "text": "COLD",
+      "left": 138,
+      "bottom": 488,
+      "right": 219,
+      "top": 519,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 75,
+      "bottom": 441,
+      "right": 235,
+      "top": 481,
+      "page": 0
+    },
+    {
+      "text": "(B)",
+      "left": 75,
+      "bottom": 441,
+      "right": 235,
+      "top": 481,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 388,
+      "bottom": 402,
+      "right": 410,
+      "top": 437,
+      "page": 0
+    },
+    {
+      "text": "1.50",
+      "left": 511,
+      "bottom": 404,
+      "right": 596,
+      "top": 436,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 692,
+      "bottom": 403,
+      "right": 781,
+      "top": 436,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 860,
+      "bottom": 403,
+      "right": 883,
+      "top": 436,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 115,
+      "bottom": 318,
+      "right": 638,
+      "top": 358,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 115,
+      "bottom": 318,
+      "right": 638,
+      "top": 358,
+      "page": 0
+    },
+    {
+      "text": "BEFORE",
+      "left": 115,
+      "bottom": 318,
+      "right": 638,
+      "top": 358,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 115,
+      "bottom": 318,
+      "right": 638,
+      "top": 358,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 691,
+      "bottom": 320,
+      "right": 865,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "65.20",
+      "left": 691,
+      "bottom": 320,
+      "right": 865,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 120,
+      "bottom": 275,
+      "right": 410,
+      "top": 312,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 120,
+      "bottom": 275,
+      "right": 410,
+      "top": 312,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 714,
+      "bottom": 280,
+      "right": 860,
+      "top": 312,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 714,
+      "bottom": 280,
+      "right": 860,
+      "top": 312,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 122,
+      "bottom": 236,
+      "right": 351,
+      "top": 272,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 122,
+      "bottom": 236,
+      "right": 351,
+      "top": 272,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 695,
+      "bottom": 237,
+      "right": 863,
+      "top": 272,
+      "page": 0
+    },
+    {
+      "text": "65.20",
+      "left": 695,
+      "bottom": 237,
+      "right": 863,
+      "top": 272,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 116,
+      "bottom": 194,
+      "right": 551,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 116,
+      "bottom": 194,
+      "right": 551,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 116,
+      "bottom": 194,
+      "right": 551,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 714,
+      "bottom": 198,
+      "right": 862,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 714,
+      "bottom": 198,
+      "right": 862,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 115,
+      "bottom": 107,
+      "right": 304,
+      "top": 160,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 572,
+      "bottom": 106,
+      "right": 648,
+      "top": 162,
+      "page": 0
+    }
+  ]
+}

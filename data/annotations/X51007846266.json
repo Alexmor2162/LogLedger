@@ -1,0 +1,680 @@
+{
+  "image_path": "data/test/X51007846266.jpg",
+  "text": "UNIHAKKA INTERNATIONAL SDN BHD 01 JUN 2018 18:41 (867388-U) 12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR TAX INVOICE INVOICE # : OR18060102160261 ITEM QTY TOTAL SR I00100000061-5 VEGE RM6.22 1 SR I00100000001-CHICKEN RM2.54 1 RM6.22 RM2.54 TOTAL AMOUNT: RM8.76 GST @0%: RM0.00 ROUNDING: -RM0.01 NETT TOTAL: RM8.75 PAYMENT MODE AMOUNT CASH CHANGE RM8.75 RM0.00 GST SUMMARY SR = GST @0% AMOUNT(RM) 8.76 TAX(RM) 0.00 GST REG #000656195584 BAR WANG RICE@PERMAS JAYA THANK YOU & COME AGAIN! LIKE AND FOLLOW US ON FACEBOOK! FACEBOOK.COM/BARWANGRICE",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "UNIHAKKA",
+      "left": 1450,
+      "bottom": 5568,
+      "right": 2795,
+      "top": 5662,
+      "page": 0
+    },
+    {
+      "text": "INTERNATIONAL",
+      "left": 1450,
+      "bottom": 5568,
+      "right": 2795,
+      "top": 5662,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 1450,
+      "bottom": 5568,
+      "right": 2795,
+      "top": 5662,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 1450,
+      "bottom": 5568,
+      "right": 2795,
+      "top": 5662,
+      "page": 0
+    },
+    {
+      "text": "01",
+      "left": 1874,
+      "bottom": 5502,
+      "right": 2362,
+      "top": 5572,
+      "page": 0
+    },
+    {
+      "text": "JUN",
+      "left": 1874,
+      "bottom": 5502,
+      "right": 2362,
+      "top": 5572,
+      "page": 0
+    },
+    {
+      "text": "2018",
+      "left": 1874,
+      "bottom": 5502,
+      "right": 2362,
+      "top": 5572,
+      "page": 0
+    },
+    {
+      "text": "18:41",
+      "left": 1874,
+      "bottom": 5502,
+      "right": 2362,
+      "top": 5572,
+      "page": 0
+    },
+    {
+      "text": "(867388-U)",
+      "left": 1968,
+      "bottom": 5411,
+      "right": 2269,
+      "top": 5484,
+      "page": 0
+    },
+    {
+      "text": "12,",
+      "left": 1544,
+      "bottom": 5329,
+      "right": 2696,
+      "top": 5414,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 1544,
+      "bottom": 5329,
+      "right": 2696,
+      "top": 5414,
+      "page": 0
+    },
+    {
+      "text": "TAMPOI",
+      "left": 1544,
+      "bottom": 5329,
+      "right": 2696,
+      "top": 5414,
+      "page": 0
+    },
+    {
+      "text": "7/4,KAWASAN",
+      "left": 1544,
+      "bottom": 5329,
+      "right": 2696,
+      "top": 5414,
+      "page": 0
+    },
+    {
+      "text": "PERINDUSTRIAN",
+      "left": 1544,
+      "bottom": 5329,
+      "right": 2696,
+      "top": 5414,
+      "page": 0
+    },
+    {
+      "text": "TAMPOI,81200",
+      "left": 1667,
+      "bottom": 5247,
+      "right": 2547,
+      "top": 5329,
+      "page": 0
+    },
+    {
+      "text": "JOHOR",
+      "left": 1667,
+      "bottom": 5247,
+      "right": 2547,
+      "top": 5329,
+      "page": 0
+    },
+    {
+      "text": "BAHRU,JOHOR",
+      "left": 1667,
+      "bottom": 5247,
+      "right": 2547,
+      "top": 5329,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 1915,
+      "bottom": 5174,
+      "right": 2298,
+      "top": 5241,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1915,
+      "bottom": 5174,
+      "right": 2298,
+      "top": 5241,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1380,
+      "bottom": 5095,
+      "right": 2202,
+      "top": 5177,
+      "page": 0
+    },
+    {
+      "text": "#",
+      "left": 1380,
+      "bottom": 5095,
+      "right": 2202,
+      "top": 5177,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1380,
+      "bottom": 5095,
+      "right": 2202,
+      "top": 5177,
+      "page": 0
+    },
+    {
+      "text": "OR18060102160261",
+      "left": 1380,
+      "bottom": 5095,
+      "right": 2202,
+      "top": 5177,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1380,
+      "bottom": 4996,
+      "right": 1497,
+      "top": 5057,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1836,
+      "bottom": 4981,
+      "right": 1947,
+      "top": 5051,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2696,
+      "bottom": 4973,
+      "right": 2839,
+      "top": 5034,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 1374,
+      "bottom": 4901,
+      "right": 1462,
+      "top": 4959,
+      "page": 0
+    },
+    {
+      "text": "I00100000061-5",
+      "left": 1481,
+      "bottom": 4879,
+      "right": 2079,
+      "top": 4959,
+      "page": 0
+    },
+    {
+      "text": "VEGE",
+      "left": 1481,
+      "bottom": 4879,
+      "right": 2079,
+      "top": 4959,
+      "page": 0
+    },
+    {
+      "text": "RM6.22",
+      "left": 1369,
+      "bottom": 4802,
+      "right": 1579,
+      "top": 4874,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1837,
+      "bottom": 4797,
+      "right": 1869,
+      "top": 4858,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 1366,
+      "bottom": 4693,
+      "right": 1454,
+      "top": 4749,
+      "page": 0
+    },
+    {
+      "text": "I00100000001-CHICKEN",
+      "left": 1475,
+      "bottom": 4675,
+      "right": 2102,
+      "top": 4749,
+      "page": 0
+    },
+    {
+      "text": "RM2.54",
+      "left": 1364,
+      "bottom": 4590,
+      "right": 1571,
+      "top": 4656,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1834,
+      "bottom": 4589,
+      "right": 1858,
+      "top": 4645,
+      "page": 0
+    },
+    {
+      "text": "RM6.22",
+      "left": 2618,
+      "bottom": 4786,
+      "right": 2823,
+      "top": 4850,
+      "page": 0
+    },
+    {
+      "text": "RM2.54",
+      "left": 2610,
+      "bottom": 4563,
+      "right": 2817,
+      "top": 4629,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2236,
+      "bottom": 4427,
+      "right": 2818,
+      "top": 4491,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT:",
+      "left": 2236,
+      "bottom": 4427,
+      "right": 2818,
+      "top": 4491,
+      "page": 0
+    },
+    {
+      "text": "RM8.76",
+      "left": 2236,
+      "bottom": 4427,
+      "right": 2818,
+      "top": 4491,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 2299,
+      "bottom": 4337,
+      "right": 2815,
+      "top": 4411,
+      "page": 0
+    },
+    {
+      "text": "@0%:",
+      "left": 2299,
+      "bottom": 4337,
+      "right": 2815,
+      "top": 4411,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 2299,
+      "bottom": 4337,
+      "right": 2815,
+      "top": 4411,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING:",
+      "left": 2307,
+      "bottom": 4255,
+      "right": 2807,
+      "top": 4329,
+      "page": 0
+    },
+    {
+      "text": "-RM0.01",
+      "left": 2307,
+      "bottom": 4255,
+      "right": 2807,
+      "top": 4329,
+      "page": 0
+    },
+    {
+      "text": "NETT",
+      "left": 2318,
+      "bottom": 4174,
+      "right": 2818,
+      "top": 4246,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 2318,
+      "bottom": 4174,
+      "right": 2818,
+      "top": 4246,
+      "page": 0
+    },
+    {
+      "text": "RM8.75",
+      "left": 2318,
+      "bottom": 4174,
+      "right": 2818,
+      "top": 4246,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 1350,
+      "bottom": 4079,
+      "right": 1746,
+      "top": 4148,
+      "page": 0
+    },
+    {
+      "text": "MODE",
+      "left": 1350,
+      "bottom": 4079,
+      "right": 1746,
+      "top": 4148,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 2594,
+      "bottom": 4055,
+      "right": 2807,
+      "top": 4119,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 1350,
+      "bottom": 3991,
+      "right": 1520,
+      "top": 4047,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1345,
+      "bottom": 3904,
+      "right": 1558,
+      "top": 3970,
+      "page": 0
+    },
+    {
+      "text": "RM8.75",
+      "left": 2594,
+      "bottom": 3967,
+      "right": 2801,
+      "top": 4020,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 2592,
+      "bottom": 3877,
+      "right": 2794,
+      "top": 3943,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1340,
+      "bottom": 3699,
+      "right": 1678,
+      "top": 3760,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 1340,
+      "bottom": 3699,
+      "right": 1678,
+      "top": 3760,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 1334,
+      "bottom": 3607,
+      "right": 1685,
+      "top": 3667,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 1334,
+      "bottom": 3607,
+      "right": 1685,
+      "top": 3667,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1334,
+      "bottom": 3607,
+      "right": 1685,
+      "top": 3667,
+      "page": 0
+    },
+    {
+      "text": "@0%",
+      "left": 1334,
+      "bottom": 3607,
+      "right": 1685,
+      "top": 3667,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 2045,
+      "bottom": 3687,
+      "right": 2323,
+      "top": 3751,
+      "page": 0
+    },
+    {
+      "text": "8.76",
+      "left": 2219,
+      "bottom": 3607,
+      "right": 2317,
+      "top": 3651,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 2604,
+      "bottom": 3681,
+      "right": 2794,
+      "top": 3735,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 2698,
+      "bottom": 3597,
+      "right": 2788,
+      "top": 3639,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1708,
+      "bottom": 3471,
+      "right": 2403,
+      "top": 3541,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 1708,
+      "bottom": 3471,
+      "right": 2403,
+      "top": 3541,
+      "page": 0
+    },
+    {
+      "text": "#000656195584",
+      "left": 1708,
+      "bottom": 3471,
+      "right": 2403,
+      "top": 3541,
+      "page": 0
+    },
+    {
+      "text": "BAR",
+      "left": 1586,
+      "bottom": 3389,
+      "right": 2529,
+      "top": 3461,
+      "page": 0
+    },
+    {
+      "text": "WANG",
+      "left": 1586,
+      "bottom": 3389,
+      "right": 2529,
+      "top": 3461,
+      "page": 0
+    },
+    {
+      "text": "RICE@PERMAS",
+      "left": 1586,
+      "bottom": 3389,
+      "right": 2529,
+      "top": 3461,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 1586,
+      "bottom": 3389,
+      "right": 2529,
+      "top": 3461,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 1706,
+      "bottom": 3291,
+      "right": 2397,
+      "top": 3375,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 1706,
+      "bottom": 3291,
+      "right": 2397,
+      "top": 3375,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 1706,
+      "bottom": 3291,
+      "right": 2397,
+      "top": 3375,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 1706,
+      "bottom": 3291,
+      "right": 2397,
+      "top": 3375,
+      "page": 0
+    },
+    {
+      "text": "AGAIN!",
+      "left": 1706,
+      "bottom": 3291,
+      "right": 2397,
+      "top": 3375,
+      "page": 0
+    },
+    {
+      "text": "LIKE",
+      "left": 1622,
+      "bottom": 3213,
+      "right": 2473,
+      "top": 3289,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 1622,
+      "bottom": 3213,
+      "right": 2473,
+      "top": 3289,
+      "page": 0
+    },
+    {
+      "text": "FOLLOW",
+      "left": 1622,
+      "bottom": 3213,
+      "right": 2473,
+      "top": 3289,
+      "page": 0
+    },
+    {
+      "text": "US",
+      "left": 1622,
+      "bottom": 3213,
+      "right": 2473,
+      "top": 3289,
+      "page": 0
+    },
+    {
+      "text": "ON",
+      "left": 1622,
+      "bottom": 3213,
+      "right": 2473,
+      "top": 3289,
+      "page": 0
+    },
+    {
+      "text": "FACEBOOK!",
+      "left": 1622,
+      "bottom": 3213,
+      "right": 2473,
+      "top": 3289,
+      "page": 0
+    },
+    {
+      "text": "FACEBOOK.COM/BARWANGRICE",
+      "left": 1666,
+      "bottom": 3123,
+      "right": 2427,
+      "top": 3211,
+      "page": 0
+    }
+  ]
+}

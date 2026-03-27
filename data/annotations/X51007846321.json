@@ -1,0 +1,720 @@
+{
+  "image_path": "data/test/X51007846321.jpg",
+  "text": "CHEF HENRY RIBS HOUSE ( JM0828301-X ) 4, JALAN KEBUDAYAAN 1 TAMAN UNIVERSITI 81300, SKUDAI TEL: 016-7057219 INVOICE NO: 001853 AMT (RM) CHICKEN BLACK PEPPER SAUCE CHIC PASTA W TOMATO GREEN TEA LEMON TEA MASHED POTATO MIXED COMBO MOJITO SEAFOOD PASTA W O/OIL-LESS SPICY 2@18.80 1@14.80 1@4.80 1@5.80 1@5.00 1@36.80 1@0.00 1@15.80 37.60 14.80 4.80 5.80 5.00 36.80 0.00 15.80 SUB-TOTAL DISCOUNT 20.00 % ADJUSTMENT 120.60 16.76 0.01 TOTAL (RM) : CASH (RM) : CHANGE (RM) : 103.85 200.00 96.15 QUANTITY COUNT 21:07:08 05/06/2018 THANK YOU.PLEASE COME AGAIN!! :",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "CHEF",
+      "left": 1879,
+      "bottom": 5264,
+      "right": 2876,
+      "top": 5360,
+      "page": 0
+    },
+    {
+      "text": "HENRY",
+      "left": 1879,
+      "bottom": 5264,
+      "right": 2876,
+      "top": 5360,
+      "page": 0
+    },
+    {
+      "text": "RIBS",
+      "left": 1879,
+      "bottom": 5264,
+      "right": 2876,
+      "top": 5360,
+      "page": 0
+    },
+    {
+      "text": "HOUSE",
+      "left": 1879,
+      "bottom": 5264,
+      "right": 2876,
+      "top": 5360,
+      "page": 0
+    },
+    {
+      "text": "(",
+      "left": 2033,
+      "bottom": 5166,
+      "right": 2655,
+      "top": 5267,
+      "page": 0
+    },
+    {
+      "text": "JM0828301-X",
+      "left": 2033,
+      "bottom": 5166,
+      "right": 2655,
+      "top": 5267,
+      "page": 0
+    },
+    {
+      "text": ")",
+      "left": 2033,
+      "bottom": 5166,
+      "right": 2655,
+      "top": 5267,
+      "page": 0
+    },
+    {
+      "text": "4,",
+      "left": 1956,
+      "bottom": 5055,
+      "right": 2815,
+      "top": 5145,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 1956,
+      "bottom": 5055,
+      "right": 2815,
+      "top": 5145,
+      "page": 0
+    },
+    {
+      "text": "KEBUDAYAAN",
+      "left": 1956,
+      "bottom": 5055,
+      "right": 2815,
+      "top": 5145,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1956,
+      "bottom": 5055,
+      "right": 2815,
+      "top": 5145,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 1778,
+      "bottom": 4953,
+      "right": 3014,
+      "top": 5046,
+      "page": 0
+    },
+    {
+      "text": "UNIVERSITI",
+      "left": 1778,
+      "bottom": 4953,
+      "right": 3014,
+      "top": 5046,
+      "page": 0
+    },
+    {
+      "text": "81300,",
+      "left": 1778,
+      "bottom": 4953,
+      "right": 3014,
+      "top": 5046,
+      "page": 0
+    },
+    {
+      "text": "SKUDAI",
+      "left": 1778,
+      "bottom": 4953,
+      "right": 3014,
+      "top": 5046,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 2057,
+      "bottom": 4857,
+      "right": 2722,
+      "top": 4945,
+      "page": 0
+    },
+    {
+      "text": "016-7057219",
+      "left": 2057,
+      "bottom": 4857,
+      "right": 2722,
+      "top": 4945,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1972,
+      "bottom": 4743,
+      "right": 2817,
+      "top": 4836,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 1972,
+      "bottom": 4743,
+      "right": 2817,
+      "top": 4836,
+      "page": 0
+    },
+    {
+      "text": "001853",
+      "left": 1972,
+      "bottom": 4743,
+      "right": 2817,
+      "top": 4836,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 2802,
+      "bottom": 4547,
+      "right": 3092,
+      "top": 4621,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 2802,
+      "bottom": 4547,
+      "right": 3092,
+      "top": 4621,
+      "page": 0
+    },
+    {
+      "text": "CHICKEN",
+      "left": 1645,
+      "bottom": 4433,
+      "right": 2419,
+      "top": 4507,
+      "page": 0
+    },
+    {
+      "text": "BLACK",
+      "left": 1645,
+      "bottom": 4433,
+      "right": 2419,
+      "top": 4507,
+      "page": 0
+    },
+    {
+      "text": "PEPPER",
+      "left": 1645,
+      "bottom": 4433,
+      "right": 2419,
+      "top": 4507,
+      "page": 0
+    },
+    {
+      "text": "SAUCE",
+      "left": 1637,
+      "bottom": 4350,
+      "right": 1839,
+      "top": 4411,
+      "page": 0
+    },
+    {
+      "text": "CHIC",
+      "left": 1643,
+      "bottom": 4249,
+      "right": 2374,
+      "top": 4315,
+      "page": 0
+    },
+    {
+      "text": "PASTA",
+      "left": 1643,
+      "bottom": 4249,
+      "right": 2374,
+      "top": 4315,
+      "page": 0
+    },
+    {
+      "text": "W",
+      "left": 1643,
+      "bottom": 4249,
+      "right": 2374,
+      "top": 4315,
+      "page": 0
+    },
+    {
+      "text": "TOMATO",
+      "left": 1643,
+      "bottom": 4249,
+      "right": 2374,
+      "top": 4315,
+      "page": 0
+    },
+    {
+      "text": "GREEN",
+      "left": 1643,
+      "bottom": 4146,
+      "right": 1997,
+      "top": 4220,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 1643,
+      "bottom": 4146,
+      "right": 1997,
+      "top": 4220,
+      "page": 0
+    },
+    {
+      "text": "LEMON",
+      "left": 1643,
+      "bottom": 4052,
+      "right": 1991,
+      "top": 4124,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 1643,
+      "bottom": 4052,
+      "right": 1991,
+      "top": 4124,
+      "page": 0
+    },
+    {
+      "text": "MASHED",
+      "left": 1645,
+      "bottom": 3949,
+      "right": 2147,
+      "top": 4018,
+      "page": 0
+    },
+    {
+      "text": "POTATO",
+      "left": 1645,
+      "bottom": 3949,
+      "right": 2147,
+      "top": 4018,
+      "page": 0
+    },
+    {
+      "text": "MIXED",
+      "left": 1645,
+      "bottom": 3850,
+      "right": 2068,
+      "top": 3922,
+      "page": 0
+    },
+    {
+      "text": "COMBO",
+      "left": 1645,
+      "bottom": 3850,
+      "right": 2068,
+      "top": 3922,
+      "page": 0
+    },
+    {
+      "text": "MOJITO",
+      "left": 1632,
+      "bottom": 3749,
+      "right": 1879,
+      "top": 3818,
+      "page": 0
+    },
+    {
+      "text": "SEAFOOD",
+      "left": 1643,
+      "bottom": 3649,
+      "right": 2228,
+      "top": 3723,
+      "page": 0
+    },
+    {
+      "text": "PASTA",
+      "left": 1643,
+      "bottom": 3649,
+      "right": 2228,
+      "top": 3723,
+      "page": 0
+    },
+    {
+      "text": "W",
+      "left": 1643,
+      "bottom": 3649,
+      "right": 2228,
+      "top": 3723,
+      "page": 0
+    },
+    {
+      "text": "O/OIL-LESS",
+      "left": 1651,
+      "bottom": 3560,
+      "right": 2262,
+      "top": 3632,
+      "page": 0
+    },
+    {
+      "text": "SPICY",
+      "left": 1651,
+      "bottom": 3560,
+      "right": 2262,
+      "top": 3632,
+      "page": 0
+    },
+    {
+      "text": "2@18.80",
+      "left": 2488,
+      "bottom": 4449,
+      "right": 2783,
+      "top": 4523,
+      "page": 0
+    },
+    {
+      "text": "1@14.80",
+      "left": 2488,
+      "bottom": 4260,
+      "right": 2770,
+      "top": 4329,
+      "page": 0
+    },
+    {
+      "text": "1@4.80",
+      "left": 2528,
+      "bottom": 4161,
+      "right": 2786,
+      "top": 4230,
+      "page": 0
+    },
+    {
+      "text": "1@5.80",
+      "left": 2523,
+      "bottom": 4058,
+      "right": 2778,
+      "top": 4132,
+      "page": 0
+    },
+    {
+      "text": "1@5.00",
+      "left": 2531,
+      "bottom": 3962,
+      "right": 2773,
+      "top": 4031,
+      "page": 0
+    },
+    {
+      "text": "1@36.80",
+      "left": 2483,
+      "bottom": 3855,
+      "right": 2773,
+      "top": 3935,
+      "page": 0
+    },
+    {
+      "text": "1@0.00",
+      "left": 2520,
+      "bottom": 3760,
+      "right": 2778,
+      "top": 3829,
+      "page": 0
+    },
+    {
+      "text": "1@15.80",
+      "left": 2480,
+      "bottom": 3664,
+      "right": 2786,
+      "top": 3736,
+      "page": 0
+    },
+    {
+      "text": "37.60",
+      "left": 2881,
+      "bottom": 4451,
+      "right": 3102,
+      "top": 4525,
+      "page": 0
+    },
+    {
+      "text": "14.80",
+      "left": 2889,
+      "bottom": 4265,
+      "right": 3102,
+      "top": 4331,
+      "page": 0
+    },
+    {
+      "text": "4.80",
+      "left": 2924,
+      "bottom": 4164,
+      "right": 3089,
+      "top": 4233,
+      "page": 0
+    },
+    {
+      "text": "5.80",
+      "left": 2927,
+      "bottom": 4069,
+      "right": 3100,
+      "top": 4135,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 2927,
+      "bottom": 3967,
+      "right": 3094,
+      "top": 4036,
+      "page": 0
+    },
+    {
+      "text": "36.80",
+      "left": 2889,
+      "bottom": 3869,
+      "right": 3094,
+      "top": 3938,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 2929,
+      "bottom": 3768,
+      "right": 3091,
+      "top": 3834,
+      "page": 0
+    },
+    {
+      "text": "15.80",
+      "left": 2889,
+      "bottom": 3667,
+      "right": 3096,
+      "top": 3733,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 1648,
+      "bottom": 3351,
+      "right": 2018,
+      "top": 3428,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 1643,
+      "bottom": 3254,
+      "right": 2310,
+      "top": 3326,
+      "page": 0
+    },
+    {
+      "text": "20.00",
+      "left": 1643,
+      "bottom": 3254,
+      "right": 2310,
+      "top": 3326,
+      "page": 0
+    },
+    {
+      "text": "%",
+      "left": 1643,
+      "bottom": 3254,
+      "right": 2310,
+      "top": 3326,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 1640,
+      "bottom": 3143,
+      "right": 2063,
+      "top": 3217,
+      "page": 0
+    },
+    {
+      "text": "120.60",
+      "left": 2836,
+      "bottom": 3369,
+      "right": 3089,
+      "top": 3443,
+      "page": 0
+    },
+    {
+      "text": "16.76",
+      "left": 2876,
+      "bottom": 3260,
+      "right": 3083,
+      "top": 3342,
+      "page": 0
+    },
+    {
+      "text": "0.01",
+      "left": 2915,
+      "bottom": 3163,
+      "right": 3086,
+      "top": 3235,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1641,
+      "bottom": 3033,
+      "right": 1883,
+      "top": 3114,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 2304,
+      "bottom": 3031,
+      "right": 2576,
+      "top": 3132,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2304,
+      "bottom": 3031,
+      "right": 2576,
+      "top": 3132,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 1645,
+      "bottom": 2919,
+      "right": 1841,
+      "top": 2994,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 2307,
+      "bottom": 2921,
+      "right": 2579,
+      "top": 3011,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2307,
+      "bottom": 2921,
+      "right": 2579,
+      "top": 3011,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1648,
+      "bottom": 2801,
+      "right": 1931,
+      "top": 2882,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 2302,
+      "bottom": 2798,
+      "right": 2599,
+      "top": 2895,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2302,
+      "bottom": 2798,
+      "right": 2599,
+      "top": 2895,
+      "page": 0
+    },
+    {
+      "text": "103.85",
+      "left": 2816,
+      "bottom": 3047,
+      "right": 3104,
+      "top": 3130,
+      "page": 0
+    },
+    {
+      "text": "200.00",
+      "left": 2816,
+      "bottom": 2930,
+      "right": 3102,
+      "top": 3011,
+      "page": 0
+    },
+    {
+      "text": "96.15",
+      "left": 2862,
+      "bottom": 2809,
+      "right": 3095,
+      "top": 2897,
+      "page": 0
+    },
+    {
+      "text": "QUANTITY",
+      "left": 1648,
+      "bottom": 2690,
+      "right": 2230,
+      "top": 2767,
+      "page": 0
+    },
+    {
+      "text": "COUNT",
+      "left": 1648,
+      "bottom": 2690,
+      "right": 2230,
+      "top": 2767,
+      "page": 0
+    },
+    {
+      "text": "21:07:08",
+      "left": 2021,
+      "bottom": 2605,
+      "right": 2329,
+      "top": 2671,
+      "page": 0
+    },
+    {
+      "text": "05/06/2018",
+      "left": 2362,
+      "bottom": 2609,
+      "right": 2757,
+      "top": 2677,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 1867,
+      "bottom": 2491,
+      "right": 2994,
+      "top": 2563,
+      "page": 0
+    },
+    {
+      "text": "YOU.PLEASE",
+      "left": 1867,
+      "bottom": 2491,
+      "right": 2994,
+      "top": 2563,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 1867,
+      "bottom": 2491,
+      "right": 2994,
+      "top": 2563,
+      "page": 0
+    },
+    {
+      "text": "AGAIN!!",
+      "left": 1867,
+      "bottom": 2491,
+      "right": 2994,
+      "top": 2563,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2553,
+      "bottom": 2706,
+      "right": 2584,
+      "top": 2763,
+      "page": 0
+    }
+  ]
+}

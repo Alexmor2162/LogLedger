@@ -1,0 +1,992 @@
+{
+  "image_path": "train/X51006311767.jpg",
+  "text": "TONYMOLY VIVA CITY (TONYMOLY SHOP (95874)) UNIT L1-044B, VIVACITY MEGAMALL, JALAN WAN ALWI, 93350 KUCHING, SARAWAK. GST ID : 000349356032 TAX INVOICE TERMINAL : 880 SALES NO. : 8807946 SALES DATE : 29/03/2018 20:19:07 CASHIER : THEN FIONA CLIENT : CASH POINT EARNED : 0 WONDER CHEESE FIRMING CREAM EAC [SR] FE02001600 1 * 69.90 69.90 DISC 30.00% -20.97 DISCOUNT 30% EAC [ZR] DIS30 1 * 0.00 0.00 ITEM COUNT 2 TOTAL SALES INCL. GST 48.93 ROUNDING ADJUSTMENT 0.02 TOTAL AFTER ROUNDING 48.95 VISA 48.95 CARD NO 46 XXXXXXXX 1819 APP. CODE A0000000031010 46 XXXXXXXX 1819 GST SUMMARY AMOUNT(RM) TAX(RM) SR = 6% 46.16 2.77 ZR = 0% 0.00 0.00 TOTAL PROMOTIONAL SAVING 20.97 PRINTED ON: 29-03/2018 20:19:33 THANK YOU PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TONYMOLY",
+      "left": 279,
+      "bottom": 1785,
+      "right": 534,
+      "top": 1813,
+      "page": 0
+    },
+    {
+      "text": "VIVA",
+      "left": 279,
+      "bottom": 1785,
+      "right": 534,
+      "top": 1813,
+      "page": 0
+    },
+    {
+      "text": "CITY",
+      "left": 279,
+      "bottom": 1785,
+      "right": 534,
+      "top": 1813,
+      "page": 0
+    },
+    {
+      "text": "(TONYMOLY",
+      "left": 236,
+      "bottom": 1747,
+      "right": 561,
+      "top": 1777,
+      "page": 0
+    },
+    {
+      "text": "SHOP",
+      "left": 236,
+      "bottom": 1747,
+      "right": 561,
+      "top": 1777,
+      "page": 0
+    },
+    {
+      "text": "(95874))",
+      "left": 236,
+      "bottom": 1747,
+      "right": 561,
+      "top": 1777,
+      "page": 0
+    },
+    {
+      "text": "UNIT",
+      "left": 178,
+      "bottom": 1709,
+      "right": 633,
+      "top": 1739,
+      "page": 0
+    },
+    {
+      "text": "L1-044B,",
+      "left": 178,
+      "bottom": 1709,
+      "right": 633,
+      "top": 1739,
+      "page": 0
+    },
+    {
+      "text": "VIVACITY",
+      "left": 178,
+      "bottom": 1709,
+      "right": 633,
+      "top": 1739,
+      "page": 0
+    },
+    {
+      "text": "MEGAMALL,",
+      "left": 178,
+      "bottom": 1709,
+      "right": 633,
+      "top": 1739,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 291,
+      "bottom": 1672,
+      "right": 502,
+      "top": 1700,
+      "page": 0
+    },
+    {
+      "text": "WAN",
+      "left": 291,
+      "bottom": 1672,
+      "right": 502,
+      "top": 1700,
+      "page": 0
+    },
+    {
+      "text": "ALWI,",
+      "left": 291,
+      "bottom": 1672,
+      "right": 502,
+      "top": 1700,
+      "page": 0
+    },
+    {
+      "text": "93350",
+      "left": 235,
+      "bottom": 1634,
+      "right": 560,
+      "top": 1664,
+      "page": 0
+    },
+    {
+      "text": "KUCHING,",
+      "left": 235,
+      "bottom": 1634,
+      "right": 560,
+      "top": 1664,
+      "page": 0
+    },
+    {
+      "text": "SARAWAK.",
+      "left": 235,
+      "bottom": 1634,
+      "right": 560,
+      "top": 1664,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 125,
+      "bottom": 1596,
+      "right": 424,
+      "top": 1624,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 125,
+      "bottom": 1596,
+      "right": 424,
+      "top": 1624,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 125,
+      "bottom": 1596,
+      "right": 424,
+      "top": 1624,
+      "page": 0
+    },
+    {
+      "text": "000349356032",
+      "left": 125,
+      "bottom": 1596,
+      "right": 424,
+      "top": 1624,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 325,
+      "bottom": 1485,
+      "right": 481,
+      "top": 1515,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 325,
+      "bottom": 1485,
+      "right": 481,
+      "top": 1515,
+      "page": 0
+    },
+    {
+      "text": "TERMINAL",
+      "left": 127,
+      "bottom": 1445,
+      "right": 244,
+      "top": 1474,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 355,
+      "bottom": 1448,
+      "right": 426,
+      "top": 1474,
+      "page": 0
+    },
+    {
+      "text": "880",
+      "left": 355,
+      "bottom": 1448,
+      "right": 426,
+      "top": 1474,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 129,
+      "bottom": 1407,
+      "right": 248,
+      "top": 1434,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 129,
+      "bottom": 1407,
+      "right": 248,
+      "top": 1434,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 355,
+      "bottom": 1412,
+      "right": 485,
+      "top": 1442,
+      "page": 0
+    },
+    {
+      "text": "8807946",
+      "left": 355,
+      "bottom": 1412,
+      "right": 485,
+      "top": 1442,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 128,
+      "bottom": 1370,
+      "right": 270,
+      "top": 1399,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 128,
+      "bottom": 1370,
+      "right": 270,
+      "top": 1399,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 357,
+      "bottom": 1374,
+      "right": 651,
+      "top": 1405,
+      "page": 0
+    },
+    {
+      "text": "29/03/2018",
+      "left": 357,
+      "bottom": 1374,
+      "right": 651,
+      "top": 1405,
+      "page": 0
+    },
+    {
+      "text": "20:19:07",
+      "left": 357,
+      "bottom": 1374,
+      "right": 651,
+      "top": 1405,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 124,
+      "bottom": 1333,
+      "right": 231,
+      "top": 1364,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 357,
+      "bottom": 1336,
+      "right": 525,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "THEN",
+      "left": 357,
+      "bottom": 1336,
+      "right": 525,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "FIONA",
+      "left": 357,
+      "bottom": 1336,
+      "right": 525,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "CLIENT",
+      "left": 129,
+      "bottom": 1259,
+      "right": 215,
+      "top": 1288,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 357,
+      "bottom": 1262,
+      "right": 443,
+      "top": 1292,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 357,
+      "bottom": 1262,
+      "right": 443,
+      "top": 1292,
+      "page": 0
+    },
+    {
+      "text": "POINT",
+      "left": 127,
+      "bottom": 1224,
+      "right": 302,
+      "top": 1251,
+      "page": 0
+    },
+    {
+      "text": "EARNED",
+      "left": 127,
+      "bottom": 1224,
+      "right": 302,
+      "top": 1251,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 358,
+      "bottom": 1226,
+      "right": 400,
+      "top": 1254,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 358,
+      "bottom": 1226,
+      "right": 400,
+      "top": 1254,
+      "page": 0
+    },
+    {
+      "text": "WONDER",
+      "left": 129,
+      "bottom": 1152,
+      "right": 515,
+      "top": 1183,
+      "page": 0
+    },
+    {
+      "text": "CHEESE",
+      "left": 129,
+      "bottom": 1152,
+      "right": 515,
+      "top": 1183,
+      "page": 0
+    },
+    {
+      "text": "FIRMING",
+      "left": 129,
+      "bottom": 1152,
+      "right": 515,
+      "top": 1183,
+      "page": 0
+    },
+    {
+      "text": "CREAM",
+      "left": 129,
+      "bottom": 1152,
+      "right": 515,
+      "top": 1183,
+      "page": 0
+    },
+    {
+      "text": "EAC",
+      "left": 553,
+      "bottom": 1152,
+      "right": 600,
+      "top": 1186,
+      "page": 0
+    },
+    {
+      "text": "[SR]",
+      "left": 625,
+      "bottom": 1151,
+      "right": 682,
+      "top": 1186,
+      "page": 0
+    },
+    {
+      "text": "FE02001600",
+      "left": 128,
+      "bottom": 1110,
+      "right": 274,
+      "top": 1141,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 429,
+      "bottom": 1116,
+      "right": 557,
+      "top": 1144,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 429,
+      "bottom": 1116,
+      "right": 557,
+      "top": 1144,
+      "page": 0
+    },
+    {
+      "text": "69.90",
+      "left": 429,
+      "bottom": 1116,
+      "right": 557,
+      "top": 1144,
+      "page": 0
+    },
+    {
+      "text": "69.90",
+      "left": 611,
+      "bottom": 1118,
+      "right": 683,
+      "top": 1148,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 129,
+      "bottom": 1076,
+      "right": 290,
+      "top": 1104,
+      "page": 0
+    },
+    {
+      "text": "30.00%",
+      "left": 129,
+      "bottom": 1076,
+      "right": 290,
+      "top": 1104,
+      "page": 0
+    },
+    {
+      "text": "-20.97",
+      "left": 569,
+      "bottom": 1081,
+      "right": 654,
+      "top": 1108,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 129,
+      "bottom": 1037,
+      "right": 305,
+      "top": 1069,
+      "page": 0
+    },
+    {
+      "text": "30%",
+      "left": 129,
+      "bottom": 1037,
+      "right": 305,
+      "top": 1069,
+      "page": 0
+    },
+    {
+      "text": "EAC",
+      "left": 552,
+      "bottom": 1040,
+      "right": 603,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "[ZR]",
+      "left": 628,
+      "bottom": 1040,
+      "right": 684,
+      "top": 1073,
+      "page": 0
+    },
+    {
+      "text": "DIS30",
+      "left": 131,
+      "bottom": 999,
+      "right": 208,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 429,
+      "bottom": 1006,
+      "right": 542,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 429,
+      "bottom": 1006,
+      "right": 542,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 429,
+      "bottom": 1006,
+      "right": 542,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 624,
+      "bottom": 1009,
+      "right": 684,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 133,
+      "bottom": 927,
+      "right": 274,
+      "top": 955,
+      "page": 0
+    },
+    {
+      "text": "COUNT",
+      "left": 133,
+      "bottom": 927,
+      "right": 274,
+      "top": 955,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 666,
+      "bottom": 934,
+      "right": 687,
+      "top": 962,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 126,
+      "bottom": 889,
+      "right": 431,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 126,
+      "bottom": 889,
+      "right": 431,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "INCL.",
+      "left": 126,
+      "bottom": 889,
+      "right": 431,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 126,
+      "bottom": 889,
+      "right": 431,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "48.93",
+      "left": 613,
+      "bottom": 898,
+      "right": 685,
+      "top": 925,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 132,
+      "bottom": 850,
+      "right": 406,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 132,
+      "bottom": 850,
+      "right": 406,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "0.02",
+      "left": 627,
+      "bottom": 858,
+      "right": 686,
+      "top": 887,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 134,
+      "bottom": 814,
+      "right": 418,
+      "top": 843,
+      "page": 0
+    },
+    {
+      "text": "AFTER",
+      "left": 134,
+      "bottom": 814,
+      "right": 418,
+      "top": 843,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 134,
+      "bottom": 814,
+      "right": 418,
+      "top": 843,
+      "page": 0
+    },
+    {
+      "text": "48.95",
+      "left": 616,
+      "bottom": 821,
+      "right": 686,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "VISA",
+      "left": 131,
+      "bottom": 737,
+      "right": 194,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "48.95",
+      "left": 614,
+      "bottom": 747,
+      "right": 690,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 135,
+      "bottom": 700,
+      "right": 235,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 135,
+      "bottom": 700,
+      "right": 235,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "46",
+      "left": 459,
+      "bottom": 708,
+      "right": 688,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "XXXXXXXX",
+      "left": 459,
+      "bottom": 708,
+      "right": 688,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "1819",
+      "left": 459,
+      "bottom": 708,
+      "right": 688,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "APP.",
+      "left": 132,
+      "bottom": 660,
+      "right": 262,
+      "top": 690,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 132,
+      "bottom": 660,
+      "right": 262,
+      "top": 690,
+      "page": 0
+    },
+    {
+      "text": "A0000000031010",
+      "left": 486,
+      "bottom": 670,
+      "right": 691,
+      "top": 700,
+      "page": 0
+    },
+    {
+      "text": "46",
+      "left": 135,
+      "bottom": 627,
+      "right": 365,
+      "top": 658,
+      "page": 0
+    },
+    {
+      "text": "XXXXXXXX",
+      "left": 135,
+      "bottom": 627,
+      "right": 365,
+      "top": 658,
+      "page": 0
+    },
+    {
+      "text": "1819",
+      "left": 135,
+      "bottom": 627,
+      "right": 365,
+      "top": 658,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 133,
+      "bottom": 473,
+      "right": 294,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 133,
+      "bottom": 473,
+      "right": 294,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 347,
+      "bottom": 477,
+      "right": 494,
+      "top": 507,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 589,
+      "bottom": 481,
+      "right": 690,
+      "top": 514,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 137,
+      "bottom": 401,
+      "right": 238,
+      "top": 430,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 137,
+      "bottom": 401,
+      "right": 238,
+      "top": 430,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 137,
+      "bottom": 401,
+      "right": 238,
+      "top": 430,
+      "page": 0
+    },
+    {
+      "text": "46.16",
+      "left": 419,
+      "bottom": 404,
+      "right": 492,
+      "top": 433,
+      "page": 0
+    },
+    {
+      "text": "2.77",
+      "left": 632,
+      "bottom": 410,
+      "right": 692,
+      "top": 440,
+      "page": 0
+    },
+    {
+      "text": "ZR",
+      "left": 137,
+      "bottom": 360,
+      "right": 239,
+      "top": 391,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 137,
+      "bottom": 360,
+      "right": 239,
+      "top": 391,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 137,
+      "bottom": 360,
+      "right": 239,
+      "top": 391,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 435,
+      "bottom": 367,
+      "right": 495,
+      "top": 396,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 634,
+      "bottom": 371,
+      "right": 693,
+      "top": 399,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 138,
+      "bottom": 285,
+      "right": 485,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "PROMOTIONAL",
+      "left": 138,
+      "bottom": 285,
+      "right": 485,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "SAVING",
+      "left": 138,
+      "bottom": 285,
+      "right": 485,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "20.97",
+      "left": 621,
+      "bottom": 295,
+      "right": 692,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "PRINTED",
+      "left": 137,
+      "bottom": 250,
+      "right": 584,
+      "top": 285,
+      "page": 0
+    },
+    {
+      "text": "ON:",
+      "left": 137,
+      "bottom": 250,
+      "right": 584,
+      "top": 285,
+      "page": 0
+    },
+    {
+      "text": "29-03/2018",
+      "left": 137,
+      "bottom": 250,
+      "right": 584,
+      "top": 285,
+      "page": 0
+    },
+    {
+      "text": "20:19:33",
+      "left": 137,
+      "bottom": 250,
+      "right": 584,
+      "top": 285,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 366,
+      "bottom": 143,
+      "right": 495,
+      "top": 172,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 366,
+      "bottom": 143,
+      "right": 495,
+      "top": 172,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 292,
+      "bottom": 108,
+      "right": 540,
+      "top": 136,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 292,
+      "bottom": 108,
+      "right": 540,
+      "top": 136,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 292,
+      "bottom": 108,
+      "right": 540,
+      "top": 136,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "image_path": "train/X51005442383.jpg",
+  "text": "CARREFOUR RESTAURANT JM0725755-U 18,JALAN PERMAS 10/7 BANDAR BARU PERMAS JAYA, MASAI,JOHOR GST ID : 000433614848 TEL : 07-3822612 TABLE : 3 CASH MEMBER POINTS : 0.00 RECEIPT CS00018751 DATE: 20/03/2018 SALESPERSON TIME: 12:42:00 CASHIER: BAI HE ITEM QTY U/P DISC% AMOUNT 238 1 10.00 10.00 1033 1 3.00 3.00 TOTAL QTY: 2 TOTAL POINTS: 0.00 SUB-TOTAL : 13.00 DISC : 0.00 SERVICE CHARGE : 0.00 GOV TAX : 0.78 ROUNDING : 0.02 TOTAL 13.80 CASH 13.80 CHANGE 0.00 GOODS SOLD ARE NOT RETURNABLE, THANK YOU. *** ***",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "CARREFOUR",
+      "left": 382,
+      "bottom": 1184,
+      "right": 682,
+      "top": 1208,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANT",
+      "left": 382,
+      "bottom": 1184,
+      "right": 682,
+      "top": 1208,
+      "page": 0
+    },
+    {
+      "text": "JM0725755-U",
+      "left": 476,
+      "bottom": 1165,
+      "right": 587,
+      "top": 1182,
+      "page": 0
+    },
+    {
+      "text": "18,JALAN",
+      "left": 437,
+      "bottom": 1147,
+      "right": 628,
+      "top": 1164,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 437,
+      "bottom": 1147,
+      "right": 628,
+      "top": 1164,
+      "page": 0
+    },
+    {
+      "text": "10/7",
+      "left": 437,
+      "bottom": 1147,
+      "right": 628,
+      "top": 1164,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 406,
+      "bottom": 1126,
+      "right": 655,
+      "top": 1146,
+      "page": 0
+    },
+    {
+      "text": "BARU",
+      "left": 406,
+      "bottom": 1126,
+      "right": 655,
+      "top": 1146,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 406,
+      "bottom": 1126,
+      "right": 655,
+      "top": 1146,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 406,
+      "bottom": 1126,
+      "right": 655,
+      "top": 1146,
+      "page": 0
+    },
+    {
+      "text": "MASAI,JOHOR",
+      "left": 472,
+      "bottom": 1111,
+      "right": 588,
+      "top": 1128,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 353,
+      "bottom": 1077,
+      "right": 513,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 353,
+      "bottom": 1077,
+      "right": 513,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 353,
+      "bottom": 1077,
+      "right": 513,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": "000433614848",
+      "left": 353,
+      "bottom": 1077,
+      "right": 513,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 563,
+      "bottom": 1074,
+      "right": 701,
+      "top": 1092,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 563,
+      "bottom": 1074,
+      "right": 701,
+      "top": 1092,
+      "page": 0
+    },
+    {
+      "text": "07-3822612",
+      "left": 563,
+      "bottom": 1074,
+      "right": 701,
+      "top": 1092,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 349,
+      "bottom": 1052,
+      "right": 424,
+      "top": 1073,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 451,
+      "bottom": 1050,
+      "right": 459,
+      "top": 1069,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 477,
+      "bottom": 1050,
+      "right": 490,
+      "top": 1070,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 348,
+      "bottom": 1036,
+      "right": 402,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "MEMBER",
+      "left": 347,
+      "bottom": 1019,
+      "right": 555,
+      "top": 1037,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 347,
+      "bottom": 1019,
+      "right": 555,
+      "top": 1037,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 347,
+      "bottom": 1019,
+      "right": 555,
+      "top": 1037,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 347,
+      "bottom": 1019,
+      "right": 555,
+      "top": 1037,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 348,
+      "bottom": 1000,
+      "right": 420,
+      "top": 1016,
+      "page": 0
+    },
+    {
+      "text": "CS00018751",
+      "left": 450,
+      "bottom": 999,
+      "right": 549,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 565,
+      "bottom": 998,
+      "right": 711,
+      "top": 1014,
+      "page": 0
+    },
+    {
+      "text": "20/03/2018",
+      "left": 565,
+      "bottom": 998,
+      "right": 711,
+      "top": 1014,
+      "page": 0
+    },
+    {
+      "text": "SALESPERSON",
+      "left": 348,
+      "bottom": 982,
+      "right": 471,
+      "top": 998,
+      "page": 0
+    },
+    {
+      "text": "TIME:",
+      "left": 563,
+      "bottom": 980,
+      "right": 696,
+      "top": 997,
+      "page": 0
+    },
+    {
+      "text": "12:42:00",
+      "left": 563,
+      "bottom": 980,
+      "right": 696,
+      "top": 997,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 346,
+      "bottom": 965,
+      "right": 426,
+      "top": 980,
+      "page": 0
+    },
+    {
+      "text": "BAI",
+      "left": 447,
+      "bottom": 964,
+      "right": 503,
+      "top": 979,
+      "page": 0
+    },
+    {
+      "text": "HE",
+      "left": 447,
+      "bottom": 964,
+      "right": 503,
+      "top": 979,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 345,
+      "bottom": 939,
+      "right": 386,
+      "top": 956,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 425,
+      "bottom": 940,
+      "right": 459,
+      "top": 954,
+      "page": 0
+    },
+    {
+      "text": "U/P",
+      "left": 496,
+      "bottom": 938,
+      "right": 526,
+      "top": 954,
+      "page": 0
+    },
+    {
+      "text": "DISC%",
+      "left": 547,
+      "bottom": 937,
+      "right": 601,
+      "top": 954,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 635,
+      "bottom": 936,
+      "right": 709,
+      "top": 952,
+      "page": 0
+    },
+    {
+      "text": "238",
+      "left": 344,
+      "bottom": 898,
+      "right": 375,
+      "top": 913,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 436,
+      "bottom": 898,
+      "right": 446,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 482,
+      "bottom": 897,
+      "right": 526,
+      "top": 913,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 665,
+      "bottom": 896,
+      "right": 708,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "1033",
+      "left": 346,
+      "bottom": 860,
+      "right": 383,
+      "top": 875,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 437,
+      "bottom": 859,
+      "right": 448,
+      "top": 873,
+      "page": 0
+    },
+    {
+      "text": "3.00",
+      "left": 490,
+      "bottom": 859,
+      "right": 525,
+      "top": 873,
+      "page": 0
+    },
+    {
+      "text": "3.00",
+      "left": 673,
+      "bottom": 856,
+      "right": 706,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 343,
+      "bottom": 837,
+      "right": 440,
+      "top": 853,
+      "page": 0
+    },
+    {
+      "text": "QTY:",
+      "left": 343,
+      "bottom": 837,
+      "right": 440,
+      "top": 853,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 492,
+      "bottom": 835,
+      "right": 503,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 343,
+      "bottom": 818,
+      "right": 519,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "POINTS:",
+      "left": 343,
+      "bottom": 818,
+      "right": 519,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 343,
+      "bottom": 818,
+      "right": 519,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 453,
+      "bottom": 788,
+      "right": 564,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 453,
+      "bottom": 788,
+      "right": 564,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "13.00",
+      "left": 658,
+      "bottom": 788,
+      "right": 700,
+      "top": 802,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 506,
+      "bottom": 769,
+      "right": 563,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 506,
+      "bottom": 769,
+      "right": 563,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 664,
+      "bottom": 767,
+      "right": 700,
+      "top": 781,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 398,
+      "bottom": 746,
+      "right": 563,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 398,
+      "bottom": 746,
+      "right": 563,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 398,
+      "bottom": 746,
+      "right": 563,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 664,
+      "bottom": 746,
+      "right": 701,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "GOV",
+      "left": 473,
+      "bottom": 726,
+      "right": 562,
+      "top": 744,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 473,
+      "bottom": 726,
+      "right": 562,
+      "top": 744,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 473,
+      "bottom": 726,
+      "right": 562,
+      "top": 744,
+      "page": 0
+    },
+    {
+      "text": "0.78",
+      "left": 663,
+      "bottom": 726,
+      "right": 699,
+      "top": 739,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 454,
+      "bottom": 707,
+      "right": 562,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 454,
+      "bottom": 707,
+      "right": 562,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "0.02",
+      "left": 664,
+      "bottom": 705,
+      "right": 698,
+      "top": 719,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 390,
+      "bottom": 682,
+      "right": 464,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "13.80",
+      "left": 637,
+      "bottom": 679,
+      "right": 696,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 389,
+      "bottom": 660,
+      "right": 453,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "13.80",
+      "left": 636,
+      "bottom": 658,
+      "right": 695,
+      "top": 678,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 389,
+      "bottom": 631,
+      "right": 486,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 649,
+      "bottom": 629,
+      "right": 695,
+      "top": 648,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 377,
+      "bottom": 590,
+      "right": 653,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 377,
+      "bottom": 590,
+      "right": 653,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 377,
+      "bottom": 590,
+      "right": 653,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 377,
+      "bottom": 590,
+      "right": 653,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE,",
+      "left": 377,
+      "bottom": 590,
+      "right": 653,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 469,
+      "bottom": 572,
+      "right": 561,
+      "top": 588,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 469,
+      "bottom": 572,
+      "right": 561,
+      "top": 588,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 345,
+      "bottom": 915,
+      "right": 454,
+      "top": 935,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 345,
+      "bottom": 876,
+      "right": 417,
+      "top": 896,
+      "page": 0
+    }
+  ]
+}

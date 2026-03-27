@@ -1,0 +1,864 @@
+{
+  "image_path": "data/test/X51006912959.jpg",
+  "text": "**ROYALTEA** (1199794-K) NO. 23, JALAN SUTERA TANJUNG 8/3, TAMAN SUTERA UTAMA 81300 SKUDAI JOHOR,MALAYSIA. GST ID : 000344043520 WI-FI : 01134229888 TAX INVOICE INVOICE NO : STU001/59572 DATE CASHIER REF NO PRN ON : 09/05/2018 #1 : YU JIE : 50TA : 09/05/2018 12:23 PM 12:22 PM QTY ITEM RM *** RETAIL/TAKEAWAY *** 1 1 1 1 1 1 1 10.90 SR 10.90 10.90 ROYAL MILK TEA BLACK TEA COLD PEARL LESS ICE 50% SUGAR SUBTOTAL NET TOTAL CASH CHANGE *** 09/05/2018 12:23 PM *** 11.00 0.10 TAX SUMMARY AMOUNT TAX SR:INCLUSIVE OF GST @6% 10.28 0.62 THANK YOU, PLEASE COME AGAIN GOODS SOLD ARE NON REFUNDABLE",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "**ROYALTEA**",
+      "left": 2004,
+      "bottom": 6394,
+      "right": 2838,
+      "top": 6476,
+      "page": 0
+    },
+    {
+      "text": "(1199794-K)",
+      "left": 2244,
+      "bottom": 6308,
+      "right": 2631,
+      "top": 6393,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 1823,
+      "bottom": 6139,
+      "right": 2975,
+      "top": 6224,
+      "page": 0
+    },
+    {
+      "text": "23,",
+      "left": 1823,
+      "bottom": 6139,
+      "right": 2975,
+      "top": 6224,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 1823,
+      "bottom": 6139,
+      "right": 2975,
+      "top": 6224,
+      "page": 0
+    },
+    {
+      "text": "SUTERA",
+      "left": 1823,
+      "bottom": 6139,
+      "right": 2975,
+      "top": 6224,
+      "page": 0
+    },
+    {
+      "text": "TANJUNG",
+      "left": 1823,
+      "bottom": 6139,
+      "right": 2975,
+      "top": 6224,
+      "page": 0
+    },
+    {
+      "text": "8/3,",
+      "left": 1823,
+      "bottom": 6139,
+      "right": 2975,
+      "top": 6224,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 2100,
+      "bottom": 6066,
+      "right": 2739,
+      "top": 6137,
+      "page": 0
+    },
+    {
+      "text": "SUTERA",
+      "left": 2100,
+      "bottom": 6066,
+      "right": 2739,
+      "top": 6137,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 2100,
+      "bottom": 6066,
+      "right": 2739,
+      "top": 6137,
+      "page": 0
+    },
+    {
+      "text": "81300",
+      "left": 2209,
+      "bottom": 5982,
+      "right": 2632,
+      "top": 6055,
+      "page": 0
+    },
+    {
+      "text": "SKUDAI",
+      "left": 2209,
+      "bottom": 5982,
+      "right": 2632,
+      "top": 6055,
+      "page": 0
+    },
+    {
+      "text": "JOHOR,MALAYSIA.",
+      "left": 2132,
+      "bottom": 5892,
+      "right": 2663,
+      "top": 5972,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 2026,
+      "bottom": 5814,
+      "right": 2775,
+      "top": 5889,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 2026,
+      "bottom": 5814,
+      "right": 2775,
+      "top": 5889,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2026,
+      "bottom": 5814,
+      "right": 2775,
+      "top": 5889,
+      "page": 0
+    },
+    {
+      "text": "000344043520",
+      "left": 2026,
+      "bottom": 5814,
+      "right": 2775,
+      "top": 5889,
+      "page": 0
+    },
+    {
+      "text": "WI-FI",
+      "left": 2093,
+      "bottom": 5647,
+      "right": 2741,
+      "top": 5722,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2093,
+      "bottom": 5647,
+      "right": 2741,
+      "top": 5722,
+      "page": 0
+    },
+    {
+      "text": "01134229888",
+      "left": 2093,
+      "bottom": 5647,
+      "right": 2741,
+      "top": 5722,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 2198,
+      "bottom": 5475,
+      "right": 2601,
+      "top": 5551,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 2198,
+      "bottom": 5475,
+      "right": 2601,
+      "top": 5551,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1568,
+      "bottom": 5304,
+      "right": 2459,
+      "top": 5384,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 1568,
+      "bottom": 5304,
+      "right": 2459,
+      "top": 5384,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1568,
+      "bottom": 5304,
+      "right": 2459,
+      "top": 5384,
+      "page": 0
+    },
+    {
+      "text": "STU001/59572",
+      "left": 1568,
+      "bottom": 5304,
+      "right": 2459,
+      "top": 5384,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 1568,
+      "bottom": 5223,
+      "right": 1719,
+      "top": 5294,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 1568,
+      "bottom": 5141,
+      "right": 1822,
+      "top": 5212,
+      "page": 0
+    },
+    {
+      "text": "REF",
+      "left": 1568,
+      "bottom": 5050,
+      "right": 1785,
+      "top": 5130,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 1568,
+      "bottom": 5050,
+      "right": 1785,
+      "top": 5130,
+      "page": 0
+    },
+    {
+      "text": "PRN",
+      "left": 1562,
+      "bottom": 4969,
+      "right": 1787,
+      "top": 5045,
+      "page": 0
+    },
+    {
+      "text": "ON",
+      "left": 1562,
+      "bottom": 4969,
+      "right": 1787,
+      "top": 5045,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1964,
+      "bottom": 5223,
+      "right": 2490,
+      "top": 5301,
+      "page": 0
+    },
+    {
+      "text": "09/05/2018",
+      "left": 1964,
+      "bottom": 5223,
+      "right": 2490,
+      "top": 5301,
+      "page": 0
+    },
+    {
+      "text": "#1",
+      "left": 1964,
+      "bottom": 5223,
+      "right": 2490,
+      "top": 5301,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1964,
+      "bottom": 5136,
+      "right": 2252,
+      "top": 5212,
+      "page": 0
+    },
+    {
+      "text": "YU",
+      "left": 1964,
+      "bottom": 5136,
+      "right": 2252,
+      "top": 5212,
+      "page": 0
+    },
+    {
+      "text": "JIE",
+      "left": 1964,
+      "bottom": 5136,
+      "right": 2252,
+      "top": 5212,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1964,
+      "bottom": 5049,
+      "right": 2308,
+      "top": 5132,
+      "page": 0
+    },
+    {
+      "text": "50TA",
+      "left": 1964,
+      "bottom": 5049,
+      "right": 2308,
+      "top": 5132,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1969,
+      "bottom": 4969,
+      "right": 2709,
+      "top": 5045,
+      "page": 0
+    },
+    {
+      "text": "09/05/2018",
+      "left": 1969,
+      "bottom": 4969,
+      "right": 2709,
+      "top": 5045,
+      "page": 0
+    },
+    {
+      "text": "12:23",
+      "left": 1969,
+      "bottom": 4969,
+      "right": 2709,
+      "top": 5045,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 1969,
+      "bottom": 4969,
+      "right": 2709,
+      "top": 5045,
+      "page": 0
+    },
+    {
+      "text": "12:22",
+      "left": 2977,
+      "bottom": 5229,
+      "right": 3270,
+      "top": 5304,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 2977,
+      "bottom": 5229,
+      "right": 3270,
+      "top": 5304,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1557,
+      "bottom": 4802,
+      "right": 1866,
+      "top": 4884,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1557,
+      "bottom": 4802,
+      "right": 1866,
+      "top": 4884,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 3182,
+      "bottom": 4804,
+      "right": 3262,
+      "top": 4882,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 1986,
+      "bottom": 4630,
+      "right": 2799,
+      "top": 4713,
+      "page": 0
+    },
+    {
+      "text": "RETAIL/TAKEAWAY",
+      "left": 1986,
+      "bottom": 4630,
+      "right": 2799,
+      "top": 4713,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 1986,
+      "bottom": 4630,
+      "right": 2799,
+      "top": 4713,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1571,
+      "bottom": 4545,
+      "right": 1605,
+      "top": 4623,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1671,
+      "bottom": 4464,
+      "right": 1708,
+      "top": 4546,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1669,
+      "bottom": 4386,
+      "right": 1708,
+      "top": 4459,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1669,
+      "bottom": 4300,
+      "right": 1710,
+      "top": 4376,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1667,
+      "bottom": 4216,
+      "right": 1704,
+      "top": 4291,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1667,
+      "bottom": 4129,
+      "right": 1701,
+      "top": 4209,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1561,
+      "bottom": 3955,
+      "right": 1602,
+      "top": 4037,
+      "page": 0
+    },
+    {
+      "text": "10.90",
+      "left": 2970,
+      "bottom": 4552,
+      "right": 3256,
+      "top": 4630,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 2970,
+      "bottom": 4552,
+      "right": 3256,
+      "top": 4630,
+      "page": 0
+    },
+    {
+      "text": "10.90",
+      "left": 2967,
+      "bottom": 3966,
+      "right": 3148,
+      "top": 4042,
+      "page": 0
+    },
+    {
+      "text": "10.90",
+      "left": 2798,
+      "bottom": 3875,
+      "right": 3139,
+      "top": 3957,
+      "page": 0
+    },
+    {
+      "text": "ROYAL",
+      "left": 1665,
+      "bottom": 4552,
+      "right": 2169,
+      "top": 4628,
+      "page": 0
+    },
+    {
+      "text": "MILK",
+      "left": 1665,
+      "bottom": 4552,
+      "right": 2169,
+      "top": 4628,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 1665,
+      "bottom": 4552,
+      "right": 2169,
+      "top": 4628,
+      "page": 0
+    },
+    {
+      "text": "BLACK",
+      "left": 1770,
+      "bottom": 4468,
+      "right": 2109,
+      "top": 4543,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 1770,
+      "bottom": 4468,
+      "right": 2109,
+      "top": 4543,
+      "page": 0
+    },
+    {
+      "text": "COLD",
+      "left": 1772,
+      "bottom": 4381,
+      "right": 1926,
+      "top": 4463,
+      "page": 0
+    },
+    {
+      "text": "PEARL",
+      "left": 1768,
+      "bottom": 4303,
+      "right": 1953,
+      "top": 4376,
+      "page": 0
+    },
+    {
+      "text": "LESS",
+      "left": 1772,
+      "bottom": 4216,
+      "right": 2065,
+      "top": 4294,
+      "page": 0
+    },
+    {
+      "text": "ICE",
+      "left": 1772,
+      "bottom": 4216,
+      "right": 2065,
+      "top": 4294,
+      "page": 0
+    },
+    {
+      "text": "50%",
+      "left": 1770,
+      "bottom": 4128,
+      "right": 2095,
+      "top": 4211,
+      "page": 0
+    },
+    {
+      "text": "SUGAR",
+      "left": 1770,
+      "bottom": 4128,
+      "right": 2095,
+      "top": 4211,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 1660,
+      "bottom": 3961,
+      "right": 1949,
+      "top": 4044,
+      "page": 0
+    },
+    {
+      "text": "NET",
+      "left": 1667,
+      "bottom": 3881,
+      "right": 2288,
+      "top": 3959,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1667,
+      "bottom": 3881,
+      "right": 2288,
+      "top": 3959,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 1557,
+      "bottom": 3712,
+      "right": 1704,
+      "top": 3794,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1555,
+      "bottom": 3629,
+      "right": 1979,
+      "top": 3712,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 1907,
+      "bottom": 3542,
+      "right": 2864,
+      "top": 3620,
+      "page": 0
+    },
+    {
+      "text": "09/05/2018",
+      "left": 1907,
+      "bottom": 3542,
+      "right": 2864,
+      "top": 3620,
+      "page": 0
+    },
+    {
+      "text": "12:23",
+      "left": 1907,
+      "bottom": 3542,
+      "right": 2864,
+      "top": 3620,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 1907,
+      "bottom": 3542,
+      "right": 2864,
+      "top": 3620,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 1907,
+      "bottom": 3542,
+      "right": 2864,
+      "top": 3620,
+      "page": 0
+    },
+    {
+      "text": "11.00",
+      "left": 2956,
+      "bottom": 3713,
+      "right": 3146,
+      "top": 3795,
+      "page": 0
+    },
+    {
+      "text": "0.10",
+      "left": 2851,
+      "bottom": 3625,
+      "right": 3135,
+      "top": 3707,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 1550,
+      "bottom": 3371,
+      "right": 1946,
+      "top": 3458,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 1550,
+      "bottom": 3371,
+      "right": 1946,
+      "top": 3458,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 2670,
+      "bottom": 3377,
+      "right": 2892,
+      "top": 3453,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 3128,
+      "bottom": 3378,
+      "right": 3247,
+      "top": 3453,
+      "page": 0
+    },
+    {
+      "text": "SR:INCLUSIVE",
+      "left": 1554,
+      "bottom": 3287,
+      "right": 2369,
+      "top": 3369,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 1554,
+      "bottom": 3287,
+      "right": 2369,
+      "top": 3369,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1554,
+      "bottom": 3287,
+      "right": 2369,
+      "top": 3369,
+      "page": 0
+    },
+    {
+      "text": "@6%",
+      "left": 1554,
+      "bottom": 3287,
+      "right": 2369,
+      "top": 3369,
+      "page": 0
+    },
+    {
+      "text": "10.28",
+      "left": 2716,
+      "bottom": 3294,
+      "right": 2894,
+      "top": 3369,
+      "page": 0
+    },
+    {
+      "text": "0.62",
+      "left": 3091,
+      "bottom": 3291,
+      "right": 3247,
+      "top": 3371,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 1898,
+      "bottom": 3124,
+      "right": 2889,
+      "top": 3206,
+      "page": 0
+    },
+    {
+      "text": "YOU,",
+      "left": 1898,
+      "bottom": 3124,
+      "right": 2889,
+      "top": 3206,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 1898,
+      "bottom": 3124,
+      "right": 2889,
+      "top": 3206,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 1898,
+      "bottom": 3124,
+      "right": 2889,
+      "top": 3206,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 1898,
+      "bottom": 3124,
+      "right": 2889,
+      "top": 3206,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 1859,
+      "bottom": 3041,
+      "right": 2892,
+      "top": 3119,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 1859,
+      "bottom": 3041,
+      "right": 2892,
+      "top": 3119,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 1859,
+      "bottom": 3041,
+      "right": 2892,
+      "top": 3119,
+      "page": 0
+    },
+    {
+      "text": "NON",
+      "left": 1859,
+      "bottom": 3041,
+      "right": 2892,
+      "top": 3119,
+      "page": 0
+    },
+    {
+      "text": "REFUNDABLE",
+      "left": 1859,
+      "bottom": 3041,
+      "right": 2892,
+      "top": 3119,
+      "page": 0
+    }
+  ]
+}

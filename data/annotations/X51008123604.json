@@ -1,0 +1,984 @@
+{
+  "image_path": "train/X51008123604.jpg",
+  "text": "JIMART@SP3 OGN GROUP SDN BHD ROC: 1026984-X NO.29M, JALAN DINAR G U3/G, SEKSYEN U3, SUBANG PERDANA, 40150 SHAH ALAM 013-336 3999 GST REG NO: 002077622272 TAXINVOICE INVOICE NO : SP3-01-148852 DATE : 24/06/2018 4:37:37 PM CASHIER : JIMART DESCRIPTIOR QTY PRICE AMOUNT 1 SR 0809152 1 7.45 7.45 RHOMB SCISSORS 4\" 2040 2 SR 1050901900021 1 7.45 7.45 SHARPENING STONE 108#8 3 SR 9555047307540 1 4.62 4.62 LAVA WATER JUG 2.25L 4 SR 24900007 12 2.74 32.88 GLASS W/FLOWER LG10001 TOTAL ITEM DISCOUNT 0.00 TOTAL SALES INCLUSIVE GST@ 0.00% 52.40 ROUNDING ADJUSTMENT: 0.00 TOTAL : 52.40 CASH 53.00 CHANGE : 0.60 GST SUMMARY % AMOUNT(RM) TAX(RM) SR 0.00 52.40 0.00 I LOVE JIMART GOODS SOLD ARE NOT RETURNABLE THANK YOU.PLEASE COME AGAIN.",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "JIMART@SP3",
+      "left": 200,
+      "bottom": 1113,
+      "right": 384,
+      "top": 1146,
+      "page": 0
+    },
+    {
+      "text": "OGN",
+      "left": 170,
+      "bottom": 1087,
+      "right": 412,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "GROUP",
+      "left": 170,
+      "bottom": 1087,
+      "right": 412,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 170,
+      "bottom": 1087,
+      "right": 412,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 170,
+      "bottom": 1087,
+      "right": 412,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "ROC:",
+      "left": 200,
+      "bottom": 1056,
+      "right": 381,
+      "top": 1077,
+      "page": 0
+    },
+    {
+      "text": "1026984-X",
+      "left": 200,
+      "bottom": 1056,
+      "right": 381,
+      "top": 1077,
+      "page": 0
+    },
+    {
+      "text": "NO.29M,",
+      "left": 69,
+      "bottom": 1019,
+      "right": 509,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 69,
+      "bottom": 1019,
+      "right": 509,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": "DINAR",
+      "left": 69,
+      "bottom": 1019,
+      "right": 509,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": "G",
+      "left": 69,
+      "bottom": 1019,
+      "right": 509,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": "U3/G,",
+      "left": 69,
+      "bottom": 1019,
+      "right": 509,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": "SEKSYEN",
+      "left": 69,
+      "bottom": 1019,
+      "right": 509,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": "U3,",
+      "left": 69,
+      "bottom": 1019,
+      "right": 509,
+      "top": 1048,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 105,
+      "bottom": 990,
+      "right": 475,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "PERDANA,",
+      "left": 105,
+      "bottom": 990,
+      "right": 475,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "40150",
+      "left": 105,
+      "bottom": 990,
+      "right": 475,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 105,
+      "bottom": 990,
+      "right": 475,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "ALAM",
+      "left": 105,
+      "bottom": 990,
+      "right": 475,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "013-336",
+      "left": 219,
+      "bottom": 962,
+      "right": 363,
+      "top": 985,
+      "page": 0
+    },
+    {
+      "text": "3999",
+      "left": 219,
+      "bottom": 962,
+      "right": 363,
+      "top": 985,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 141,
+      "bottom": 926,
+      "right": 438,
+      "top": 952,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 141,
+      "bottom": 926,
+      "right": 438,
+      "top": 952,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 141,
+      "bottom": 926,
+      "right": 438,
+      "top": 952,
+      "page": 0
+    },
+    {
+      "text": "002077622272",
+      "left": 141,
+      "bottom": 926,
+      "right": 438,
+      "top": 952,
+      "page": 0
+    },
+    {
+      "text": "TAXINVOICE",
+      "left": 218,
+      "bottom": 853,
+      "right": 366,
+      "top": 875,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 42,
+      "bottom": 794,
+      "right": 147,
+      "top": 815,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 42,
+      "bottom": 794,
+      "right": 147,
+      "top": 815,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 169,
+      "bottom": 793,
+      "right": 356,
+      "top": 812,
+      "page": 0
+    },
+    {
+      "text": "SP3-01-148852",
+      "left": 169,
+      "bottom": 793,
+      "right": 356,
+      "top": 812,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 44,
+      "bottom": 759,
+      "right": 92,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 168,
+      "bottom": 759,
+      "right": 411,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "24/06/2018",
+      "left": 168,
+      "bottom": 759,
+      "right": 411,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "4:37:37",
+      "left": 168,
+      "bottom": 759,
+      "right": 411,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 168,
+      "bottom": 759,
+      "right": 411,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 41,
+      "bottom": 730,
+      "right": 115,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 168,
+      "bottom": 730,
+      "right": 244,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "JIMART",
+      "left": 168,
+      "bottom": 730,
+      "right": 244,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTIOR",
+      "left": 92,
+      "bottom": 663,
+      "right": 211,
+      "top": 689,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 309,
+      "bottom": 663,
+      "right": 350,
+      "top": 690,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 371,
+      "bottom": 666,
+      "right": 523,
+      "top": 690,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 371,
+      "bottom": 666,
+      "right": 523,
+      "top": 690,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 43,
+      "bottom": 640,
+      "right": 54,
+      "top": 659,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 89,
+      "bottom": 640,
+      "right": 218,
+      "top": 661,
+      "page": 0
+    },
+    {
+      "text": "0809152",
+      "left": 89,
+      "bottom": 640,
+      "right": 218,
+      "top": 661,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 338,
+      "bottom": 638,
+      "right": 348,
+      "top": 659,
+      "page": 0
+    },
+    {
+      "text": "7.45",
+      "left": 385,
+      "bottom": 639,
+      "right": 429,
+      "top": 661,
+      "page": 0
+    },
+    {
+      "text": "7.45",
+      "left": 476,
+      "bottom": 640,
+      "right": 521,
+      "top": 661,
+      "page": 0
+    },
+    {
+      "text": "RHOMB",
+      "left": 85,
+      "bottom": 606,
+      "right": 323,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "SCISSORS",
+      "left": 85,
+      "bottom": 606,
+      "right": 323,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "4\"",
+      "left": 85,
+      "bottom": 606,
+      "right": 323,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "2040",
+      "left": 85,
+      "bottom": 606,
+      "right": 323,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 44,
+      "bottom": 576,
+      "right": 56,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 90,
+      "bottom": 575,
+      "right": 286,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "1050901900021",
+      "left": 90,
+      "bottom": 575,
+      "right": 286,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 338,
+      "bottom": 579,
+      "right": 348,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "7.45",
+      "left": 385,
+      "bottom": 577,
+      "right": 428,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "7.45",
+      "left": 478,
+      "bottom": 576,
+      "right": 521,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "SHARPENING",
+      "left": 85,
+      "bottom": 541,
+      "right": 320,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "STONE",
+      "left": 85,
+      "bottom": 541,
+      "right": 320,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "108#8",
+      "left": 85,
+      "bottom": 541,
+      "right": 320,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 43,
+      "bottom": 514,
+      "right": 56,
+      "top": 534,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 90,
+      "bottom": 514,
+      "right": 289,
+      "top": 534,
+      "page": 0
+    },
+    {
+      "text": "9555047307540",
+      "left": 90,
+      "bottom": 514,
+      "right": 289,
+      "top": 534,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 337,
+      "bottom": 516,
+      "right": 348,
+      "top": 534,
+      "page": 0
+    },
+    {
+      "text": "4.62",
+      "left": 385,
+      "bottom": 514,
+      "right": 429,
+      "top": 535,
+      "page": 0
+    },
+    {
+      "text": "4.62",
+      "left": 479,
+      "bottom": 514,
+      "right": 522,
+      "top": 535,
+      "page": 0
+    },
+    {
+      "text": "LAVA",
+      "left": 86,
+      "bottom": 480,
+      "right": 304,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "WATER",
+      "left": 86,
+      "bottom": 480,
+      "right": 304,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "JUG",
+      "left": 86,
+      "bottom": 480,
+      "right": 304,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "2.25L",
+      "left": 86,
+      "bottom": 480,
+      "right": 304,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 42,
+      "bottom": 454,
+      "right": 55,
+      "top": 472,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 90,
+      "bottom": 453,
+      "right": 229,
+      "top": 472,
+      "page": 0
+    },
+    {
+      "text": "24900007",
+      "left": 90,
+      "bottom": 453,
+      "right": 229,
+      "top": 472,
+      "page": 0
+    },
+    {
+      "text": "12",
+      "left": 324,
+      "bottom": 452,
+      "right": 351,
+      "top": 473,
+      "page": 0
+    },
+    {
+      "text": "2.74",
+      "left": 385,
+      "bottom": 451,
+      "right": 427,
+      "top": 472,
+      "page": 0
+    },
+    {
+      "text": "32.88",
+      "left": 466,
+      "bottom": 452,
+      "right": 522,
+      "top": 473,
+      "page": 0
+    },
+    {
+      "text": "GLASS",
+      "left": 85,
+      "bottom": 421,
+      "right": 328,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "W/FLOWER",
+      "left": 85,
+      "bottom": 421,
+      "right": 328,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "LG10001",
+      "left": 85,
+      "bottom": 421,
+      "right": 328,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 27,
+      "bottom": 391,
+      "right": 212,
+      "top": 411,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 27,
+      "bottom": 391,
+      "right": 212,
+      "top": 411,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 27,
+      "bottom": 391,
+      "right": 212,
+      "top": 411,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 479,
+      "bottom": 391,
+      "right": 520,
+      "top": 411,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 26,
+      "bottom": 354,
+      "right": 361,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 26,
+      "bottom": 354,
+      "right": 361,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 26,
+      "bottom": 354,
+      "right": 361,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "GST@",
+      "left": 26,
+      "bottom": 354,
+      "right": 361,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "0.00%",
+      "left": 26,
+      "bottom": 354,
+      "right": 361,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "52.40",
+      "left": 469,
+      "bottom": 357,
+      "right": 522,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 28,
+      "bottom": 324,
+      "right": 233,
+      "top": 349,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT:",
+      "left": 28,
+      "bottom": 324,
+      "right": 233,
+      "top": 349,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 479,
+      "bottom": 328,
+      "right": 521,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 30,
+      "bottom": 283,
+      "right": 170,
+      "top": 314,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 30,
+      "bottom": 283,
+      "right": 170,
+      "top": 314,
+      "page": 0
+    },
+    {
+      "text": "52.40",
+      "left": 424,
+      "bottom": 284,
+      "right": 517,
+      "top": 315,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 28,
+      "bottom": 250,
+      "right": 90,
+      "top": 274,
+      "page": 0
+    },
+    {
+      "text": "53.00",
+      "left": 468,
+      "bottom": 252,
+      "right": 522,
+      "top": 272,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 27,
+      "bottom": 214,
+      "right": 118,
+      "top": 239,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 27,
+      "bottom": 214,
+      "right": 118,
+      "top": 239,
+      "page": 0
+    },
+    {
+      "text": "0.60",
+      "left": 478,
+      "bottom": 218,
+      "right": 521,
+      "top": 239,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 26,
+      "bottom": 169,
+      "right": 204,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 26,
+      "bottom": 169,
+      "right": 204,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "%",
+      "left": 26,
+      "bottom": 169,
+      "right": 204,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 241,
+      "bottom": 171,
+      "right": 365,
+      "top": 194,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 438,
+      "bottom": 171,
+      "right": 523,
+      "top": 195,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 26,
+      "bottom": 142,
+      "right": 57,
+      "top": 162,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 165,
+      "bottom": 142,
+      "right": 209,
+      "top": 161,
+      "page": 0
+    },
+    {
+      "text": "52.40",
+      "left": 309,
+      "bottom": 141,
+      "right": 365,
+      "top": 161,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 478,
+      "bottom": 143,
+      "right": 521,
+      "top": 161,
+      "page": 0
+    },
+    {
+      "text": "I",
+      "left": 243,
+      "bottom": 95,
+      "right": 339,
+      "top": 116,
+      "page": 0
+    },
+    {
+      "text": "LOVE",
+      "left": 243,
+      "bottom": 95,
+      "right": 339,
+      "top": 116,
+      "page": 0
+    },
+    {
+      "text": "JIMART",
+      "left": 243,
+      "bottom": 95,
+      "right": 339,
+      "top": 116,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 116,
+      "bottom": 76,
+      "right": 466,
+      "top": 95,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 116,
+      "bottom": 76,
+      "right": 466,
+      "top": 95,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 116,
+      "bottom": 76,
+      "right": 466,
+      "top": 95,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 116,
+      "bottom": 76,
+      "right": 466,
+      "top": 95,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE",
+      "left": 116,
+      "bottom": 76,
+      "right": 466,
+      "top": 95,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 158,
+      "bottom": 51,
+      "right": 423,
+      "top": 74,
+      "page": 0
+    },
+    {
+      "text": "YOU.PLEASE",
+      "left": 158,
+      "bottom": 51,
+      "right": 423,
+      "top": 74,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 158,
+      "bottom": 51,
+      "right": 423,
+      "top": 74,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 158,
+      "bottom": 51,
+      "right": 423,
+      "top": 74,
+      "page": 0
+    }
+  ]
+}

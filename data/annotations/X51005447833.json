@@ -1,0 +1,736 @@
+{
+  "image_path": "train/X51005447833.jpg",
+  "text": "SUN WONG KUT SDN BHD COMPANY NO: 20965-W SITE: 1046 176 JLN SUNGEI BESI, 57100 KUALA LUMPUR. TELEPHONE: 03-9221345 GST NO: 001580630016 INVOICE NUMBER 60000483942 39.54 39.54 LITRE PUMP # 07 FUEL SAVE 95 RM 88.17 C 2.230 RM / LITRE TOTAL RM 88.17 VISA RM 88.17 RELIEF GST C RM 0.00 TOTAL GROSS C RM 88.17 SHELL LOYALTY CARD 6018840059147765 POINTS AWARDED: 39 DATE TIME NUN OPT 21/02/18 11:19 40278 07 DIESEL & PETROL RON95 GIVEN RELIEF UNDER SECTION 56 (3) (B) GST ACT 2014 THANK YOU PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SUN",
+      "left": 60,
+      "bottom": 1317,
+      "right": 445,
+      "top": 1352,
+      "page": 0
+    },
+    {
+      "text": "WONG",
+      "left": 60,
+      "bottom": 1317,
+      "right": 445,
+      "top": 1352,
+      "page": 0
+    },
+    {
+      "text": "KUT",
+      "left": 60,
+      "bottom": 1317,
+      "right": 445,
+      "top": 1352,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 60,
+      "bottom": 1317,
+      "right": 445,
+      "top": 1352,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 60,
+      "bottom": 1317,
+      "right": 445,
+      "top": 1352,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 58,
+      "bottom": 1276,
+      "right": 424,
+      "top": 1315,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 58,
+      "bottom": 1276,
+      "right": 424,
+      "top": 1315,
+      "page": 0
+    },
+    {
+      "text": "20965-W",
+      "left": 58,
+      "bottom": 1276,
+      "right": 424,
+      "top": 1315,
+      "page": 0
+    },
+    {
+      "text": "SITE:",
+      "left": 59,
+      "bottom": 1246,
+      "right": 250,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "1046",
+      "left": 59,
+      "bottom": 1246,
+      "right": 250,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "176",
+      "left": 60,
+      "bottom": 1208,
+      "right": 437,
+      "top": 1243,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 60,
+      "bottom": 1208,
+      "right": 437,
+      "top": 1243,
+      "page": 0
+    },
+    {
+      "text": "SUNGEI",
+      "left": 60,
+      "bottom": 1208,
+      "right": 437,
+      "top": 1243,
+      "page": 0
+    },
+    {
+      "text": "BESI,",
+      "left": 60,
+      "bottom": 1208,
+      "right": 437,
+      "top": 1243,
+      "page": 0
+    },
+    {
+      "text": "57100",
+      "left": 60,
+      "bottom": 1175,
+      "right": 415,
+      "top": 1205,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 60,
+      "bottom": 1175,
+      "right": 415,
+      "top": 1205,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR.",
+      "left": 60,
+      "bottom": 1175,
+      "right": 415,
+      "top": 1205,
+      "page": 0
+    },
+    {
+      "text": "TELEPHONE:",
+      "left": 56,
+      "bottom": 1131,
+      "right": 467,
+      "top": 1169,
+      "page": 0
+    },
+    {
+      "text": "03-9221345",
+      "left": 56,
+      "bottom": 1131,
+      "right": 467,
+      "top": 1169,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 58,
+      "bottom": 1097,
+      "right": 444,
+      "top": 1133,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 58,
+      "bottom": 1097,
+      "right": 444,
+      "top": 1133,
+      "page": 0
+    },
+    {
+      "text": "001580630016",
+      "left": 58,
+      "bottom": 1097,
+      "right": 444,
+      "top": 1133,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 60,
+      "bottom": 989,
+      "right": 579,
+      "top": 1025,
+      "page": 0
+    },
+    {
+      "text": "NUMBER",
+      "left": 60,
+      "bottom": 989,
+      "right": 579,
+      "top": 1025,
+      "page": 0
+    },
+    {
+      "text": "60000483942",
+      "left": 60,
+      "bottom": 989,
+      "right": 579,
+      "top": 1025,
+      "page": 0
+    },
+    {
+      "text": "39.54",
+      "left": 134,
+      "bottom": 917,
+      "right": 229,
+      "top": 953,
+      "page": 0
+    },
+    {
+      "text": "39.54",
+      "left": 133,
+      "bottom": 913,
+      "right": 540,
+      "top": 957,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 133,
+      "bottom": 913,
+      "right": 540,
+      "top": 957,
+      "page": 0
+    },
+    {
+      "text": "PUMP",
+      "left": 133,
+      "bottom": 913,
+      "right": 540,
+      "top": 957,
+      "page": 0
+    },
+    {
+      "text": "#",
+      "left": 133,
+      "bottom": 913,
+      "right": 540,
+      "top": 957,
+      "page": 0
+    },
+    {
+      "text": "07",
+      "left": 133,
+      "bottom": 913,
+      "right": 540,
+      "top": 957,
+      "page": 0
+    },
+    {
+      "text": "FUEL",
+      "left": 57,
+      "bottom": 883,
+      "right": 272,
+      "top": 920,
+      "page": 0
+    },
+    {
+      "text": "SAVE",
+      "left": 57,
+      "bottom": 883,
+      "right": 272,
+      "top": 920,
+      "page": 0
+    },
+    {
+      "text": "95",
+      "left": 57,
+      "bottom": 883,
+      "right": 272,
+      "top": 920,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 347,
+      "bottom": 884,
+      "right": 386,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "88.17",
+      "left": 445,
+      "bottom": 879,
+      "right": 577,
+      "top": 914,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 445,
+      "bottom": 879,
+      "right": 577,
+      "top": 914,
+      "page": 0
+    },
+    {
+      "text": "2.230",
+      "left": 138,
+      "bottom": 849,
+      "right": 233,
+      "top": 880,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 269,
+      "bottom": 848,
+      "right": 310,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 347,
+      "bottom": 849,
+      "right": 365,
+      "top": 878,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 389,
+      "bottom": 848,
+      "right": 481,
+      "top": 877,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 60,
+      "bottom": 811,
+      "right": 149,
+      "top": 847,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 349,
+      "bottom": 812,
+      "right": 385,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "88.17",
+      "left": 446,
+      "bottom": 809,
+      "right": 538,
+      "top": 842,
+      "page": 0
+    },
+    {
+      "text": "VISA",
+      "left": 61,
+      "bottom": 774,
+      "right": 138,
+      "top": 809,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 348,
+      "bottom": 776,
+      "right": 386,
+      "top": 806,
+      "page": 0
+    },
+    {
+      "text": "88.17",
+      "left": 446,
+      "bottom": 776,
+      "right": 538,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "RELIEF",
+      "left": 60,
+      "bottom": 737,
+      "right": 249,
+      "top": 771,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 60,
+      "bottom": 737,
+      "right": 249,
+      "top": 771,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 307,
+      "bottom": 742,
+      "right": 331,
+      "top": 769,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 348,
+      "bottom": 739,
+      "right": 385,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 462,
+      "bottom": 741,
+      "right": 543,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 61,
+      "bottom": 701,
+      "right": 271,
+      "top": 738,
+      "page": 0
+    },
+    {
+      "text": "GROSS",
+      "left": 61,
+      "bottom": 701,
+      "right": 271,
+      "top": 738,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 309,
+      "bottom": 706,
+      "right": 328,
+      "top": 733,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 347,
+      "bottom": 703,
+      "right": 385,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "88.17",
+      "left": 443,
+      "bottom": 704,
+      "right": 537,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "SHELL",
+      "left": 55,
+      "bottom": 629,
+      "right": 405,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "LOYALTY",
+      "left": 55,
+      "bottom": 629,
+      "right": 405,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 55,
+      "bottom": 629,
+      "right": 405,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "6018840059147765",
+      "left": 56,
+      "bottom": 596,
+      "right": 370,
+      "top": 630,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 59,
+      "bottom": 561,
+      "right": 406,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "AWARDED:",
+      "left": 59,
+      "bottom": 561,
+      "right": 406,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "39",
+      "left": 59,
+      "bottom": 561,
+      "right": 406,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 59,
+      "bottom": 422,
+      "right": 136,
+      "top": 453,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 234,
+      "bottom": 421,
+      "right": 308,
+      "top": 452,
+      "page": 0
+    },
+    {
+      "text": "NUN",
+      "left": 346,
+      "bottom": 420,
+      "right": 405,
+      "top": 451,
+      "page": 0
+    },
+    {
+      "text": "OPT",
+      "left": 464,
+      "bottom": 419,
+      "right": 517,
+      "top": 453,
+      "page": 0
+    },
+    {
+      "text": "21/02/18",
+      "left": 60,
+      "bottom": 384,
+      "right": 211,
+      "top": 415,
+      "page": 0
+    },
+    {
+      "text": "11:19",
+      "left": 236,
+      "bottom": 382,
+      "right": 325,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "40278",
+      "left": 350,
+      "bottom": 382,
+      "right": 500,
+      "top": 412,
+      "page": 0
+    },
+    {
+      "text": "07",
+      "left": 350,
+      "bottom": 382,
+      "right": 500,
+      "top": 412,
+      "page": 0
+    },
+    {
+      "text": "DIESEL",
+      "left": 57,
+      "bottom": 273,
+      "right": 461,
+      "top": 309,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 57,
+      "bottom": 273,
+      "right": 461,
+      "top": 309,
+      "page": 0
+    },
+    {
+      "text": "PETROL",
+      "left": 57,
+      "bottom": 273,
+      "right": 461,
+      "top": 309,
+      "page": 0
+    },
+    {
+      "text": "RON95",
+      "left": 57,
+      "bottom": 273,
+      "right": 461,
+      "top": 309,
+      "page": 0
+    },
+    {
+      "text": "GIVEN",
+      "left": 59,
+      "bottom": 234,
+      "right": 559,
+      "top": 273,
+      "page": 0
+    },
+    {
+      "text": "RELIEF",
+      "left": 59,
+      "bottom": 234,
+      "right": 559,
+      "top": 273,
+      "page": 0
+    },
+    {
+      "text": "UNDER",
+      "left": 59,
+      "bottom": 234,
+      "right": 559,
+      "top": 273,
+      "page": 0
+    },
+    {
+      "text": "SECTION",
+      "left": 59,
+      "bottom": 234,
+      "right": 559,
+      "top": 273,
+      "page": 0
+    },
+    {
+      "text": "56",
+      "left": 57,
+      "bottom": 201,
+      "right": 503,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "(3)",
+      "left": 57,
+      "bottom": 201,
+      "right": 503,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "(B)",
+      "left": 57,
+      "bottom": 201,
+      "right": 503,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 57,
+      "bottom": 201,
+      "right": 503,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "ACT",
+      "left": 57,
+      "bottom": 201,
+      "right": 503,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "2014",
+      "left": 57,
+      "bottom": 201,
+      "right": 503,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 61,
+      "bottom": 127,
+      "right": 234,
+      "top": 165,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 61,
+      "bottom": 127,
+      "right": 234,
+      "top": 165,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 56,
+      "bottom": 87,
+      "right": 386,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 56,
+      "bottom": 87,
+      "right": 386,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 56,
+      "bottom": 87,
+      "right": 386,
+      "top": 130,
+      "page": 0
+    }
+  ]
+}

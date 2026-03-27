@@ -1,0 +1,768 @@
+{
+  "image_path": "train/X51005719904.jpg",
+  "text": "YAM FRESH NO. 145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR TEL: (603) 6243 5520 GST ID=001817907200 BILL NO. : 001-3246 DATE: 2018-03-18 13:18:48 DINE IN R05 OYSTER MEE :TAKE AWAY A07 BLACKSUGAR ICE :FRESH MILK :PEARL :HERB,J :TAKE AWAY S02 PUDDING SOYBEAN :TAKE AWAY 1 1 1 RM9.90 RM7.50 RM3.00 RM8.90 GRAND TOTAL RM29.30 (BILL INCLUSIVE OF 6% GST : RM1.66) CASH CHANGE RM30.30 RM1.00 THANK YOU. PLEASE VISIT US AT : - FACEBOOK : -YAM FRESH S WIFI SSID : YAMFRESH WIFI PASWORD : BUYADRINKFIRST 001-2018-03-18 13:21:02 RAINNY 001-3246 [1]",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "YAM",
+      "left": 344,
+      "bottom": 1757,
+      "right": 507,
+      "top": 1794,
+      "page": 0
+    },
+    {
+      "text": "FRESH",
+      "left": 344,
+      "bottom": 1757,
+      "right": 507,
+      "top": 1794,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 152,
+      "bottom": 1708,
+      "right": 694,
+      "top": 1749,
+      "page": 0
+    },
+    {
+      "text": "145G,",
+      "left": 152,
+      "bottom": 1708,
+      "right": 694,
+      "top": 1749,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 152,
+      "bottom": 1708,
+      "right": 694,
+      "top": 1749,
+      "page": 0
+    },
+    {
+      "text": "RIMBUNAN",
+      "left": 152,
+      "bottom": 1708,
+      "right": 694,
+      "top": 1749,
+      "page": 0
+    },
+    {
+      "text": "RAYA",
+      "left": 152,
+      "bottom": 1708,
+      "right": 694,
+      "top": 1749,
+      "page": 0
+    },
+    {
+      "text": "1,",
+      "left": 152,
+      "bottom": 1708,
+      "right": 694,
+      "top": 1749,
+      "page": 0
+    },
+    {
+      "text": "LAMAN",
+      "left": 222,
+      "bottom": 1663,
+      "right": 608,
+      "top": 1701,
+      "page": 0
+    },
+    {
+      "text": "RIMBUNAN",
+      "left": 222,
+      "bottom": 1663,
+      "right": 608,
+      "top": 1701,
+      "page": 0
+    },
+    {
+      "text": "KEPONG,",
+      "left": 222,
+      "bottom": 1663,
+      "right": 608,
+      "top": 1701,
+      "page": 0
+    },
+    {
+      "text": "52100",
+      "left": 254,
+      "bottom": 1619,
+      "right": 575,
+      "top": 1659,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 254,
+      "bottom": 1619,
+      "right": 575,
+      "top": 1659,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 254,
+      "bottom": 1619,
+      "right": 575,
+      "top": 1659,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 241,
+      "bottom": 1574,
+      "right": 594,
+      "top": 1614,
+      "page": 0
+    },
+    {
+      "text": "(603)",
+      "left": 241,
+      "bottom": 1574,
+      "right": 594,
+      "top": 1614,
+      "page": 0
+    },
+    {
+      "text": "6243",
+      "left": 241,
+      "bottom": 1574,
+      "right": 594,
+      "top": 1614,
+      "page": 0
+    },
+    {
+      "text": "5520",
+      "left": 241,
+      "bottom": 1574,
+      "right": 594,
+      "top": 1614,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 256,
+      "bottom": 1532,
+      "right": 595,
+      "top": 1569,
+      "page": 0
+    },
+    {
+      "text": "ID=001817907200",
+      "left": 256,
+      "bottom": 1532,
+      "right": 595,
+      "top": 1569,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 7,
+      "bottom": 1325,
+      "right": 166,
+      "top": 1366,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 7,
+      "bottom": 1325,
+      "right": 166,
+      "top": 1366,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 7,
+      "bottom": 1325,
+      "right": 166,
+      "top": 1366,
+      "page": 0
+    },
+    {
+      "text": "001-3246",
+      "left": 183,
+      "bottom": 1326,
+      "right": 468,
+      "top": 1387,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 8,
+      "bottom": 1285,
+      "right": 296,
+      "top": 1322,
+      "page": 0
+    },
+    {
+      "text": "2018-03-18",
+      "left": 8,
+      "bottom": 1285,
+      "right": 296,
+      "top": 1322,
+      "page": 0
+    },
+    {
+      "text": "13:18:48",
+      "left": 313,
+      "bottom": 1285,
+      "right": 452,
+      "top": 1321,
+      "page": 0
+    },
+    {
+      "text": "DINE",
+      "left": 716,
+      "bottom": 1320,
+      "right": 843,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "IN",
+      "left": 716,
+      "bottom": 1320,
+      "right": 843,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "R05",
+      "left": 4,
+      "bottom": 1196,
+      "right": 256,
+      "top": 1233,
+      "page": 0
+    },
+    {
+      "text": "OYSTER",
+      "left": 4,
+      "bottom": 1196,
+      "right": 256,
+      "top": 1233,
+      "page": 0
+    },
+    {
+      "text": "MEE",
+      "left": 4,
+      "bottom": 1196,
+      "right": 256,
+      "top": 1233,
+      "page": 0
+    },
+    {
+      "text": ":TAKE",
+      "left": 30,
+      "bottom": 1148,
+      "right": 204,
+      "top": 1190,
+      "page": 0
+    },
+    {
+      "text": "AWAY",
+      "left": 30,
+      "bottom": 1148,
+      "right": 204,
+      "top": 1190,
+      "page": 0
+    },
+    {
+      "text": "A07",
+      "left": 5,
+      "bottom": 1107,
+      "right": 328,
+      "top": 1141,
+      "page": 0
+    },
+    {
+      "text": "BLACKSUGAR",
+      "left": 5,
+      "bottom": 1107,
+      "right": 328,
+      "top": 1141,
+      "page": 0
+    },
+    {
+      "text": "ICE",
+      "left": 5,
+      "bottom": 1107,
+      "right": 328,
+      "top": 1141,
+      "page": 0
+    },
+    {
+      "text": ":FRESH",
+      "left": 31,
+      "bottom": 1063,
+      "right": 223,
+      "top": 1099,
+      "page": 0
+    },
+    {
+      "text": "MILK",
+      "left": 31,
+      "bottom": 1063,
+      "right": 223,
+      "top": 1099,
+      "page": 0
+    },
+    {
+      "text": ":PEARL",
+      "left": 30,
+      "bottom": 1019,
+      "right": 131,
+      "top": 1053,
+      "page": 0
+    },
+    {
+      "text": ":HERB,J",
+      "left": 32,
+      "bottom": 976,
+      "right": 153,
+      "top": 1008,
+      "page": 0
+    },
+    {
+      "text": ":TAKE",
+      "left": 31,
+      "bottom": 927,
+      "right": 204,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "AWAY",
+      "left": 31,
+      "bottom": 927,
+      "right": 204,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "S02",
+      "left": 8,
+      "bottom": 882,
+      "right": 345,
+      "top": 922,
+      "page": 0
+    },
+    {
+      "text": "PUDDING",
+      "left": 8,
+      "bottom": 882,
+      "right": 345,
+      "top": 922,
+      "page": 0
+    },
+    {
+      "text": "SOYBEAN",
+      "left": 8,
+      "bottom": 882,
+      "right": 345,
+      "top": 922,
+      "page": 0
+    },
+    {
+      "text": ":TAKE",
+      "left": 31,
+      "bottom": 839,
+      "right": 204,
+      "top": 877,
+      "page": 0
+    },
+    {
+      "text": "AWAY",
+      "left": 31,
+      "bottom": 839,
+      "right": 204,
+      "top": 877,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 646,
+      "bottom": 1196,
+      "right": 662,
+      "top": 1231,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 646,
+      "bottom": 1107,
+      "right": 662,
+      "top": 1142,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 648,
+      "bottom": 881,
+      "right": 662,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "RM9.90",
+      "left": 732,
+      "bottom": 1193,
+      "right": 843,
+      "top": 1230,
+      "page": 0
+    },
+    {
+      "text": "RM7.50",
+      "left": 730,
+      "bottom": 1105,
+      "right": 840,
+      "top": 1142,
+      "page": 0
+    },
+    {
+      "text": "RM3.00",
+      "left": 733,
+      "bottom": 970,
+      "right": 843,
+      "top": 1007,
+      "page": 0
+    },
+    {
+      "text": "RM8.90",
+      "left": 730,
+      "bottom": 883,
+      "right": 841,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "GRAND",
+      "left": 414,
+      "bottom": 717,
+      "right": 610,
+      "top": 757,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 414,
+      "bottom": 717,
+      "right": 610,
+      "top": 757,
+      "page": 0
+    },
+    {
+      "text": "RM29.30",
+      "left": 626,
+      "bottom": 719,
+      "right": 838,
+      "top": 784,
+      "page": 0
+    },
+    {
+      "text": "(BILL",
+      "left": 6,
+      "bottom": 632,
+      "right": 625,
+      "top": 680,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 6,
+      "bottom": 632,
+      "right": 625,
+      "top": 680,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 6,
+      "bottom": 632,
+      "right": 625,
+      "top": 680,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 6,
+      "bottom": 632,
+      "right": 625,
+      "top": 680,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 6,
+      "bottom": 632,
+      "right": 625,
+      "top": 680,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 6,
+      "bottom": 632,
+      "right": 625,
+      "top": 680,
+      "page": 0
+    },
+    {
+      "text": "RM1.66)",
+      "left": 6,
+      "bottom": 632,
+      "right": 625,
+      "top": 680,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 537,
+      "bottom": 545,
+      "right": 610,
+      "top": 587,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 502,
+      "bottom": 504,
+      "right": 608,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": "RM30.30",
+      "left": 717,
+      "bottom": 549,
+      "right": 839,
+      "top": 585,
+      "page": 0
+    },
+    {
+      "text": "RM1.00",
+      "left": 730,
+      "bottom": 504,
+      "right": 840,
+      "top": 541,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 326,
+      "bottom": 420,
+      "right": 499,
+      "top": 455,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 326,
+      "bottom": 420,
+      "right": 499,
+      "top": 455,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 234,
+      "bottom": 374,
+      "right": 588,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "VISIT",
+      "left": 234,
+      "bottom": 374,
+      "right": 588,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "US",
+      "left": 234,
+      "bottom": 374,
+      "right": 588,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 234,
+      "bottom": 374,
+      "right": 588,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 234,
+      "bottom": 374,
+      "right": 588,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 234,
+      "bottom": 374,
+      "right": 588,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "FACEBOOK",
+      "left": 255,
+      "bottom": 327,
+      "right": 593,
+      "top": 368,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 255,
+      "bottom": 327,
+      "right": 593,
+      "top": 368,
+      "page": 0
+    },
+    {
+      "text": "-YAM",
+      "left": 255,
+      "bottom": 327,
+      "right": 593,
+      "top": 368,
+      "page": 0
+    },
+    {
+      "text": "FRESH",
+      "left": 255,
+      "bottom": 327,
+      "right": 593,
+      "top": 368,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 412,
+      "bottom": 288,
+      "right": 432,
+      "top": 318,
+      "page": 0
+    },
+    {
+      "text": "WIFI",
+      "left": 253,
+      "bottom": 240,
+      "right": 596,
+      "top": 278,
+      "page": 0
+    },
+    {
+      "text": "SSID",
+      "left": 253,
+      "bottom": 240,
+      "right": 596,
+      "top": 278,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 253,
+      "bottom": 240,
+      "right": 596,
+      "top": 278,
+      "page": 0
+    },
+    {
+      "text": "YAMFRESH",
+      "left": 253,
+      "bottom": 240,
+      "right": 596,
+      "top": 278,
+      "page": 0
+    },
+    {
+      "text": "WIFI",
+      "left": 161,
+      "bottom": 196,
+      "right": 662,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "PASWORD",
+      "left": 161,
+      "bottom": 196,
+      "right": 662,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 161,
+      "bottom": 196,
+      "right": 662,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "BUYADRINKFIRST",
+      "left": 161,
+      "bottom": 196,
+      "right": 662,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "001-2018-03-18",
+      "left": 5,
+      "bottom": 118,
+      "right": 314,
+      "top": 151,
+      "page": 0
+    },
+    {
+      "text": "13:21:02",
+      "left": 5,
+      "bottom": 118,
+      "right": 314,
+      "top": 151,
+      "page": 0
+    },
+    {
+      "text": "RAINNY",
+      "left": 336,
+      "bottom": 118,
+      "right": 421,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "001-3246",
+      "left": 497,
+      "bottom": 116,
+      "right": 658,
+      "top": 147,
+      "page": 0
+    },
+    {
+      "text": "[1]",
+      "left": 497,
+      "bottom": 116,
+      "right": 658,
+      "top": 147,
+      "page": 0
+    }
+  ]
+}

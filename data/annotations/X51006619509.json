@@ -1,0 +1,440 @@
+{
+  "image_path": "data/test/X51006619509.jpg",
+  "text": "GUDANG HASIL RESTAURANT SDN BHD (1157059-U) NO.33, LRG HANG JEBAT, MELAKA (GST ID:001706905600) MC #03 REG KER YUN 02-12-2016 12:33 PM 000093 PEANUT C.CRC200G RM7.90 S #9555798500023 TARO C.CRAC 200G RM7.90 S #9555798500016 2 NO SUBTOTAL RM15.80 CASH RM20.00 YOUR CHANGE RM4.20 GST TAX AMT RM14.91 GST 6% RM0.89 THANK YOU PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "GUDANG",
+      "left": 137,
+      "bottom": 1253,
+      "right": 759,
+      "top": 1295,
+      "page": 0
+    },
+    {
+      "text": "HASIL",
+      "left": 137,
+      "bottom": 1253,
+      "right": 759,
+      "top": 1295,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANT",
+      "left": 137,
+      "bottom": 1253,
+      "right": 759,
+      "top": 1295,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 137,
+      "bottom": 1253,
+      "right": 759,
+      "top": 1295,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 137,
+      "bottom": 1253,
+      "right": 759,
+      "top": 1295,
+      "page": 0
+    },
+    {
+      "text": "(1157059-U)",
+      "left": 343,
+      "bottom": 1199,
+      "right": 552,
+      "top": 1243,
+      "page": 0
+    },
+    {
+      "text": "NO.33,",
+      "left": 174,
+      "bottom": 1147,
+      "right": 759,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "LRG",
+      "left": 174,
+      "bottom": 1147,
+      "right": 759,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "HANG",
+      "left": 174,
+      "bottom": 1147,
+      "right": 759,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "JEBAT,",
+      "left": 174,
+      "bottom": 1147,
+      "right": 759,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "MELAKA",
+      "left": 174,
+      "bottom": 1147,
+      "right": 759,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 263,
+      "bottom": 1100,
+      "right": 673,
+      "top": 1142,
+      "page": 0
+    },
+    {
+      "text": "ID:001706905600)",
+      "left": 263,
+      "bottom": 1100,
+      "right": 673,
+      "top": 1142,
+      "page": 0
+    },
+    {
+      "text": "MC",
+      "left": 635,
+      "bottom": 999,
+      "right": 760,
+      "top": 1041,
+      "page": 0
+    },
+    {
+      "text": "#03",
+      "left": 635,
+      "bottom": 999,
+      "right": 760,
+      "top": 1041,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 78,
+      "bottom": 947,
+      "right": 880,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "KER",
+      "left": 78,
+      "bottom": 947,
+      "right": 880,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "YUN",
+      "left": 78,
+      "bottom": 947,
+      "right": 880,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "02-12-2016",
+      "left": 78,
+      "bottom": 947,
+      "right": 880,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "12:33",
+      "left": 78,
+      "bottom": 947,
+      "right": 880,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 78,
+      "bottom": 947,
+      "right": 880,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "000093",
+      "left": 78,
+      "bottom": 947,
+      "right": 880,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "PEANUT",
+      "left": 189,
+      "bottom": 847,
+      "right": 524,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "C.CRC200G",
+      "left": 189,
+      "bottom": 847,
+      "right": 524,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "RM7.90",
+      "left": 672,
+      "bottom": 848,
+      "right": 866,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 672,
+      "bottom": 848,
+      "right": 866,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "#9555798500023",
+      "left": 196,
+      "bottom": 798,
+      "right": 480,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "TARO",
+      "left": 196,
+      "bottom": 746,
+      "right": 521,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "C.CRAC",
+      "left": 196,
+      "bottom": 746,
+      "right": 521,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "200G",
+      "left": 196,
+      "bottom": 746,
+      "right": 521,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "RM7.90",
+      "left": 672,
+      "bottom": 749,
+      "right": 863,
+      "top": 792,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 672,
+      "bottom": 749,
+      "right": 863,
+      "top": 792,
+      "page": 0
+    },
+    {
+      "text": "#9555798500016",
+      "left": 196,
+      "bottom": 696,
+      "right": 481,
+      "top": 739,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 533,
+      "bottom": 649,
+      "right": 623,
+      "top": 689,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 533,
+      "bottom": 649,
+      "right": 623,
+      "top": 689,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 197,
+      "bottom": 596,
+      "right": 361,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "RM15.80",
+      "left": 518,
+      "bottom": 598,
+      "right": 796,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 198,
+      "bottom": 542,
+      "right": 288,
+      "top": 592,
+      "page": 0
+    },
+    {
+      "text": "RM20.00",
+      "left": 658,
+      "bottom": 549,
+      "right": 797,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "YOUR",
+      "left": 197,
+      "bottom": 494,
+      "right": 440,
+      "top": 544,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 197,
+      "bottom": 494,
+      "right": 440,
+      "top": 544,
+      "page": 0
+    },
+    {
+      "text": "RM4.20",
+      "left": 665,
+      "bottom": 495,
+      "right": 804,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 193,
+      "bottom": 398,
+      "right": 419,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 193,
+      "bottom": 398,
+      "right": 419,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 193,
+      "bottom": 398,
+      "right": 419,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "RM14.91",
+      "left": 651,
+      "bottom": 394,
+      "right": 807,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 195,
+      "bottom": 345,
+      "right": 322,
+      "top": 389,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 195,
+      "bottom": 345,
+      "right": 322,
+      "top": 389,
+      "page": 0
+    },
+    {
+      "text": "RM0.89",
+      "left": 672,
+      "bottom": 348,
+      "right": 800,
+      "top": 388,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 398,
+      "bottom": 197,
+      "right": 583,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 398,
+      "bottom": 197,
+      "right": 583,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 314,
+      "bottom": 146,
+      "right": 662,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 314,
+      "bottom": 146,
+      "right": 662,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 314,
+      "bottom": 146,
+      "right": 662,
+      "top": 188,
+      "page": 0
+    }
+  ]
+}

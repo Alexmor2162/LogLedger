@@ -1,0 +1,624 @@
+{
+  "image_path": "train/X51005746140.jpg",
+  "text": "YONG CEN ENTERPRISE 9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR. TEL: 012-9719498 GST NO: 001147981824 CASH RECEIPT #: CS00677115 DATE: 02/03/2018 SALESPERSON : TIME: 09:43:00 COUNTER : ITEM QTY U/P AMOUNT 9555223500307 24 2.33 55.99 SR:FEI YAN BRAND YOUNG CORN 425G (2.333X 9557166110018 2 2.00 4.00 ZRL:ASAM BOI 65G TOTAL QUANTITY 26 SUB-TOTAL 59.99 DISC 0.00 GST 3.36 TAX 0.00 ROUNDING 0.00 TOTAL 63.35 CASH 63.35 CHANGE 0.00 GOODS SIKD ARE NOT RETURNABLE, THANK YOU.",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "YONG",
+      "left": 38,
+      "bottom": 999,
+      "right": 389,
+      "top": 1032,
+      "page": 0
+    },
+    {
+      "text": "CEN",
+      "left": 38,
+      "bottom": 999,
+      "right": 389,
+      "top": 1032,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 38,
+      "bottom": 999,
+      "right": 389,
+      "top": 1032,
+      "page": 0
+    },
+    {
+      "text": "9,",
+      "left": 36,
+      "bottom": 964,
+      "right": 412,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 36,
+      "bottom": 964,
+      "right": 412,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 36,
+      "bottom": 964,
+      "right": 412,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "JASA",
+      "left": 36,
+      "bottom": 964,
+      "right": 412,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "3,",
+      "left": 36,
+      "bottom": 964,
+      "right": 412,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "40150",
+      "left": 38,
+      "bottom": 936,
+      "right": 488,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 38,
+      "bottom": 936,
+      "right": 488,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "ALAM,",
+      "left": 38,
+      "bottom": 936,
+      "right": 488,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR.",
+      "left": 38,
+      "bottom": 936,
+      "right": 488,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 36,
+      "bottom": 903,
+      "right": 282,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "012-9719498",
+      "left": 36,
+      "bottom": 903,
+      "right": 282,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 37,
+      "bottom": 871,
+      "right": 360,
+      "top": 901,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 37,
+      "bottom": 871,
+      "right": 360,
+      "top": 901,
+      "page": 0
+    },
+    {
+      "text": "001147981824",
+      "left": 37,
+      "bottom": 871,
+      "right": 360,
+      "top": 901,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 39,
+      "bottom": 806,
+      "right": 122,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 38,
+      "bottom": 740,
+      "right": 377,
+      "top": 771,
+      "page": 0
+    },
+    {
+      "text": "#:",
+      "left": 38,
+      "bottom": 740,
+      "right": 377,
+      "top": 771,
+      "page": 0
+    },
+    {
+      "text": "CS00677115",
+      "left": 38,
+      "bottom": 740,
+      "right": 377,
+      "top": 771,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 387,
+      "bottom": 744,
+      "right": 631,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "02/03/2018",
+      "left": 387,
+      "bottom": 744,
+      "right": 631,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "SALESPERSON",
+      "left": 38,
+      "bottom": 706,
+      "right": 276,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 38,
+      "bottom": 706,
+      "right": 276,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "TIME:",
+      "left": 348,
+      "bottom": 711,
+      "right": 552,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "09:43:00",
+      "left": 348,
+      "bottom": 711,
+      "right": 552,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "COUNTER",
+      "left": 39,
+      "bottom": 673,
+      "right": 196,
+      "top": 701,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 39,
+      "bottom": 673,
+      "right": 196,
+      "top": 701,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 39,
+      "bottom": 608,
+      "right": 107,
+      "top": 635,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 221,
+      "bottom": 609,
+      "right": 283,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": "U/P",
+      "left": 322,
+      "bottom": 610,
+      "right": 372,
+      "top": 637,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 394,
+      "bottom": 612,
+      "right": 522,
+      "top": 638,
+      "page": 0
+    },
+    {
+      "text": "9555223500307",
+      "left": 38,
+      "bottom": 576,
+      "right": 254,
+      "top": 602,
+      "page": 0
+    },
+    {
+      "text": "24",
+      "left": 290,
+      "bottom": 577,
+      "right": 330,
+      "top": 603,
+      "page": 0
+    },
+    {
+      "text": "2.33",
+      "left": 364,
+      "bottom": 580,
+      "right": 430,
+      "top": 605,
+      "page": 0
+    },
+    {
+      "text": "55.99",
+      "left": 459,
+      "bottom": 582,
+      "right": 534,
+      "top": 605,
+      "page": 0
+    },
+    {
+      "text": "SR:FEI",
+      "left": 32,
+      "bottom": 545,
+      "right": 720,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "YAN",
+      "left": 32,
+      "bottom": 545,
+      "right": 720,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "BRAND",
+      "left": 32,
+      "bottom": 545,
+      "right": 720,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "YOUNG",
+      "left": 32,
+      "bottom": 545,
+      "right": 720,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "CORN",
+      "left": 32,
+      "bottom": 545,
+      "right": 720,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "425G",
+      "left": 32,
+      "bottom": 545,
+      "right": 720,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "(2.333X",
+      "left": 32,
+      "bottom": 545,
+      "right": 720,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "9557166110018",
+      "left": 36,
+      "bottom": 512,
+      "right": 250,
+      "top": 539,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 291,
+      "bottom": 510,
+      "right": 312,
+      "top": 539,
+      "page": 0
+    },
+    {
+      "text": "2.00",
+      "left": 357,
+      "bottom": 510,
+      "right": 418,
+      "top": 540,
+      "page": 0
+    },
+    {
+      "text": "4.00",
+      "left": 456,
+      "bottom": 513,
+      "right": 517,
+      "top": 539,
+      "page": 0
+    },
+    {
+      "text": "ZRL:ASAM",
+      "left": 35,
+      "bottom": 479,
+      "right": 310,
+      "top": 505,
+      "page": 0
+    },
+    {
+      "text": "BOI",
+      "left": 35,
+      "bottom": 479,
+      "right": 310,
+      "top": 505,
+      "page": 0
+    },
+    {
+      "text": "65G",
+      "left": 35,
+      "bottom": 479,
+      "right": 310,
+      "top": 505,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 37,
+      "bottom": 412,
+      "right": 280,
+      "top": 439,
+      "page": 0
+    },
+    {
+      "text": "QUANTITY",
+      "left": 37,
+      "bottom": 412,
+      "right": 280,
+      "top": 439,
+      "page": 0
+    },
+    {
+      "text": "26",
+      "left": 361,
+      "bottom": 413,
+      "right": 397,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 38,
+      "bottom": 375,
+      "right": 199,
+      "top": 403,
+      "page": 0
+    },
+    {
+      "text": "59.99",
+      "left": 239,
+      "bottom": 376,
+      "right": 313,
+      "top": 401,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 39,
+      "bottom": 344,
+      "right": 108,
+      "top": 370,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 196,
+      "bottom": 346,
+      "right": 258,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 38,
+      "bottom": 312,
+      "right": 98,
+      "top": 336,
+      "page": 0
+    },
+    {
+      "text": "3.36",
+      "left": 195,
+      "bottom": 313,
+      "right": 256,
+      "top": 336,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 36,
+      "bottom": 279,
+      "right": 93,
+      "top": 305,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 192,
+      "bottom": 278,
+      "right": 252,
+      "top": 304,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 34,
+      "bottom": 246,
+      "right": 199,
+      "top": 273,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 253,
+      "bottom": 247,
+      "right": 313,
+      "top": 271,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 37,
+      "bottom": 214,
+      "right": 130,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "63.35",
+      "left": 200,
+      "bottom": 214,
+      "right": 274,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 39,
+      "bottom": 181,
+      "right": 122,
+      "top": 209,
+      "page": 0
+    },
+    {
+      "text": "63.35",
+      "left": 202,
+      "bottom": 182,
+      "right": 279,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 39,
+      "bottom": 148,
+      "right": 164,
+      "top": 175,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 238,
+      "bottom": 148,
+      "right": 298,
+      "top": 175,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 38,
+      "bottom": 109,
+      "right": 587,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "SIKD",
+      "left": 38,
+      "bottom": 109,
+      "right": 587,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 38,
+      "bottom": 109,
+      "right": 587,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 38,
+      "bottom": 109,
+      "right": 587,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE,",
+      "left": 38,
+      "bottom": 109,
+      "right": 587,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 35,
+      "bottom": 78,
+      "right": 213,
+      "top": 105,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 35,
+      "bottom": 78,
+      "right": 213,
+      "top": 105,
+      "page": 0
+    }
+  ]
+}

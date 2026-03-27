@@ -1,0 +1,800 @@
+{
+  "image_path": "train/X51008099071.jpg",
+  "text": "LEONG HENG SHELL SERVICE STATION COMPANY NO :256628-W LOT 26151 BANDAR SG LONG, 11 1/4 MILES CHERAS, 43000 KAJANG, SELANGOR SITE : 2188 TELEPHONE : 03-90805318 GST NO : 001934041088 INVOICE NUMBER: 01000339450 PRE AUTH CODE A01A1529424173 22.73 LITRE PUMP # 06 FUELSAVE 95 RM 50.00 C 2.200 RM / LITRE TOTAL RM 50.00 CASH RM 50.00 RELIEF GST C RM 0.00 TOTAL GROSS C RM 50.00 CASHIER: KKHALEK DATE TIME NUM POS CNO SHIFT 20/06/18 00:05 90554 01 4145 331 DIESEL & PETROL RON95 GIVEN RELIEF UNDER SECTION 56(3)(B) GST ACT 2014 THANK YOU AND PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "LEONG",
+      "left": 111,
+      "bottom": 1436,
+      "right": 731,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": "HENG",
+      "left": 111,
+      "bottom": 1436,
+      "right": 731,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": "SHELL",
+      "left": 111,
+      "bottom": 1436,
+      "right": 731,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 111,
+      "bottom": 1436,
+      "right": 731,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": "STATION",
+      "left": 111,
+      "bottom": 1436,
+      "right": 731,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 114,
+      "bottom": 1399,
+      "right": 502,
+      "top": 1440,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 114,
+      "bottom": 1399,
+      "right": 502,
+      "top": 1440,
+      "page": 0
+    },
+    {
+      "text": ":256628-W",
+      "left": 114,
+      "bottom": 1399,
+      "right": 502,
+      "top": 1440,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 113,
+      "bottom": 1359,
+      "right": 590,
+      "top": 1397,
+      "page": 0
+    },
+    {
+      "text": "26151",
+      "left": 113,
+      "bottom": 1359,
+      "right": 590,
+      "top": 1397,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 113,
+      "bottom": 1359,
+      "right": 590,
+      "top": 1397,
+      "page": 0
+    },
+    {
+      "text": "SG",
+      "left": 113,
+      "bottom": 1359,
+      "right": 590,
+      "top": 1397,
+      "page": 0
+    },
+    {
+      "text": "LONG,",
+      "left": 113,
+      "bottom": 1359,
+      "right": 590,
+      "top": 1397,
+      "page": 0
+    },
+    {
+      "text": "11",
+      "left": 117,
+      "bottom": 1321,
+      "right": 499,
+      "top": 1361,
+      "page": 0
+    },
+    {
+      "text": "1/4",
+      "left": 117,
+      "bottom": 1321,
+      "right": 499,
+      "top": 1361,
+      "page": 0
+    },
+    {
+      "text": "MILES",
+      "left": 117,
+      "bottom": 1321,
+      "right": 499,
+      "top": 1361,
+      "page": 0
+    },
+    {
+      "text": "CHERAS,",
+      "left": 117,
+      "bottom": 1321,
+      "right": 499,
+      "top": 1361,
+      "page": 0
+    },
+    {
+      "text": "43000",
+      "left": 119,
+      "bottom": 1288,
+      "right": 539,
+      "top": 1324,
+      "page": 0
+    },
+    {
+      "text": "KAJANG,",
+      "left": 119,
+      "bottom": 1288,
+      "right": 539,
+      "top": 1324,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 119,
+      "bottom": 1288,
+      "right": 539,
+      "top": 1324,
+      "page": 0
+    },
+    {
+      "text": "SITE",
+      "left": 117,
+      "bottom": 1248,
+      "right": 328,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 117,
+      "bottom": 1248,
+      "right": 328,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "2188",
+      "left": 117,
+      "bottom": 1248,
+      "right": 328,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "TELEPHONE",
+      "left": 116,
+      "bottom": 1207,
+      "right": 561,
+      "top": 1248,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 116,
+      "bottom": 1207,
+      "right": 561,
+      "top": 1248,
+      "page": 0
+    },
+    {
+      "text": "03-90805318",
+      "left": 116,
+      "bottom": 1207,
+      "right": 561,
+      "top": 1248,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 114,
+      "bottom": 1172,
+      "right": 520,
+      "top": 1208,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 114,
+      "bottom": 1172,
+      "right": 520,
+      "top": 1208,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 114,
+      "bottom": 1172,
+      "right": 520,
+      "top": 1208,
+      "page": 0
+    },
+    {
+      "text": "001934041088",
+      "left": 114,
+      "bottom": 1172,
+      "right": 520,
+      "top": 1208,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 114,
+      "bottom": 1131,
+      "right": 635,
+      "top": 1171,
+      "page": 0
+    },
+    {
+      "text": "NUMBER:",
+      "left": 114,
+      "bottom": 1131,
+      "right": 635,
+      "top": 1171,
+      "page": 0
+    },
+    {
+      "text": "01000339450",
+      "left": 114,
+      "bottom": 1131,
+      "right": 635,
+      "top": 1171,
+      "page": 0
+    },
+    {
+      "text": "PRE",
+      "left": 111,
+      "bottom": 941,
+      "right": 655,
+      "top": 977,
+      "page": 0
+    },
+    {
+      "text": "AUTH",
+      "left": 111,
+      "bottom": 941,
+      "right": 655,
+      "top": 977,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 111,
+      "bottom": 941,
+      "right": 655,
+      "top": 977,
+      "page": 0
+    },
+    {
+      "text": "A01A1529424173",
+      "left": 111,
+      "bottom": 941,
+      "right": 655,
+      "top": 977,
+      "page": 0
+    },
+    {
+      "text": "22.73",
+      "left": 188,
+      "bottom": 857,
+      "right": 597,
+      "top": 900,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 188,
+      "bottom": 857,
+      "right": 597,
+      "top": 900,
+      "page": 0
+    },
+    {
+      "text": "PUMP",
+      "left": 188,
+      "bottom": 857,
+      "right": 597,
+      "top": 900,
+      "page": 0
+    },
+    {
+      "text": "#",
+      "left": 188,
+      "bottom": 857,
+      "right": 597,
+      "top": 900,
+      "page": 0
+    },
+    {
+      "text": "06",
+      "left": 188,
+      "bottom": 857,
+      "right": 597,
+      "top": 900,
+      "page": 0
+    },
+    {
+      "text": "FUELSAVE",
+      "left": 111,
+      "bottom": 825,
+      "right": 329,
+      "top": 865,
+      "page": 0
+    },
+    {
+      "text": "95",
+      "left": 111,
+      "bottom": 825,
+      "right": 329,
+      "top": 865,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 591,
+      "bottom": 824,
+      "right": 636,
+      "top": 862,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 746,
+      "bottom": 823,
+      "right": 881,
+      "top": 863,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 746,
+      "bottom": 823,
+      "right": 881,
+      "top": 863,
+      "page": 0
+    },
+    {
+      "text": "2.200",
+      "left": 193,
+      "bottom": 789,
+      "right": 291,
+      "top": 825,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 321,
+      "bottom": 787,
+      "right": 535,
+      "top": 827,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 321,
+      "bottom": 787,
+      "right": 535,
+      "top": 827,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 321,
+      "bottom": 787,
+      "right": 535,
+      "top": 827,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 114,
+      "bottom": 716,
+      "right": 207,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 589,
+      "bottom": 712,
+      "right": 636,
+      "top": 748,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 744,
+      "bottom": 711,
+      "right": 844,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 112,
+      "bottom": 677,
+      "right": 193,
+      "top": 710,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 589,
+      "bottom": 677,
+      "right": 637,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 746,
+      "bottom": 675,
+      "right": 843,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "RELIEF",
+      "left": 111,
+      "bottom": 601,
+      "right": 304,
+      "top": 642,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 111,
+      "bottom": 601,
+      "right": 304,
+      "top": 642,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 382,
+      "bottom": 597,
+      "right": 406,
+      "top": 635,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 592,
+      "bottom": 598,
+      "right": 633,
+      "top": 634,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 767,
+      "bottom": 599,
+      "right": 845,
+      "top": 637,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 116,
+      "bottom": 563,
+      "right": 330,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "GROSS",
+      "left": 116,
+      "bottom": 563,
+      "right": 330,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 382,
+      "bottom": 564,
+      "right": 404,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 589,
+      "bottom": 563,
+      "right": 637,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 742,
+      "bottom": 561,
+      "right": 847,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 111,
+      "bottom": 449,
+      "right": 270,
+      "top": 485,
+      "page": 0
+    },
+    {
+      "text": "KKHALEK",
+      "left": 111,
+      "bottom": 407,
+      "right": 249,
+      "top": 447,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 111,
+      "bottom": 331,
+      "right": 194,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 285,
+      "bottom": 332,
+      "right": 366,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "NUM",
+      "left": 399,
+      "bottom": 333,
+      "right": 461,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 516,
+      "bottom": 335,
+      "right": 770,
+      "top": 371,
+      "page": 0
+    },
+    {
+      "text": "CNO",
+      "left": 516,
+      "bottom": 335,
+      "right": 770,
+      "top": 371,
+      "page": 0
+    },
+    {
+      "text": "SHIFT",
+      "left": 516,
+      "bottom": 335,
+      "right": 770,
+      "top": 371,
+      "page": 0
+    },
+    {
+      "text": "20/06/18",
+      "left": 116,
+      "bottom": 297,
+      "right": 660,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "00:05",
+      "left": 116,
+      "bottom": 297,
+      "right": 660,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "90554",
+      "left": 116,
+      "bottom": 297,
+      "right": 660,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "01",
+      "left": 116,
+      "bottom": 297,
+      "right": 660,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "4145",
+      "left": 116,
+      "bottom": 297,
+      "right": 660,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "331",
+      "left": 689,
+      "bottom": 295,
+      "right": 746,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "DIESEL",
+      "left": 109,
+      "bottom": 219,
+      "right": 769,
+      "top": 254,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 109,
+      "bottom": 219,
+      "right": 769,
+      "top": 254,
+      "page": 0
+    },
+    {
+      "text": "PETROL",
+      "left": 109,
+      "bottom": 219,
+      "right": 769,
+      "top": 254,
+      "page": 0
+    },
+    {
+      "text": "RON95",
+      "left": 109,
+      "bottom": 219,
+      "right": 769,
+      "top": 254,
+      "page": 0
+    },
+    {
+      "text": "GIVEN",
+      "left": 109,
+      "bottom": 219,
+      "right": 769,
+      "top": 254,
+      "page": 0
+    },
+    {
+      "text": "RELIEF",
+      "left": 109,
+      "bottom": 219,
+      "right": 769,
+      "top": 254,
+      "page": 0
+    },
+    {
+      "text": "UNDER",
+      "left": 114,
+      "bottom": 175,
+      "right": 787,
+      "top": 216,
+      "page": 0
+    },
+    {
+      "text": "SECTION",
+      "left": 114,
+      "bottom": 175,
+      "right": 787,
+      "top": 216,
+      "page": 0
+    },
+    {
+      "text": "56(3)(B)",
+      "left": 114,
+      "bottom": 175,
+      "right": 787,
+      "top": 216,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 114,
+      "bottom": 175,
+      "right": 787,
+      "top": 216,
+      "page": 0
+    },
+    {
+      "text": "ACT",
+      "left": 114,
+      "bottom": 175,
+      "right": 787,
+      "top": 216,
+      "page": 0
+    },
+    {
+      "text": "2014",
+      "left": 114,
+      "bottom": 175,
+      "right": 787,
+      "top": 216,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 111,
+      "bottom": 99,
+      "right": 712,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 111,
+      "bottom": 99,
+      "right": 712,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 111,
+      "bottom": 99,
+      "right": 712,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 111,
+      "bottom": 99,
+      "right": 712,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 111,
+      "bottom": 99,
+      "right": 712,
+      "top": 140,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 111,
+      "bottom": 99,
+      "right": 712,
+      "top": 140,
+      "page": 0
+    }
+  ]
+}

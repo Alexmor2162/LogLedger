@@ -1,0 +1,528 @@
+{
+  "image_path": "data/test/X510056849111.jpg",
+  "text": "3180203 WESTERN EASTERN STATIONERY SDN. BHD CO REG NO : 210038-K GST ID : 000517095424 42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR TEL : 03-4043 7678 TAX INVOICE REG 26-02-2018 14:27 C01 KL 001 035857 CLR P.S A4/A3 S RM7.42 1 NO GST TA AMT RM7.00 GST 6% RM0.42 TOTAL RM7.42 ROUNDING -0.02 CASH RM7.40 TAX INVOICE OF GST GOODS SOLD ARE NOT RETURNABLE",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "3180203",
+      "left": 17,
+      "bottom": 858,
+      "right": 137,
+      "top": 887,
+      "page": 0
+    },
+    {
+      "text": "WESTERN",
+      "left": 114,
+      "bottom": 790,
+      "right": 351,
+      "top": 809,
+      "page": 0
+    },
+    {
+      "text": "EASTERN",
+      "left": 114,
+      "bottom": 790,
+      "right": 351,
+      "top": 809,
+      "page": 0
+    },
+    {
+      "text": "STATIONERY",
+      "left": 85,
+      "bottom": 762,
+      "right": 369,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "SDN.",
+      "left": 85,
+      "bottom": 762,
+      "right": 369,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 85,
+      "bottom": 762,
+      "right": 369,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "CO",
+      "left": 70,
+      "bottom": 732,
+      "right": 381,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 70,
+      "bottom": 732,
+      "right": 381,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 70,
+      "bottom": 732,
+      "right": 381,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 70,
+      "bottom": 732,
+      "right": 381,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "210038-K",
+      "left": 70,
+      "bottom": 732,
+      "right": 381,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 69,
+      "bottom": 704,
+      "right": 400,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 69,
+      "bottom": 704,
+      "right": 400,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 69,
+      "bottom": 704,
+      "right": 400,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "000517095424",
+      "left": 69,
+      "bottom": 704,
+      "right": 400,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "42-46,",
+      "left": 40,
+      "bottom": 649,
+      "right": 405,
+      "top": 672,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 40,
+      "bottom": 649,
+      "right": 405,
+      "top": 672,
+      "page": 0
+    },
+    {
+      "text": "SULTAN",
+      "left": 40,
+      "bottom": 649,
+      "right": 405,
+      "top": 672,
+      "page": 0
+    },
+    {
+      "text": "AZLAN",
+      "left": 40,
+      "bottom": 649,
+      "right": 405,
+      "top": 672,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 39,
+      "bottom": 620,
+      "right": 402,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "51200",
+      "left": 39,
+      "bottom": 620,
+      "right": 402,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 39,
+      "bottom": 620,
+      "right": 402,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 39,
+      "bottom": 620,
+      "right": 402,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 86,
+      "bottom": 593,
+      "right": 369,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 86,
+      "bottom": 593,
+      "right": 369,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "03-4043",
+      "left": 86,
+      "bottom": 593,
+      "right": 369,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "7678",
+      "left": 86,
+      "bottom": 593,
+      "right": 369,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 71,
+      "bottom": 564,
+      "right": 395,
+      "top": 587,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 71,
+      "bottom": 564,
+      "right": 395,
+      "top": 587,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 39,
+      "bottom": 508,
+      "right": 87,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "26-02-2018",
+      "left": 118,
+      "bottom": 510,
+      "right": 273,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "14:27",
+      "left": 295,
+      "bottom": 510,
+      "right": 367,
+      "top": 531,
+      "page": 0
+    },
+    {
+      "text": "C01",
+      "left": 39,
+      "bottom": 482,
+      "right": 101,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "KL",
+      "left": 180,
+      "bottom": 481,
+      "right": 272,
+      "top": 504,
+      "page": 0
+    },
+    {
+      "text": "001",
+      "left": 180,
+      "bottom": 481,
+      "right": 272,
+      "top": 504,
+      "page": 0
+    },
+    {
+      "text": "035857",
+      "left": 323,
+      "bottom": 485,
+      "right": 415,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "CLR",
+      "left": 38,
+      "bottom": 428,
+      "right": 242,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "P.S",
+      "left": 38,
+      "bottom": 428,
+      "right": 242,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "A4/A3",
+      "left": 38,
+      "bottom": 428,
+      "right": 242,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 165,
+      "bottom": 402,
+      "right": 180,
+      "top": 422,
+      "page": 0
+    },
+    {
+      "text": "RM7.42",
+      "left": 322,
+      "bottom": 402,
+      "right": 415,
+      "top": 423,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 247,
+      "bottom": 374,
+      "right": 305,
+      "top": 395,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 247,
+      "bottom": 374,
+      "right": 305,
+      "top": 395,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 86,
+      "bottom": 319,
+      "right": 244,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "TA",
+      "left": 86,
+      "bottom": 319,
+      "right": 244,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 86,
+      "bottom": 319,
+      "right": 244,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "RM7.00",
+      "left": 321,
+      "bottom": 321,
+      "right": 417,
+      "top": 340,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 86,
+      "bottom": 293,
+      "right": 181,
+      "top": 314,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 86,
+      "bottom": 293,
+      "right": 181,
+      "top": 314,
+      "page": 0
+    },
+    {
+      "text": "RM0.42",
+      "left": 323,
+      "bottom": 294,
+      "right": 417,
+      "top": 315,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 88,
+      "bottom": 237,
+      "right": 164,
+      "top": 260,
+      "page": 0
+    },
+    {
+      "text": "RM7.42",
+      "left": 229,
+      "bottom": 238,
+      "right": 412,
+      "top": 260,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 86,
+      "bottom": 212,
+      "right": 213,
+      "top": 233,
+      "page": 0
+    },
+    {
+      "text": "-0.02",
+      "left": 340,
+      "bottom": 214,
+      "right": 416,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 88,
+      "bottom": 186,
+      "right": 150,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "RM7.40",
+      "left": 323,
+      "bottom": 187,
+      "right": 415,
+      "top": 207,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 73,
+      "bottom": 132,
+      "right": 353,
+      "top": 152,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 73,
+      "bottom": 132,
+      "right": 353,
+      "top": 152,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 73,
+      "bottom": 132,
+      "right": 353,
+      "top": 152,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 73,
+      "bottom": 132,
+      "right": 353,
+      "top": 152,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 69,
+      "bottom": 78,
+      "right": 357,
+      "top": 98,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 69,
+      "bottom": 78,
+      "right": 357,
+      "top": 98,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 69,
+      "bottom": 78,
+      "right": 357,
+      "top": 98,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 69,
+      "bottom": 78,
+      "right": 357,
+      "top": 98,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE",
+      "left": 134,
+      "bottom": 48,
+      "right": 289,
+      "top": 71,
+      "page": 0
+    }
+  ]
+}

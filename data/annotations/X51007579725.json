@@ -1,0 +1,616 @@
+{
+  "image_path": "data/test/X51007579725.jpg",
+  "text": "THONG RECIPE 16G BLOCK B ,ZENITH CORPORATE PARK JALAN SS7/26, 47301 PETALING JAYA SELANGOR TEL 03-7886 4877 GST NO: 001076076544 TAX INVOICE ORDERNO#001-1112563 CASHIER : WINNIE 27/06/18 1 3 SET C RM49.90 HERBAL TEA / BARLI MADU 49.90 6.00 SR SR ITEM COUNT SUBTOTAL: SRVC 5% 4 55.90 2.80 TOTAL : 58.70 PAYMENT DETAILS CASH CASH CHANGE 100.00 41.30 27/06/18 14:30 #001-1112563# WINNIE GST SR SUMMARY (@0%) AMOUNT(RM) 55.90 TAX(RM) 0.00 THANK YOU PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "THONG",
+      "left": 247,
+      "bottom": 1024,
+      "right": 390,
+      "top": 1049,
+      "page": 0
+    },
+    {
+      "text": "RECIPE",
+      "left": 247,
+      "bottom": 1024,
+      "right": 390,
+      "top": 1049,
+      "page": 0
+    },
+    {
+      "text": "16G",
+      "left": 119,
+      "bottom": 996,
+      "right": 523,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "BLOCK",
+      "left": 119,
+      "bottom": 996,
+      "right": 523,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "B",
+      "left": 119,
+      "bottom": 996,
+      "right": 523,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": ",ZENITH",
+      "left": 119,
+      "bottom": 996,
+      "right": 523,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "CORPORATE",
+      "left": 119,
+      "bottom": 996,
+      "right": 523,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "PARK",
+      "left": 119,
+      "bottom": 996,
+      "right": 523,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 207,
+      "bottom": 967,
+      "right": 431,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "SS7/26,",
+      "left": 207,
+      "bottom": 967,
+      "right": 431,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "47301",
+      "left": 207,
+      "bottom": 967,
+      "right": 431,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 188,
+      "bottom": 940,
+      "right": 451,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 188,
+      "bottom": 940,
+      "right": 451,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 188,
+      "bottom": 940,
+      "right": 451,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 223,
+      "bottom": 911,
+      "right": 413,
+      "top": 936,
+      "page": 0
+    },
+    {
+      "text": "03-7886",
+      "left": 223,
+      "bottom": 911,
+      "right": 413,
+      "top": 936,
+      "page": 0
+    },
+    {
+      "text": "4877",
+      "left": 223,
+      "bottom": 911,
+      "right": 413,
+      "top": 936,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 200,
+      "bottom": 886,
+      "right": 438,
+      "top": 910,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 200,
+      "bottom": 886,
+      "right": 438,
+      "top": 910,
+      "page": 0
+    },
+    {
+      "text": "001076076544",
+      "left": 200,
+      "bottom": 886,
+      "right": 438,
+      "top": 910,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 252,
+      "bottom": 858,
+      "right": 384,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 252,
+      "bottom": 858,
+      "right": 384,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "ORDERNO#001-1112563",
+      "left": 35,
+      "bottom": 804,
+      "right": 261,
+      "top": 827,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 36,
+      "bottom": 775,
+      "right": 227,
+      "top": 799,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 36,
+      "bottom": 775,
+      "right": 227,
+      "top": 799,
+      "page": 0
+    },
+    {
+      "text": "WINNIE",
+      "left": 36,
+      "bottom": 775,
+      "right": 227,
+      "top": 799,
+      "page": 0
+    },
+    {
+      "text": "27/06/18",
+      "left": 412,
+      "bottom": 802,
+      "right": 508,
+      "top": 827,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 37,
+      "bottom": 722,
+      "right": 46,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 35,
+      "bottom": 692,
+      "right": 50,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "SET",
+      "left": 94,
+      "bottom": 718,
+      "right": 250,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 94,
+      "bottom": 718,
+      "right": 250,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "RM49.90",
+      "left": 94,
+      "bottom": 718,
+      "right": 250,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "HERBAL",
+      "left": 93,
+      "bottom": 690,
+      "right": 366,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 93,
+      "bottom": 690,
+      "right": 366,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 93,
+      "bottom": 690,
+      "right": 366,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "BARLI",
+      "left": 93,
+      "bottom": 690,
+      "right": 366,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "MADU",
+      "left": 93,
+      "bottom": 690,
+      "right": 366,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "49.90",
+      "left": 399,
+      "bottom": 719,
+      "right": 462,
+      "top": 742,
+      "page": 0
+    },
+    {
+      "text": "6.00",
+      "left": 412,
+      "bottom": 691,
+      "right": 463,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 481,
+      "bottom": 719,
+      "right": 510,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 482,
+      "bottom": 690,
+      "right": 508,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 35,
+      "bottom": 637,
+      "right": 153,
+      "top": 662,
+      "page": 0
+    },
+    {
+      "text": "COUNT",
+      "left": 35,
+      "bottom": 637,
+      "right": 153,
+      "top": 662,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL:",
+      "left": 34,
+      "bottom": 610,
+      "right": 140,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "SRVC",
+      "left": 34,
+      "bottom": 587,
+      "right": 119,
+      "top": 606,
+      "page": 0
+    },
+    {
+      "text": "5%",
+      "left": 34,
+      "bottom": 587,
+      "right": 119,
+      "top": 606,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 493,
+      "bottom": 637,
+      "right": 509,
+      "top": 658,
+      "page": 0
+    },
+    {
+      "text": "55.90",
+      "left": 446,
+      "bottom": 610,
+      "right": 508,
+      "top": 632,
+      "page": 0
+    },
+    {
+      "text": "2.80",
+      "left": 458,
+      "bottom": 580,
+      "right": 508,
+      "top": 603,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 34,
+      "bottom": 506,
+      "right": 173,
+      "top": 551,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 34,
+      "bottom": 506,
+      "right": 173,
+      "top": 551,
+      "page": 0
+    },
+    {
+      "text": "58.70",
+      "left": 388,
+      "bottom": 504,
+      "right": 508,
+      "top": 551,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 164,
+      "bottom": 424,
+      "right": 344,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "DETAILS",
+      "left": 164,
+      "bottom": 424,
+      "right": 344,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 34,
+      "bottom": 400,
+      "right": 83,
+      "top": 423,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 34,
+      "bottom": 371,
+      "right": 166,
+      "top": 394,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 34,
+      "bottom": 371,
+      "right": 166,
+      "top": 394,
+      "page": 0
+    },
+    {
+      "text": "100.00",
+      "left": 438,
+      "bottom": 397,
+      "right": 508,
+      "top": 422,
+      "page": 0
+    },
+    {
+      "text": "41.30",
+      "left": 446,
+      "bottom": 371,
+      "right": 508,
+      "top": 394,
+      "page": 0
+    },
+    {
+      "text": "27/06/18",
+      "left": 34,
+      "bottom": 319,
+      "right": 132,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "14:30",
+      "left": 142,
+      "bottom": 317,
+      "right": 201,
+      "top": 340,
+      "page": 0
+    },
+    {
+      "text": "#001-1112563#",
+      "left": 210,
+      "bottom": 315,
+      "right": 366,
+      "top": 339,
+      "page": 0
+    },
+    {
+      "text": "WINNIE",
+      "left": 32,
+      "bottom": 290,
+      "right": 107,
+      "top": 314,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 33,
+      "bottom": 208,
+      "right": 68,
+      "top": 233,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 34,
+      "bottom": 182,
+      "right": 60,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 80,
+      "bottom": 209,
+      "right": 165,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "(@0%)",
+      "left": 154,
+      "bottom": 180,
+      "right": 209,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 234,
+      "bottom": 208,
+      "right": 352,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "55.90",
+      "left": 294,
+      "bottom": 181,
+      "right": 354,
+      "top": 206,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 422,
+      "bottom": 207,
+      "right": 505,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 458,
+      "bottom": 182,
+      "right": 506,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 262,
+      "bottom": 71,
+      "right": 371,
+      "top": 96,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 262,
+      "bottom": 71,
+      "right": 371,
+      "top": 96,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 214,
+      "bottom": 42,
+      "right": 417,
+      "top": 70,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 214,
+      "bottom": 42,
+      "right": 417,
+      "top": 70,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 214,
+      "bottom": 42,
+      "right": 417,
+      "top": 70,
+      "page": 0
+    }
+  ]
+}

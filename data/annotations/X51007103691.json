@@ -1,0 +1,872 @@
+{
+  "image_path": "train/X51007103691.jpg",
+  "text": "AEON CO. (M) BHD (126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR GST ID : 002017394688 SHOPPING HOURS SUN-THU:1000 HRS - 2200 HRS FRI-SAT:1000 HRS - 2300 HRS 1X 000006142384 7.51SR MUNCHY`S CREAM 3X 000005709410 18.60SR TOPVALU BESTPRI @6.20 SUB-TOTAL 26.11 TOTAL SALES INCL GST 26.11 ROUNDING ADJ -0.01 TOTAL AFTER ADJ INCL GST 26.10 CASH 50.00 ITEM COUNT 4 CHANGE AMT 23.90 INVOICE NO: 2018042810080010325 GST SUMMARY AMOUNT TAX SR @ 6% 24.63 1.48 TOTAL 24.63 1.48 28/04/2018 15:35 1008 001 0010325 0304662 HEMADAS A/L BALOO AEON BANDAR PUCHONG TEL 1-300-80-AEON (2366) THANK YOU FOR YOUR PATRONAGE PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "AEON",
+      "left": 194,
+      "bottom": 1533,
+      "right": 579,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "CO.",
+      "left": 194,
+      "bottom": 1533,
+      "right": 579,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "(M)",
+      "left": 194,
+      "bottom": 1533,
+      "right": 579,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 194,
+      "bottom": 1533,
+      "right": 579,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "(126926-H)",
+      "left": 194,
+      "bottom": 1533,
+      "right": 579,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "3RD",
+      "left": 181,
+      "bottom": 1495,
+      "right": 596,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "FLR,",
+      "left": 181,
+      "bottom": 1495,
+      "right": 596,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "AEON",
+      "left": 181,
+      "bottom": 1495,
+      "right": 596,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 181,
+      "bottom": 1495,
+      "right": 596,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "MALURI",
+      "left": 181,
+      "bottom": 1495,
+      "right": 596,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "SC",
+      "left": 181,
+      "bottom": 1495,
+      "right": 596,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 209,
+      "bottom": 1453,
+      "right": 555,
+      "top": 1493,
+      "page": 0
+    },
+    {
+      "text": "JEJAKA,",
+      "left": 209,
+      "bottom": 1453,
+      "right": 555,
+      "top": 1493,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 209,
+      "bottom": 1453,
+      "right": 555,
+      "top": 1493,
+      "page": 0
+    },
+    {
+      "text": "MALURI",
+      "left": 209,
+      "bottom": 1453,
+      "right": 555,
+      "top": 1493,
+      "page": 0
+    },
+    {
+      "text": "CHERAS,",
+      "left": 197,
+      "bottom": 1414,
+      "right": 570,
+      "top": 1453,
+      "page": 0
+    },
+    {
+      "text": "55100",
+      "left": 197,
+      "bottom": 1414,
+      "right": 570,
+      "top": 1453,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 197,
+      "bottom": 1414,
+      "right": 570,
+      "top": 1453,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 197,
+      "bottom": 1414,
+      "right": 570,
+      "top": 1453,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 240,
+      "bottom": 1373,
+      "right": 545,
+      "top": 1410,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 240,
+      "bottom": 1373,
+      "right": 545,
+      "top": 1410,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 240,
+      "bottom": 1373,
+      "right": 545,
+      "top": 1410,
+      "page": 0
+    },
+    {
+      "text": "002017394688",
+      "left": 240,
+      "bottom": 1373,
+      "right": 545,
+      "top": 1410,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 299,
+      "bottom": 1334,
+      "right": 502,
+      "top": 1369,
+      "page": 0
+    },
+    {
+      "text": "HOURS",
+      "left": 299,
+      "bottom": 1334,
+      "right": 502,
+      "top": 1369,
+      "page": 0
+    },
+    {
+      "text": "SUN-THU:1000",
+      "left": 201,
+      "bottom": 1291,
+      "right": 589,
+      "top": 1332,
+      "page": 0
+    },
+    {
+      "text": "HRS",
+      "left": 201,
+      "bottom": 1291,
+      "right": 589,
+      "top": 1332,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 201,
+      "bottom": 1291,
+      "right": 589,
+      "top": 1332,
+      "page": 0
+    },
+    {
+      "text": "2200",
+      "left": 201,
+      "bottom": 1291,
+      "right": 589,
+      "top": 1332,
+      "page": 0
+    },
+    {
+      "text": "HRS",
+      "left": 201,
+      "bottom": 1291,
+      "right": 589,
+      "top": 1332,
+      "page": 0
+    },
+    {
+      "text": "FRI-SAT:1000",
+      "left": 203,
+      "bottom": 1251,
+      "right": 591,
+      "top": 1292,
+      "page": 0
+    },
+    {
+      "text": "HRS",
+      "left": 203,
+      "bottom": 1251,
+      "right": 591,
+      "top": 1292,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 203,
+      "bottom": 1251,
+      "right": 591,
+      "top": 1292,
+      "page": 0
+    },
+    {
+      "text": "2300",
+      "left": 203,
+      "bottom": 1251,
+      "right": 591,
+      "top": 1292,
+      "page": 0
+    },
+    {
+      "text": "HRS",
+      "left": 203,
+      "bottom": 1251,
+      "right": 591,
+      "top": 1292,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 121,
+      "bottom": 1170,
+      "right": 334,
+      "top": 1206,
+      "page": 0
+    },
+    {
+      "text": "000006142384",
+      "left": 121,
+      "bottom": 1170,
+      "right": 334,
+      "top": 1206,
+      "page": 0
+    },
+    {
+      "text": "7.51SR",
+      "left": 560,
+      "bottom": 1183,
+      "right": 646,
+      "top": 1213,
+      "page": 0
+    },
+    {
+      "text": "MUNCHY`S",
+      "left": 162,
+      "bottom": 1132,
+      "right": 363,
+      "top": 1166,
+      "page": 0
+    },
+    {
+      "text": "CREAM",
+      "left": 162,
+      "bottom": 1132,
+      "right": 363,
+      "top": 1166,
+      "page": 0
+    },
+    {
+      "text": "3X",
+      "left": 119,
+      "bottom": 1090,
+      "right": 336,
+      "top": 1127,
+      "page": 0
+    },
+    {
+      "text": "000005709410",
+      "left": 119,
+      "bottom": 1090,
+      "right": 336,
+      "top": 1127,
+      "page": 0
+    },
+    {
+      "text": "18.60SR",
+      "left": 552,
+      "bottom": 1099,
+      "right": 650,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "TOPVALU",
+      "left": 165,
+      "bottom": 1052,
+      "right": 466,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "BESTPRI",
+      "left": 165,
+      "bottom": 1052,
+      "right": 466,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "@6.20",
+      "left": 165,
+      "bottom": 1052,
+      "right": 466,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 82,
+      "bottom": 969,
+      "right": 207,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "26.11",
+      "left": 581,
+      "bottom": 980,
+      "right": 650,
+      "top": 1013,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 81,
+      "bottom": 931,
+      "right": 369,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 81,
+      "bottom": 931,
+      "right": 369,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "INCL",
+      "left": 81,
+      "bottom": 931,
+      "right": 369,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 81,
+      "bottom": 931,
+      "right": 369,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "26.11",
+      "left": 580,
+      "bottom": 941,
+      "right": 652,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 82,
+      "bottom": 888,
+      "right": 255,
+      "top": 923,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 82,
+      "bottom": 888,
+      "right": 255,
+      "top": 923,
+      "page": 0
+    },
+    {
+      "text": "-0.01",
+      "left": 583,
+      "bottom": 902,
+      "right": 653,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 85,
+      "bottom": 851,
+      "right": 429,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "AFTER",
+      "left": 85,
+      "bottom": 851,
+      "right": 429,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 85,
+      "bottom": 851,
+      "right": 429,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "INCL",
+      "left": 85,
+      "bottom": 851,
+      "right": 429,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 85,
+      "bottom": 851,
+      "right": 429,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "26.10",
+      "left": 583,
+      "bottom": 863,
+      "right": 654,
+      "top": 894,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 85,
+      "bottom": 810,
+      "right": 144,
+      "top": 840,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 584,
+      "bottom": 823,
+      "right": 656,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 86,
+      "bottom": 769,
+      "right": 258,
+      "top": 805,
+      "page": 0
+    },
+    {
+      "text": "COUNT",
+      "left": 86,
+      "bottom": 769,
+      "right": 258,
+      "top": 805,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 86,
+      "bottom": 769,
+      "right": 258,
+      "top": 805,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 339,
+      "bottom": 777,
+      "right": 489,
+      "top": 810,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 339,
+      "bottom": 777,
+      "right": 489,
+      "top": 810,
+      "page": 0
+    },
+    {
+      "text": "23.90",
+      "left": 583,
+      "bottom": 782,
+      "right": 656,
+      "top": 815,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 146,
+      "bottom": 730,
+      "right": 587,
+      "top": 774,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 146,
+      "bottom": 730,
+      "right": 587,
+      "top": 774,
+      "page": 0
+    },
+    {
+      "text": "2018042810080010325",
+      "left": 146,
+      "bottom": 730,
+      "right": 587,
+      "top": 774,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 87,
+      "bottom": 687,
+      "right": 248,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 87,
+      "bottom": 687,
+      "right": 248,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 372,
+      "bottom": 696,
+      "right": 459,
+      "top": 729,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 612,
+      "bottom": 702,
+      "right": 663,
+      "top": 736,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 87,
+      "bottom": 648,
+      "right": 192,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 87,
+      "bottom": 648,
+      "right": 192,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 87,
+      "bottom": 648,
+      "right": 192,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "24.63",
+      "left": 388,
+      "bottom": 657,
+      "right": 462,
+      "top": 689,
+      "page": 0
+    },
+    {
+      "text": "1.48",
+      "left": 603,
+      "bottom": 663,
+      "right": 662,
+      "top": 694,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 89,
+      "bottom": 610,
+      "right": 163,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "24.63",
+      "left": 390,
+      "bottom": 618,
+      "right": 463,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "1.48",
+      "left": 605,
+      "bottom": 623,
+      "right": 664,
+      "top": 654,
+      "page": 0
+    },
+    {
+      "text": "28/04/2018",
+      "left": 91,
+      "bottom": 567,
+      "right": 319,
+      "top": 607,
+      "page": 0
+    },
+    {
+      "text": "15:35",
+      "left": 91,
+      "bottom": 567,
+      "right": 319,
+      "top": 607,
+      "page": 0
+    },
+    {
+      "text": "1008",
+      "left": 435,
+      "bottom": 580,
+      "right": 662,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "001",
+      "left": 435,
+      "bottom": 580,
+      "right": 662,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "0010325",
+      "left": 435,
+      "bottom": 580,
+      "right": 662,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "0304662",
+      "left": 93,
+      "bottom": 531,
+      "right": 450,
+      "top": 571,
+      "page": 0
+    },
+    {
+      "text": "HEMADAS",
+      "left": 93,
+      "bottom": 531,
+      "right": 450,
+      "top": 571,
+      "page": 0
+    },
+    {
+      "text": "A/L",
+      "left": 93,
+      "bottom": 531,
+      "right": 450,
+      "top": 571,
+      "page": 0
+    },
+    {
+      "text": "BALOO",
+      "left": 93,
+      "bottom": 531,
+      "right": 450,
+      "top": 571,
+      "page": 0
+    },
+    {
+      "text": "AEON",
+      "left": 293,
+      "bottom": 455,
+      "right": 564,
+      "top": 491,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 293,
+      "bottom": 455,
+      "right": 564,
+      "top": 491,
+      "page": 0
+    },
+    {
+      "text": "PUCHONG",
+      "left": 293,
+      "bottom": 455,
+      "right": 564,
+      "top": 491,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 237,
+      "bottom": 413,
+      "right": 577,
+      "top": 455,
+      "page": 0
+    },
+    {
+      "text": "1-300-80-AEON",
+      "left": 237,
+      "bottom": 413,
+      "right": 577,
+      "top": 455,
+      "page": 0
+    },
+    {
+      "text": "(2366)",
+      "left": 237,
+      "bottom": 413,
+      "right": 577,
+      "top": 455,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 208,
+      "bottom": 376,
+      "right": 612,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 208,
+      "bottom": 376,
+      "right": 612,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 208,
+      "bottom": 376,
+      "right": 612,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "YOUR",
+      "left": 208,
+      "bottom": 376,
+      "right": 612,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "PATRONAGE",
+      "left": 208,
+      "bottom": 376,
+      "right": 612,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 280,
+      "bottom": 336,
+      "right": 528,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 280,
+      "bottom": 336,
+      "right": 528,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 280,
+      "bottom": 336,
+      "right": 528,
+      "top": 373,
+      "page": 0
+    }
+  ]
+}

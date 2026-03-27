@@ -1,0 +1,832 @@
+{
+  "image_path": "data/test/X51005433548.jpg",
+  "text": "PASAR MINI JIN SENG 379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA B1750 PLENTONG, JOHOR. TEL : 07-3874904 (CO. NO. JM0195368-D) (GST NO. 000150511616) TAXINV:001-1541798 03/03/18 CASHIER : CASHIER 1 VEGETABLES 16.00 ZRL 1 TELUR / TELUR MASIN 2.40 ZRL 1 VEGETABLES 1.80 ZRL 1 GL STEWED PORK 256G 6.80 SR 1 BOTAN IKAN SARDIN 425G 6.80 SR ITEM COUNT 5 SUBTOTAL : 33.80 TL :RM 33.80 6% GST 0.77 PAYMENT DETAILS CASH 50.00 CASH CHANGE 16.20 03/03/18 10:18 #001-1541798# CASHIER GST SUMMARY AMOUNT(RM) TAX(RM) SR (@6%) 13.60 0.77 ZRL (@0%) 20.20 0.00 THANK YOU PLEASE COME AGAIN GOODS SOLD ARE NOT REFUNDABLE",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "PASAR",
+      "left": 484,
+      "bottom": 1150,
+      "right": 633,
+      "top": 1168,
+      "page": 0
+    },
+    {
+      "text": "MINI",
+      "left": 484,
+      "bottom": 1150,
+      "right": 633,
+      "top": 1168,
+      "page": 0
+    },
+    {
+      "text": "JIN",
+      "left": 484,
+      "bottom": 1150,
+      "right": 633,
+      "top": 1168,
+      "page": 0
+    },
+    {
+      "text": "SENG",
+      "left": 484,
+      "bottom": 1150,
+      "right": 633,
+      "top": 1168,
+      "page": 0
+    },
+    {
+      "text": "379,",
+      "left": 470,
+      "bottom": 1131,
+      "right": 645,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 470,
+      "bottom": 1131,
+      "right": 645,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 470,
+      "bottom": 1131,
+      "right": 645,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "SATU,",
+      "left": 470,
+      "bottom": 1131,
+      "right": 645,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 470,
+      "bottom": 1113,
+      "right": 647,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "BARU",
+      "left": 470,
+      "bottom": 1113,
+      "right": 647,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 470,
+      "bottom": 1113,
+      "right": 647,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 470,
+      "bottom": 1113,
+      "right": 647,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "B1750",
+      "left": 474,
+      "bottom": 1096,
+      "right": 643,
+      "top": 1115,
+      "page": 0
+    },
+    {
+      "text": "PLENTONG,",
+      "left": 474,
+      "bottom": 1096,
+      "right": 643,
+      "top": 1115,
+      "page": 0
+    },
+    {
+      "text": "JOHOR.",
+      "left": 474,
+      "bottom": 1096,
+      "right": 643,
+      "top": 1115,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 496,
+      "bottom": 1079,
+      "right": 621,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 496,
+      "bottom": 1079,
+      "right": 621,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": "07-3874904",
+      "left": 496,
+      "bottom": 1079,
+      "right": 621,
+      "top": 1095,
+      "page": 0
+    },
+    {
+      "text": "(CO.",
+      "left": 479,
+      "bottom": 1059,
+      "right": 639,
+      "top": 1080,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 479,
+      "bottom": 1059,
+      "right": 639,
+      "top": 1080,
+      "page": 0
+    },
+    {
+      "text": "JM0195368-D)",
+      "left": 479,
+      "bottom": 1059,
+      "right": 639,
+      "top": 1080,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 475,
+      "bottom": 1040,
+      "right": 643,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 475,
+      "bottom": 1040,
+      "right": 643,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "000150511616)",
+      "left": 475,
+      "bottom": 1040,
+      "right": 643,
+      "top": 1061,
+      "page": 0
+    },
+    {
+      "text": "TAXINV:001-1541798",
+      "left": 375,
+      "bottom": 1003,
+      "right": 515,
+      "top": 1022,
+      "page": 0
+    },
+    {
+      "text": "03/03/18",
+      "left": 619,
+      "bottom": 1008,
+      "right": 682,
+      "top": 1026,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 375,
+      "bottom": 985,
+      "right": 507,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 375,
+      "bottom": 985,
+      "right": 507,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 375,
+      "bottom": 985,
+      "right": 507,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 375,
+      "bottom": 948,
+      "right": 385,
+      "top": 965,
+      "page": 0
+    },
+    {
+      "text": "VEGETABLES",
+      "left": 414,
+      "bottom": 949,
+      "right": 493,
+      "top": 966,
+      "page": 0
+    },
+    {
+      "text": "16.00",
+      "left": 614,
+      "bottom": 954,
+      "right": 683,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 614,
+      "bottom": 954,
+      "right": 683,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 375,
+      "bottom": 930,
+      "right": 386,
+      "top": 946,
+      "page": 0
+    },
+    {
+      "text": "TELUR",
+      "left": 415,
+      "bottom": 930,
+      "right": 562,
+      "top": 950,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 415,
+      "bottom": 930,
+      "right": 562,
+      "top": 950,
+      "page": 0
+    },
+    {
+      "text": "TELUR",
+      "left": 415,
+      "bottom": 930,
+      "right": 562,
+      "top": 950,
+      "page": 0
+    },
+    {
+      "text": "MASIN",
+      "left": 415,
+      "bottom": 930,
+      "right": 562,
+      "top": 950,
+      "page": 0
+    },
+    {
+      "text": "2.40",
+      "left": 620,
+      "bottom": 936,
+      "right": 683,
+      "top": 952,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 620,
+      "bottom": 936,
+      "right": 683,
+      "top": 952,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 376,
+      "bottom": 912,
+      "right": 385,
+      "top": 928,
+      "page": 0
+    },
+    {
+      "text": "VEGETABLES",
+      "left": 413,
+      "bottom": 914,
+      "right": 494,
+      "top": 929,
+      "page": 0
+    },
+    {
+      "text": "1.80",
+      "left": 620,
+      "bottom": 918,
+      "right": 684,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 620,
+      "bottom": 918,
+      "right": 684,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 377,
+      "bottom": 894,
+      "right": 386,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "GL",
+      "left": 414,
+      "bottom": 895,
+      "right": 562,
+      "top": 914,
+      "page": 0
+    },
+    {
+      "text": "STEWED",
+      "left": 414,
+      "bottom": 895,
+      "right": 562,
+      "top": 914,
+      "page": 0
+    },
+    {
+      "text": "PORK",
+      "left": 414,
+      "bottom": 895,
+      "right": 562,
+      "top": 914,
+      "page": 0
+    },
+    {
+      "text": "256G",
+      "left": 414,
+      "bottom": 895,
+      "right": 562,
+      "top": 914,
+      "page": 0
+    },
+    {
+      "text": "6.80",
+      "left": 598,
+      "bottom": 900,
+      "right": 630,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 643,
+      "bottom": 901,
+      "right": 661,
+      "top": 916,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 377,
+      "bottom": 876,
+      "right": 385,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "BOTAN",
+      "left": 415,
+      "bottom": 877,
+      "right": 585,
+      "top": 895,
+      "page": 0
+    },
+    {
+      "text": "IKAN",
+      "left": 415,
+      "bottom": 877,
+      "right": 585,
+      "top": 895,
+      "page": 0
+    },
+    {
+      "text": "SARDIN",
+      "left": 415,
+      "bottom": 877,
+      "right": 585,
+      "top": 895,
+      "page": 0
+    },
+    {
+      "text": "425G",
+      "left": 415,
+      "bottom": 877,
+      "right": 585,
+      "top": 895,
+      "page": 0
+    },
+    {
+      "text": "6.80",
+      "left": 621,
+      "bottom": 882,
+      "right": 654,
+      "top": 898,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 666,
+      "bottom": 883,
+      "right": 685,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 377,
+      "bottom": 839,
+      "right": 456,
+      "top": 857,
+      "page": 0
+    },
+    {
+      "text": "COUNT",
+      "left": 377,
+      "bottom": 839,
+      "right": 456,
+      "top": 857,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 675,
+      "bottom": 847,
+      "right": 685,
+      "top": 863,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 377,
+      "bottom": 821,
+      "right": 447,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 377,
+      "bottom": 821,
+      "right": 447,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "33.80",
+      "left": 645,
+      "bottom": 828,
+      "right": 685,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "TL",
+      "left": 377,
+      "bottom": 772,
+      "right": 456,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": ":RM",
+      "left": 377,
+      "bottom": 772,
+      "right": 456,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "33.80",
+      "left": 605,
+      "bottom": 778,
+      "right": 685,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 377,
+      "bottom": 754,
+      "right": 424,
+      "top": 772,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 377,
+      "bottom": 754,
+      "right": 424,
+      "top": 772,
+      "page": 0
+    },
+    {
+      "text": "0.77",
+      "left": 654,
+      "bottom": 763,
+      "right": 686,
+      "top": 779,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 462,
+      "bottom": 702,
+      "right": 579,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "DETAILS",
+      "left": 462,
+      "bottom": 702,
+      "right": 579,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 378,
+      "bottom": 683,
+      "right": 413,
+      "top": 699,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 646,
+      "bottom": 690,
+      "right": 687,
+      "top": 707,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 378,
+      "bottom": 664,
+      "right": 466,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 378,
+      "bottom": 664,
+      "right": 466,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "16.20",
+      "left": 647,
+      "bottom": 671,
+      "right": 686,
+      "top": 688,
+      "page": 0
+    },
+    {
+      "text": "03/03/18",
+      "left": 378,
+      "bottom": 628,
+      "right": 597,
+      "top": 650,
+      "page": 0
+    },
+    {
+      "text": "10:18",
+      "left": 378,
+      "bottom": 628,
+      "right": 597,
+      "top": 650,
+      "page": 0
+    },
+    {
+      "text": "#001-1541798#",
+      "left": 378,
+      "bottom": 628,
+      "right": 597,
+      "top": 650,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 379,
+      "bottom": 610,
+      "right": 436,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 379,
+      "bottom": 554,
+      "right": 467,
+      "top": 572,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 379,
+      "bottom": 554,
+      "right": 467,
+      "top": 572,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 509,
+      "bottom": 559,
+      "right": 588,
+      "top": 578,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 632,
+      "bottom": 562,
+      "right": 687,
+      "top": 580,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 380,
+      "bottom": 538,
+      "right": 397,
+      "top": 554,
+      "page": 0
+    },
+    {
+      "text": "(@6%)",
+      "left": 458,
+      "bottom": 538,
+      "right": 496,
+      "top": 556,
+      "page": 0
+    },
+    {
+      "text": "13.60",
+      "left": 550,
+      "bottom": 542,
+      "right": 589,
+      "top": 559,
+      "page": 0
+    },
+    {
+      "text": "0.77",
+      "left": 655,
+      "bottom": 544,
+      "right": 688,
+      "top": 562,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 379,
+      "bottom": 519,
+      "right": 404,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "(@0%)",
+      "left": 458,
+      "bottom": 520,
+      "right": 497,
+      "top": 538,
+      "page": 0
+    },
+    {
+      "text": "20.20",
+      "left": 548,
+      "bottom": 524,
+      "right": 589,
+      "top": 540,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 655,
+      "bottom": 528,
+      "right": 688,
+      "top": 543,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 530,
+      "bottom": 450,
+      "right": 602,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 530,
+      "bottom": 450,
+      "right": 602,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 500,
+      "bottom": 432,
+      "right": 633,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 500,
+      "bottom": 432,
+      "right": 633,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 500,
+      "bottom": 432,
+      "right": 633,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 454,
+      "bottom": 394,
+      "right": 680,
+      "top": 416,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 454,
+      "bottom": 394,
+      "right": 680,
+      "top": 416,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 454,
+      "bottom": 394,
+      "right": 680,
+      "top": 416,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 454,
+      "bottom": 394,
+      "right": 680,
+      "top": 416,
+      "page": 0
+    },
+    {
+      "text": "REFUNDABLE",
+      "left": 454,
+      "bottom": 394,
+      "right": 680,
+      "top": 416,
+      "page": 0
+    }
+  ]
+}

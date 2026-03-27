@@ -1,0 +1,18 @@
+[Unit]
+Description=IPD FastAPI service
+After=network.target
+
+[Service]
+Type=simple
+User=ipd
+Group=ipd
+WorkingDirectory=/opt/ipd-prototype
+Environment=PYTHONUNBUFFERED=1
+Environment=LEDGER_DB_PATH=/opt/ipd-prototype/data/ledger/ledger.sqlite
+# Environment=FINANCIAL_API_KEY=replace_me
+ExecStart=/opt/ipd-prototype/.venv/bin/python launch_app.py --api --host 127.0.0.1 --port 8000
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,808 @@
+{
+  "image_path": "train/X51006466065.jpg",
+  "text": "3180404 GHEE HIANG GH DISTRIBUTOR & MARKETING SDN BHD (1097826-H) 95, BEACH ROAD, 10300 PENANG. 10400 PENANG. TEL: 04-262 0635 GST REG.NO. : 001315377152 TAX INVOICE INVOICE NO : 095_01/03124 DATE : 13/04/2018 #1 2:26 PM CASHIER : SOON WAH PRN ON : 13/04/2018 2:53 PM QTY ITEM RM *** RETAIL/TAKEAWAY *** 2 TAU SAR PNEAH (S) 24PCS @12.50 25.00 SR 2 SUBTOTAL 25.00 NET TOTAL 25. 0 C 50.00 C. 25.00 * TAX SUMMARY AM NT TAX SR:INCLUSIVE OF GST @6% 23.58 1.42 THANK YOU, PLEASE COME AGAIN GOODS COLD ARE NON REFUNDABLE GE 3/04 018 2:53 PM ***",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "3180404",
+      "left": 15,
+      "bottom": 1145,
+      "right": 155,
+      "top": 1176,
+      "page": 0
+    },
+    {
+      "text": "GHEE",
+      "left": 185,
+      "bottom": 1055,
+      "right": 422,
+      "top": 1080,
+      "page": 0
+    },
+    {
+      "text": "HIANG",
+      "left": 185,
+      "bottom": 1055,
+      "right": 422,
+      "top": 1080,
+      "page": 0
+    },
+    {
+      "text": "GH",
+      "left": 101,
+      "bottom": 1024,
+      "right": 510,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "DISTRIBUTOR",
+      "left": 101,
+      "bottom": 1024,
+      "right": 510,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 101,
+      "bottom": 1024,
+      "right": 510,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "MARKETING",
+      "left": 101,
+      "bottom": 1024,
+      "right": 510,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 101,
+      "bottom": 1024,
+      "right": 510,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 101,
+      "bottom": 1024,
+      "right": 510,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "(1097826-H)",
+      "left": 234,
+      "bottom": 993,
+      "right": 363,
+      "top": 1020,
+      "page": 0
+    },
+    {
+      "text": "95,",
+      "left": 126,
+      "bottom": 963,
+      "right": 468,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "BEACH",
+      "left": 126,
+      "bottom": 963,
+      "right": 468,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "ROAD,",
+      "left": 126,
+      "bottom": 963,
+      "right": 468,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "10300",
+      "left": 126,
+      "bottom": 963,
+      "right": 468,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "PENANG.",
+      "left": 126,
+      "bottom": 963,
+      "right": 468,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "10400",
+      "left": 222,
+      "bottom": 933,
+      "right": 373,
+      "top": 961,
+      "page": 0
+    },
+    {
+      "text": "PENANG.",
+      "left": 222,
+      "bottom": 933,
+      "right": 373,
+      "top": 961,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 208,
+      "bottom": 905,
+      "right": 401,
+      "top": 931,
+      "page": 0
+    },
+    {
+      "text": "04-262",
+      "left": 208,
+      "bottom": 905,
+      "right": 401,
+      "top": 931,
+      "page": 0
+    },
+    {
+      "text": "0635",
+      "left": 208,
+      "bottom": 905,
+      "right": 401,
+      "top": 931,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 148,
+      "bottom": 873,
+      "right": 451,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "REG.NO.",
+      "left": 148,
+      "bottom": 873,
+      "right": 451,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 148,
+      "bottom": 873,
+      "right": 451,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "001315377152",
+      "left": 148,
+      "bottom": 873,
+      "right": 451,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 233,
+      "bottom": 816,
+      "right": 366,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 233,
+      "bottom": 816,
+      "right": 366,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 32,
+      "bottom": 758,
+      "right": 330,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 32,
+      "bottom": 758,
+      "right": 330,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 32,
+      "bottom": 758,
+      "right": 330,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "095_01/03124",
+      "left": 32,
+      "bottom": 758,
+      "right": 330,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 31,
+      "bottom": 730,
+      "right": 82,
+      "top": 754,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 163,
+      "bottom": 728,
+      "right": 341,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "13/04/2018",
+      "left": 163,
+      "bottom": 728,
+      "right": 341,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "#1",
+      "left": 163,
+      "bottom": 728,
+      "right": 341,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "2:26",
+      "left": 492,
+      "bottom": 730,
+      "right": 578,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 492,
+      "bottom": 730,
+      "right": 578,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 31,
+      "bottom": 701,
+      "right": 115,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 164,
+      "bottom": 702,
+      "right": 283,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "SOON",
+      "left": 164,
+      "bottom": 702,
+      "right": 283,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "WAH",
+      "left": 164,
+      "bottom": 702,
+      "right": 283,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "PRN",
+      "left": 30,
+      "bottom": 671,
+      "right": 106,
+      "top": 696,
+      "page": 0
+    },
+    {
+      "text": "ON",
+      "left": 30,
+      "bottom": 671,
+      "right": 106,
+      "top": 696,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 164,
+      "bottom": 671,
+      "right": 401,
+      "top": 695,
+      "page": 0
+    },
+    {
+      "text": "13/04/2018",
+      "left": 164,
+      "bottom": 671,
+      "right": 401,
+      "top": 695,
+      "page": 0
+    },
+    {
+      "text": "2:53",
+      "left": 164,
+      "bottom": 671,
+      "right": 401,
+      "top": 695,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 164,
+      "bottom": 671,
+      "right": 401,
+      "top": 695,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 29,
+      "bottom": 610,
+      "right": 133,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 29,
+      "bottom": 610,
+      "right": 133,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 550,
+      "bottom": 611,
+      "right": 579,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 161,
+      "bottom": 548,
+      "right": 438,
+      "top": 576,
+      "page": 0
+    },
+    {
+      "text": "RETAIL/TAKEAWAY",
+      "left": 161,
+      "bottom": 548,
+      "right": 438,
+      "top": 576,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 161,
+      "bottom": 548,
+      "right": 438,
+      "top": 576,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 32,
+      "bottom": 520,
+      "right": 46,
+      "top": 543,
+      "page": 0
+    },
+    {
+      "text": "TAU",
+      "left": 67,
+      "bottom": 519,
+      "right": 426,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "SAR",
+      "left": 67,
+      "bottom": 519,
+      "right": 426,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "PNEAH",
+      "left": 67,
+      "bottom": 519,
+      "right": 426,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "(S)",
+      "left": 67,
+      "bottom": 519,
+      "right": 426,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "24PCS",
+      "left": 67,
+      "bottom": 519,
+      "right": 426,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "@12.50",
+      "left": 67,
+      "bottom": 519,
+      "right": 426,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "25.00",
+      "left": 480,
+      "bottom": 520,
+      "right": 578,
+      "top": 545,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 480,
+      "bottom": 520,
+      "right": 578,
+      "top": 545,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 31,
+      "bottom": 462,
+      "right": 47,
+      "top": 487,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 67,
+      "bottom": 462,
+      "right": 163,
+      "top": 487,
+      "page": 0
+    },
+    {
+      "text": "25.00",
+      "left": 480,
+      "bottom": 463,
+      "right": 542,
+      "top": 488,
+      "page": 0
+    },
+    {
+      "text": "NET",
+      "left": 68,
+      "bottom": 433,
+      "right": 276,
+      "top": 459,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 68,
+      "bottom": 433,
+      "right": 276,
+      "top": 459,
+      "page": 0
+    },
+    {
+      "text": "25.",
+      "left": 419,
+      "bottom": 434,
+      "right": 542,
+      "top": 460,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 419,
+      "bottom": 434,
+      "right": 542,
+      "top": 460,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 31,
+      "bottom": 373,
+      "right": 48,
+      "top": 400,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 479,
+      "bottom": 373,
+      "right": 546,
+      "top": 399,
+      "page": 0
+    },
+    {
+      "text": "C.",
+      "left": 32,
+      "bottom": 345,
+      "right": 62,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "25.00",
+      "left": 422,
+      "bottom": 344,
+      "right": 540,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 149,
+      "bottom": 320,
+      "right": 163,
+      "top": 336,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 32,
+      "bottom": 254,
+      "right": 165,
+      "top": 281,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 32,
+      "bottom": 254,
+      "right": 165,
+      "top": 281,
+      "page": 0
+    },
+    {
+      "text": "AM",
+      "left": 386,
+      "bottom": 257,
+      "right": 460,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "NT",
+      "left": 386,
+      "bottom": 257,
+      "right": 460,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 541,
+      "bottom": 256,
+      "right": 578,
+      "top": 281,
+      "page": 0
+    },
+    {
+      "text": "SR:INCLUSIVE",
+      "left": 32,
+      "bottom": 226,
+      "right": 307,
+      "top": 253,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 32,
+      "bottom": 226,
+      "right": 307,
+      "top": 253,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 32,
+      "bottom": 226,
+      "right": 307,
+      "top": 253,
+      "page": 0
+    },
+    {
+      "text": "@6%",
+      "left": 32,
+      "bottom": 226,
+      "right": 307,
+      "top": 253,
+      "page": 0
+    },
+    {
+      "text": "23.58",
+      "left": 399,
+      "bottom": 227,
+      "right": 460,
+      "top": 252,
+      "page": 0
+    },
+    {
+      "text": "1.42",
+      "left": 528,
+      "bottom": 228,
+      "right": 578,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 138,
+      "bottom": 169,
+      "right": 472,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "YOU,",
+      "left": 138,
+      "bottom": 169,
+      "right": 472,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 138,
+      "bottom": 169,
+      "right": 472,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 138,
+      "bottom": 169,
+      "right": 472,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 138,
+      "bottom": 169,
+      "right": 472,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 125,
+      "bottom": 141,
+      "right": 471,
+      "top": 166,
+      "page": 0
+    },
+    {
+      "text": "COLD",
+      "left": 125,
+      "bottom": 141,
+      "right": 471,
+      "top": 166,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 125,
+      "bottom": 141,
+      "right": 471,
+      "top": 166,
+      "page": 0
+    },
+    {
+      "text": "NON",
+      "left": 125,
+      "bottom": 141,
+      "right": 471,
+      "top": 166,
+      "page": 0
+    },
+    {
+      "text": "REFUNDABLE",
+      "left": 125,
+      "bottom": 141,
+      "right": 471,
+      "top": 166,
+      "page": 0
+    },
+    {
+      "text": "GE",
+      "left": 128,
+      "bottom": 343,
+      "right": 176,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "3/04",
+      "left": 209,
+      "bottom": 314,
+      "right": 256,
+      "top": 340,
+      "page": 0
+    },
+    {
+      "text": "018",
+      "left": 279,
+      "bottom": 316,
+      "right": 460,
+      "top": 340,
+      "page": 0
+    },
+    {
+      "text": "2:53",
+      "left": 279,
+      "bottom": 316,
+      "right": 460,
+      "top": 340,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 279,
+      "bottom": 316,
+      "right": 460,
+      "top": 340,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 279,
+      "bottom": 316,
+      "right": 460,
+      "top": 340,
+      "page": 0
+    }
+  ]
+}

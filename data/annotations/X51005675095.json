@@ -1,0 +1,608 @@
+{
+  "image_path": "train/X51005675095.jpg",
+  "text": "SOLARIS DUTAMAS SUN VICTORY SDN BHD (NO. 193573-M) LEVEL G2, BLOCK D1. SOLARIS DUTAMAS. NO. 1, JALAN DUTAMAS 1, 50480 KUALA LUMPUR. (GST ID NO: 000377700352) TEL: 03-6205 5386 TAX INVOICE P/S #07 A INV-NO. 0207140118000488 T/D #44 TICKET NO.028165 ENTRY TIME 14/01/2018 (SUN) 12:06 PAID TIME 14/01/2018 (SUN) 13:51 PARKING TIME 1:45 PARKING FEE RATE A RM4.00 AMOUNT RM3.77 GST 6.00 % RM0.23 TOTAL RM4.00 PAID RM4.00 CHANGE RM0.00 INCLUSIVE 6% GST THANK YOU",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SOLARIS",
+      "left": 352,
+      "bottom": 960,
+      "right": 559,
+      "top": 1008,
+      "page": 0
+    },
+    {
+      "text": "DUTAMAS",
+      "left": 352,
+      "bottom": 917,
+      "right": 565,
+      "top": 966,
+      "page": 0
+    },
+    {
+      "text": "SUN",
+      "left": 247,
+      "bottom": 822,
+      "right": 531,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "VICTORY",
+      "left": 247,
+      "bottom": 822,
+      "right": 531,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 247,
+      "bottom": 822,
+      "right": 531,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 247,
+      "bottom": 822,
+      "right": 531,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "(NO.",
+      "left": 291,
+      "bottom": 788,
+      "right": 484,
+      "top": 822,
+      "page": 0
+    },
+    {
+      "text": "193573-M)",
+      "left": 291,
+      "bottom": 788,
+      "right": 484,
+      "top": 822,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 262,
+      "bottom": 757,
+      "right": 518,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "G2,",
+      "left": 262,
+      "bottom": 757,
+      "right": 518,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "BLOCK",
+      "left": 262,
+      "bottom": 757,
+      "right": 518,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "D1.",
+      "left": 262,
+      "bottom": 757,
+      "right": 518,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "SOLARIS",
+      "left": 277,
+      "bottom": 726,
+      "right": 507,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "DUTAMAS.",
+      "left": 277,
+      "bottom": 726,
+      "right": 507,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 248,
+      "bottom": 694,
+      "right": 549,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "1,",
+      "left": 248,
+      "bottom": 694,
+      "right": 549,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 248,
+      "bottom": 694,
+      "right": 549,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "DUTAMAS",
+      "left": 248,
+      "bottom": 694,
+      "right": 549,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "1,",
+      "left": 248,
+      "bottom": 694,
+      "right": 549,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "50480",
+      "left": 249,
+      "bottom": 660,
+      "right": 525,
+      "top": 688,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 249,
+      "bottom": 660,
+      "right": 525,
+      "top": 688,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR.",
+      "left": 249,
+      "bottom": 660,
+      "right": 525,
+      "top": 688,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 223,
+      "bottom": 626,
+      "right": 573,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 223,
+      "bottom": 626,
+      "right": 573,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 223,
+      "bottom": 626,
+      "right": 573,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "000377700352)",
+      "left": 223,
+      "bottom": 626,
+      "right": 573,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 282,
+      "bottom": 595,
+      "right": 519,
+      "top": 623,
+      "page": 0
+    },
+    {
+      "text": "03-6205",
+      "left": 282,
+      "bottom": 595,
+      "right": 519,
+      "top": 623,
+      "page": 0
+    },
+    {
+      "text": "5386",
+      "left": 282,
+      "bottom": 595,
+      "right": 519,
+      "top": 623,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 230,
+      "bottom": 524,
+      "right": 548,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 230,
+      "bottom": 524,
+      "right": 548,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": "P/S",
+      "left": 139,
+      "bottom": 461,
+      "right": 248,
+      "top": 493,
+      "page": 0
+    },
+    {
+      "text": "#07",
+      "left": 139,
+      "bottom": 461,
+      "right": 248,
+      "top": 493,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 272,
+      "bottom": 465,
+      "right": 292,
+      "top": 489,
+      "page": 0
+    },
+    {
+      "text": "INV-NO.",
+      "left": 297,
+      "bottom": 465,
+      "right": 635,
+      "top": 494,
+      "page": 0
+    },
+    {
+      "text": "0207140118000488",
+      "left": 297,
+      "bottom": 465,
+      "right": 635,
+      "top": 494,
+      "page": 0
+    },
+    {
+      "text": "T/D",
+      "left": 143,
+      "bottom": 429,
+      "right": 245,
+      "top": 461,
+      "page": 0
+    },
+    {
+      "text": "#44",
+      "left": 143,
+      "bottom": 429,
+      "right": 245,
+      "top": 461,
+      "page": 0
+    },
+    {
+      "text": "TICKET",
+      "left": 398,
+      "bottom": 432,
+      "right": 632,
+      "top": 461,
+      "page": 0
+    },
+    {
+      "text": "NO.028165",
+      "left": 398,
+      "bottom": 432,
+      "right": 632,
+      "top": 461,
+      "page": 0
+    },
+    {
+      "text": "ENTRY",
+      "left": 139,
+      "bottom": 393,
+      "right": 292,
+      "top": 427,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 139,
+      "bottom": 393,
+      "right": 292,
+      "top": 427,
+      "page": 0
+    },
+    {
+      "text": "14/01/2018",
+      "left": 318,
+      "bottom": 399,
+      "right": 633,
+      "top": 427,
+      "page": 0
+    },
+    {
+      "text": "(SUN)",
+      "left": 318,
+      "bottom": 399,
+      "right": 633,
+      "top": 427,
+      "page": 0
+    },
+    {
+      "text": "12:06",
+      "left": 318,
+      "bottom": 399,
+      "right": 633,
+      "top": 427,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 143,
+      "bottom": 363,
+      "right": 280,
+      "top": 392,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 143,
+      "bottom": 363,
+      "right": 280,
+      "top": 392,
+      "page": 0
+    },
+    {
+      "text": "14/01/2018",
+      "left": 318,
+      "bottom": 367,
+      "right": 633,
+      "top": 394,
+      "page": 0
+    },
+    {
+      "text": "(SUN)",
+      "left": 318,
+      "bottom": 367,
+      "right": 633,
+      "top": 394,
+      "page": 0
+    },
+    {
+      "text": "13:51",
+      "left": 318,
+      "bottom": 367,
+      "right": 633,
+      "top": 394,
+      "page": 0
+    },
+    {
+      "text": "PARKING",
+      "left": 141,
+      "bottom": 330,
+      "right": 324,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 141,
+      "bottom": 330,
+      "right": 324,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "1:45",
+      "left": 574,
+      "bottom": 337,
+      "right": 633,
+      "top": 366,
+      "page": 0
+    },
+    {
+      "text": "PARKING",
+      "left": 141,
+      "bottom": 297,
+      "right": 309,
+      "top": 329,
+      "page": 0
+    },
+    {
+      "text": "FEE",
+      "left": 141,
+      "bottom": 297,
+      "right": 309,
+      "top": 329,
+      "page": 0
+    },
+    {
+      "text": "RATE",
+      "left": 366,
+      "bottom": 298,
+      "right": 465,
+      "top": 332,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 366,
+      "bottom": 298,
+      "right": 465,
+      "top": 332,
+      "page": 0
+    },
+    {
+      "text": "RM4.00",
+      "left": 541,
+      "bottom": 302,
+      "right": 638,
+      "top": 329,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 141,
+      "bottom": 233,
+      "right": 236,
+      "top": 258,
+      "page": 0
+    },
+    {
+      "text": "RM3.77",
+      "left": 541,
+      "bottom": 236,
+      "right": 638,
+      "top": 268,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 146,
+      "bottom": 202,
+      "right": 196,
+      "top": 227,
+      "page": 0
+    },
+    {
+      "text": "6.00",
+      "left": 373,
+      "bottom": 201,
+      "right": 463,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "%",
+      "left": 373,
+      "bottom": 201,
+      "right": 463,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "RM0.23",
+      "left": 543,
+      "bottom": 204,
+      "right": 637,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 144,
+      "bottom": 134,
+      "right": 285,
+      "top": 165,
+      "page": 0
+    },
+    {
+      "text": "RM4.00",
+      "left": 501,
+      "bottom": 139,
+      "right": 631,
+      "top": 168,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 143,
+      "bottom": 99,
+      "right": 275,
+      "top": 133,
+      "page": 0
+    },
+    {
+      "text": "RM4.00",
+      "left": 504,
+      "bottom": 108,
+      "right": 634,
+      "top": 136,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 137,
+      "bottom": 68,
+      "right": 330,
+      "top": 99,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 503,
+      "bottom": 73,
+      "right": 635,
+      "top": 101,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 293,
+      "bottom": 38,
+      "right": 524,
+      "top": 66,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 293,
+      "bottom": 38,
+      "right": 524,
+      "top": 66,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 293,
+      "bottom": 38,
+      "right": 524,
+      "top": 66,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 343,
+      "bottom": 4,
+      "right": 487,
+      "top": 35,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 343,
+      "bottom": 4,
+      "right": 487,
+      "top": 35,
+      "page": 0
+    }
+  ]
+}

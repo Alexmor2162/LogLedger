@@ -1,0 +1,912 @@
+{
+  "image_path": "data/test/X51005741929.jpg",
+  "text": "MYMYDIN SUBANG BESTARI 2300 MY MYDIN SDN BHD (257229-K) NO 13, 15, 17 & 19 JALAN NOVA Q U5/Q, SEKSYEN U5, SUBANG BESTARI 40150 SHAH ALA SELANGOR DARUL EHSAN TEL : 03-78322935 GST ID : 001400971264 RECEIPT TERMINAL : 1670 INVOICE NO. : 1670327566 DATE : 15/01/2018 10:59:13 CASHIER : AZHAR - 928374 EVEREADY BAT S/H/D 1212BP4 AAAEA .S 9556500903668 1 * 5.50 5.50 ITEM COUNT 1 TOTAL 5.50 ROUNDING ADJUSTMENT 0.00 TOTAL AFTER ROUNDING 5.50 CASH 100.00 CHANGE CASH 94.50 GST RATE AMT EXCL GST (RM) TAX (RM) S = 6% 5.19 0.31 POINTS EARNED IN THIS TRANS. RECEIPT NO: 1670327566 PRINT DATE: 15/01/2018 10:59:23 THANK YOU PLEASE COME AGAIN : 0",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "MYMYDIN",
+      "left": 169,
+      "bottom": 1694,
+      "right": 601,
+      "top": 1740,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 169,
+      "bottom": 1694,
+      "right": 601,
+      "top": 1740,
+      "page": 0
+    },
+    {
+      "text": "BESTARI",
+      "left": 169,
+      "bottom": 1694,
+      "right": 601,
+      "top": 1740,
+      "page": 0
+    },
+    {
+      "text": "2300",
+      "left": 169,
+      "bottom": 1694,
+      "right": 601,
+      "top": 1740,
+      "page": 0
+    },
+    {
+      "text": "MY",
+      "left": 186,
+      "bottom": 1659,
+      "right": 615,
+      "top": 1703,
+      "page": 0
+    },
+    {
+      "text": "MYDIN",
+      "left": 186,
+      "bottom": 1659,
+      "right": 615,
+      "top": 1703,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 186,
+      "bottom": 1659,
+      "right": 615,
+      "top": 1703,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 186,
+      "bottom": 1659,
+      "right": 615,
+      "top": 1703,
+      "page": 0
+    },
+    {
+      "text": "(257229-K)",
+      "left": 186,
+      "bottom": 1659,
+      "right": 615,
+      "top": 1703,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "13,",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "15,",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "17",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "19",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "NOVA",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "Q",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "U5/Q,",
+      "left": 91,
+      "bottom": 1619,
+      "right": 678,
+      "top": 1667,
+      "page": 0
+    },
+    {
+      "text": "SEKSYEN",
+      "left": 57,
+      "bottom": 1576,
+      "right": 697,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "U5,",
+      "left": 57,
+      "bottom": 1576,
+      "right": 697,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 57,
+      "bottom": 1576,
+      "right": 697,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "BESTARI",
+      "left": 57,
+      "bottom": 1576,
+      "right": 697,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "40150",
+      "left": 57,
+      "bottom": 1576,
+      "right": 697,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 57,
+      "bottom": 1576,
+      "right": 697,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "ALA",
+      "left": 57,
+      "bottom": 1576,
+      "right": 697,
+      "top": 1626,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 231,
+      "bottom": 1541,
+      "right": 555,
+      "top": 1575,
+      "page": 0
+    },
+    {
+      "text": "DARUL",
+      "left": 231,
+      "bottom": 1541,
+      "right": 555,
+      "top": 1575,
+      "page": 0
+    },
+    {
+      "text": "EHSAN",
+      "left": 231,
+      "bottom": 1541,
+      "right": 555,
+      "top": 1575,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 267,
+      "bottom": 1505,
+      "right": 529,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 267,
+      "bottom": 1505,
+      "right": 529,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": "03-78322935",
+      "left": 267,
+      "bottom": 1505,
+      "right": 529,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 216,
+      "bottom": 1465,
+      "right": 554,
+      "top": 1498,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 216,
+      "bottom": 1465,
+      "right": 554,
+      "top": 1498,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 216,
+      "bottom": 1465,
+      "right": 554,
+      "top": 1498,
+      "page": 0
+    },
+    {
+      "text": "001400971264",
+      "left": 216,
+      "bottom": 1465,
+      "right": 554,
+      "top": 1498,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 313,
+      "bottom": 1348,
+      "right": 424,
+      "top": 1380,
+      "page": 0
+    },
+    {
+      "text": "TERMINAL",
+      "left": 59,
+      "bottom": 1269,
+      "right": 185,
+      "top": 1300,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 318,
+      "bottom": 1271,
+      "right": 412,
+      "top": 1300,
+      "page": 0
+    },
+    {
+      "text": "1670",
+      "left": 318,
+      "bottom": 1271,
+      "right": 412,
+      "top": 1300,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 58,
+      "bottom": 1230,
+      "right": 230,
+      "top": 1260,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 58,
+      "bottom": 1230,
+      "right": 230,
+      "top": 1260,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 317,
+      "bottom": 1232,
+      "right": 508,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "1670327566",
+      "left": 317,
+      "bottom": 1232,
+      "right": 508,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 56,
+      "bottom": 1190,
+      "right": 122,
+      "top": 1220,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 318,
+      "bottom": 1188,
+      "right": 651,
+      "top": 1234,
+      "page": 0
+    },
+    {
+      "text": "15/01/2018",
+      "left": 318,
+      "bottom": 1188,
+      "right": 651,
+      "top": 1234,
+      "page": 0
+    },
+    {
+      "text": "10:59:13",
+      "left": 318,
+      "bottom": 1188,
+      "right": 651,
+      "top": 1234,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 59,
+      "bottom": 1153,
+      "right": 170,
+      "top": 1183,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 312,
+      "bottom": 1153,
+      "right": 590,
+      "top": 1187,
+      "page": 0
+    },
+    {
+      "text": "AZHAR",
+      "left": 312,
+      "bottom": 1153,
+      "right": 590,
+      "top": 1187,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 312,
+      "bottom": 1153,
+      "right": 590,
+      "top": 1187,
+      "page": 0
+    },
+    {
+      "text": "928374",
+      "left": 312,
+      "bottom": 1153,
+      "right": 590,
+      "top": 1187,
+      "page": 0
+    },
+    {
+      "text": "EVEREADY",
+      "left": 51,
+      "bottom": 1036,
+      "right": 570,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "BAT",
+      "left": 51,
+      "bottom": 1036,
+      "right": 570,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "S/H/D",
+      "left": 51,
+      "bottom": 1036,
+      "right": 570,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "1212BP4",
+      "left": 51,
+      "bottom": 1036,
+      "right": 570,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "AAAEA",
+      "left": 51,
+      "bottom": 1036,
+      "right": 570,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": ".S",
+      "left": 662,
+      "bottom": 1046,
+      "right": 698,
+      "top": 1079,
+      "page": 0
+    },
+    {
+      "text": "9556500903668",
+      "left": 57,
+      "bottom": 995,
+      "right": 265,
+      "top": 1026,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 395,
+      "bottom": 997,
+      "right": 522,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 395,
+      "bottom": 997,
+      "right": 522,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 395,
+      "bottom": 997,
+      "right": 522,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 632,
+      "bottom": 1005,
+      "right": 696,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 59,
+      "bottom": 917,
+      "right": 214,
+      "top": 949,
+      "page": 0
+    },
+    {
+      "text": "COUNT",
+      "left": 59,
+      "bottom": 917,
+      "right": 214,
+      "top": 949,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 681,
+      "bottom": 926,
+      "right": 696,
+      "top": 962,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 56,
+      "bottom": 878,
+      "right": 135,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 631,
+      "bottom": 888,
+      "right": 697,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 56,
+      "bottom": 839,
+      "right": 362,
+      "top": 873,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 56,
+      "bottom": 839,
+      "right": 362,
+      "top": 873,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 632,
+      "bottom": 851,
+      "right": 697,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 58,
+      "bottom": 799,
+      "right": 379,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "AFTER",
+      "left": 58,
+      "bottom": 799,
+      "right": 379,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 58,
+      "bottom": 799,
+      "right": 379,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 570,
+      "bottom": 1114,
+      "right": 571,
+      "top": 1115,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 58,
+      "bottom": 685,
+      "right": 126,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "100.00",
+      "left": 605,
+      "bottom": 691,
+      "right": 698,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 56,
+      "bottom": 643,
+      "right": 234,
+      "top": 676,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 56,
+      "bottom": 643,
+      "right": 234,
+      "top": 676,
+      "page": 0
+    },
+    {
+      "text": "94.50",
+      "left": 617,
+      "bottom": 653,
+      "right": 697,
+      "top": 683,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 57,
+      "bottom": 490,
+      "right": 186,
+      "top": 520,
+      "page": 0
+    },
+    {
+      "text": "RATE",
+      "left": 57,
+      "bottom": 490,
+      "right": 186,
+      "top": 520,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 265,
+      "bottom": 489,
+      "right": 519,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "EXCL",
+      "left": 265,
+      "bottom": 489,
+      "right": 519,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 265,
+      "bottom": 489,
+      "right": 519,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 265,
+      "bottom": 489,
+      "right": 519,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 584,
+      "bottom": 493,
+      "right": 697,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 584,
+      "bottom": 493,
+      "right": 697,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 57,
+      "bottom": 413,
+      "right": 157,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 57,
+      "bottom": 413,
+      "right": 157,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 57,
+      "bottom": 413,
+      "right": 157,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "5.19",
+      "left": 438,
+      "bottom": 416,
+      "right": 506,
+      "top": 449,
+      "page": 0
+    },
+    {
+      "text": "0.31",
+      "left": 617,
+      "bottom": 418,
+      "right": 679,
+      "top": 449,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 58,
+      "bottom": 298,
+      "right": 501,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "EARNED",
+      "left": 58,
+      "bottom": 298,
+      "right": 501,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "IN",
+      "left": 58,
+      "bottom": 298,
+      "right": 501,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "THIS",
+      "left": 58,
+      "bottom": 298,
+      "right": 501,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "TRANS.",
+      "left": 58,
+      "bottom": 298,
+      "right": 501,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 58,
+      "bottom": 213,
+      "right": 409,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 58,
+      "bottom": 213,
+      "right": 409,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "1670327566",
+      "left": 58,
+      "bottom": 213,
+      "right": 409,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "PRINT",
+      "left": 54,
+      "bottom": 179,
+      "right": 552,
+      "top": 214,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 54,
+      "bottom": 179,
+      "right": 552,
+      "top": 214,
+      "page": 0
+    },
+    {
+      "text": "15/01/2018",
+      "left": 54,
+      "bottom": 179,
+      "right": 552,
+      "top": 214,
+      "page": 0
+    },
+    {
+      "text": "10:59:23",
+      "left": 54,
+      "bottom": 179,
+      "right": 552,
+      "top": 214,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 345,
+      "bottom": 62,
+      "right": 490,
+      "top": 95,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 345,
+      "bottom": 62,
+      "right": 490,
+      "top": 95,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 265,
+      "bottom": 21,
+      "right": 537,
+      "top": 55,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 265,
+      "bottom": 21,
+      "right": 537,
+      "top": 55,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 265,
+      "bottom": 21,
+      "right": 537,
+      "top": 55,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 543,
+      "bottom": 297,
+      "right": 586,
+      "top": 333,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 543,
+      "bottom": 297,
+      "right": 586,
+      "top": 333,
+      "page": 0
+    }
+  ]
+}

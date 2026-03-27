@@ -1,0 +1,704 @@
+{
+  "image_path": "train/X51005568900.jpg",
+  "text": "MR. D.I.Y. SDN BHD (CO.REG :704427-T) LOT 1851-A & 1851-B, JALAN KPB 6, KWANSAN PERINDUSTRIAN BLANKONG, 43300 SERI KEMBANGAN, SELANGOR (GST ID NO :001092886528) (CHERAS LEISURE MALL) -TAX INVOICE- PADLOCK ST-P6150 50MM *S 0Z02 - 12/48 6942131561507 1 X 9.90 9.90 ITEM(S) : 1 QTY(S) : 1 TOTAL INCL. GST@6% RM 9.90 CASH RM 10.00 CHANGE RM 0.10 GST SUMMARY AMT(RM) TAX(RM) GST S@6% 9.34 0.56 28-12-17 18:52 SH01 ZT09 T1 R000020832 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT, STRICTLY NO CASH REFUND.",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "MR.",
+      "left": 268,
+      "bottom": 1303,
+      "right": 642,
+      "top": 1339,
+      "page": 0
+    },
+    {
+      "text": "D.I.Y.",
+      "left": 268,
+      "bottom": 1303,
+      "right": 642,
+      "top": 1339,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 268,
+      "bottom": 1303,
+      "right": 642,
+      "top": 1339,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 268,
+      "bottom": 1303,
+      "right": 642,
+      "top": 1339,
+      "page": 0
+    },
+    {
+      "text": "(CO.REG",
+      "left": 247,
+      "bottom": 1262,
+      "right": 648,
+      "top": 1294,
+      "page": 0
+    },
+    {
+      "text": ":704427-T)",
+      "left": 247,
+      "bottom": 1262,
+      "right": 648,
+      "top": 1294,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 108,
+      "bottom": 1216,
+      "right": 786,
+      "top": 1256,
+      "page": 0
+    },
+    {
+      "text": "1851-A",
+      "left": 108,
+      "bottom": 1216,
+      "right": 786,
+      "top": 1256,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 108,
+      "bottom": 1216,
+      "right": 786,
+      "top": 1256,
+      "page": 0
+    },
+    {
+      "text": "1851-B,",
+      "left": 108,
+      "bottom": 1216,
+      "right": 786,
+      "top": 1256,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 108,
+      "bottom": 1216,
+      "right": 786,
+      "top": 1256,
+      "page": 0
+    },
+    {
+      "text": "KPB",
+      "left": 108,
+      "bottom": 1216,
+      "right": 786,
+      "top": 1256,
+      "page": 0
+    },
+    {
+      "text": "6,",
+      "left": 108,
+      "bottom": 1216,
+      "right": 786,
+      "top": 1256,
+      "page": 0
+    },
+    {
+      "text": "KWANSAN",
+      "left": 129,
+      "bottom": 1174,
+      "right": 763,
+      "top": 1212,
+      "page": 0
+    },
+    {
+      "text": "PERINDUSTRIAN",
+      "left": 129,
+      "bottom": 1174,
+      "right": 763,
+      "top": 1212,
+      "page": 0
+    },
+    {
+      "text": "BLANKONG,",
+      "left": 129,
+      "bottom": 1174,
+      "right": 763,
+      "top": 1212,
+      "page": 0
+    },
+    {
+      "text": "43300",
+      "left": 146,
+      "bottom": 1128,
+      "right": 769,
+      "top": 1170,
+      "page": 0
+    },
+    {
+      "text": "SERI",
+      "left": 146,
+      "bottom": 1128,
+      "right": 769,
+      "top": 1170,
+      "page": 0
+    },
+    {
+      "text": "KEMBANGAN,",
+      "left": 146,
+      "bottom": 1128,
+      "right": 769,
+      "top": 1170,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 146,
+      "bottom": 1128,
+      "right": 769,
+      "top": 1170,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 188,
+      "bottom": 1086,
+      "right": 705,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 188,
+      "bottom": 1086,
+      "right": 705,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 188,
+      "bottom": 1086,
+      "right": 705,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": ":001092886528)",
+      "left": 188,
+      "bottom": 1086,
+      "right": 705,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": "(CHERAS",
+      "left": 232,
+      "bottom": 1047,
+      "right": 671,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "LEISURE",
+      "left": 232,
+      "bottom": 1047,
+      "right": 671,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "MALL)",
+      "left": 232,
+      "bottom": 1047,
+      "right": 671,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "-TAX",
+      "left": 312,
+      "bottom": 1005,
+      "right": 584,
+      "top": 1037,
+      "page": 0
+    },
+    {
+      "text": "INVOICE-",
+      "left": 312,
+      "bottom": 1005,
+      "right": 584,
+      "top": 1037,
+      "page": 0
+    },
+    {
+      "text": "PADLOCK",
+      "left": 40,
+      "bottom": 920,
+      "right": 477,
+      "top": 954,
+      "page": 0
+    },
+    {
+      "text": "ST-P6150",
+      "left": 40,
+      "bottom": 920,
+      "right": 477,
+      "top": 954,
+      "page": 0
+    },
+    {
+      "text": "50MM",
+      "left": 40,
+      "bottom": 920,
+      "right": 477,
+      "top": 954,
+      "page": 0
+    },
+    {
+      "text": "*S",
+      "left": 830,
+      "bottom": 914,
+      "right": 876,
+      "top": 952,
+      "page": 0
+    },
+    {
+      "text": "0Z02",
+      "left": 42,
+      "bottom": 876,
+      "right": 295,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 42,
+      "bottom": 876,
+      "right": 295,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "12/48",
+      "left": 42,
+      "bottom": 876,
+      "right": 295,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "6942131561507",
+      "left": 44,
+      "bottom": 828,
+      "right": 312,
+      "top": 874,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 500,
+      "bottom": 830,
+      "right": 521,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 538,
+      "bottom": 836,
+      "right": 565,
+      "top": 868,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 604,
+      "bottom": 832,
+      "right": 689,
+      "top": 866,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 746,
+      "bottom": 832,
+      "right": 830,
+      "top": 866,
+      "page": 0
+    },
+    {
+      "text": "ITEM(S)",
+      "left": 44,
+      "bottom": 746,
+      "right": 272,
+      "top": 786,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 44,
+      "bottom": 746,
+      "right": 272,
+      "top": 786,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 44,
+      "bottom": 746,
+      "right": 272,
+      "top": 786,
+      "page": 0
+    },
+    {
+      "text": "QTY(S)",
+      "left": 665,
+      "bottom": 745,
+      "right": 870,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 665,
+      "bottom": 745,
+      "right": 870,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 665,
+      "bottom": 745,
+      "right": 870,
+      "top": 783,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 44,
+      "bottom": 659,
+      "right": 428,
+      "top": 703,
+      "page": 0
+    },
+    {
+      "text": "INCL.",
+      "left": 44,
+      "bottom": 659,
+      "right": 428,
+      "top": 703,
+      "page": 0
+    },
+    {
+      "text": "GST@6%",
+      "left": 44,
+      "bottom": 659,
+      "right": 428,
+      "top": 703,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 718,
+      "bottom": 663,
+      "right": 872,
+      "top": 699,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 718,
+      "bottom": 663,
+      "right": 872,
+      "top": 699,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 42,
+      "bottom": 623,
+      "right": 129,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 703,
+      "bottom": 617,
+      "right": 874,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 703,
+      "bottom": 617,
+      "right": 874,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 46,
+      "bottom": 580,
+      "right": 168,
+      "top": 614,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 722,
+      "bottom": 577,
+      "right": 872,
+      "top": 615,
+      "page": 0
+    },
+    {
+      "text": "0.10",
+      "left": 722,
+      "bottom": 577,
+      "right": 872,
+      "top": 615,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 40,
+      "bottom": 496,
+      "right": 277,
+      "top": 528,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 40,
+      "bottom": 496,
+      "right": 277,
+      "top": 528,
+      "page": 0
+    },
+    {
+      "text": "AMT(RM)",
+      "left": 410,
+      "bottom": 494,
+      "right": 562,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 623,
+      "bottom": 490,
+      "right": 764,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 38,
+      "bottom": 448,
+      "right": 220,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "S@6%",
+      "left": 38,
+      "bottom": 448,
+      "right": 220,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "9.34",
+      "left": 475,
+      "bottom": 448,
+      "right": 560,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "0.56",
+      "left": 684,
+      "bottom": 446,
+      "right": 768,
+      "top": 486,
+      "page": 0
+    },
+    {
+      "text": "28-12-17",
+      "left": 46,
+      "bottom": 327,
+      "right": 540,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "18:52",
+      "left": 46,
+      "bottom": 327,
+      "right": 540,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "SH01",
+      "left": 46,
+      "bottom": 327,
+      "right": 540,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "ZT09",
+      "left": 46,
+      "bottom": 327,
+      "right": 540,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "T1",
+      "left": 602,
+      "bottom": 321,
+      "right": 870,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "R000020832",
+      "left": 602,
+      "bottom": 321,
+      "right": 870,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "OPERATOR",
+      "left": 46,
+      "bottom": 279,
+      "right": 542,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "TRAINEE",
+      "left": 46,
+      "bottom": 279,
+      "right": 542,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 46,
+      "bottom": 279,
+      "right": 542,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "EXCHANGE",
+      "left": 165,
+      "bottom": 196,
+      "right": 727,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 165,
+      "bottom": 196,
+      "right": 727,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "ALLOWED",
+      "left": 165,
+      "bottom": 196,
+      "right": 727,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "WITHIN",
+      "left": 165,
+      "bottom": 196,
+      "right": 727,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "7",
+      "left": 251,
+      "bottom": 158,
+      "right": 661,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "DAY",
+      "left": 251,
+      "bottom": 158,
+      "right": 661,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "WITH",
+      "left": 251,
+      "bottom": 158,
+      "right": 661,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT,",
+      "left": 251,
+      "bottom": 158,
+      "right": 661,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "STRICTLY",
+      "left": 205,
+      "bottom": 114,
+      "right": 703,
+      "top": 150,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 205,
+      "bottom": 114,
+      "right": 703,
+      "top": 150,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 205,
+      "bottom": 114,
+      "right": 703,
+      "top": 150,
+      "page": 0
+    },
+    {
+      "text": "REFUND.",
+      "left": 205,
+      "bottom": 114,
+      "right": 703,
+      "top": 150,
+      "page": 0
+    }
+  ]
+}

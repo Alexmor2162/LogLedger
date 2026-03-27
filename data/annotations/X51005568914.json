@@ -1,0 +1,672 @@
+{
+  "image_path": "train/X51005568914.jpg",
+  "text": "IKANO HANDEL SDN BHD (1074617K) IKEA CHERAS NO 2A JALAN COCHRANE TAMAN MALURI 55100 KUALA LUMPUR GST NO.: 000115154944 TAX INVOICE SLIP: 0000000011000140428 DATE: 09/08/17 TIME: 1:06 TRANS: 311140123 STAFF: 96728 DESCRIPTION AMOUNT TX 30169728 BAGIS COAT-HANGER CH 2 PC @ 4.90 9.80 SRM 70350938 TEODORES CH 90.00 SR S TOTAL RM INCLUDING GST 6% 99.80 ROUNDING ADJ. 0.00 TOTAL ROUNDED 99.80 MASTERCARD -99.80 GST SR 6% 99.80 5.64 AMT. EXCL. GST 94.16 NO. OF ITEMS 3 THANK YOU. PLEASE COME AGAIN. *T3620000011000140428*",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "IKANO",
+      "left": 288,
+      "bottom": 2045,
+      "right": 646,
+      "top": 2087,
+      "page": 0
+    },
+    {
+      "text": "HANDEL",
+      "left": 288,
+      "bottom": 2045,
+      "right": 646,
+      "top": 2087,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 288,
+      "bottom": 2045,
+      "right": 646,
+      "top": 2087,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 288,
+      "bottom": 2045,
+      "right": 646,
+      "top": 2087,
+      "page": 0
+    },
+    {
+      "text": "(1074617K)",
+      "left": 377,
+      "bottom": 1996,
+      "right": 555,
+      "top": 2045,
+      "page": 0
+    },
+    {
+      "text": "IKEA",
+      "left": 271,
+      "bottom": 1919,
+      "right": 659,
+      "top": 1965,
+      "page": 0
+    },
+    {
+      "text": "CHERAS",
+      "left": 271,
+      "bottom": 1919,
+      "right": 659,
+      "top": 1965,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 285,
+      "bottom": 1879,
+      "right": 646,
+      "top": 1922,
+      "page": 0
+    },
+    {
+      "text": "2A",
+      "left": 285,
+      "bottom": 1879,
+      "right": 646,
+      "top": 1922,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 285,
+      "bottom": 1879,
+      "right": 646,
+      "top": 1922,
+      "page": 0
+    },
+    {
+      "text": "COCHRANE",
+      "left": 285,
+      "bottom": 1879,
+      "right": 646,
+      "top": 1922,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 357,
+      "bottom": 1840,
+      "right": 576,
+      "top": 1884,
+      "page": 0
+    },
+    {
+      "text": "MALURI",
+      "left": 357,
+      "bottom": 1840,
+      "right": 576,
+      "top": 1884,
+      "page": 0
+    },
+    {
+      "text": "55100",
+      "left": 302,
+      "bottom": 1799,
+      "right": 630,
+      "top": 1842,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 302,
+      "bottom": 1799,
+      "right": 630,
+      "top": 1842,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 302,
+      "bottom": 1799,
+      "right": 630,
+      "top": 1842,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 281,
+      "bottom": 1754,
+      "right": 663,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 281,
+      "bottom": 1754,
+      "right": 663,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "000115154944",
+      "left": 281,
+      "bottom": 1754,
+      "right": 663,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 372,
+      "bottom": 1639,
+      "right": 578,
+      "top": 1719,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 372,
+      "bottom": 1639,
+      "right": 578,
+      "top": 1719,
+      "page": 0
+    },
+    {
+      "text": "SLIP:",
+      "left": 126,
+      "bottom": 1559,
+      "right": 596,
+      "top": 1603,
+      "page": 0
+    },
+    {
+      "text": "0000000011000140428",
+      "left": 126,
+      "bottom": 1559,
+      "right": 596,
+      "top": 1603,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 511,
+      "bottom": 1517,
+      "right": 769,
+      "top": 1560,
+      "page": 0
+    },
+    {
+      "text": "09/08/17",
+      "left": 511,
+      "bottom": 1517,
+      "right": 769,
+      "top": 1560,
+      "page": 0
+    },
+    {
+      "text": "TIME:",
+      "left": 513,
+      "bottom": 1475,
+      "right": 718,
+      "top": 1517,
+      "page": 0
+    },
+    {
+      "text": "1:06",
+      "left": 513,
+      "bottom": 1475,
+      "right": 718,
+      "top": 1517,
+      "page": 0
+    },
+    {
+      "text": "TRANS:",
+      "left": 127,
+      "bottom": 1434,
+      "right": 415,
+      "top": 1481,
+      "page": 0
+    },
+    {
+      "text": "311140123",
+      "left": 127,
+      "bottom": 1434,
+      "right": 415,
+      "top": 1481,
+      "page": 0
+    },
+    {
+      "text": "STAFF:",
+      "left": 513,
+      "bottom": 1437,
+      "right": 626,
+      "top": 1481,
+      "page": 0
+    },
+    {
+      "text": "96728",
+      "left": 726,
+      "bottom": 1436,
+      "right": 825,
+      "top": 1480,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 131,
+      "bottom": 1358,
+      "right": 323,
+      "top": 1401,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 640,
+      "bottom": 1352,
+      "right": 809,
+      "top": 1399,
+      "page": 0
+    },
+    {
+      "text": "TX",
+      "left": 640,
+      "bottom": 1352,
+      "right": 809,
+      "top": 1399,
+      "page": 0
+    },
+    {
+      "text": "30169728",
+      "left": 125,
+      "bottom": 1233,
+      "right": 648,
+      "top": 1280,
+      "page": 0
+    },
+    {
+      "text": "BAGIS",
+      "left": 125,
+      "bottom": 1233,
+      "right": 648,
+      "top": 1280,
+      "page": 0
+    },
+    {
+      "text": "COAT-HANGER",
+      "left": 125,
+      "bottom": 1233,
+      "right": 648,
+      "top": 1280,
+      "page": 0
+    },
+    {
+      "text": "CH",
+      "left": 125,
+      "bottom": 1233,
+      "right": 648,
+      "top": 1280,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 173,
+      "bottom": 1194,
+      "right": 379,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 173,
+      "bottom": 1194,
+      "right": 379,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 173,
+      "bottom": 1194,
+      "right": 379,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "4.90",
+      "left": 173,
+      "bottom": 1194,
+      "right": 379,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "9.80",
+      "left": 673,
+      "bottom": 1190,
+      "right": 841,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "SRM",
+      "left": 673,
+      "bottom": 1190,
+      "right": 841,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "70350938",
+      "left": 126,
+      "bottom": 1116,
+      "right": 488,
+      "top": 1160,
+      "page": 0
+    },
+    {
+      "text": "TEODORES",
+      "left": 126,
+      "bottom": 1116,
+      "right": 488,
+      "top": 1160,
+      "page": 0
+    },
+    {
+      "text": "CH",
+      "left": 126,
+      "bottom": 1116,
+      "right": 488,
+      "top": 1160,
+      "page": 0
+    },
+    {
+      "text": "90.00",
+      "left": 658,
+      "bottom": 1115,
+      "right": 841,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 658,
+      "bottom": 1115,
+      "right": 841,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 658,
+      "bottom": 1115,
+      "right": 841,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 126,
+      "bottom": 993,
+      "right": 575,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 126,
+      "bottom": 993,
+      "right": 575,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "INCLUDING",
+      "left": 126,
+      "bottom": 993,
+      "right": 575,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 126,
+      "bottom": 993,
+      "right": 575,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 126,
+      "bottom": 993,
+      "right": 575,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "99.80",
+      "left": 659,
+      "bottom": 995,
+      "right": 749,
+      "top": 1034,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 126,
+      "bottom": 953,
+      "right": 352,
+      "top": 996,
+      "page": 0
+    },
+    {
+      "text": "ADJ.",
+      "left": 126,
+      "bottom": 953,
+      "right": 352,
+      "top": 996,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 672,
+      "bottom": 955,
+      "right": 751,
+      "top": 995,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 127,
+      "bottom": 914,
+      "right": 363,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "ROUNDED",
+      "left": 127,
+      "bottom": 914,
+      "right": 363,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "99.80",
+      "left": 658,
+      "bottom": 913,
+      "right": 754,
+      "top": 957,
+      "page": 0
+    },
+    {
+      "text": "MASTERCARD",
+      "left": 126,
+      "bottom": 832,
+      "right": 308,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "-99.80",
+      "left": 642,
+      "bottom": 829,
+      "right": 755,
+      "top": 875,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 129,
+      "bottom": 713,
+      "right": 185,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 212,
+      "bottom": 714,
+      "right": 259,
+      "top": 760,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 352,
+      "bottom": 713,
+      "right": 402,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "99.80",
+      "left": 499,
+      "bottom": 715,
+      "right": 594,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "5.64",
+      "left": 670,
+      "bottom": 713,
+      "right": 749,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "AMT.",
+      "left": 122,
+      "bottom": 668,
+      "right": 378,
+      "top": 717,
+      "page": 0
+    },
+    {
+      "text": "EXCL.",
+      "left": 122,
+      "bottom": 668,
+      "right": 378,
+      "top": 717,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 122,
+      "bottom": 668,
+      "right": 378,
+      "top": 717,
+      "page": 0
+    },
+    {
+      "text": "94.16",
+      "left": 659,
+      "bottom": 675,
+      "right": 751,
+      "top": 714,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 122,
+      "bottom": 592,
+      "right": 341,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 122,
+      "bottom": 592,
+      "right": 341,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "ITEMS",
+      "left": 122,
+      "bottom": 592,
+      "right": 341,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 726,
+      "bottom": 591,
+      "right": 753,
+      "top": 632,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 216,
+      "bottom": 426,
+      "right": 728,
+      "top": 477,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 216,
+      "bottom": 426,
+      "right": 728,
+      "top": 477,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 216,
+      "bottom": 426,
+      "right": 728,
+      "top": 477,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 216,
+      "bottom": 426,
+      "right": 728,
+      "top": 477,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 216,
+      "bottom": 426,
+      "right": 728,
+      "top": 477,
+      "page": 0
+    },
+    {
+      "text": "*T3620000011000140428*",
+      "left": 218,
+      "bottom": 137,
+      "right": 741,
+      "top": 183,
+      "page": 0
+    }
+  ]
+}

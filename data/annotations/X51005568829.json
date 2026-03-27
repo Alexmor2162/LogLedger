@@ -1,0 +1,928 @@
+{
+  "image_path": "train/X51005568829.jpg",
+  "text": "THAI DELICIOUS RESTAURANT NO.22 JALAN PUTERI 2/4 BANDAR PUTERI 47100 PUCHONG, SELANGOR 03-8051 9514 BILL NO : 01-36870 TABLE DATE : 02/02/2017 7:31:08 PM A3 CASHIER : 123 PAX : 4 DESCRIPTION QTY PRICE AMOUNT 1 06S BRAISED 1 20.00 20.00 PORK LEG SMALL 2 32 PHRANAKON 1 28.00 28.00 SALTED EGG SQUID 3 51 GARLIC FRIED 1 13.00 13.00 KAILAN 4 84 THAI STYLE 1 15.00 15.00 KERABUTOFU 5 130 PLAINRICE 4 1.80 7.20 6 113 COCONUT 1 6.50 6.50 THAI 7 116 DISTILLED 1 0.60 0.60 WATER 8 106B COLD 1 2.50 2.50 PANDAN GINGER TEA TOTAL: 92.80 GRAND TOTAL: 92.80 CASH RECEIVED: 100.00 CHANGE: 7.20 AVERAGE/PAX(S): 23.20 THANK YOU. PLEASE COME AGAIN.",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "THAI",
+      "left": 136,
+      "bottom": 1601,
+      "right": 763,
+      "top": 1638,
+      "page": 0
+    },
+    {
+      "text": "DELICIOUS",
+      "left": 136,
+      "bottom": 1601,
+      "right": 763,
+      "top": 1638,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANT",
+      "left": 136,
+      "bottom": 1601,
+      "right": 763,
+      "top": 1638,
+      "page": 0
+    },
+    {
+      "text": "NO.22",
+      "left": 218,
+      "bottom": 1547,
+      "right": 685,
+      "top": 1587,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 218,
+      "bottom": 1547,
+      "right": 685,
+      "top": 1587,
+      "page": 0
+    },
+    {
+      "text": "PUTERI",
+      "left": 218,
+      "bottom": 1547,
+      "right": 685,
+      "top": 1587,
+      "page": 0
+    },
+    {
+      "text": "2/4",
+      "left": 218,
+      "bottom": 1547,
+      "right": 685,
+      "top": 1587,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 298,
+      "bottom": 1499,
+      "right": 606,
+      "top": 1538,
+      "page": 0
+    },
+    {
+      "text": "PUTERI",
+      "left": 298,
+      "bottom": 1499,
+      "right": 606,
+      "top": 1538,
+      "page": 0
+    },
+    {
+      "text": "47100",
+      "left": 181,
+      "bottom": 1451,
+      "right": 719,
+      "top": 1488,
+      "page": 0
+    },
+    {
+      "text": "PUCHONG,",
+      "left": 181,
+      "bottom": 1451,
+      "right": 719,
+      "top": 1488,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 181,
+      "bottom": 1451,
+      "right": 719,
+      "top": 1488,
+      "page": 0
+    },
+    {
+      "text": "03-8051",
+      "left": 321,
+      "bottom": 1408,
+      "right": 578,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "9514",
+      "left": 321,
+      "bottom": 1408,
+      "right": 578,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 70,
+      "bottom": 1349,
+      "right": 165,
+      "top": 1380,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 70,
+      "bottom": 1349,
+      "right": 165,
+      "top": 1380,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 211,
+      "bottom": 1346,
+      "right": 226,
+      "top": 1374,
+      "page": 0
+    },
+    {
+      "text": "01-36870",
+      "left": 258,
+      "bottom": 1349,
+      "right": 406,
+      "top": 1377,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 703,
+      "bottom": 1344,
+      "right": 810,
+      "top": 1382,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 69,
+      "bottom": 1304,
+      "right": 143,
+      "top": 1332,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 209,
+      "bottom": 1300,
+      "right": 225,
+      "top": 1329,
+      "page": 0
+    },
+    {
+      "text": "02/02/2017",
+      "left": 257,
+      "bottom": 1299,
+      "right": 623,
+      "top": 1333,
+      "page": 0
+    },
+    {
+      "text": "7:31:08",
+      "left": 257,
+      "bottom": 1299,
+      "right": 623,
+      "top": 1333,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 257,
+      "bottom": 1299,
+      "right": 623,
+      "top": 1333,
+      "page": 0
+    },
+    {
+      "text": "A3",
+      "left": 720,
+      "bottom": 1300,
+      "right": 767,
+      "top": 1332,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 69,
+      "bottom": 1256,
+      "right": 180,
+      "top": 1285,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 211,
+      "bottom": 1256,
+      "right": 223,
+      "top": 1280,
+      "page": 0
+    },
+    {
+      "text": "123",
+      "left": 262,
+      "bottom": 1256,
+      "right": 317,
+      "top": 1284,
+      "page": 0
+    },
+    {
+      "text": "PAX",
+      "left": 69,
+      "bottom": 1207,
+      "right": 121,
+      "top": 1240,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 211,
+      "bottom": 1209,
+      "right": 223,
+      "top": 1232,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 256,
+      "bottom": 1207,
+      "right": 276,
+      "top": 1239,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 162,
+      "bottom": 1097,
+      "right": 335,
+      "top": 1130,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 450,
+      "bottom": 1095,
+      "right": 503,
+      "top": 1131,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 564,
+      "bottom": 1102,
+      "right": 645,
+      "top": 1131,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 712,
+      "bottom": 1103,
+      "right": 835,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 109,
+      "bottom": 1056,
+      "right": 125,
+      "top": 1083,
+      "page": 0
+    },
+    {
+      "text": "06S",
+      "left": 156,
+      "bottom": 1061,
+      "right": 341,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "BRAISED",
+      "left": 156,
+      "bottom": 1061,
+      "right": 341,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 486,
+      "bottom": 1056,
+      "right": 507,
+      "top": 1084,
+      "page": 0
+    },
+    {
+      "text": "20.00",
+      "left": 567,
+      "bottom": 1057,
+      "right": 646,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "20.00",
+      "left": 757,
+      "bottom": 1058,
+      "right": 835,
+      "top": 1084,
+      "page": 0
+    },
+    {
+      "text": "PORK",
+      "left": 157,
+      "bottom": 1027,
+      "right": 400,
+      "top": 1053,
+      "page": 0
+    },
+    {
+      "text": "LEG",
+      "left": 157,
+      "bottom": 1027,
+      "right": 400,
+      "top": 1053,
+      "page": 0
+    },
+    {
+      "text": "SMALL",
+      "left": 157,
+      "bottom": 1027,
+      "right": 400,
+      "top": 1053,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 109,
+      "bottom": 959,
+      "right": 128,
+      "top": 988,
+      "page": 0
+    },
+    {
+      "text": "32",
+      "left": 159,
+      "bottom": 960,
+      "right": 375,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "PHRANAKON",
+      "left": 159,
+      "bottom": 960,
+      "right": 375,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 488,
+      "bottom": 960,
+      "right": 501,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "28.00",
+      "left": 566,
+      "bottom": 959,
+      "right": 645,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "28.00",
+      "left": 757,
+      "bottom": 960,
+      "right": 831,
+      "top": 984,
+      "page": 0
+    },
+    {
+      "text": "SALTED",
+      "left": 155,
+      "bottom": 930,
+      "right": 337,
+      "top": 956,
+      "page": 0
+    },
+    {
+      "text": "EGG",
+      "left": 155,
+      "bottom": 930,
+      "right": 337,
+      "top": 956,
+      "page": 0
+    },
+    {
+      "text": "SQUID",
+      "left": 159,
+      "bottom": 897,
+      "right": 246,
+      "top": 925,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 110,
+      "bottom": 864,
+      "right": 127,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "51",
+      "left": 157,
+      "bottom": 866,
+      "right": 394,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "GARLIC",
+      "left": 157,
+      "bottom": 866,
+      "right": 394,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "FRIED",
+      "left": 157,
+      "bottom": 866,
+      "right": 394,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 488,
+      "bottom": 865,
+      "right": 505,
+      "top": 889,
+      "page": 0
+    },
+    {
+      "text": "13.00",
+      "left": 571,
+      "bottom": 863,
+      "right": 644,
+      "top": 888,
+      "page": 0
+    },
+    {
+      "text": "13.00",
+      "left": 759,
+      "bottom": 864,
+      "right": 831,
+      "top": 890,
+      "page": 0
+    },
+    {
+      "text": "KAILAN",
+      "left": 158,
+      "bottom": 834,
+      "right": 258,
+      "top": 860,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 106,
+      "bottom": 763,
+      "right": 126,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "84",
+      "left": 158,
+      "bottom": 768,
+      "right": 356,
+      "top": 793,
+      "page": 0
+    },
+    {
+      "text": "THAI",
+      "left": 158,
+      "bottom": 768,
+      "right": 356,
+      "top": 793,
+      "page": 0
+    },
+    {
+      "text": "STYLE",
+      "left": 158,
+      "bottom": 768,
+      "right": 356,
+      "top": 793,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 486,
+      "bottom": 766,
+      "right": 505,
+      "top": 791,
+      "page": 0
+    },
+    {
+      "text": "15.00",
+      "left": 572,
+      "bottom": 763,
+      "right": 649,
+      "top": 791,
+      "page": 0
+    },
+    {
+      "text": "15.00",
+      "left": 756,
+      "bottom": 762,
+      "right": 836,
+      "top": 792,
+      "page": 0
+    },
+    {
+      "text": "KERABUTOFU",
+      "left": 155,
+      "bottom": 738,
+      "right": 359,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 107,
+      "bottom": 671,
+      "right": 126,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "130",
+      "left": 159,
+      "bottom": 671,
+      "right": 372,
+      "top": 696,
+      "page": 0
+    },
+    {
+      "text": "PLAINRICE",
+      "left": 159,
+      "bottom": 671,
+      "right": 372,
+      "top": 696,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 486,
+      "bottom": 670,
+      "right": 504,
+      "top": 694,
+      "page": 0
+    },
+    {
+      "text": "1.80",
+      "left": 586,
+      "bottom": 668,
+      "right": 652,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "7.20",
+      "left": 774,
+      "bottom": 672,
+      "right": 840,
+      "top": 699,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 107,
+      "bottom": 624,
+      "right": 125,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "113",
+      "left": 159,
+      "bottom": 626,
+      "right": 355,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "COCONUT",
+      "left": 159,
+      "bottom": 626,
+      "right": 355,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 485,
+      "bottom": 621,
+      "right": 503,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "6.50",
+      "left": 585,
+      "bottom": 621,
+      "right": 651,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "6.50",
+      "left": 775,
+      "bottom": 623,
+      "right": 834,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "THAI",
+      "left": 159,
+      "bottom": 594,
+      "right": 223,
+      "top": 621,
+      "page": 0
+    },
+    {
+      "text": "7",
+      "left": 110,
+      "bottom": 560,
+      "right": 126,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "116",
+      "left": 159,
+      "bottom": 559,
+      "right": 351,
+      "top": 587,
+      "page": 0
+    },
+    {
+      "text": "DISTILLED",
+      "left": 159,
+      "bottom": 559,
+      "right": 351,
+      "top": 587,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 487,
+      "bottom": 556,
+      "right": 502,
+      "top": 581,
+      "page": 0
+    },
+    {
+      "text": "0.60",
+      "left": 585,
+      "bottom": 557,
+      "right": 646,
+      "top": 585,
+      "page": 0
+    },
+    {
+      "text": "0.60",
+      "left": 772,
+      "bottom": 555,
+      "right": 838,
+      "top": 583,
+      "page": 0
+    },
+    {
+      "text": "WATER",
+      "left": 159,
+      "bottom": 526,
+      "right": 258,
+      "top": 556,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 106,
+      "bottom": 489,
+      "right": 127,
+      "top": 517,
+      "page": 0
+    },
+    {
+      "text": "106B",
+      "left": 156,
+      "bottom": 493,
+      "right": 308,
+      "top": 518,
+      "page": 0
+    },
+    {
+      "text": "COLD",
+      "left": 156,
+      "bottom": 493,
+      "right": 308,
+      "top": 518,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 483,
+      "bottom": 490,
+      "right": 501,
+      "top": 517,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 585,
+      "bottom": 490,
+      "right": 651,
+      "top": 517,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 775,
+      "bottom": 493,
+      "right": 835,
+      "top": 521,
+      "page": 0
+    },
+    {
+      "text": "PANDAN",
+      "left": 156,
+      "bottom": 464,
+      "right": 390,
+      "top": 489,
+      "page": 0
+    },
+    {
+      "text": "GINGER",
+      "left": 156,
+      "bottom": 464,
+      "right": 390,
+      "top": 489,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 159,
+      "bottom": 431,
+      "right": 215,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 445,
+      "bottom": 370,
+      "right": 527,
+      "top": 399,
+      "page": 0
+    },
+    {
+      "text": "92.80",
+      "left": 757,
+      "bottom": 371,
+      "right": 835,
+      "top": 397,
+      "page": 0
+    },
+    {
+      "text": "GRAND",
+      "left": 355,
+      "bottom": 319,
+      "right": 527,
+      "top": 349,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 355,
+      "bottom": 319,
+      "right": 527,
+      "top": 349,
+      "page": 0
+    },
+    {
+      "text": "92.80",
+      "left": 756,
+      "bottom": 321,
+      "right": 836,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 313,
+      "bottom": 275,
+      "right": 530,
+      "top": 305,
+      "page": 0
+    },
+    {
+      "text": "RECEIVED:",
+      "left": 313,
+      "bottom": 275,
+      "right": 530,
+      "top": 305,
+      "page": 0
+    },
+    {
+      "text": "100.00",
+      "left": 744,
+      "bottom": 278,
+      "right": 834,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "CHANGE:",
+      "left": 408,
+      "bottom": 229,
+      "right": 533,
+      "top": 260,
+      "page": 0
+    },
+    {
+      "text": "7.20",
+      "left": 775,
+      "bottom": 231,
+      "right": 834,
+      "top": 261,
+      "page": 0
+    },
+    {
+      "text": "AVERAGE/PAX(S):",
+      "left": 270,
+      "bottom": 161,
+      "right": 537,
+      "top": 192,
+      "page": 0
+    },
+    {
+      "text": "23.20",
+      "left": 754,
+      "bottom": 162,
+      "right": 835,
+      "top": 193,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 252,
+      "bottom": 77,
+      "right": 676,
+      "top": 109,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 252,
+      "bottom": 77,
+      "right": 676,
+      "top": 109,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 252,
+      "bottom": 77,
+      "right": 676,
+      "top": 109,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 252,
+      "bottom": 77,
+      "right": 676,
+      "top": 109,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 252,
+      "bottom": 77,
+      "right": 676,
+      "top": 109,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "image_path": "data/test/X51007846361.jpg",
+  "text": "118 MJ MOOKATA HOUSE NO.7G, JALAN PERMAS 11, BANDAR BARU PERMAS JAYA, 81750 MASAI, JOHOR. +6017-4130144 DATE: 11-06-2018 07:23:28 PM TABLE NO.: 12 TAX INVOICE (RECEIPT NO.: REC-003763) QTY ITEM PRICE TOTAL (RM) (RM) 1X 1X 1X 1X 1X 2X 1X SET B - SOUP HERBAL CHICKEN SALTED EGG DUMPLINGS THAI COFFEE BEER (C) LUO HAN GUO 48.00 5.00 5.00 5.00 4.90 16.00 2.50 48.00 5.00 5.00 5.00 4.90 32.00 2.50 TOTAL 102.40 BEF. ROUNDING 102.40 CHANGE 0.00 THANK YOU & PLEASE COME AGAIN [ WWW.FACEBOOK.COM/118MJMOOKATAHOUSE ]",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "118",
+      "left": 2014,
+      "bottom": 5206,
+      "right": 3240,
+      "top": 5301,
+      "page": 0
+    },
+    {
+      "text": "MJ",
+      "left": 2014,
+      "bottom": 5206,
+      "right": 3240,
+      "top": 5301,
+      "page": 0
+    },
+    {
+      "text": "MOOKATA",
+      "left": 2014,
+      "bottom": 5206,
+      "right": 3240,
+      "top": 5301,
+      "page": 0
+    },
+    {
+      "text": "HOUSE",
+      "left": 2014,
+      "bottom": 5206,
+      "right": 3240,
+      "top": 5301,
+      "page": 0
+    },
+    {
+      "text": "NO.7G,",
+      "left": 2194,
+      "bottom": 5099,
+      "right": 3046,
+      "top": 5179,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 2194,
+      "bottom": 5099,
+      "right": 3046,
+      "top": 5179,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 2194,
+      "bottom": 5099,
+      "right": 3046,
+      "top": 5179,
+      "page": 0
+    },
+    {
+      "text": "11,",
+      "left": 2194,
+      "bottom": 5099,
+      "right": 3046,
+      "top": 5179,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 2171,
+      "bottom": 5002,
+      "right": 3065,
+      "top": 5076,
+      "page": 0
+    },
+    {
+      "text": "BARU",
+      "left": 2171,
+      "bottom": 5002,
+      "right": 3065,
+      "top": 5076,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 2171,
+      "bottom": 5002,
+      "right": 3065,
+      "top": 5076,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 2171,
+      "bottom": 5002,
+      "right": 3065,
+      "top": 5076,
+      "page": 0
+    },
+    {
+      "text": "81750",
+      "left": 2280,
+      "bottom": 4916,
+      "right": 2955,
+      "top": 4980,
+      "page": 0
+    },
+    {
+      "text": "MASAI,",
+      "left": 2280,
+      "bottom": 4916,
+      "right": 2955,
+      "top": 4980,
+      "page": 0
+    },
+    {
+      "text": "JOHOR.",
+      "left": 2280,
+      "bottom": 4916,
+      "right": 2955,
+      "top": 4980,
+      "page": 0
+    },
+    {
+      "text": "+6017-4130144",
+      "left": 2347,
+      "bottom": 4828,
+      "right": 2906,
+      "top": 4886,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 2111,
+      "bottom": 4721,
+      "right": 3126,
+      "top": 4801,
+      "page": 0
+    },
+    {
+      "text": "11-06-2018",
+      "left": 2111,
+      "bottom": 4721,
+      "right": 3126,
+      "top": 4801,
+      "page": 0
+    },
+    {
+      "text": "07:23:28",
+      "left": 2111,
+      "bottom": 4721,
+      "right": 3126,
+      "top": 4801,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 2111,
+      "bottom": 4721,
+      "right": 3126,
+      "top": 4801,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 2329,
+      "bottom": 4604,
+      "right": 2921,
+      "top": 4694,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 2329,
+      "bottom": 4604,
+      "right": 2921,
+      "top": 4694,
+      "page": 0
+    },
+    {
+      "text": "12",
+      "left": 2329,
+      "bottom": 4604,
+      "right": 2921,
+      "top": 4694,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 2280,
+      "bottom": 4479,
+      "right": 2968,
+      "top": 4575,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 2280,
+      "bottom": 4479,
+      "right": 2968,
+      "top": 4575,
+      "page": 0
+    },
+    {
+      "text": "(RECEIPT",
+      "left": 2176,
+      "bottom": 4367,
+      "right": 3072,
+      "top": 4446,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 2176,
+      "bottom": 4367,
+      "right": 3072,
+      "top": 4446,
+      "page": 0
+    },
+    {
+      "text": "REC-003763)",
+      "left": 2176,
+      "bottom": 4367,
+      "right": 3072,
+      "top": 4446,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1685,
+      "bottom": 4278,
+      "right": 1839,
+      "top": 4346,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1916,
+      "bottom": 4275,
+      "right": 2096,
+      "top": 4354,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 2676,
+      "bottom": 4282,
+      "right": 2904,
+      "top": 4359,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2994,
+      "bottom": 4288,
+      "right": 3235,
+      "top": 4362,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 2742,
+      "bottom": 4188,
+      "right": 2901,
+      "top": 4274,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 3068,
+      "bottom": 4192,
+      "right": 3226,
+      "top": 4272,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1684,
+      "bottom": 4070,
+      "right": 1776,
+      "top": 4143,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1692,
+      "bottom": 3867,
+      "right": 1772,
+      "top": 3931,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1702,
+      "bottom": 3669,
+      "right": 1775,
+      "top": 3727,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1696,
+      "bottom": 3443,
+      "right": 1775,
+      "top": 3513,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1695,
+      "bottom": 3327,
+      "right": 1782,
+      "top": 3388,
+      "page": 0
+    },
+    {
+      "text": "2X",
+      "left": 1692,
+      "bottom": 3121,
+      "right": 1772,
+      "top": 3182,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1695,
+      "bottom": 2995,
+      "right": 1775,
+      "top": 3063,
+      "page": 0
+    },
+    {
+      "text": "SET",
+      "left": 2374,
+      "bottom": 4082,
+      "right": 2499,
+      "top": 4150,
+      "page": 0
+    },
+    {
+      "text": "B",
+      "left": 1913,
+      "bottom": 3984,
+      "right": 2203,
+      "top": 4060,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 1913,
+      "bottom": 3984,
+      "right": 2203,
+      "top": 4060,
+      "page": 0
+    },
+    {
+      "text": "SOUP",
+      "left": 1913,
+      "bottom": 3984,
+      "right": 2203,
+      "top": 4060,
+      "page": 0
+    },
+    {
+      "text": "HERBAL",
+      "left": 2184,
+      "bottom": 3867,
+      "right": 2406,
+      "top": 3944,
+      "page": 0
+    },
+    {
+      "text": "CHICKEN",
+      "left": 1914,
+      "bottom": 3784,
+      "right": 2191,
+      "top": 3848,
+      "page": 0
+    },
+    {
+      "text": "SALTED",
+      "left": 2274,
+      "bottom": 3669,
+      "right": 2488,
+      "top": 3733,
+      "page": 0
+    },
+    {
+      "text": "EGG",
+      "left": 1910,
+      "bottom": 3572,
+      "right": 2423,
+      "top": 3648,
+      "page": 0
+    },
+    {
+      "text": "DUMPLINGS",
+      "left": 1910,
+      "bottom": 3572,
+      "right": 2423,
+      "top": 3648,
+      "page": 0
+    },
+    {
+      "text": "THAI",
+      "left": 2269,
+      "bottom": 3338,
+      "right": 2421,
+      "top": 3403,
+      "page": 0
+    },
+    {
+      "text": "COFFEE",
+      "left": 1916,
+      "bottom": 3249,
+      "right": 2131,
+      "top": 3307,
+      "page": 0
+    },
+    {
+      "text": "BEER",
+      "left": 1914,
+      "bottom": 3116,
+      "right": 2235,
+      "top": 3193,
+      "page": 0
+    },
+    {
+      "text": "(C)",
+      "left": 1914,
+      "bottom": 3116,
+      "right": 2235,
+      "top": 3193,
+      "page": 0
+    },
+    {
+      "text": "LUO",
+      "left": 2279,
+      "bottom": 3000,
+      "right": 2400,
+      "top": 3063,
+      "page": 0
+    },
+    {
+      "text": "HAN",
+      "left": 1919,
+      "bottom": 2913,
+      "right": 2211,
+      "top": 2976,
+      "page": 0
+    },
+    {
+      "text": "GUO",
+      "left": 1919,
+      "bottom": 2913,
+      "right": 2211,
+      "top": 2976,
+      "page": 0
+    },
+    {
+      "text": "48.00",
+      "left": 2714,
+      "bottom": 4083,
+      "right": 2905,
+      "top": 4155,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 2757,
+      "bottom": 3875,
+      "right": 2902,
+      "top": 3945,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 2757,
+      "bottom": 3677,
+      "right": 2902,
+      "top": 3737,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 2755,
+      "bottom": 3467,
+      "right": 2900,
+      "top": 3527,
+      "page": 0
+    },
+    {
+      "text": "4.90",
+      "left": 2755,
+      "bottom": 3336,
+      "right": 2900,
+      "top": 3401,
+      "page": 0
+    },
+    {
+      "text": "16.00",
+      "left": 2716,
+      "bottom": 3135,
+      "right": 2902,
+      "top": 3195,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 2750,
+      "bottom": 3005,
+      "right": 2902,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "48.00",
+      "left": 3038,
+      "bottom": 4085,
+      "right": 3231,
+      "top": 4155,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 3083,
+      "bottom": 3882,
+      "right": 3238,
+      "top": 3947,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 3079,
+      "bottom": 3674,
+      "right": 3229,
+      "top": 3744,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 3086,
+      "bottom": 3469,
+      "right": 3229,
+      "top": 3529,
+      "page": 0
+    },
+    {
+      "text": "4.90",
+      "left": 3093,
+      "bottom": 3336,
+      "right": 3238,
+      "top": 3408,
+      "page": 0
+    },
+    {
+      "text": "32.00",
+      "left": 3047,
+      "bottom": 3134,
+      "right": 3224,
+      "top": 3198,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 3083,
+      "bottom": 3009,
+      "right": 3230,
+      "top": 3077,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1911,
+      "bottom": 2766,
+      "right": 2078,
+      "top": 2831,
+      "page": 0
+    },
+    {
+      "text": "102.40",
+      "left": 3011,
+      "bottom": 2780,
+      "right": 3231,
+      "top": 2843,
+      "page": 0
+    },
+    {
+      "text": "BEF.",
+      "left": 1916,
+      "bottom": 2665,
+      "right": 2393,
+      "top": 2738,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 1916,
+      "bottom": 2665,
+      "right": 2393,
+      "top": 2738,
+      "page": 0
+    },
+    {
+      "text": "102.40",
+      "left": 3009,
+      "bottom": 2685,
+      "right": 3234,
+      "top": 2753,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1916,
+      "bottom": 2551,
+      "right": 2206,
+      "top": 2645,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 3064,
+      "bottom": 2584,
+      "right": 3228,
+      "top": 2647,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 2069,
+      "bottom": 2333,
+      "right": 3178,
+      "top": 2408,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 2069,
+      "bottom": 2333,
+      "right": 3178,
+      "top": 2408,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 2069,
+      "bottom": 2333,
+      "right": 3178,
+      "top": 2408,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 2069,
+      "bottom": 2333,
+      "right": 3178,
+      "top": 2408,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 2069,
+      "bottom": 2333,
+      "right": 3178,
+      "top": 2408,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 2069,
+      "bottom": 2333,
+      "right": 3178,
+      "top": 2408,
+      "page": 0
+    },
+    {
+      "text": "[",
+      "left": 1882,
+      "bottom": 2238,
+      "right": 3366,
+      "top": 2325,
+      "page": 0
+    },
+    {
+      "text": "WWW.FACEBOOK.COM/118MJMOOKATAHOUSE",
+      "left": 1882,
+      "bottom": 2238,
+      "right": 3366,
+      "top": 2325,
+      "page": 0
+    },
+    {
+      "text": "]",
+      "left": 1882,
+      "bottom": 2238,
+      "right": 3366,
+      "top": 2325,
+      "page": 0
+    }
+  ]
+}

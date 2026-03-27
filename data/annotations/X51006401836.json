@@ -1,0 +1,680 @@
+{
+  "image_path": "train/X51006401836.jpg",
+  "text": "FIVE STAR CASH & CARRY (1365663-P) G.23 & G.22, PLAZA SERI SETIA, NO.1 JALAN SS 9/1, 47300 PJ, SELANGOR. TEL/FAX : 603-7877 9712 (POS 3) (GST NO.: 000610435072) TAX INVOICE RECEIPT NO.[00522899] 19/01/17 10:48 15755 X 2 19.80 S [MAP]KISMIS 500GM @ 9.90 QUANTITY OUT : 2 NET TOTAL : 19.80 CASH : 50.00 CHANGE : 30.20 GST SUMMARY AMOUNT(RM) TAX(RM) S = 6% 18.68 1.12 Z = 0% 0.00 0.00 THANK YOU AND DO VISIT US AGAIN CASHIER [P.NISANTHI] MACHINE [003] [19/01/17] [10:49]",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "FIVE",
+      "left": 116,
+      "bottom": 1004,
+      "right": 591,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "STAR",
+      "left": 116,
+      "bottom": 1004,
+      "right": 591,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 116,
+      "bottom": 1004,
+      "right": 591,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 116,
+      "bottom": 1004,
+      "right": 591,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "CARRY",
+      "left": 116,
+      "bottom": 1004,
+      "right": 591,
+      "top": 1039,
+      "page": 0
+    },
+    {
+      "text": "(1365663-P)",
+      "left": 255,
+      "bottom": 965,
+      "right": 417,
+      "top": 997,
+      "page": 0
+    },
+    {
+      "text": "G.23",
+      "left": 116,
+      "bottom": 924,
+      "right": 568,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 116,
+      "bottom": 924,
+      "right": 568,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "G.22,",
+      "left": 116,
+      "bottom": 924,
+      "right": 568,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "PLAZA",
+      "left": 116,
+      "bottom": 924,
+      "right": 568,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "SERI",
+      "left": 116,
+      "bottom": 924,
+      "right": 568,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "SETIA,",
+      "left": 116,
+      "bottom": 924,
+      "right": 568,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "NO.1",
+      "left": 57,
+      "bottom": 884,
+      "right": 630,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 57,
+      "bottom": 884,
+      "right": 630,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "SS",
+      "left": 57,
+      "bottom": 884,
+      "right": 630,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "9/1,",
+      "left": 57,
+      "bottom": 884,
+      "right": 630,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "47300",
+      "left": 57,
+      "bottom": 884,
+      "right": 630,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "PJ,",
+      "left": 57,
+      "bottom": 884,
+      "right": 630,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR.",
+      "left": 57,
+      "bottom": 884,
+      "right": 630,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "TEL/FAX",
+      "left": 89,
+      "bottom": 848,
+      "right": 435,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 89,
+      "bottom": 848,
+      "right": 435,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "603-7877",
+      "left": 89,
+      "bottom": 848,
+      "right": 435,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "9712",
+      "left": 89,
+      "bottom": 848,
+      "right": 435,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "(POS",
+      "left": 497,
+      "bottom": 849,
+      "right": 600,
+      "top": 880,
+      "page": 0
+    },
+    {
+      "text": "3)",
+      "left": 497,
+      "bottom": 849,
+      "right": 600,
+      "top": 880,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 164,
+      "bottom": 804,
+      "right": 508,
+      "top": 837,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 164,
+      "bottom": 804,
+      "right": 508,
+      "top": 837,
+      "page": 0
+    },
+    {
+      "text": "000610435072)",
+      "left": 164,
+      "bottom": 804,
+      "right": 508,
+      "top": 837,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 180,
+      "bottom": 727,
+      "right": 509,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 180,
+      "bottom": 727,
+      "right": 509,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 44,
+      "bottom": 682,
+      "right": 357,
+      "top": 717,
+      "page": 0
+    },
+    {
+      "text": "NO.[00522899]",
+      "left": 44,
+      "bottom": 682,
+      "right": 357,
+      "top": 717,
+      "page": 0
+    },
+    {
+      "text": "19/01/17",
+      "left": 437,
+      "bottom": 687,
+      "right": 649,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "10:48",
+      "left": 437,
+      "bottom": 687,
+      "right": 649,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "15755",
+      "left": 43,
+      "bottom": 650,
+      "right": 119,
+      "top": 677,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 316,
+      "bottom": 649,
+      "right": 331,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 420,
+      "bottom": 647,
+      "right": 437,
+      "top": 674,
+      "page": 0
+    },
+    {
+      "text": "19.80",
+      "left": 543,
+      "bottom": 648,
+      "right": 646,
+      "top": 677,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 543,
+      "bottom": 648,
+      "right": 646,
+      "top": 677,
+      "page": 0
+    },
+    {
+      "text": "[MAP]KISMIS",
+      "left": 44,
+      "bottom": 604,
+      "right": 406,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "500GM",
+      "left": 44,
+      "bottom": 604,
+      "right": 406,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 44,
+      "bottom": 604,
+      "right": 406,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 44,
+      "bottom": 604,
+      "right": 406,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "QUANTITY",
+      "left": 43,
+      "bottom": 525,
+      "right": 284,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": "OUT",
+      "left": 43,
+      "bottom": 525,
+      "right": 284,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 43,
+      "bottom": 525,
+      "right": 284,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 43,
+      "bottom": 525,
+      "right": 284,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": "NET",
+      "left": 134,
+      "bottom": 448,
+      "right": 222,
+      "top": 478,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 256,
+      "bottom": 447,
+      "right": 434,
+      "top": 475,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 256,
+      "bottom": 447,
+      "right": 434,
+      "top": 475,
+      "page": 0
+    },
+    {
+      "text": "19.80",
+      "left": 501,
+      "bottom": 447,
+      "right": 643,
+      "top": 475,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 286,
+      "bottom": 406,
+      "right": 434,
+      "top": 433,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 286,
+      "bottom": 406,
+      "right": 434,
+      "top": 433,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 494,
+      "bottom": 407,
+      "right": 645,
+      "top": 434,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 224,
+      "bottom": 366,
+      "right": 433,
+      "top": 396,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 224,
+      "bottom": 366,
+      "right": 433,
+      "top": 396,
+      "page": 0
+    },
+    {
+      "text": "30.20",
+      "left": 495,
+      "bottom": 366,
+      "right": 646,
+      "top": 395,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 41,
+      "bottom": 284,
+      "right": 209,
+      "top": 319,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 41,
+      "bottom": 284,
+      "right": 209,
+      "top": 319,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 254,
+      "bottom": 282,
+      "right": 403,
+      "top": 315,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 497,
+      "bottom": 282,
+      "right": 600,
+      "top": 315,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 71,
+      "bottom": 251,
+      "right": 162,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 71,
+      "bottom": 251,
+      "right": 162,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 71,
+      "bottom": 251,
+      "right": 162,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "18.68",
+      "left": 330,
+      "bottom": 247,
+      "right": 405,
+      "top": 274,
+      "page": 0
+    },
+    {
+      "text": "1.12",
+      "left": 543,
+      "bottom": 249,
+      "right": 602,
+      "top": 275,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 73,
+      "bottom": 210,
+      "right": 165,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 73,
+      "bottom": 210,
+      "right": 165,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 73,
+      "bottom": 210,
+      "right": 165,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 346,
+      "bottom": 208,
+      "right": 406,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 541,
+      "bottom": 208,
+      "right": 601,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 88,
+      "bottom": 169,
+      "right": 559,
+      "top": 199,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 88,
+      "bottom": 169,
+      "right": 559,
+      "top": 199,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 88,
+      "bottom": 169,
+      "right": 559,
+      "top": 199,
+      "page": 0
+    },
+    {
+      "text": "DO",
+      "left": 88,
+      "bottom": 169,
+      "right": 559,
+      "top": 199,
+      "page": 0
+    },
+    {
+      "text": "VISIT",
+      "left": 88,
+      "bottom": 169,
+      "right": 559,
+      "top": 199,
+      "page": 0
+    },
+    {
+      "text": "US",
+      "left": 88,
+      "bottom": 169,
+      "right": 559,
+      "top": 199,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 88,
+      "bottom": 169,
+      "right": 559,
+      "top": 199,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 43,
+      "bottom": 84,
+      "right": 342,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "[P.NISANTHI]",
+      "left": 43,
+      "bottom": 84,
+      "right": 342,
+      "top": 119,
+      "page": 0
+    },
+    {
+      "text": "MACHINE",
+      "left": 450,
+      "bottom": 82,
+      "right": 645,
+      "top": 115,
+      "page": 0
+    },
+    {
+      "text": "[003]",
+      "left": 450,
+      "bottom": 82,
+      "right": 645,
+      "top": 115,
+      "page": 0
+    },
+    {
+      "text": "[19/01/17]",
+      "left": 44,
+      "bottom": 40,
+      "right": 313,
+      "top": 80,
+      "page": 0
+    },
+    {
+      "text": "[10:49]",
+      "left": 44,
+      "bottom": 40,
+      "right": 313,
+      "top": 80,
+      "page": 0
+    }
+  ]
+}

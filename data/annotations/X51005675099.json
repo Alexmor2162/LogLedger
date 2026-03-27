@@ -1,0 +1,904 @@
+{
+  "image_path": "data/test/X51005675099.jpg",
+  "text": "SUPER TERMINAL SDN BHD (1150024-H) TAX INVOICE NO. 18 & 19, TAMAN CITY, JALAN KUCHING, 52100 KUALA LUMPUR TEL: +603-6251 2293 GST ID NO: 000180269056 PLATE NO.: 1. LED 11 SIGNAL 1X55.00 58.30 SR 2. KZ SIGNAL CONDENSOR (KOZI) 12V (MODEL:SC1201)(MT) 1X18.00 19.08 SR - - 3. YAMLUBE (SEMI) MOTOR OIL 1 X 30.00 - 31.80 SR 4. OIL FILTER LC135 1 X 13.00 - 13.78 SR 5. BULB SIGNAL 12V8 RXZ G18.5 1 X 3.00 - 3.18 SR 6. NUMBER PLASTIC 6 X 1.00 - 6.36 SR TOTAL SALES INCLUSIVE GST @6% 132.50 CASH 132.50 CHANGE 0.00 GST SUMMARY AMOUNT(RM) TAX(RM) SR @ 6% 125.00 7.50 INV NO: CS-1801-00883DATE : 20/01/2018",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SUPER",
+      "left": 66,
+      "bottom": 1577,
+      "right": 642,
+      "top": 1625,
+      "page": 0
+    },
+    {
+      "text": "TERMINAL",
+      "left": 66,
+      "bottom": 1577,
+      "right": 642,
+      "top": 1625,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 66,
+      "bottom": 1577,
+      "right": 642,
+      "top": 1625,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 66,
+      "bottom": 1577,
+      "right": 642,
+      "top": 1625,
+      "page": 0
+    },
+    {
+      "text": "(1150024-H)",
+      "left": 62,
+      "bottom": 1517,
+      "right": 377,
+      "top": 1572,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 56,
+      "bottom": 1457,
+      "right": 390,
+      "top": 1506,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 56,
+      "bottom": 1457,
+      "right": 390,
+      "top": 1506,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 62,
+      "bottom": 1396,
+      "right": 679,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "18",
+      "left": 62,
+      "bottom": 1396,
+      "right": 679,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 62,
+      "bottom": 1396,
+      "right": 679,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "19,",
+      "left": 62,
+      "bottom": 1396,
+      "right": 679,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 62,
+      "bottom": 1396,
+      "right": 679,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "CITY,",
+      "left": 62,
+      "bottom": 1396,
+      "right": 679,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 62,
+      "bottom": 1396,
+      "right": 679,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "KUCHING,",
+      "left": 62,
+      "bottom": 1396,
+      "right": 679,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "52100",
+      "left": 65,
+      "bottom": 1361,
+      "right": 386,
+      "top": 1398,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 65,
+      "bottom": 1361,
+      "right": 386,
+      "top": 1398,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 65,
+      "bottom": 1361,
+      "right": 386,
+      "top": 1398,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 62,
+      "bottom": 1315,
+      "right": 137,
+      "top": 1352,
+      "page": 0
+    },
+    {
+      "text": "+603-6251",
+      "left": 168,
+      "bottom": 1312,
+      "right": 429,
+      "top": 1349,
+      "page": 0
+    },
+    {
+      "text": "2293",
+      "left": 168,
+      "bottom": 1312,
+      "right": 429,
+      "top": 1349,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 65,
+      "bottom": 1268,
+      "right": 484,
+      "top": 1303,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 65,
+      "bottom": 1268,
+      "right": 484,
+      "top": 1303,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 65,
+      "bottom": 1268,
+      "right": 484,
+      "top": 1303,
+      "page": 0
+    },
+    {
+      "text": "000180269056",
+      "left": 65,
+      "bottom": 1268,
+      "right": 484,
+      "top": 1303,
+      "page": 0
+    },
+    {
+      "text": "PLATE",
+      "left": 68,
+      "bottom": 1197,
+      "right": 244,
+      "top": 1232,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 68,
+      "bottom": 1197,
+      "right": 244,
+      "top": 1232,
+      "page": 0
+    },
+    {
+      "text": "1.",
+      "left": 82,
+      "bottom": 1138,
+      "right": 353,
+      "top": 1170,
+      "page": 0
+    },
+    {
+      "text": "LED",
+      "left": 82,
+      "bottom": 1138,
+      "right": 353,
+      "top": 1170,
+      "page": 0
+    },
+    {
+      "text": "11",
+      "left": 82,
+      "bottom": 1138,
+      "right": 353,
+      "top": 1170,
+      "page": 0
+    },
+    {
+      "text": "SIGNAL",
+      "left": 82,
+      "bottom": 1138,
+      "right": 353,
+      "top": 1170,
+      "page": 0
+    },
+    {
+      "text": "1X55.00",
+      "left": 118,
+      "bottom": 1089,
+      "right": 272,
+      "top": 1124,
+      "page": 0
+    },
+    {
+      "text": "58.30",
+      "left": 702,
+      "bottom": 1093,
+      "right": 791,
+      "top": 1123,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 831,
+      "bottom": 1091,
+      "right": 873,
+      "top": 1124,
+      "page": 0
+    },
+    {
+      "text": "2.",
+      "left": 72,
+      "bottom": 1039,
+      "right": 676,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "KZ",
+      "left": 72,
+      "bottom": 1039,
+      "right": 676,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "SIGNAL",
+      "left": 72,
+      "bottom": 1039,
+      "right": 676,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "CONDENSOR",
+      "left": 72,
+      "bottom": 1039,
+      "right": 676,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "(KOZI)",
+      "left": 72,
+      "bottom": 1039,
+      "right": 676,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "12V",
+      "left": 72,
+      "bottom": 1039,
+      "right": 676,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "(MODEL:SC1201)(MT)",
+      "left": 115,
+      "bottom": 993,
+      "right": 459,
+      "top": 1036,
+      "page": 0
+    },
+    {
+      "text": "1X18.00",
+      "left": 120,
+      "bottom": 952,
+      "right": 273,
+      "top": 987,
+      "page": 0
+    },
+    {
+      "text": "19.08",
+      "left": 700,
+      "bottom": 956,
+      "right": 794,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 830,
+      "bottom": 959,
+      "right": 875,
+      "top": 986,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 536,
+      "bottom": 1098,
+      "right": 553,
+      "top": 1108,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 537,
+      "bottom": 962,
+      "right": 556,
+      "top": 974,
+      "page": 0
+    },
+    {
+      "text": "3.",
+      "left": 75,
+      "bottom": 907,
+      "right": 573,
+      "top": 940,
+      "page": 0
+    },
+    {
+      "text": "YAMLUBE",
+      "left": 75,
+      "bottom": 907,
+      "right": 573,
+      "top": 940,
+      "page": 0
+    },
+    {
+      "text": "(SEMI)",
+      "left": 75,
+      "bottom": 907,
+      "right": 573,
+      "top": 940,
+      "page": 0
+    },
+    {
+      "text": "MOTOR",
+      "left": 75,
+      "bottom": 907,
+      "right": 573,
+      "top": 940,
+      "page": 0
+    },
+    {
+      "text": "OIL",
+      "left": 75,
+      "bottom": 907,
+      "right": 573,
+      "top": 940,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 117,
+      "bottom": 863,
+      "right": 270,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 117,
+      "bottom": 863,
+      "right": 270,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "30.00",
+      "left": 117,
+      "bottom": 863,
+      "right": 270,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 537,
+      "bottom": 870,
+      "right": 549,
+      "top": 883,
+      "page": 0
+    },
+    {
+      "text": "31.80",
+      "left": 696,
+      "bottom": 860,
+      "right": 791,
+      "top": 895,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 830,
+      "bottom": 860,
+      "right": 876,
+      "top": 893,
+      "page": 0
+    },
+    {
+      "text": "4.",
+      "left": 73,
+      "bottom": 816,
+      "right": 396,
+      "top": 846,
+      "page": 0
+    },
+    {
+      "text": "OIL",
+      "left": 73,
+      "bottom": 816,
+      "right": 396,
+      "top": 846,
+      "page": 0
+    },
+    {
+      "text": "FILTER",
+      "left": 73,
+      "bottom": 816,
+      "right": 396,
+      "top": 846,
+      "page": 0
+    },
+    {
+      "text": "LC135",
+      "left": 73,
+      "bottom": 816,
+      "right": 396,
+      "top": 846,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 122,
+      "bottom": 767,
+      "right": 269,
+      "top": 800,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 122,
+      "bottom": 767,
+      "right": 269,
+      "top": 800,
+      "page": 0
+    },
+    {
+      "text": "13.00",
+      "left": 122,
+      "bottom": 767,
+      "right": 269,
+      "top": 800,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 534,
+      "bottom": 775,
+      "right": 554,
+      "top": 787,
+      "page": 0
+    },
+    {
+      "text": "13.78",
+      "left": 702,
+      "bottom": 767,
+      "right": 800,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 830,
+      "bottom": 765,
+      "right": 878,
+      "top": 800,
+      "page": 0
+    },
+    {
+      "text": "5.",
+      "left": 75,
+      "bottom": 731,
+      "right": 581,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "BULB",
+      "left": 75,
+      "bottom": 731,
+      "right": 581,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "SIGNAL",
+      "left": 75,
+      "bottom": 731,
+      "right": 581,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "12V8",
+      "left": 75,
+      "bottom": 731,
+      "right": 581,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "RXZ",
+      "left": 75,
+      "bottom": 731,
+      "right": 581,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "G18.5",
+      "left": 75,
+      "bottom": 731,
+      "right": 581,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 122,
+      "bottom": 688,
+      "right": 249,
+      "top": 721,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 122,
+      "bottom": 688,
+      "right": 249,
+      "top": 721,
+      "page": 0
+    },
+    {
+      "text": "3.00",
+      "left": 122,
+      "bottom": 688,
+      "right": 249,
+      "top": 721,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 536,
+      "bottom": 694,
+      "right": 553,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": "3.18",
+      "left": 716,
+      "bottom": 689,
+      "right": 791,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 830,
+      "bottom": 686,
+      "right": 875,
+      "top": 719,
+      "page": 0
+    },
+    {
+      "text": "6.",
+      "left": 73,
+      "bottom": 639,
+      "right": 391,
+      "top": 672,
+      "page": 0
+    },
+    {
+      "text": "NUMBER",
+      "left": 73,
+      "bottom": 639,
+      "right": 391,
+      "top": 672,
+      "page": 0
+    },
+    {
+      "text": "PLASTIC",
+      "left": 73,
+      "bottom": 639,
+      "right": 391,
+      "top": 672,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 118,
+      "bottom": 594,
+      "right": 249,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 118,
+      "bottom": 594,
+      "right": 249,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 118,
+      "bottom": 594,
+      "right": 249,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 536,
+      "bottom": 599,
+      "right": 552,
+      "top": 615,
+      "page": 0
+    },
+    {
+      "text": "6.36",
+      "left": 714,
+      "bottom": 594,
+      "right": 789,
+      "top": 624,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 828,
+      "bottom": 591,
+      "right": 873,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 36,
+      "bottom": 535,
+      "right": 511,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 36,
+      "bottom": 535,
+      "right": 511,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 36,
+      "bottom": 535,
+      "right": 511,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 36,
+      "bottom": 535,
+      "right": 511,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "@6%",
+      "left": 36,
+      "bottom": 535,
+      "right": 511,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "132.50",
+      "left": 689,
+      "bottom": 535,
+      "right": 793,
+      "top": 565,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 356,
+      "bottom": 450,
+      "right": 450,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "132.50",
+      "left": 687,
+      "bottom": 448,
+      "right": 789,
+      "top": 481,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 358,
+      "bottom": 402,
+      "right": 492,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 716,
+      "bottom": 400,
+      "right": 789,
+      "top": 430,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 39,
+      "bottom": 340,
+      "right": 258,
+      "top": 375,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 39,
+      "bottom": 340,
+      "right": 258,
+      "top": 375,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 375,
+      "bottom": 341,
+      "right": 580,
+      "top": 381,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 712,
+      "bottom": 343,
+      "right": 850,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 43,
+      "bottom": 296,
+      "right": 191,
+      "top": 335,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 43,
+      "bottom": 296,
+      "right": 191,
+      "top": 335,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 43,
+      "bottom": 296,
+      "right": 191,
+      "top": 335,
+      "page": 0
+    },
+    {
+      "text": "125.00",
+      "left": 471,
+      "bottom": 300,
+      "right": 578,
+      "top": 332,
+      "page": 0
+    },
+    {
+      "text": "7.50",
+      "left": 774,
+      "bottom": 298,
+      "right": 852,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 42,
+      "bottom": 182,
+      "right": 173,
+      "top": 212,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 42,
+      "bottom": 182,
+      "right": 173,
+      "top": 212,
+      "page": 0
+    },
+    {
+      "text": "CS-1801-00883DATE",
+      "left": 192,
+      "bottom": 182,
+      "right": 516,
+      "top": 214,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 192,
+      "bottom": 182,
+      "right": 516,
+      "top": 214,
+      "page": 0
+    },
+    {
+      "text": "20/01/2018",
+      "left": 543,
+      "bottom": 180,
+      "right": 725,
+      "top": 210,
+      "page": 0
+    }
+  ]
+}

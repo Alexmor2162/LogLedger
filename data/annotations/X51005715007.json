@@ -1,0 +1,864 @@
+{
+  "image_path": "data/test/X51005715007.jpg",
+  "text": "3-1708032 KAISON FURNISHING SDN BHD LOT NO. L3-012, LEVEL 3, MYTOWN SHOPPING CENTRE, NO. 6, JALAN COCHRANE, SEKSYEN 90 55100 KUALA LUMPUR. CO. REG NO. (761834-D) GST REG NO. 001813975040 TEL: 03 - 92017701 SLIP STAFF: 1710 ATHIRAH TRANS: 1502102697 DATE: 25-03-18 18:34 DESCRIPTION AMOUNT(RM) ITEM NO.: PLASTIC TRAY-GLOSS R PCS 8.90 ITEM NO.: KEYCHAIN - SCARF STA PCS 5.90 SR ITEM NO.: KEYCHAIN - KNIT SCAR PCS 3.90 SR TOTAL RM 18.70 CAHS (MYR) -20.00 CHANGE 1.30 GST% AMT(RM) GST(RM) TOTAL(RM) SR 6 17.64 1.06 18.70 GOODS SOLD ARE NON-CASH REFUNDABLE. EXCHANGE OF GOODS WITHIN 14 DAYS ACCOMPANIED BY ORIGINAL RECEIPT. SR 0000MTW-P2000086706 30000545 30001916 30001918",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "3-1708032",
+      "left": 201,
+      "bottom": 1744,
+      "right": 483,
+      "top": 1807,
+      "page": 0
+    },
+    {
+      "text": "KAISON",
+      "left": 136,
+      "bottom": 1689,
+      "right": 446,
+      "top": 1712,
+      "page": 0
+    },
+    {
+      "text": "FURNISHING",
+      "left": 136,
+      "bottom": 1689,
+      "right": 446,
+      "top": 1712,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 136,
+      "bottom": 1689,
+      "right": 446,
+      "top": 1712,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 136,
+      "bottom": 1689,
+      "right": 446,
+      "top": 1712,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 156,
+      "bottom": 1633,
+      "right": 443,
+      "top": 1660,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 156,
+      "bottom": 1633,
+      "right": 443,
+      "top": 1660,
+      "page": 0
+    },
+    {
+      "text": "L3-012,",
+      "left": 156,
+      "bottom": 1633,
+      "right": 443,
+      "top": 1660,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 156,
+      "bottom": 1633,
+      "right": 443,
+      "top": 1660,
+      "page": 0
+    },
+    {
+      "text": "3,",
+      "left": 156,
+      "bottom": 1633,
+      "right": 443,
+      "top": 1660,
+      "page": 0
+    },
+    {
+      "text": "MYTOWN",
+      "left": 151,
+      "bottom": 1584,
+      "right": 436,
+      "top": 1613,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 151,
+      "bottom": 1584,
+      "right": 436,
+      "top": 1613,
+      "page": 0
+    },
+    {
+      "text": "CENTRE,",
+      "left": 151,
+      "bottom": 1584,
+      "right": 436,
+      "top": 1613,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 163,
+      "bottom": 1533,
+      "right": 432,
+      "top": 1567,
+      "page": 0
+    },
+    {
+      "text": "6,",
+      "left": 163,
+      "bottom": 1533,
+      "right": 432,
+      "top": 1567,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 163,
+      "bottom": 1533,
+      "right": 432,
+      "top": 1567,
+      "page": 0
+    },
+    {
+      "text": "COCHRANE,",
+      "left": 163,
+      "bottom": 1533,
+      "right": 432,
+      "top": 1567,
+      "page": 0
+    },
+    {
+      "text": "SEKSYEN",
+      "left": 239,
+      "bottom": 1485,
+      "right": 371,
+      "top": 1512,
+      "page": 0
+    },
+    {
+      "text": "90",
+      "left": 239,
+      "bottom": 1485,
+      "right": 371,
+      "top": 1512,
+      "page": 0
+    },
+    {
+      "text": "55100",
+      "left": 175,
+      "bottom": 1431,
+      "right": 405,
+      "top": 1465,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 175,
+      "bottom": 1431,
+      "right": 405,
+      "top": 1465,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR.",
+      "left": 175,
+      "bottom": 1431,
+      "right": 405,
+      "top": 1465,
+      "page": 0
+    },
+    {
+      "text": "CO.",
+      "left": 168,
+      "bottom": 1380,
+      "right": 435,
+      "top": 1412,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 168,
+      "bottom": 1380,
+      "right": 435,
+      "top": 1412,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 168,
+      "bottom": 1380,
+      "right": 435,
+      "top": 1412,
+      "page": 0
+    },
+    {
+      "text": "(761834-D)",
+      "left": 168,
+      "bottom": 1380,
+      "right": 435,
+      "top": 1412,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 151,
+      "bottom": 1331,
+      "right": 445,
+      "top": 1361,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 151,
+      "bottom": 1331,
+      "right": 445,
+      "top": 1361,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 151,
+      "bottom": 1331,
+      "right": 445,
+      "top": 1361,
+      "page": 0
+    },
+    {
+      "text": "001813975040",
+      "left": 151,
+      "bottom": 1331,
+      "right": 445,
+      "top": 1361,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 188,
+      "bottom": 1284,
+      "right": 407,
+      "top": 1313,
+      "page": 0
+    },
+    {
+      "text": "03",
+      "left": 188,
+      "bottom": 1284,
+      "right": 407,
+      "top": 1313,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 188,
+      "bottom": 1284,
+      "right": 407,
+      "top": 1313,
+      "page": 0
+    },
+    {
+      "text": "92017701",
+      "left": 188,
+      "bottom": 1284,
+      "right": 407,
+      "top": 1313,
+      "page": 0
+    },
+    {
+      "text": "SLIP",
+      "left": 63,
+      "bottom": 1182,
+      "right": 111,
+      "top": 1209,
+      "page": 0
+    },
+    {
+      "text": "STAFF:",
+      "left": 61,
+      "bottom": 1129,
+      "right": 296,
+      "top": 1163,
+      "page": 0
+    },
+    {
+      "text": "1710",
+      "left": 61,
+      "bottom": 1129,
+      "right": 296,
+      "top": 1163,
+      "page": 0
+    },
+    {
+      "text": "ATHIRAH",
+      "left": 61,
+      "bottom": 1129,
+      "right": 296,
+      "top": 1163,
+      "page": 0
+    },
+    {
+      "text": "TRANS:",
+      "left": 334,
+      "bottom": 1127,
+      "right": 536,
+      "top": 1160,
+      "page": 0
+    },
+    {
+      "text": "1502102697",
+      "left": 334,
+      "bottom": 1127,
+      "right": 536,
+      "top": 1160,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 64,
+      "bottom": 1080,
+      "right": 124,
+      "top": 1107,
+      "page": 0
+    },
+    {
+      "text": "25-03-18",
+      "left": 146,
+      "bottom": 1077,
+      "right": 318,
+      "top": 1108,
+      "page": 0
+    },
+    {
+      "text": "18:34",
+      "left": 146,
+      "bottom": 1077,
+      "right": 318,
+      "top": 1108,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 64,
+      "bottom": 978,
+      "right": 200,
+      "top": 1008,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 381,
+      "bottom": 976,
+      "right": 508,
+      "top": 1009,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 63,
+      "bottom": 878,
+      "right": 172,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 63,
+      "bottom": 878,
+      "right": 172,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "PLASTIC",
+      "left": 53,
+      "bottom": 833,
+      "right": 354,
+      "top": 857,
+      "page": 0
+    },
+    {
+      "text": "TRAY-GLOSS",
+      "left": 53,
+      "bottom": 833,
+      "right": 354,
+      "top": 857,
+      "page": 0
+    },
+    {
+      "text": "R",
+      "left": 53,
+      "bottom": 833,
+      "right": 354,
+      "top": 857,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 53,
+      "bottom": 833,
+      "right": 354,
+      "top": 857,
+      "page": 0
+    },
+    {
+      "text": "8.90",
+      "left": 453,
+      "bottom": 833,
+      "right": 502,
+      "top": 855,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 66,
+      "bottom": 774,
+      "right": 171,
+      "top": 805,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 66,
+      "bottom": 774,
+      "right": 171,
+      "top": 805,
+      "page": 0
+    },
+    {
+      "text": "KEYCHAIN",
+      "left": 57,
+      "bottom": 728,
+      "right": 357,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 57,
+      "bottom": 728,
+      "right": 357,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "SCARF",
+      "left": 57,
+      "bottom": 728,
+      "right": 357,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "STA",
+      "left": 57,
+      "bottom": 728,
+      "right": 357,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 57,
+      "bottom": 728,
+      "right": 357,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "5.90",
+      "left": 449,
+      "bottom": 729,
+      "right": 502,
+      "top": 756,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 511,
+      "bottom": 729,
+      "right": 544,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 66,
+      "bottom": 675,
+      "right": 173,
+      "top": 705,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 66,
+      "bottom": 675,
+      "right": 173,
+      "top": 705,
+      "page": 0
+    },
+    {
+      "text": "KEYCHAIN",
+      "left": 56,
+      "bottom": 629,
+      "right": 350,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 56,
+      "bottom": 629,
+      "right": 350,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "KNIT",
+      "left": 56,
+      "bottom": 629,
+      "right": 350,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "SCAR",
+      "left": 56,
+      "bottom": 629,
+      "right": 350,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 56,
+      "bottom": 629,
+      "right": 350,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "3.90",
+      "left": 452,
+      "bottom": 626,
+      "right": 508,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 516,
+      "bottom": 629,
+      "right": 543,
+      "top": 659,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 64,
+      "bottom": 526,
+      "right": 175,
+      "top": 556,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 64,
+      "bottom": 526,
+      "right": 175,
+      "top": 556,
+      "page": 0
+    },
+    {
+      "text": "18.70",
+      "left": 437,
+      "bottom": 526,
+      "right": 508,
+      "top": 558,
+      "page": 0
+    },
+    {
+      "text": "CAHS",
+      "left": 61,
+      "bottom": 472,
+      "right": 186,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "(MYR)",
+      "left": 61,
+      "bottom": 472,
+      "right": 186,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "-20.00",
+      "left": 429,
+      "bottom": 474,
+      "right": 508,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 64,
+      "bottom": 420,
+      "right": 139,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "1.30",
+      "left": 450,
+      "bottom": 423,
+      "right": 517,
+      "top": 451,
+      "page": 0
+    },
+    {
+      "text": "GST%",
+      "left": 103,
+      "bottom": 326,
+      "right": 159,
+      "top": 355,
+      "page": 0
+    },
+    {
+      "text": "AMT(RM)",
+      "left": 193,
+      "bottom": 323,
+      "right": 287,
+      "top": 355,
+      "page": 0
+    },
+    {
+      "text": "GST(RM)",
+      "left": 321,
+      "bottom": 328,
+      "right": 412,
+      "top": 356,
+      "page": 0
+    },
+    {
+      "text": "TOTAL(RM)",
+      "left": 427,
+      "bottom": 326,
+      "right": 544,
+      "top": 360,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 62,
+      "bottom": 283,
+      "right": 94,
+      "top": 305,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 135,
+      "bottom": 280,
+      "right": 155,
+      "top": 304,
+      "page": 0
+    },
+    {
+      "text": "17.64",
+      "left": 222,
+      "bottom": 279,
+      "right": 282,
+      "top": 307,
+      "page": 0
+    },
+    {
+      "text": "1.06",
+      "left": 360,
+      "bottom": 282,
+      "right": 415,
+      "top": 307,
+      "page": 0
+    },
+    {
+      "text": "18.70",
+      "left": 479,
+      "bottom": 279,
+      "right": 550,
+      "top": 308,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 88,
+      "bottom": 177,
+      "right": 511,
+      "top": 207,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 88,
+      "bottom": 177,
+      "right": 511,
+      "top": 207,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 88,
+      "bottom": 177,
+      "right": 511,
+      "top": 207,
+      "page": 0
+    },
+    {
+      "text": "NON-CASH",
+      "left": 88,
+      "bottom": 177,
+      "right": 511,
+      "top": 207,
+      "page": 0
+    },
+    {
+      "text": "REFUNDABLE.",
+      "left": 88,
+      "bottom": 177,
+      "right": 511,
+      "top": 207,
+      "page": 0
+    },
+    {
+      "text": "EXCHANGE",
+      "left": 114,
+      "bottom": 131,
+      "right": 503,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 114,
+      "bottom": 131,
+      "right": 503,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 114,
+      "bottom": 131,
+      "right": 503,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "WITHIN",
+      "left": 114,
+      "bottom": 131,
+      "right": 503,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "14",
+      "left": 114,
+      "bottom": 131,
+      "right": 503,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "DAYS",
+      "left": 114,
+      "bottom": 131,
+      "right": 503,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "ACCOMPANIED",
+      "left": 111,
+      "bottom": 82,
+      "right": 495,
+      "top": 110,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 111,
+      "bottom": 82,
+      "right": 495,
+      "top": 110,
+      "page": 0
+    },
+    {
+      "text": "ORIGINAL",
+      "left": 111,
+      "bottom": 82,
+      "right": 495,
+      "top": 110,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT.",
+      "left": 111,
+      "bottom": 82,
+      "right": 495,
+      "top": 110,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 507,
+      "bottom": 828,
+      "right": 544,
+      "top": 861,
+      "page": 0
+    },
+    {
+      "text": "0000MTW-P2000086706",
+      "left": 147,
+      "bottom": 1183,
+      "right": 372,
+      "top": 1209,
+      "page": 0
+    },
+    {
+      "text": "30000545",
+      "left": 208,
+      "bottom": 883,
+      "right": 304,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "30001916",
+      "left": 208,
+      "bottom": 779,
+      "right": 306,
+      "top": 805,
+      "page": 0
+    },
+    {
+      "text": "30001918",
+      "left": 208,
+      "bottom": 679,
+      "right": 301,
+      "top": 703,
+      "page": 0
+    }
+  ]
+}

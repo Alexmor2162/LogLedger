@@ -1,0 +1,864 @@
+{
+  "image_path": "data/test/X51006349083.jpg",
+  "text": "CHA FOR TEA 1-1, CENTRAL PARK , JALAN PJU5/13, DATARAN SUNWAY, 47810 KOTA DAMANSARA , SELANGOR GST ID NO:001698439168 TAX INVOICE NO: 1541 DATE : 19/04/2018 14:19 : CASHIER : JESS TABLE: 27 *** RESTAURANT *** DESCRIPTION QTY PRICE B01 - MUSHROOM BR 1 RM12.90 SR D01 - SIZZLING PO 1 RM13.90 SR Q03 - BLACK SUGAR 1 RM11.90 SR P05 - BROWN SUGAR 1 RM4.95 SR * 1 ***ITEM DISCOUNT SUBTOTAL RM 43.65 ROUND+ ROUND- -0.02 GST 6% RM2.62 TOTAL: RM46.25 CASH RM46.25 PAID 100.00 CHANGE : 53.75 GST SUMMARY TAX(RM) AMOUNT(RM) SR=6% 2.62 43.63 THANK YOU , PLEASE COME AGAIN *POWERED BY DINESOFT* WWW.DINESOFT.COM.MY :",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "CHA",
+      "left": 269,
+      "bottom": 1511,
+      "right": 427,
+      "top": 1559,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 269,
+      "bottom": 1511,
+      "right": 427,
+      "top": 1559,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 269,
+      "bottom": 1511,
+      "right": 427,
+      "top": 1559,
+      "page": 0
+    },
+    {
+      "text": "1-1,",
+      "left": 119,
+      "bottom": 1469,
+      "right": 596,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "CENTRAL",
+      "left": 119,
+      "bottom": 1469,
+      "right": 596,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "PARK",
+      "left": 119,
+      "bottom": 1469,
+      "right": 596,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 119,
+      "bottom": 1469,
+      "right": 596,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 119,
+      "bottom": 1469,
+      "right": 596,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "PJU5/13,",
+      "left": 119,
+      "bottom": 1469,
+      "right": 596,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "DATARAN",
+      "left": 85,
+      "bottom": 1437,
+      "right": 607,
+      "top": 1463,
+      "page": 0
+    },
+    {
+      "text": "SUNWAY,",
+      "left": 85,
+      "bottom": 1437,
+      "right": 607,
+      "top": 1463,
+      "page": 0
+    },
+    {
+      "text": "47810",
+      "left": 85,
+      "bottom": 1437,
+      "right": 607,
+      "top": 1463,
+      "page": 0
+    },
+    {
+      "text": "KOTA",
+      "left": 85,
+      "bottom": 1437,
+      "right": 607,
+      "top": 1463,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA",
+      "left": 85,
+      "bottom": 1437,
+      "right": 607,
+      "top": 1463,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 85,
+      "bottom": 1437,
+      "right": 607,
+      "top": 1463,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 300,
+      "bottom": 1401,
+      "right": 413,
+      "top": 1428,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 200,
+      "bottom": 1367,
+      "right": 512,
+      "top": 1392,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 200,
+      "bottom": 1367,
+      "right": 512,
+      "top": 1392,
+      "page": 0
+    },
+    {
+      "text": "NO:001698439168",
+      "left": 200,
+      "bottom": 1367,
+      "right": 512,
+      "top": 1392,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 31,
+      "bottom": 1263,
+      "right": 312,
+      "top": 1288,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 31,
+      "bottom": 1263,
+      "right": 312,
+      "top": 1288,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 31,
+      "bottom": 1263,
+      "right": 312,
+      "top": 1288,
+      "page": 0
+    },
+    {
+      "text": "1541",
+      "left": 31,
+      "bottom": 1263,
+      "right": 312,
+      "top": 1288,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 30,
+      "bottom": 1227,
+      "right": 87,
+      "top": 1252,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 176,
+      "bottom": 1225,
+      "right": 428,
+      "top": 1254,
+      "page": 0
+    },
+    {
+      "text": "19/04/2018",
+      "left": 176,
+      "bottom": 1225,
+      "right": 428,
+      "top": 1254,
+      "page": 0
+    },
+    {
+      "text": "14:19",
+      "left": 176,
+      "bottom": 1225,
+      "right": 428,
+      "top": 1254,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 164,
+      "bottom": 743,
+      "right": 174,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 32,
+      "bottom": 1192,
+      "right": 131,
+      "top": 1219,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 178,
+      "bottom": 1193,
+      "right": 257,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "JESS",
+      "left": 178,
+      "bottom": 1193,
+      "right": 257,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "TABLE:",
+      "left": 32,
+      "bottom": 1155,
+      "right": 158,
+      "top": 1184,
+      "page": 0
+    },
+    {
+      "text": "27",
+      "left": 32,
+      "bottom": 1155,
+      "right": 158,
+      "top": 1184,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 229,
+      "bottom": 1125,
+      "right": 485,
+      "top": 1151,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANT",
+      "left": 229,
+      "bottom": 1125,
+      "right": 485,
+      "top": 1151,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 229,
+      "bottom": 1125,
+      "right": 485,
+      "top": 1151,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 32,
+      "bottom": 1019,
+      "right": 188,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 540,
+      "bottom": 1021,
+      "right": 582,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 612,
+      "bottom": 1020,
+      "right": 681,
+      "top": 1045,
+      "page": 0
+    },
+    {
+      "text": "B01",
+      "left": 32,
+      "bottom": 948,
+      "right": 273,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 32,
+      "bottom": 948,
+      "right": 273,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "MUSHROOM",
+      "left": 32,
+      "bottom": 948,
+      "right": 273,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "BR",
+      "left": 32,
+      "bottom": 948,
+      "right": 273,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 517,
+      "bottom": 950,
+      "right": 528,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "RM12.90",
+      "left": 541,
+      "bottom": 949,
+      "right": 682,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 541,
+      "bottom": 949,
+      "right": 682,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "D01",
+      "left": 32,
+      "bottom": 910,
+      "right": 273,
+      "top": 937,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 32,
+      "bottom": 910,
+      "right": 273,
+      "top": 937,
+      "page": 0
+    },
+    {
+      "text": "SIZZLING",
+      "left": 32,
+      "bottom": 910,
+      "right": 273,
+      "top": 937,
+      "page": 0
+    },
+    {
+      "text": "PO",
+      "left": 32,
+      "bottom": 910,
+      "right": 273,
+      "top": 937,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 518,
+      "bottom": 915,
+      "right": 526,
+      "top": 936,
+      "page": 0
+    },
+    {
+      "text": "RM13.90",
+      "left": 540,
+      "bottom": 913,
+      "right": 683,
+      "top": 940,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 540,
+      "bottom": 913,
+      "right": 683,
+      "top": 940,
+      "page": 0
+    },
+    {
+      "text": "Q03",
+      "left": 34,
+      "bottom": 878,
+      "right": 273,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 34,
+      "bottom": 878,
+      "right": 273,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "BLACK",
+      "left": 34,
+      "bottom": 878,
+      "right": 273,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "SUGAR",
+      "left": 34,
+      "bottom": 878,
+      "right": 273,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 517,
+      "bottom": 881,
+      "right": 526,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "RM11.90",
+      "left": 543,
+      "bottom": 883,
+      "right": 682,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 543,
+      "bottom": 883,
+      "right": 682,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "P05",
+      "left": 33,
+      "bottom": 844,
+      "right": 275,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 33,
+      "bottom": 844,
+      "right": 275,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "BROWN",
+      "left": 33,
+      "bottom": 844,
+      "right": 275,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "SUGAR",
+      "left": 33,
+      "bottom": 844,
+      "right": 275,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 518,
+      "bottom": 847,
+      "right": 526,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "RM4.95",
+      "left": 554,
+      "bottom": 846,
+      "right": 683,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 554,
+      "bottom": 846,
+      "right": 683,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 34,
+      "bottom": 811,
+      "right": 61,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 34,
+      "bottom": 811,
+      "right": 61,
+      "top": 835,
+      "page": 0
+    },
+    {
+      "text": "***ITEM",
+      "left": 289,
+      "bottom": 813,
+      "right": 515,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 289,
+      "bottom": 813,
+      "right": 515,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 33,
+      "bottom": 741,
+      "right": 145,
+      "top": 767,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 571,
+      "bottom": 743,
+      "right": 685,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "43.65",
+      "left": 571,
+      "bottom": 743,
+      "right": 685,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "ROUND+",
+      "left": 35,
+      "bottom": 706,
+      "right": 118,
+      "top": 731,
+      "page": 0
+    },
+    {
+      "text": "ROUND-",
+      "left": 35,
+      "bottom": 671,
+      "right": 118,
+      "top": 696,
+      "page": 0
+    },
+    {
+      "text": "-0.02",
+      "left": 614,
+      "bottom": 673,
+      "right": 686,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 35,
+      "bottom": 635,
+      "right": 121,
+      "top": 662,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 35,
+      "bottom": 635,
+      "right": 121,
+      "top": 662,
+      "page": 0
+    },
+    {
+      "text": "RM2.62",
+      "left": 601,
+      "bottom": 637,
+      "right": 684,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 36,
+      "bottom": 599,
+      "right": 117,
+      "top": 627,
+      "page": 0
+    },
+    {
+      "text": "RM46.25",
+      "left": 585,
+      "bottom": 602,
+      "right": 684,
+      "top": 629,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 36,
+      "bottom": 529,
+      "right": 92,
+      "top": 555,
+      "page": 0
+    },
+    {
+      "text": "RM46.25",
+      "left": 586,
+      "bottom": 529,
+      "right": 686,
+      "top": 558,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 34,
+      "bottom": 462,
+      "right": 93,
+      "top": 488,
+      "page": 0
+    },
+    {
+      "text": "100.00",
+      "left": 604,
+      "bottom": 464,
+      "right": 685,
+      "top": 489,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 35,
+      "bottom": 425,
+      "right": 121,
+      "top": 453,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 167,
+      "bottom": 427,
+      "right": 175,
+      "top": 447,
+      "page": 0
+    },
+    {
+      "text": "53.75",
+      "left": 614,
+      "bottom": 429,
+      "right": 686,
+      "top": 454,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 36,
+      "bottom": 326,
+      "right": 191,
+      "top": 349,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 36,
+      "bottom": 326,
+      "right": 191,
+      "top": 349,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 390,
+      "bottom": 323,
+      "right": 486,
+      "top": 352,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 545,
+      "bottom": 323,
+      "right": 684,
+      "top": 351,
+      "page": 0
+    },
+    {
+      "text": "SR=6%",
+      "left": 36,
+      "bottom": 290,
+      "right": 107,
+      "top": 315,
+      "page": 0
+    },
+    {
+      "text": "2.62",
+      "left": 475,
+      "bottom": 290,
+      "right": 531,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "43.63",
+      "left": 617,
+      "bottom": 289,
+      "right": 687,
+      "top": 315,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 166,
+      "bottom": 185,
+      "right": 560,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 166,
+      "bottom": 185,
+      "right": 560,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 166,
+      "bottom": 185,
+      "right": 560,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 166,
+      "bottom": 185,
+      "right": 560,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 166,
+      "bottom": 185,
+      "right": 560,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 166,
+      "bottom": 185,
+      "right": 560,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "*POWERED",
+      "left": 208,
+      "bottom": 117,
+      "right": 503,
+      "top": 141,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 208,
+      "bottom": 117,
+      "right": 503,
+      "top": 141,
+      "page": 0
+    },
+    {
+      "text": "DINESOFT*",
+      "left": 208,
+      "bottom": 117,
+      "right": 503,
+      "top": 141,
+      "page": 0
+    },
+    {
+      "text": "WWW.DINESOFT.COM.MY",
+      "left": 221,
+      "bottom": 80,
+      "right": 489,
+      "top": 109,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 110,
+      "bottom": 463,
+      "right": 118,
+      "top": 481,
+      "page": 0
+    }
+  ]
+}

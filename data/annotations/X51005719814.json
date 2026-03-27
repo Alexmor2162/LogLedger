@@ -1,0 +1,800 @@
+{
+  "image_path": "train/X51005719814.jpg",
+  "text": "KIKU JAPANESE RESTAURANT TK DIVISION KITCHEN SDN BHD 1202152-P 19-1, JALAN MALINJA 2, TAMAN BUNGA RAYA, 53100 SETAPAK, KUALA LUMPUR TEL . 03-4161 8936 INVOICE INVOICE: 9722 CASHIER: ADMIN POS NO: 1 TABLE: 03 DATE : 17/1/2018 12:12:21 PAX: 0 ITEM QTY U/P(RM) DISG(%) AMT(RM) CHICKEN KATSU BENTO BEN02 1 12.90 0.00 12.90 OMU CURRY FRIED RICE SET SET10 1 6.90 0.00 6.90 KATSU DON (FISH)SET TS02 KAT 1 9.90 0.00 9.90 SUB TOTAL BEFORE DISCOUNT RM 29.70 SERVICE CHARGE RM 0.00 TOTAL SALES RM 29.70 ROUNDING ADJUSTMENT RM 0.00 TOTAL RM 29.70 CASH RM 30.00 CHANGE RM 0.30",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "KIKU",
+      "left": 117,
+      "bottom": 1372,
+      "right": 837,
+      "top": 1427,
+      "page": 0
+    },
+    {
+      "text": "JAPANESE",
+      "left": 117,
+      "bottom": 1372,
+      "right": 837,
+      "top": 1427,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANT",
+      "left": 117,
+      "bottom": 1372,
+      "right": 837,
+      "top": 1427,
+      "page": 0
+    },
+    {
+      "text": "TK",
+      "left": 205,
+      "bottom": 1323,
+      "right": 764,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "DIVISION",
+      "left": 205,
+      "bottom": 1323,
+      "right": 764,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "KITCHEN",
+      "left": 205,
+      "bottom": 1323,
+      "right": 764,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 205,
+      "bottom": 1323,
+      "right": 764,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 205,
+      "bottom": 1323,
+      "right": 764,
+      "top": 1365,
+      "page": 0
+    },
+    {
+      "text": "1202152-P",
+      "left": 384,
+      "bottom": 1282,
+      "right": 581,
+      "top": 1326,
+      "page": 0
+    },
+    {
+      "text": "19-1,",
+      "left": 73,
+      "bottom": 1235,
+      "right": 853,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 73,
+      "bottom": 1235,
+      "right": 853,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "MALINJA",
+      "left": 73,
+      "bottom": 1235,
+      "right": 853,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "2,",
+      "left": 73,
+      "bottom": 1235,
+      "right": 853,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 73,
+      "bottom": 1235,
+      "right": 853,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "BUNGA",
+      "left": 73,
+      "bottom": 1235,
+      "right": 853,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "RAYA,",
+      "left": 73,
+      "bottom": 1235,
+      "right": 853,
+      "top": 1283,
+      "page": 0
+    },
+    {
+      "text": "53100",
+      "left": 174,
+      "bottom": 1200,
+      "right": 739,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "SETAPAK,",
+      "left": 174,
+      "bottom": 1200,
+      "right": 739,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 174,
+      "bottom": 1200,
+      "right": 739,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 174,
+      "bottom": 1200,
+      "right": 739,
+      "top": 1237,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 281,
+      "bottom": 1163,
+      "right": 643,
+      "top": 1200,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 281,
+      "bottom": 1163,
+      "right": 643,
+      "top": 1200,
+      "page": 0
+    },
+    {
+      "text": "03-4161",
+      "left": 281,
+      "bottom": 1163,
+      "right": 643,
+      "top": 1200,
+      "page": 0
+    },
+    {
+      "text": "8936",
+      "left": 281,
+      "bottom": 1163,
+      "right": 643,
+      "top": 1200,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 389,
+      "bottom": 1088,
+      "right": 579,
+      "top": 1136,
+      "page": 0
+    },
+    {
+      "text": "INVOICE:",
+      "left": 33,
+      "bottom": 974,
+      "right": 324,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "9722",
+      "left": 33,
+      "bottom": 974,
+      "right": 324,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 453,
+      "bottom": 970,
+      "right": 733,
+      "top": 1014,
+      "page": 0
+    },
+    {
+      "text": "ADMIN",
+      "left": 453,
+      "bottom": 970,
+      "right": 733,
+      "top": 1014,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 35,
+      "bottom": 930,
+      "right": 205,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 35,
+      "bottom": 930,
+      "right": 205,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 35,
+      "bottom": 930,
+      "right": 205,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "TABLE:",
+      "left": 448,
+      "bottom": 930,
+      "right": 695,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "03",
+      "left": 448,
+      "bottom": 930,
+      "right": 695,
+      "top": 967,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 37,
+      "bottom": 886,
+      "right": 371,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 37,
+      "bottom": 886,
+      "right": 371,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "17/1/2018",
+      "left": 37,
+      "bottom": 886,
+      "right": 371,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "12:12:21",
+      "left": 393,
+      "bottom": 892,
+      "right": 552,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "PAX:",
+      "left": 37,
+      "bottom": 846,
+      "right": 148,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 37,
+      "bottom": 846,
+      "right": 148,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 69,
+      "bottom": 769,
+      "right": 166,
+      "top": 817,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 287,
+      "bottom": 771,
+      "right": 347,
+      "top": 811,
+      "page": 0
+    },
+    {
+      "text": "U/P(RM)",
+      "left": 386,
+      "bottom": 767,
+      "right": 539,
+      "top": 822,
+      "page": 0
+    },
+    {
+      "text": "DISG(%)",
+      "left": 566,
+      "bottom": 767,
+      "right": 707,
+      "top": 813,
+      "page": 0
+    },
+    {
+      "text": "AMT(RM)",
+      "left": 747,
+      "bottom": 767,
+      "right": 886,
+      "top": 813,
+      "page": 0
+    },
+    {
+      "text": "CHICKEN",
+      "left": 79,
+      "bottom": 690,
+      "right": 479,
+      "top": 738,
+      "page": 0
+    },
+    {
+      "text": "KATSU",
+      "left": 79,
+      "bottom": 690,
+      "right": 479,
+      "top": 738,
+      "page": 0
+    },
+    {
+      "text": "BENTO",
+      "left": 79,
+      "bottom": 690,
+      "right": 479,
+      "top": 738,
+      "page": 0
+    },
+    {
+      "text": "BEN02",
+      "left": 75,
+      "bottom": 652,
+      "right": 196,
+      "top": 689,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 312,
+      "bottom": 651,
+      "right": 332,
+      "top": 689,
+      "page": 0
+    },
+    {
+      "text": "12.90",
+      "left": 402,
+      "bottom": 648,
+      "right": 521,
+      "top": 692,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 608,
+      "bottom": 648,
+      "right": 696,
+      "top": 692,
+      "page": 0
+    },
+    {
+      "text": "12.90",
+      "left": 749,
+      "bottom": 643,
+      "right": 866,
+      "top": 691,
+      "page": 0
+    },
+    {
+      "text": "OMU",
+      "left": 73,
+      "bottom": 609,
+      "right": 588,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "CURRY",
+      "left": 73,
+      "bottom": 609,
+      "right": 588,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "FRIED",
+      "left": 73,
+      "bottom": 609,
+      "right": 588,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 73,
+      "bottom": 609,
+      "right": 588,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "SET",
+      "left": 73,
+      "bottom": 609,
+      "right": 588,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "SET10",
+      "left": 66,
+      "bottom": 573,
+      "right": 192,
+      "top": 608,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 309,
+      "bottom": 575,
+      "right": 329,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "6.90",
+      "left": 428,
+      "bottom": 568,
+      "right": 523,
+      "top": 603,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 616,
+      "bottom": 570,
+      "right": 704,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "6.90",
+      "left": 769,
+      "bottom": 568,
+      "right": 880,
+      "top": 605,
+      "page": 0
+    },
+    {
+      "text": "KATSU",
+      "left": 71,
+      "bottom": 522,
+      "right": 475,
+      "top": 570,
+      "page": 0
+    },
+    {
+      "text": "DON",
+      "left": 71,
+      "bottom": 522,
+      "right": 475,
+      "top": 570,
+      "page": 0
+    },
+    {
+      "text": "(FISH)SET",
+      "left": 71,
+      "bottom": 522,
+      "right": 475,
+      "top": 570,
+      "page": 0
+    },
+    {
+      "text": "TS02",
+      "left": 60,
+      "bottom": 482,
+      "right": 245,
+      "top": 528,
+      "page": 0
+    },
+    {
+      "text": "KAT",
+      "left": 60,
+      "bottom": 482,
+      "right": 245,
+      "top": 528,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 305,
+      "bottom": 492,
+      "right": 331,
+      "top": 523,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 429,
+      "bottom": 492,
+      "right": 513,
+      "top": 523,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 605,
+      "bottom": 482,
+      "right": 711,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 775,
+      "bottom": 483,
+      "right": 865,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 119,
+      "bottom": 420,
+      "right": 640,
+      "top": 466,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 119,
+      "bottom": 420,
+      "right": 640,
+      "top": 466,
+      "page": 0
+    },
+    {
+      "text": "BEFORE",
+      "left": 119,
+      "bottom": 420,
+      "right": 640,
+      "top": 466,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 119,
+      "bottom": 420,
+      "right": 640,
+      "top": 466,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 683,
+      "bottom": 422,
+      "right": 875,
+      "top": 460,
+      "page": 0
+    },
+    {
+      "text": "29.70",
+      "left": 683,
+      "bottom": 422,
+      "right": 875,
+      "top": 460,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 113,
+      "bottom": 378,
+      "right": 431,
+      "top": 420,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 113,
+      "bottom": 378,
+      "right": 431,
+      "top": 420,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 707,
+      "bottom": 376,
+      "right": 873,
+      "top": 418,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 707,
+      "bottom": 376,
+      "right": 873,
+      "top": 418,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 115,
+      "bottom": 344,
+      "right": 365,
+      "top": 386,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 115,
+      "bottom": 344,
+      "right": 365,
+      "top": 386,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 687,
+      "bottom": 338,
+      "right": 881,
+      "top": 376,
+      "page": 0
+    },
+    {
+      "text": "29.70",
+      "left": 687,
+      "bottom": 338,
+      "right": 881,
+      "top": 376,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 108,
+      "bottom": 298,
+      "right": 572,
+      "top": 342,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 108,
+      "bottom": 298,
+      "right": 572,
+      "top": 342,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 711,
+      "bottom": 298,
+      "right": 879,
+      "top": 338,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 711,
+      "bottom": 298,
+      "right": 879,
+      "top": 338,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 113,
+      "bottom": 212,
+      "right": 330,
+      "top": 276,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 554,
+      "bottom": 206,
+      "right": 901,
+      "top": 274,
+      "page": 0
+    },
+    {
+      "text": "29.70",
+      "left": 554,
+      "bottom": 206,
+      "right": 901,
+      "top": 274,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 73,
+      "bottom": 132,
+      "right": 298,
+      "top": 201,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 557,
+      "bottom": 135,
+      "right": 890,
+      "top": 203,
+      "page": 0
+    },
+    {
+      "text": "30.00",
+      "left": 557,
+      "bottom": 135,
+      "right": 890,
+      "top": 203,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 95,
+      "bottom": 56,
+      "right": 354,
+      "top": 133,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 588,
+      "bottom": 54,
+      "right": 897,
+      "top": 111,
+      "page": 0
+    },
+    {
+      "text": "0.30",
+      "left": 588,
+      "bottom": 54,
+      "right": 897,
+      "top": 111,
+      "page": 0
+    }
+  ]
+}

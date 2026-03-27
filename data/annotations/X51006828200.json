@@ -1,0 +1,728 @@
+{
+  "image_path": "data/test/X51006828200.jpg",
+  "text": "YHM MID VALLEY LOT T-015B, LEVEL 3, MID VALLEY CITY, LINGKARAN SYED PUTRA, 59200 KUALA LUMPUR MALAYSIA. 002105827328 * TAX INVOICE * ORD 1000758 15/12/2017 08:00 PM RECEIPT NO.:001-1402935 PAX: CASHIER EAT IN ITEM QTY U.PRICE AMOUNT TAX FG-H00030 1 3.80 3.80 SR KARAAGE FG-H00088 1 17.80 17.80 SR OTM BEEF BUKKAKE L SUBTOTAL 21.60 TOTAL 21.60 TOTAL:MYR 21.60 TOTAL EXCLUDED TAX 20.37 1.23 PAYMENT DETAIL CASH 22.00 CASH CHANGE 0.40 TAX SUMMARY TAX CODE AMOUNT(MYR) TAX(MYR) SR 6 20.37 1.23 THANK YOU PLEASE COME AGAIN. O. 1 :CASHIER %",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "YHM",
+      "left": 331,
+      "bottom": 1828,
+      "right": 584,
+      "top": 1874,
+      "page": 0
+    },
+    {
+      "text": "MID",
+      "left": 331,
+      "bottom": 1828,
+      "right": 584,
+      "top": 1874,
+      "page": 0
+    },
+    {
+      "text": "VALLEY",
+      "left": 331,
+      "bottom": 1828,
+      "right": 584,
+      "top": 1874,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 275,
+      "bottom": 1787,
+      "right": 634,
+      "top": 1826,
+      "page": 0
+    },
+    {
+      "text": "T-015B,",
+      "left": 275,
+      "bottom": 1787,
+      "right": 634,
+      "top": 1826,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 275,
+      "bottom": 1787,
+      "right": 634,
+      "top": 1826,
+      "page": 0
+    },
+    {
+      "text": "3,",
+      "left": 275,
+      "bottom": 1787,
+      "right": 634,
+      "top": 1826,
+      "page": 0
+    },
+    {
+      "text": "MID",
+      "left": 311,
+      "bottom": 1739,
+      "right": 603,
+      "top": 1780,
+      "page": 0
+    },
+    {
+      "text": "VALLEY",
+      "left": 311,
+      "bottom": 1739,
+      "right": 603,
+      "top": 1780,
+      "page": 0
+    },
+    {
+      "text": "CITY,",
+      "left": 311,
+      "bottom": 1739,
+      "right": 603,
+      "top": 1780,
+      "page": 0
+    },
+    {
+      "text": "LINGKARAN",
+      "left": 259,
+      "bottom": 1694,
+      "right": 634,
+      "top": 1738,
+      "page": 0
+    },
+    {
+      "text": "SYED",
+      "left": 259,
+      "bottom": 1694,
+      "right": 634,
+      "top": 1738,
+      "page": 0
+    },
+    {
+      "text": "PUTRA,",
+      "left": 259,
+      "bottom": 1694,
+      "right": 634,
+      "top": 1738,
+      "page": 0
+    },
+    {
+      "text": "59200",
+      "left": 207,
+      "bottom": 1653,
+      "right": 701,
+      "top": 1689,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 207,
+      "bottom": 1653,
+      "right": 701,
+      "top": 1689,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 207,
+      "bottom": 1653,
+      "right": 701,
+      "top": 1689,
+      "page": 0
+    },
+    {
+      "text": "MALAYSIA.",
+      "left": 207,
+      "bottom": 1653,
+      "right": 701,
+      "top": 1689,
+      "page": 0
+    },
+    {
+      "text": "002105827328",
+      "left": 350,
+      "bottom": 1611,
+      "right": 568,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 166,
+      "bottom": 1530,
+      "right": 714,
+      "top": 1608,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 166,
+      "bottom": 1530,
+      "right": 714,
+      "top": 1608,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 166,
+      "bottom": 1530,
+      "right": 714,
+      "top": 1608,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 166,
+      "bottom": 1530,
+      "right": 714,
+      "top": 1608,
+      "page": 0
+    },
+    {
+      "text": "ORD",
+      "left": 29,
+      "bottom": 1452,
+      "right": 90,
+      "top": 1492,
+      "page": 0
+    },
+    {
+      "text": "1000758",
+      "left": 248,
+      "bottom": 1451,
+      "right": 370,
+      "top": 1492,
+      "page": 0
+    },
+    {
+      "text": "15/12/2017",
+      "left": 411,
+      "bottom": 1451,
+      "right": 748,
+      "top": 1490,
+      "page": 0
+    },
+    {
+      "text": "08:00",
+      "left": 411,
+      "bottom": 1451,
+      "right": 748,
+      "top": 1490,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 411,
+      "bottom": 1451,
+      "right": 748,
+      "top": 1490,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 24,
+      "bottom": 1406,
+      "right": 444,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "NO.:001-1402935",
+      "left": 24,
+      "bottom": 1406,
+      "right": 444,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "PAX:",
+      "left": 576,
+      "bottom": 1405,
+      "right": 653,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 30,
+      "bottom": 1363,
+      "right": 159,
+      "top": 1402,
+      "page": 0
+    },
+    {
+      "text": "EAT",
+      "left": 30,
+      "bottom": 1318,
+      "right": 146,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "IN",
+      "left": 30,
+      "bottom": 1318,
+      "right": 146,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 33,
+      "bottom": 1225,
+      "right": 110,
+      "top": 1267,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 264,
+      "bottom": 1228,
+      "right": 320,
+      "top": 1269,
+      "page": 0
+    },
+    {
+      "text": "U.PRICE",
+      "left": 369,
+      "bottom": 1229,
+      "right": 495,
+      "top": 1267,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 563,
+      "bottom": 1228,
+      "right": 668,
+      "top": 1266,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 689,
+      "bottom": 1228,
+      "right": 739,
+      "top": 1269,
+      "page": 0
+    },
+    {
+      "text": "FG-H00030",
+      "left": 33,
+      "bottom": 1143,
+      "right": 193,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 301,
+      "bottom": 1145,
+      "right": 321,
+      "top": 1176,
+      "page": 0
+    },
+    {
+      "text": "3.80",
+      "left": 421,
+      "bottom": 1144,
+      "right": 499,
+      "top": 1177,
+      "page": 0
+    },
+    {
+      "text": "3.80",
+      "left": 596,
+      "bottom": 1144,
+      "right": 673,
+      "top": 1178,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 706,
+      "bottom": 1143,
+      "right": 744,
+      "top": 1178,
+      "page": 0
+    },
+    {
+      "text": "KARAAGE",
+      "left": 32,
+      "bottom": 1097,
+      "right": 162,
+      "top": 1132,
+      "page": 0
+    },
+    {
+      "text": "FG-H00088",
+      "left": 34,
+      "bottom": 1053,
+      "right": 195,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 304,
+      "bottom": 1057,
+      "right": 318,
+      "top": 1088,
+      "page": 0
+    },
+    {
+      "text": "17.80",
+      "left": 410,
+      "bottom": 1057,
+      "right": 497,
+      "top": 1091,
+      "page": 0
+    },
+    {
+      "text": "17.80",
+      "left": 586,
+      "bottom": 1057,
+      "right": 672,
+      "top": 1090,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 705,
+      "bottom": 1054,
+      "right": 745,
+      "top": 1091,
+      "page": 0
+    },
+    {
+      "text": "OTM",
+      "left": 33,
+      "bottom": 1009,
+      "right": 352,
+      "top": 1050,
+      "page": 0
+    },
+    {
+      "text": "BEEF",
+      "left": 33,
+      "bottom": 1009,
+      "right": 352,
+      "top": 1050,
+      "page": 0
+    },
+    {
+      "text": "BUKKAKE",
+      "left": 33,
+      "bottom": 1009,
+      "right": 352,
+      "top": 1050,
+      "page": 0
+    },
+    {
+      "text": "L",
+      "left": 33,
+      "bottom": 1009,
+      "right": 352,
+      "top": 1050,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 34,
+      "bottom": 922,
+      "right": 175,
+      "top": 957,
+      "page": 0
+    },
+    {
+      "text": "21.60",
+      "left": 653,
+      "bottom": 923,
+      "right": 743,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 31,
+      "bottom": 833,
+      "right": 124,
+      "top": 869,
+      "page": 0
+    },
+    {
+      "text": "21.60",
+      "left": 649,
+      "bottom": 831,
+      "right": 744,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:MYR",
+      "left": 29,
+      "bottom": 715,
+      "right": 351,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "21.60",
+      "left": 563,
+      "bottom": 716,
+      "right": 740,
+      "top": 778,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 34,
+      "bottom": 675,
+      "right": 356,
+      "top": 714,
+      "page": 0
+    },
+    {
+      "text": "EXCLUDED",
+      "left": 34,
+      "bottom": 675,
+      "right": 356,
+      "top": 714,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 34,
+      "bottom": 675,
+      "right": 356,
+      "top": 714,
+      "page": 0
+    },
+    {
+      "text": "20.37",
+      "left": 652,
+      "bottom": 676,
+      "right": 742,
+      "top": 714,
+      "page": 0
+    },
+    {
+      "text": "1.23",
+      "left": 672,
+      "bottom": 632,
+      "right": 745,
+      "top": 666,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 29,
+      "bottom": 545,
+      "right": 294,
+      "top": 582,
+      "page": 0
+    },
+    {
+      "text": "DETAIL",
+      "left": 29,
+      "bottom": 545,
+      "right": 294,
+      "top": 582,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 32,
+      "bottom": 500,
+      "right": 90,
+      "top": 537,
+      "page": 0
+    },
+    {
+      "text": "22.00",
+      "left": 648,
+      "bottom": 501,
+      "right": 741,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 29,
+      "bottom": 454,
+      "right": 232,
+      "top": 492,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 29,
+      "bottom": 454,
+      "right": 232,
+      "top": 492,
+      "page": 0
+    },
+    {
+      "text": "0.40",
+      "left": 668,
+      "bottom": 457,
+      "right": 743,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 32,
+      "bottom": 366,
+      "right": 231,
+      "top": 405,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 32,
+      "bottom": 366,
+      "right": 231,
+      "top": 405,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 34,
+      "bottom": 325,
+      "right": 180,
+      "top": 365,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 34,
+      "bottom": 325,
+      "right": 180,
+      "top": 365,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(MYR)",
+      "left": 297,
+      "bottom": 325,
+      "right": 493,
+      "top": 366,
+      "page": 0
+    },
+    {
+      "text": "TAX(MYR)",
+      "left": 598,
+      "bottom": 322,
+      "right": 742,
+      "top": 360,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 31,
+      "bottom": 238,
+      "right": 75,
+      "top": 275,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 207,
+      "bottom": 242,
+      "right": 232,
+      "top": 274,
+      "page": 0
+    },
+    {
+      "text": "20.37",
+      "left": 406,
+      "bottom": 237,
+      "right": 495,
+      "top": 277,
+      "page": 0
+    },
+    {
+      "text": "1.23",
+      "left": 672,
+      "bottom": 238,
+      "right": 743,
+      "top": 272,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 365,
+      "bottom": 148,
+      "right": 534,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 365,
+      "bottom": 148,
+      "right": 534,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 296,
+      "bottom": 104,
+      "right": 614,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 296,
+      "bottom": 104,
+      "right": 614,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 296,
+      "bottom": 104,
+      "right": 614,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "O.",
+      "left": 157,
+      "bottom": 1448,
+      "right": 192,
+      "top": 1482,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 724,
+      "bottom": 1405,
+      "right": 741,
+      "top": 1441,
+      "page": 0
+    },
+    {
+      "text": ":CASHIER",
+      "left": 232,
+      "bottom": 1363,
+      "right": 371,
+      "top": 1400,
+      "page": 0
+    },
+    {
+      "text": "%",
+      "left": 207,
+      "bottom": 325,
+      "right": 238,
+      "top": 361,
+      "page": 0
+    }
+  ]
+}

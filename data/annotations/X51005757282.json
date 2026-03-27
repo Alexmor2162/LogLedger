@@ -1,0 +1,808 @@
+{
+  "image_path": "data/test/X51005757282.jpg",
+  "text": "TSH POWER HARDWARE TRADING 002458685-T 13-1, JALAN PJU 5/10, DATARAN SUNWAY, KOTA DAMANSARA, 47810, PETALING JAYA, SELANGOR TEL:012-373 2096 TAX INVOICE GST REG NO: 000460664832 OICE NO : 01-144366 TE : 12/09/2017 4:42:33 PM DESCRIPTION QTY PRICE AMOUNT 08# DRAWER 1 6.00 6.00 SR* OCK C 2 - HL500 / L502 FAXON GARDEN 1 18.00 TAP 1/2 X 3/4 FX- 7105B LOCAL SEAL WHITE 1 0.50 0.50 SR* TAPE SUB TOTAL: 0.50 ROUND AMT: 0.00 NET TOTAL : 24.50 CASH RECEIVED : 50.00 CHANGE : 25.50 GST SUMMARY AMOUNT(RM) TAX(RM) SR=6.00% 23.11 1.39 ****THANK YOU.**** PLEASE COME AGAIN. 18.00 SR*",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TSH",
+      "left": 78,
+      "bottom": 1345,
+      "right": 547,
+      "top": 1378,
+      "page": 0
+    },
+    {
+      "text": "POWER",
+      "left": 78,
+      "bottom": 1345,
+      "right": 547,
+      "top": 1378,
+      "page": 0
+    },
+    {
+      "text": "HARDWARE",
+      "left": 78,
+      "bottom": 1345,
+      "right": 547,
+      "top": 1378,
+      "page": 0
+    },
+    {
+      "text": "TRADING",
+      "left": 220,
+      "bottom": 1297,
+      "right": 404,
+      "top": 1332,
+      "page": 0
+    },
+    {
+      "text": "002458685-T",
+      "left": 230,
+      "bottom": 1262,
+      "right": 396,
+      "top": 1290,
+      "page": 0
+    },
+    {
+      "text": "13-1,",
+      "left": 171,
+      "bottom": 1217,
+      "right": 454,
+      "top": 1252,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 171,
+      "bottom": 1217,
+      "right": 454,
+      "top": 1252,
+      "page": 0
+    },
+    {
+      "text": "PJU",
+      "left": 171,
+      "bottom": 1217,
+      "right": 454,
+      "top": 1252,
+      "page": 0
+    },
+    {
+      "text": "5/10,",
+      "left": 171,
+      "bottom": 1217,
+      "right": 454,
+      "top": 1252,
+      "page": 0
+    },
+    {
+      "text": "DATARAN",
+      "left": 82,
+      "bottom": 1182,
+      "right": 542,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "SUNWAY,",
+      "left": 82,
+      "bottom": 1182,
+      "right": 542,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "KOTA",
+      "left": 82,
+      "bottom": 1182,
+      "right": 542,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA,",
+      "left": 82,
+      "bottom": 1182,
+      "right": 542,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "47810,",
+      "left": 109,
+      "bottom": 1146,
+      "right": 518,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 109,
+      "bottom": 1146,
+      "right": 518,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 109,
+      "bottom": 1146,
+      "right": 518,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 109,
+      "bottom": 1146,
+      "right": 518,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "TEL:012-373",
+      "left": 191,
+      "bottom": 1114,
+      "right": 434,
+      "top": 1144,
+      "page": 0
+    },
+    {
+      "text": "2096",
+      "left": 191,
+      "bottom": 1114,
+      "right": 434,
+      "top": 1144,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 212,
+      "bottom": 1076,
+      "right": 413,
+      "top": 1107,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 212,
+      "bottom": 1076,
+      "right": 413,
+      "top": 1107,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 120,
+      "bottom": 1034,
+      "right": 501,
+      "top": 1071,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 120,
+      "bottom": 1034,
+      "right": 501,
+      "top": 1071,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 120,
+      "bottom": 1034,
+      "right": 501,
+      "top": 1071,
+      "page": 0
+    },
+    {
+      "text": "000460664832",
+      "left": 120,
+      "bottom": 1034,
+      "right": 501,
+      "top": 1071,
+      "page": 0
+    },
+    {
+      "text": "OICE",
+      "left": 38,
+      "bottom": 991,
+      "right": 341,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 38,
+      "bottom": 991,
+      "right": 341,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 38,
+      "bottom": 991,
+      "right": 341,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "01-144366",
+      "left": 38,
+      "bottom": 991,
+      "right": 341,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "TE",
+      "left": 33,
+      "bottom": 954,
+      "right": 61,
+      "top": 978,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 148,
+      "bottom": 950,
+      "right": 506,
+      "top": 981,
+      "page": 0
+    },
+    {
+      "text": "12/09/2017",
+      "left": 148,
+      "bottom": 950,
+      "right": 506,
+      "top": 981,
+      "page": 0
+    },
+    {
+      "text": "4:42:33",
+      "left": 148,
+      "bottom": 950,
+      "right": 506,
+      "top": 981,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 148,
+      "bottom": 950,
+      "right": 506,
+      "top": 981,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 36,
+      "bottom": 876,
+      "right": 183,
+      "top": 911,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 298,
+      "bottom": 873,
+      "right": 345,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 391,
+      "bottom": 880,
+      "right": 464,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 486,
+      "bottom": 880,
+      "right": 598,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "08#",
+      "left": 35,
+      "bottom": 845,
+      "right": 220,
+      "top": 873,
+      "page": 0
+    },
+    {
+      "text": "DRAWER",
+      "left": 35,
+      "bottom": 845,
+      "right": 220,
+      "top": 873,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 328,
+      "bottom": 845,
+      "right": 344,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "6.00",
+      "left": 398,
+      "bottom": 843,
+      "right": 461,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "6.00",
+      "left": 530,
+      "bottom": 841,
+      "right": 653,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "SR*",
+      "left": 530,
+      "bottom": 841,
+      "right": 653,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "OCK",
+      "left": 36,
+      "bottom": 806,
+      "right": 283,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 36,
+      "bottom": 806,
+      "right": 283,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 36,
+      "bottom": 806,
+      "right": 283,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 36,
+      "bottom": 806,
+      "right": 283,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "HL500",
+      "left": 36,
+      "bottom": 806,
+      "right": 283,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 36,
+      "bottom": 806,
+      "right": 283,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "L502",
+      "left": 31,
+      "bottom": 777,
+      "right": 109,
+      "top": 806,
+      "page": 0
+    },
+    {
+      "text": "FAXON",
+      "left": 34,
+      "bottom": 741,
+      "right": 234,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "GARDEN",
+      "left": 34,
+      "bottom": 741,
+      "right": 234,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 322,
+      "bottom": 739,
+      "right": 350,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "18.00",
+      "left": 381,
+      "bottom": 740,
+      "right": 458,
+      "top": 768,
+      "page": 0
+    },
+    {
+      "text": "TAP",
+      "left": 34,
+      "bottom": 705,
+      "right": 261,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "1/2",
+      "left": 34,
+      "bottom": 705,
+      "right": 261,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 34,
+      "bottom": 705,
+      "right": 261,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "3/4",
+      "left": 34,
+      "bottom": 705,
+      "right": 261,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "FX-",
+      "left": 34,
+      "bottom": 705,
+      "right": 261,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "7105B",
+      "left": 35,
+      "bottom": 675,
+      "right": 108,
+      "top": 703,
+      "page": 0
+    },
+    {
+      "text": "LOCAL",
+      "left": 34,
+      "bottom": 640,
+      "right": 282,
+      "top": 667,
+      "page": 0
+    },
+    {
+      "text": "SEAL",
+      "left": 34,
+      "bottom": 640,
+      "right": 282,
+      "top": 667,
+      "page": 0
+    },
+    {
+      "text": "WHITE",
+      "left": 34,
+      "bottom": 640,
+      "right": 282,
+      "top": 667,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 327,
+      "bottom": 638,
+      "right": 341,
+      "top": 666,
+      "page": 0
+    },
+    {
+      "text": "0.50",
+      "left": 400,
+      "bottom": 639,
+      "right": 460,
+      "top": 663,
+      "page": 0
+    },
+    {
+      "text": "0.50",
+      "left": 529,
+      "bottom": 635,
+      "right": 653,
+      "top": 665,
+      "page": 0
+    },
+    {
+      "text": "SR*",
+      "left": 529,
+      "bottom": 635,
+      "right": 653,
+      "top": 665,
+      "page": 0
+    },
+    {
+      "text": "TAPE",
+      "left": 33,
+      "bottom": 605,
+      "right": 95,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 245,
+      "bottom": 550,
+      "right": 383,
+      "top": 579,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 245,
+      "bottom": 550,
+      "right": 383,
+      "top": 579,
+      "page": 0
+    },
+    {
+      "text": "0.50",
+      "left": 528,
+      "bottom": 550,
+      "right": 591,
+      "top": 579,
+      "page": 0
+    },
+    {
+      "text": "ROUND",
+      "left": 224,
+      "bottom": 514,
+      "right": 382,
+      "top": 543,
+      "page": 0
+    },
+    {
+      "text": "AMT:",
+      "left": 224,
+      "bottom": 514,
+      "right": 382,
+      "top": 543,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 527,
+      "bottom": 513,
+      "right": 591,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": "NET",
+      "left": 132,
+      "bottom": 464,
+      "right": 380,
+      "top": 504,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 132,
+      "bottom": 464,
+      "right": 380,
+      "top": 504,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 132,
+      "bottom": 464,
+      "right": 380,
+      "top": 504,
+      "page": 0
+    },
+    {
+      "text": "24.50",
+      "left": 490,
+      "bottom": 466,
+      "right": 608,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 153,
+      "bottom": 421,
+      "right": 360,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "RECEIVED",
+      "left": 153,
+      "bottom": 421,
+      "right": 360,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 153,
+      "bottom": 421,
+      "right": 360,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 513,
+      "bottom": 421,
+      "right": 591,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 242,
+      "bottom": 381,
+      "right": 360,
+      "top": 416,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 242,
+      "bottom": 381,
+      "right": 360,
+      "top": 416,
+      "page": 0
+    },
+    {
+      "text": "25.50",
+      "left": 512,
+      "bottom": 387,
+      "right": 590,
+      "top": 415,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 33,
+      "bottom": 327,
+      "right": 225,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 33,
+      "bottom": 327,
+      "right": 225,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 266,
+      "bottom": 330,
+      "right": 439,
+      "top": 364,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 473,
+      "bottom": 328,
+      "right": 590,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "SR=6.00%",
+      "left": 33,
+      "bottom": 295,
+      "right": 181,
+      "top": 325,
+      "page": 0
+    },
+    {
+      "text": "23.11",
+      "left": 342,
+      "bottom": 297,
+      "right": 419,
+      "top": 325,
+      "page": 0
+    },
+    {
+      "text": "1.39",
+      "left": 531,
+      "bottom": 296,
+      "right": 592,
+      "top": 325,
+      "page": 0
+    },
+    {
+      "text": "****THANK",
+      "left": 173,
+      "bottom": 215,
+      "right": 451,
+      "top": 245,
+      "page": 0
+    },
+    {
+      "text": "YOU.****",
+      "left": 173,
+      "bottom": 215,
+      "right": 451,
+      "top": 245,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 181,
+      "bottom": 176,
+      "right": 438,
+      "top": 211,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 181,
+      "bottom": 176,
+      "right": 438,
+      "top": 211,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 181,
+      "bottom": 176,
+      "right": 438,
+      "top": 211,
+      "page": 0
+    },
+    {
+      "text": "18.00",
+      "left": 514,
+      "bottom": 738,
+      "right": 655,
+      "top": 769,
+      "page": 0
+    },
+    {
+      "text": "SR*",
+      "left": 514,
+      "bottom": 738,
+      "right": 655,
+      "top": 769,
+      "page": 0
+    }
+  ]
+}

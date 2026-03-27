@@ -1,0 +1,704 @@
+{
+  "image_path": "train/X51006714065.jpg",
+  "text": "ANN GIAP TRADING SDN BHD NO. 135, JALAN BANGI, 43500 SEMENYIH, SELANGOR TEL : 03-87238214 FAX : 03-87230508 COMPANY REG NO : 557752-H GST REG NO 000436633600 TAX INVOICE NAME : CASH 1. 3.5 LITRE MAX COATING 1.0000 48.00 SR 2. THINNER 1 GALLON 1.0000 18.00 SR TOTAL SALES INCLUSIVE GST @6% 66.00 ROUND ADJ FINAL TOTAL 66.00 CASH 66.00 CHANGE 0.00 GST SUMMARY AMOUNT(RM) TAX(RM) SR @ 6% 62.26 3.74 INV NO : CS-020819 DATE : 30-09-2017 AGENT : THANK YOU PLEASE COME AGAIN : 0.00",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "ANN",
+      "left": 23,
+      "bottom": 1084,
+      "right": 600,
+      "top": 1134,
+      "page": 0
+    },
+    {
+      "text": "GIAP",
+      "left": 23,
+      "bottom": 1084,
+      "right": 600,
+      "top": 1134,
+      "page": 0
+    },
+    {
+      "text": "TRADING",
+      "left": 23,
+      "bottom": 1084,
+      "right": 600,
+      "top": 1134,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 23,
+      "bottom": 1084,
+      "right": 600,
+      "top": 1134,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 23,
+      "bottom": 1084,
+      "right": 600,
+      "top": 1134,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 24,
+      "bottom": 1037,
+      "right": 408,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "135,",
+      "left": 24,
+      "bottom": 1037,
+      "right": 408,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 24,
+      "bottom": 1037,
+      "right": 408,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "BANGI,",
+      "left": 24,
+      "bottom": 1037,
+      "right": 408,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "43500",
+      "left": 24,
+      "bottom": 1037,
+      "right": 408,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "SEMENYIH,",
+      "left": 23,
+      "bottom": 1006,
+      "right": 311,
+      "top": 1036,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 23,
+      "bottom": 1006,
+      "right": 311,
+      "top": 1036,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 33,
+      "bottom": 964,
+      "right": 284,
+      "top": 993,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 33,
+      "bottom": 964,
+      "right": 284,
+      "top": 993,
+      "page": 0
+    },
+    {
+      "text": "03-87238214",
+      "left": 33,
+      "bottom": 964,
+      "right": 284,
+      "top": 993,
+      "page": 0
+    },
+    {
+      "text": "FAX",
+      "left": 316,
+      "bottom": 966,
+      "right": 562,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 316,
+      "bottom": 966,
+      "right": 562,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "03-87230508",
+      "left": 316,
+      "bottom": 966,
+      "right": 562,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 55,
+      "bottom": 929,
+      "right": 284,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 55,
+      "bottom": 929,
+      "right": 284,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 55,
+      "bottom": 929,
+      "right": 284,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 55,
+      "bottom": 929,
+      "right": 284,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "557752-H",
+      "left": 307,
+      "bottom": 935,
+      "right": 430,
+      "top": 962,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 58,
+      "bottom": 887,
+      "right": 208,
+      "top": 917,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 58,
+      "bottom": 887,
+      "right": 208,
+      "top": 917,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 58,
+      "bottom": 887,
+      "right": 208,
+      "top": 917,
+      "page": 0
+    },
+    {
+      "text": "000436633600",
+      "left": 308,
+      "bottom": 896,
+      "right": 496,
+      "top": 924,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 201,
+      "bottom": 833,
+      "right": 449,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 201,
+      "bottom": 833,
+      "right": 449,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "NAME",
+      "left": 58,
+      "bottom": 780,
+      "right": 262,
+      "top": 813,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 58,
+      "bottom": 780,
+      "right": 262,
+      "top": 813,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 58,
+      "bottom": 780,
+      "right": 262,
+      "top": 813,
+      "page": 0
+    },
+    {
+      "text": "1.",
+      "left": 51,
+      "bottom": 720,
+      "right": 388,
+      "top": 757,
+      "page": 0
+    },
+    {
+      "text": "3.5",
+      "left": 51,
+      "bottom": 720,
+      "right": 388,
+      "top": 757,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 51,
+      "bottom": 720,
+      "right": 388,
+      "top": 757,
+      "page": 0
+    },
+    {
+      "text": "MAX",
+      "left": 51,
+      "bottom": 720,
+      "right": 388,
+      "top": 757,
+      "page": 0
+    },
+    {
+      "text": "COATING",
+      "left": 51,
+      "bottom": 720,
+      "right": 388,
+      "top": 757,
+      "page": 0
+    },
+    {
+      "text": "1.0000",
+      "left": 83,
+      "bottom": 685,
+      "right": 172,
+      "top": 709,
+      "page": 0
+    },
+    {
+      "text": "48.00",
+      "left": 550,
+      "bottom": 698,
+      "right": 623,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 654,
+      "bottom": 697,
+      "right": 690,
+      "top": 726,
+      "page": 0
+    },
+    {
+      "text": "2.",
+      "left": 44,
+      "bottom": 642,
+      "right": 326,
+      "top": 675,
+      "page": 0
+    },
+    {
+      "text": "THINNER",
+      "left": 44,
+      "bottom": 642,
+      "right": 326,
+      "top": 675,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 44,
+      "bottom": 642,
+      "right": 326,
+      "top": 675,
+      "page": 0
+    },
+    {
+      "text": "GALLON",
+      "left": 44,
+      "bottom": 642,
+      "right": 326,
+      "top": 675,
+      "page": 0
+    },
+    {
+      "text": "1.0000",
+      "left": 85,
+      "bottom": 604,
+      "right": 178,
+      "top": 631,
+      "page": 0
+    },
+    {
+      "text": "18.00",
+      "left": 553,
+      "bottom": 621,
+      "right": 626,
+      "top": 646,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 657,
+      "bottom": 622,
+      "right": 693,
+      "top": 649,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 24,
+      "bottom": 558,
+      "right": 404,
+      "top": 595,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 24,
+      "bottom": 558,
+      "right": 404,
+      "top": 595,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 24,
+      "bottom": 558,
+      "right": 404,
+      "top": 595,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 24,
+      "bottom": 558,
+      "right": 404,
+      "top": 595,
+      "page": 0
+    },
+    {
+      "text": "@6%",
+      "left": 24,
+      "bottom": 558,
+      "right": 404,
+      "top": 595,
+      "page": 0
+    },
+    {
+      "text": "66.00",
+      "left": 553,
+      "bottom": 574,
+      "right": 626,
+      "top": 601,
+      "page": 0
+    },
+    {
+      "text": "ROUND",
+      "left": 278,
+      "bottom": 527,
+      "right": 408,
+      "top": 556,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 278,
+      "bottom": 527,
+      "right": 408,
+      "top": 556,
+      "page": 0
+    },
+    {
+      "text": "FINAL",
+      "left": 281,
+      "bottom": 478,
+      "right": 410,
+      "top": 508,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 281,
+      "bottom": 478,
+      "right": 410,
+      "top": 508,
+      "page": 0
+    },
+    {
+      "text": "66.00",
+      "left": 557,
+      "bottom": 484,
+      "right": 628,
+      "top": 515,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 283,
+      "bottom": 413,
+      "right": 355,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "66.00",
+      "left": 557,
+      "bottom": 420,
+      "right": 630,
+      "top": 448,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 281,
+      "bottom": 378,
+      "right": 392,
+      "top": 403,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 572,
+      "bottom": 384,
+      "right": 628,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 31,
+      "bottom": 321,
+      "right": 207,
+      "top": 351,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 31,
+      "bottom": 321,
+      "right": 207,
+      "top": 351,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 303,
+      "bottom": 328,
+      "right": 463,
+      "top": 361,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 572,
+      "bottom": 335,
+      "right": 682,
+      "top": 365,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 28,
+      "bottom": 283,
+      "right": 160,
+      "top": 312,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 28,
+      "bottom": 283,
+      "right": 160,
+      "top": 312,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 28,
+      "bottom": 283,
+      "right": 160,
+      "top": 312,
+      "page": 0
+    },
+    {
+      "text": "62.26",
+      "left": 390,
+      "bottom": 294,
+      "right": 466,
+      "top": 323,
+      "page": 0
+    },
+    {
+      "text": "3.74",
+      "left": 623,
+      "bottom": 302,
+      "right": 684,
+      "top": 329,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 31,
+      "bottom": 211,
+      "right": 294,
+      "top": 246,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 31,
+      "bottom": 211,
+      "right": 294,
+      "top": 246,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 31,
+      "bottom": 211,
+      "right": 294,
+      "top": 246,
+      "page": 0
+    },
+    {
+      "text": "CS-020819",
+      "left": 31,
+      "bottom": 211,
+      "right": 294,
+      "top": 246,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 338,
+      "bottom": 222,
+      "right": 582,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 338,
+      "bottom": 222,
+      "right": 582,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": "30-09-2017",
+      "left": 338,
+      "bottom": 222,
+      "right": 582,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": "AGENT",
+      "left": 39,
+      "bottom": 178,
+      "right": 145,
+      "top": 204,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 39,
+      "bottom": 178,
+      "right": 145,
+      "top": 204,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 231,
+      "bottom": 74,
+      "right": 446,
+      "top": 112,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 231,
+      "bottom": 74,
+      "right": 446,
+      "top": 112,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 150,
+      "bottom": 20,
+      "right": 532,
+      "top": 65,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 150,
+      "bottom": 20,
+      "right": 532,
+      "top": 65,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 150,
+      "bottom": 20,
+      "right": 532,
+      "top": 65,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 279,
+      "bottom": 892,
+      "right": 291,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 568,
+      "bottom": 537,
+      "right": 629,
+      "top": 563,
+      "page": 0
+    }
+  ]
+}

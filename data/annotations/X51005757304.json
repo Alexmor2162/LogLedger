@@ -1,0 +1,584 @@
+{
+  "image_path": "train/X51005757304.jpg",
+  "text": "#000002 BAIFU (M) SDN BHD COMPANY NO(814198-X) DAISO JAPAN, IOI MALL PHONE 03-80763806 GST ID : 001389649920 WELCOME TAX INVOICE 20/03/2018 7:07PM RCPT NO.18252 REG:01 CSH:00000008 4997642045475 PLASTIC SPOONS 8PCS 5.90 X 3 17.70 SR 4997642045482 PLASTIC FORKS 8PCS 5.90 X 3 17.70 SR SUB TOTAL (INCL. GST) 35.40 TOTAL RM35.40 CASH 50.00 CHANGE 14.60 # ITEMS SOLD 6 TAX CODE AMT(RM) GST(RM) GST (6.000%) 33.40 2.00 ~THANK YOU~ ~PLEASE COME AGAIN~",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "#000002",
+      "left": 147,
+      "bottom": 1591,
+      "right": 549,
+      "top": 1631,
+      "page": 0
+    },
+    {
+      "text": "BAIFU",
+      "left": 147,
+      "bottom": 1591,
+      "right": 549,
+      "top": 1631,
+      "page": 0
+    },
+    {
+      "text": "(M)",
+      "left": 147,
+      "bottom": 1591,
+      "right": 549,
+      "top": 1631,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 147,
+      "bottom": 1591,
+      "right": 549,
+      "top": 1631,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 147,
+      "bottom": 1591,
+      "right": 549,
+      "top": 1631,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 195,
+      "bottom": 1558,
+      "right": 514,
+      "top": 1591,
+      "page": 0
+    },
+    {
+      "text": "NO(814198-X)",
+      "left": 195,
+      "bottom": 1558,
+      "right": 514,
+      "top": 1591,
+      "page": 0
+    },
+    {
+      "text": "DAISO",
+      "left": 179,
+      "bottom": 1521,
+      "right": 515,
+      "top": 1554,
+      "page": 0
+    },
+    {
+      "text": "JAPAN,",
+      "left": 179,
+      "bottom": 1521,
+      "right": 515,
+      "top": 1554,
+      "page": 0
+    },
+    {
+      "text": "IOI",
+      "left": 179,
+      "bottom": 1521,
+      "right": 515,
+      "top": 1554,
+      "page": 0
+    },
+    {
+      "text": "MALL",
+      "left": 179,
+      "bottom": 1521,
+      "right": 515,
+      "top": 1554,
+      "page": 0
+    },
+    {
+      "text": "PHONE",
+      "left": 210,
+      "bottom": 1487,
+      "right": 484,
+      "top": 1519,
+      "page": 0
+    },
+    {
+      "text": "03-80763806",
+      "left": 210,
+      "bottom": 1487,
+      "right": 484,
+      "top": 1519,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 177,
+      "bottom": 1452,
+      "right": 516,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 177,
+      "bottom": 1452,
+      "right": 516,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 177,
+      "bottom": 1452,
+      "right": 516,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": "001389649920",
+      "left": 177,
+      "bottom": 1452,
+      "right": 516,
+      "top": 1483,
+      "page": 0
+    },
+    {
+      "text": "WELCOME",
+      "left": 290,
+      "bottom": 1381,
+      "right": 404,
+      "top": 1412,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 259,
+      "bottom": 1311,
+      "right": 436,
+      "top": 1342,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 259,
+      "bottom": 1311,
+      "right": 436,
+      "top": 1342,
+      "page": 0
+    },
+    {
+      "text": "20/03/2018",
+      "left": 100,
+      "bottom": 1199,
+      "right": 598,
+      "top": 1236,
+      "page": 0
+    },
+    {
+      "text": "7:07PM",
+      "left": 100,
+      "bottom": 1199,
+      "right": 598,
+      "top": 1236,
+      "page": 0
+    },
+    {
+      "text": "RCPT",
+      "left": 100,
+      "bottom": 1199,
+      "right": 598,
+      "top": 1236,
+      "page": 0
+    },
+    {
+      "text": "NO.18252",
+      "left": 100,
+      "bottom": 1199,
+      "right": 598,
+      "top": 1236,
+      "page": 0
+    },
+    {
+      "text": "REG:01",
+      "left": 101,
+      "bottom": 1171,
+      "right": 404,
+      "top": 1200,
+      "page": 0
+    },
+    {
+      "text": "CSH:00000008",
+      "left": 101,
+      "bottom": 1171,
+      "right": 404,
+      "top": 1200,
+      "page": 0
+    },
+    {
+      "text": "4997642045475",
+      "left": 103,
+      "bottom": 1098,
+      "right": 309,
+      "top": 1129,
+      "page": 0
+    },
+    {
+      "text": "PLASTIC",
+      "left": 102,
+      "bottom": 1061,
+      "right": 405,
+      "top": 1093,
+      "page": 0
+    },
+    {
+      "text": "SPOONS",
+      "left": 102,
+      "bottom": 1061,
+      "right": 405,
+      "top": 1093,
+      "page": 0
+    },
+    {
+      "text": "8PCS",
+      "left": 102,
+      "bottom": 1061,
+      "right": 405,
+      "top": 1093,
+      "page": 0
+    },
+    {
+      "text": "5.90",
+      "left": 211,
+      "bottom": 1027,
+      "right": 358,
+      "top": 1058,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 211,
+      "bottom": 1027,
+      "right": 358,
+      "top": 1058,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 211,
+      "bottom": 1027,
+      "right": 358,
+      "top": 1058,
+      "page": 0
+    },
+    {
+      "text": "17.70",
+      "left": 487,
+      "bottom": 1028,
+      "right": 614,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 487,
+      "bottom": 1028,
+      "right": 614,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "4997642045482",
+      "left": 102,
+      "bottom": 991,
+      "right": 308,
+      "top": 1022,
+      "page": 0
+    },
+    {
+      "text": "PLASTIC",
+      "left": 102,
+      "bottom": 955,
+      "right": 389,
+      "top": 987,
+      "page": 0
+    },
+    {
+      "text": "FORKS",
+      "left": 102,
+      "bottom": 955,
+      "right": 389,
+      "top": 987,
+      "page": 0
+    },
+    {
+      "text": "8PCS",
+      "left": 102,
+      "bottom": 955,
+      "right": 389,
+      "top": 987,
+      "page": 0
+    },
+    {
+      "text": "5.90",
+      "left": 212,
+      "bottom": 923,
+      "right": 357,
+      "top": 953,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 212,
+      "bottom": 923,
+      "right": 357,
+      "top": 953,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 212,
+      "bottom": 923,
+      "right": 357,
+      "top": 953,
+      "page": 0
+    },
+    {
+      "text": "17.70",
+      "left": 486,
+      "bottom": 922,
+      "right": 613,
+      "top": 955,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 486,
+      "bottom": 922,
+      "right": 613,
+      "top": 955,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 103,
+      "bottom": 849,
+      "right": 434,
+      "top": 883,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 103,
+      "bottom": 849,
+      "right": 434,
+      "top": 883,
+      "page": 0
+    },
+    {
+      "text": "(INCL.",
+      "left": 103,
+      "bottom": 849,
+      "right": 434,
+      "top": 883,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 103,
+      "bottom": 849,
+      "right": 434,
+      "top": 883,
+      "page": 0
+    },
+    {
+      "text": "35.40",
+      "left": 499,
+      "bottom": 852,
+      "right": 582,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 103,
+      "bottom": 753,
+      "right": 182,
+      "top": 809,
+      "page": 0
+    },
+    {
+      "text": "RM35.40",
+      "left": 452,
+      "bottom": 755,
+      "right": 581,
+      "top": 811,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 167,
+      "bottom": 720,
+      "right": 230,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 500,
+      "bottom": 719,
+      "right": 580,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 167,
+      "bottom": 620,
+      "right": 263,
+      "top": 676,
+      "page": 0
+    },
+    {
+      "text": "14.60",
+      "left": 501,
+      "bottom": 620,
+      "right": 580,
+      "top": 679,
+      "page": 0
+    },
+    {
+      "text": "#",
+      "left": 168,
+      "bottom": 522,
+      "right": 406,
+      "top": 581,
+      "page": 0
+    },
+    {
+      "text": "ITEMS",
+      "left": 168,
+      "bottom": 522,
+      "right": 406,
+      "top": 581,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 168,
+      "bottom": 522,
+      "right": 406,
+      "top": 581,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 168,
+      "bottom": 522,
+      "right": 406,
+      "top": 581,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 104,
+      "bottom": 380,
+      "right": 234,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 104,
+      "bottom": 380,
+      "right": 234,
+      "top": 413,
+      "page": 0
+    },
+    {
+      "text": "AMT(RM)",
+      "left": 326,
+      "bottom": 378,
+      "right": 435,
+      "top": 414,
+      "page": 0
+    },
+    {
+      "text": "GST(RM)",
+      "left": 469,
+      "bottom": 378,
+      "right": 578,
+      "top": 416,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 106,
+      "bottom": 305,
+      "right": 296,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "(6.000%)",
+      "left": 106,
+      "bottom": 305,
+      "right": 296,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "33.40",
+      "left": 359,
+      "bottom": 275,
+      "right": 440,
+      "top": 308,
+      "page": 0
+    },
+    {
+      "text": "2.00",
+      "left": 518,
+      "bottom": 277,
+      "right": 586,
+      "top": 308,
+      "page": 0
+    },
+    {
+      "text": "~THANK",
+      "left": 281,
+      "bottom": 135,
+      "right": 455,
+      "top": 169,
+      "page": 0
+    },
+    {
+      "text": "YOU~",
+      "left": 281,
+      "bottom": 135,
+      "right": 455,
+      "top": 169,
+      "page": 0
+    },
+    {
+      "text": "~PLEASE",
+      "left": 202,
+      "bottom": 99,
+      "right": 506,
+      "top": 131,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 202,
+      "bottom": 99,
+      "right": 506,
+      "top": 131,
+      "page": 0
+    },
+    {
+      "text": "AGAIN~",
+      "left": 202,
+      "bottom": 99,
+      "right": 506,
+      "top": 131,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,1304 @@
+{
+  "image_path": "data/test/X51005763999.jpg",
+  "text": "SEGI CASH & CARRY SDN. BHD.(317041-W) PT17920 SEK U9, SHAH ALAM GST REG NO : 001951645696 INVOICE NO DATE : 06 JAN 2018 05:21PM COUNTER : 02 MIGHTY MARK DISHWASH 11L 2 X 9.90 19.80 S CROWN'S POWER PWD DETERGENT 5KG 1 X 11.50 (DISC: 1.60) 9.90 S UDANG XL 3.18 X 39.90 126.88 Z UDANG XL 3.15 X 39.90 125.69 Z WIN CENDOL (GROSS 1.5KG, NET 1KG) 2 X 4.51 9.02 S IKAN BILIS C TIMBANG 1.36 X 55.00 74.80 Z AJINOMOTO 20X1KG 1 X 210.00 210.00 S SEGI/LEMBU EMAS OIL 17KG+- 1 X 69.90 69.90 Z ABC TEPUNG UBI 10X1KG 1 X 28.00 28.00 Z NO OF ITEMS: 11 SUBTOTAL INCL. GST:RM 673.99 ROUNDING:RM 0.01 TOTAL INCL. GST:RM 674.00 VISA XXXXXXXXXXXX7118: 674.00 CHANGE:RM 0.00 SAVINGS:RM 1.60 MISSED POINT TODAY: 659 SERVED BY KALAVATHI A/P AYAVOO GST SUMMARY GST CODE AMOUNT(RM) TAX(RM) S @6.0% 234.63 14.09 Z @0.0% 425.27 0.00 REF NO: 00600666580062513 GOODS SOLD ARE NOT RETURNABLE. TQ : 62513",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SEGI",
+      "left": 53,
+      "bottom": 1854,
+      "right": 614,
+      "top": 1904,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 53,
+      "bottom": 1854,
+      "right": 614,
+      "top": 1904,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 53,
+      "bottom": 1854,
+      "right": 614,
+      "top": 1904,
+      "page": 0
+    },
+    {
+      "text": "CARRY",
+      "left": 53,
+      "bottom": 1854,
+      "right": 614,
+      "top": 1904,
+      "page": 0
+    },
+    {
+      "text": "SDN.",
+      "left": 53,
+      "bottom": 1854,
+      "right": 614,
+      "top": 1904,
+      "page": 0
+    },
+    {
+      "text": "BHD.(317041-W)",
+      "left": 53,
+      "bottom": 1854,
+      "right": 614,
+      "top": 1904,
+      "page": 0
+    },
+    {
+      "text": "PT17920",
+      "left": 143,
+      "bottom": 1820,
+      "right": 525,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "SEK",
+      "left": 143,
+      "bottom": 1820,
+      "right": 525,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "U9,",
+      "left": 143,
+      "bottom": 1820,
+      "right": 525,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 143,
+      "bottom": 1820,
+      "right": 525,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "ALAM",
+      "left": 143,
+      "bottom": 1820,
+      "right": 525,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 144,
+      "bottom": 1773,
+      "right": 522,
+      "top": 1815,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 144,
+      "bottom": 1773,
+      "right": 522,
+      "top": 1815,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 144,
+      "bottom": 1773,
+      "right": 522,
+      "top": 1815,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 144,
+      "bottom": 1773,
+      "right": 522,
+      "top": 1815,
+      "page": 0
+    },
+    {
+      "text": "001951645696",
+      "left": 144,
+      "bottom": 1773,
+      "right": 522,
+      "top": 1815,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 40,
+      "bottom": 1653,
+      "right": 190,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 40,
+      "bottom": 1653,
+      "right": 190,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 39,
+      "bottom": 1611,
+      "right": 99,
+      "top": 1638,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 237,
+      "bottom": 1614,
+      "right": 553,
+      "top": 1649,
+      "page": 0
+    },
+    {
+      "text": "06",
+      "left": 237,
+      "bottom": 1614,
+      "right": 553,
+      "top": 1649,
+      "page": 0
+    },
+    {
+      "text": "JAN",
+      "left": 237,
+      "bottom": 1614,
+      "right": 553,
+      "top": 1649,
+      "page": 0
+    },
+    {
+      "text": "2018",
+      "left": 237,
+      "bottom": 1614,
+      "right": 553,
+      "top": 1649,
+      "page": 0
+    },
+    {
+      "text": "05:21PM",
+      "left": 237,
+      "bottom": 1614,
+      "right": 553,
+      "top": 1649,
+      "page": 0
+    },
+    {
+      "text": "COUNTER",
+      "left": 38,
+      "bottom": 1573,
+      "right": 144,
+      "top": 1598,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 238,
+      "bottom": 1575,
+      "right": 295,
+      "top": 1604,
+      "page": 0
+    },
+    {
+      "text": "02",
+      "left": 238,
+      "bottom": 1575,
+      "right": 295,
+      "top": 1604,
+      "page": 0
+    },
+    {
+      "text": "MIGHTY",
+      "left": 39,
+      "bottom": 1491,
+      "right": 416,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "MARK",
+      "left": 39,
+      "bottom": 1491,
+      "right": 416,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "DISHWASH",
+      "left": 39,
+      "bottom": 1491,
+      "right": 416,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "11L",
+      "left": 39,
+      "bottom": 1491,
+      "right": 416,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 35,
+      "bottom": 1452,
+      "right": 160,
+      "top": 1480,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 35,
+      "bottom": 1452,
+      "right": 160,
+      "top": 1480,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 35,
+      "bottom": 1452,
+      "right": 160,
+      "top": 1480,
+      "page": 0
+    },
+    {
+      "text": "19.80",
+      "left": 537,
+      "bottom": 1460,
+      "right": 643,
+      "top": 1489,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 537,
+      "bottom": 1460,
+      "right": 643,
+      "top": 1489,
+      "page": 0
+    },
+    {
+      "text": "CROWN'S",
+      "left": 39,
+      "bottom": 1413,
+      "right": 506,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "POWER",
+      "left": 39,
+      "bottom": 1413,
+      "right": 506,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "PWD",
+      "left": 39,
+      "bottom": 1413,
+      "right": 506,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "DETERGENT",
+      "left": 39,
+      "bottom": 1413,
+      "right": 506,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "5KG",
+      "left": 39,
+      "bottom": 1413,
+      "right": 506,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 38,
+      "bottom": 1367,
+      "right": 367,
+      "top": 1403,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 38,
+      "bottom": 1367,
+      "right": 367,
+      "top": 1403,
+      "page": 0
+    },
+    {
+      "text": "11.50",
+      "left": 38,
+      "bottom": 1367,
+      "right": 367,
+      "top": 1403,
+      "page": 0
+    },
+    {
+      "text": "(DISC:",
+      "left": 38,
+      "bottom": 1367,
+      "right": 367,
+      "top": 1403,
+      "page": 0
+    },
+    {
+      "text": "1.60)",
+      "left": 38,
+      "bottom": 1367,
+      "right": 367,
+      "top": 1403,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 552,
+      "bottom": 1379,
+      "right": 641,
+      "top": 1407,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 552,
+      "bottom": 1379,
+      "right": 641,
+      "top": 1407,
+      "page": 0
+    },
+    {
+      "text": "UDANG",
+      "left": 39,
+      "bottom": 1331,
+      "right": 159,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "XL",
+      "left": 39,
+      "bottom": 1331,
+      "right": 159,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "3.18",
+      "left": 39,
+      "bottom": 1291,
+      "right": 220,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 39,
+      "bottom": 1291,
+      "right": 220,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "39.90",
+      "left": 39,
+      "bottom": 1291,
+      "right": 220,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "126.88",
+      "left": 522,
+      "bottom": 1295,
+      "right": 643,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 522,
+      "bottom": 1295,
+      "right": 643,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "UDANG",
+      "left": 39,
+      "bottom": 1250,
+      "right": 159,
+      "top": 1278,
+      "page": 0
+    },
+    {
+      "text": "XL",
+      "left": 39,
+      "bottom": 1250,
+      "right": 159,
+      "top": 1278,
+      "page": 0
+    },
+    {
+      "text": "3.15",
+      "left": 39,
+      "bottom": 1212,
+      "right": 218,
+      "top": 1239,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 39,
+      "bottom": 1212,
+      "right": 218,
+      "top": 1239,
+      "page": 0
+    },
+    {
+      "text": "39.90",
+      "left": 39,
+      "bottom": 1212,
+      "right": 218,
+      "top": 1239,
+      "page": 0
+    },
+    {
+      "text": "125.69",
+      "left": 522,
+      "bottom": 1216,
+      "right": 643,
+      "top": 1246,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 522,
+      "bottom": 1216,
+      "right": 643,
+      "top": 1246,
+      "page": 0
+    },
+    {
+      "text": "WIN",
+      "left": 37,
+      "bottom": 1169,
+      "right": 537,
+      "top": 1203,
+      "page": 0
+    },
+    {
+      "text": "CENDOL",
+      "left": 37,
+      "bottom": 1169,
+      "right": 537,
+      "top": 1203,
+      "page": 0
+    },
+    {
+      "text": "(GROSS",
+      "left": 37,
+      "bottom": 1169,
+      "right": 537,
+      "top": 1203,
+      "page": 0
+    },
+    {
+      "text": "1.5KG,",
+      "left": 37,
+      "bottom": 1169,
+      "right": 537,
+      "top": 1203,
+      "page": 0
+    },
+    {
+      "text": "NET",
+      "left": 37,
+      "bottom": 1169,
+      "right": 537,
+      "top": 1203,
+      "page": 0
+    },
+    {
+      "text": "1KG)",
+      "left": 37,
+      "bottom": 1169,
+      "right": 537,
+      "top": 1203,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 38,
+      "bottom": 1132,
+      "right": 157,
+      "top": 1159,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 38,
+      "bottom": 1132,
+      "right": 157,
+      "top": 1159,
+      "page": 0
+    },
+    {
+      "text": "4.51",
+      "left": 38,
+      "bottom": 1132,
+      "right": 157,
+      "top": 1159,
+      "page": 0
+    },
+    {
+      "text": "9.02",
+      "left": 551,
+      "bottom": 1137,
+      "right": 643,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 551,
+      "bottom": 1137,
+      "right": 643,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "IKAN",
+      "left": 39,
+      "bottom": 1091,
+      "right": 340,
+      "top": 1122,
+      "page": 0
+    },
+    {
+      "text": "BILIS",
+      "left": 39,
+      "bottom": 1091,
+      "right": 340,
+      "top": 1122,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 39,
+      "bottom": 1091,
+      "right": 340,
+      "top": 1122,
+      "page": 0
+    },
+    {
+      "text": "TIMBANG",
+      "left": 39,
+      "bottom": 1091,
+      "right": 340,
+      "top": 1122,
+      "page": 0
+    },
+    {
+      "text": "1.36",
+      "left": 40,
+      "bottom": 1051,
+      "right": 218,
+      "top": 1079,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 40,
+      "bottom": 1051,
+      "right": 218,
+      "top": 1079,
+      "page": 0
+    },
+    {
+      "text": "55.00",
+      "left": 40,
+      "bottom": 1051,
+      "right": 218,
+      "top": 1079,
+      "page": 0
+    },
+    {
+      "text": "74.80",
+      "left": 535,
+      "bottom": 1058,
+      "right": 644,
+      "top": 1084,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 535,
+      "bottom": 1058,
+      "right": 644,
+      "top": 1084,
+      "page": 0
+    },
+    {
+      "text": "AJINOMOTO",
+      "left": 38,
+      "bottom": 1011,
+      "right": 280,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "20X1KG",
+      "left": 38,
+      "bottom": 1011,
+      "right": 280,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 40,
+      "bottom": 970,
+      "right": 187,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 40,
+      "bottom": 970,
+      "right": 187,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "210.00",
+      "left": 40,
+      "bottom": 970,
+      "right": 187,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "210.00",
+      "left": 521,
+      "bottom": 975,
+      "right": 642,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 521,
+      "bottom": 975,
+      "right": 642,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "SEGI/LEMBU",
+      "left": 37,
+      "bottom": 931,
+      "right": 430,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "EMAS",
+      "left": 37,
+      "bottom": 931,
+      "right": 430,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "OIL",
+      "left": 37,
+      "bottom": 931,
+      "right": 430,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "17KG+-",
+      "left": 37,
+      "bottom": 931,
+      "right": 430,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 40,
+      "bottom": 890,
+      "right": 174,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 40,
+      "bottom": 890,
+      "right": 174,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "69.90",
+      "left": 40,
+      "bottom": 890,
+      "right": 174,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "69.90",
+      "left": 536,
+      "bottom": 897,
+      "right": 643,
+      "top": 922,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 536,
+      "bottom": 897,
+      "right": 643,
+      "top": 922,
+      "page": 0
+    },
+    {
+      "text": "ABC",
+      "left": 38,
+      "bottom": 855,
+      "right": 355,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "TEPUNG",
+      "left": 38,
+      "bottom": 855,
+      "right": 355,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "UBI",
+      "left": 38,
+      "bottom": 855,
+      "right": 355,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "10X1KG",
+      "left": 38,
+      "bottom": 855,
+      "right": 355,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 39,
+      "bottom": 815,
+      "right": 175,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 39,
+      "bottom": 815,
+      "right": 175,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "28.00",
+      "left": 39,
+      "bottom": 815,
+      "right": 175,
+      "top": 839,
+      "page": 0
+    },
+    {
+      "text": "28.00",
+      "left": 534,
+      "bottom": 816,
+      "right": 641,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 534,
+      "bottom": 816,
+      "right": 641,
+      "top": 844,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 37,
+      "bottom": 733,
+      "right": 262,
+      "top": 760,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 37,
+      "bottom": 733,
+      "right": 262,
+      "top": 760,
+      "page": 0
+    },
+    {
+      "text": "ITEMS:",
+      "left": 37,
+      "bottom": 733,
+      "right": 262,
+      "top": 760,
+      "page": 0
+    },
+    {
+      "text": "11",
+      "left": 37,
+      "bottom": 733,
+      "right": 262,
+      "top": 760,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 174,
+      "bottom": 695,
+      "right": 490,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "INCL.",
+      "left": 174,
+      "bottom": 695,
+      "right": 490,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "GST:RM",
+      "left": 174,
+      "bottom": 695,
+      "right": 490,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "673.99",
+      "left": 551,
+      "bottom": 696,
+      "right": 642,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING:RM",
+      "left": 323,
+      "bottom": 648,
+      "right": 489,
+      "top": 681,
+      "page": 0
+    },
+    {
+      "text": "0.01",
+      "left": 578,
+      "bottom": 656,
+      "right": 638,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 217,
+      "bottom": 613,
+      "right": 490,
+      "top": 641,
+      "page": 0
+    },
+    {
+      "text": "INCL.",
+      "left": 217,
+      "bottom": 613,
+      "right": 490,
+      "top": 641,
+      "page": 0
+    },
+    {
+      "text": "GST:RM",
+      "left": 217,
+      "bottom": 613,
+      "right": 490,
+      "top": 641,
+      "page": 0
+    },
+    {
+      "text": "674.00",
+      "left": 550,
+      "bottom": 615,
+      "right": 642,
+      "top": 641,
+      "page": 0
+    },
+    {
+      "text": "VISA",
+      "left": 158,
+      "bottom": 572,
+      "right": 488,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "XXXXXXXXXXXX7118:",
+      "left": 158,
+      "bottom": 572,
+      "right": 488,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "674.00",
+      "left": 552,
+      "bottom": 576,
+      "right": 643,
+      "top": 603,
+      "page": 0
+    },
+    {
+      "text": "CHANGE:RM",
+      "left": 354,
+      "bottom": 528,
+      "right": 491,
+      "top": 561,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 580,
+      "bottom": 536,
+      "right": 640,
+      "top": 564,
+      "page": 0
+    },
+    {
+      "text": "SAVINGS:RM",
+      "left": 338,
+      "bottom": 488,
+      "right": 491,
+      "top": 523,
+      "page": 0
+    },
+    {
+      "text": "1.60",
+      "left": 579,
+      "bottom": 494,
+      "right": 641,
+      "top": 523,
+      "page": 0
+    },
+    {
+      "text": "MISSED",
+      "left": 37,
+      "bottom": 448,
+      "right": 382,
+      "top": 480,
+      "page": 0
+    },
+    {
+      "text": "POINT",
+      "left": 37,
+      "bottom": 448,
+      "right": 382,
+      "top": 480,
+      "page": 0
+    },
+    {
+      "text": "TODAY:",
+      "left": 37,
+      "bottom": 448,
+      "right": 382,
+      "top": 480,
+      "page": 0
+    },
+    {
+      "text": "659",
+      "left": 37,
+      "bottom": 448,
+      "right": 382,
+      "top": 480,
+      "page": 0
+    },
+    {
+      "text": "SERVED",
+      "left": 38,
+      "bottom": 407,
+      "right": 491,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 38,
+      "bottom": 407,
+      "right": 491,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "KALAVATHI",
+      "left": 38,
+      "bottom": 407,
+      "right": 491,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "A/P",
+      "left": 38,
+      "bottom": 407,
+      "right": 491,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "AYAVOO",
+      "left": 38,
+      "bottom": 407,
+      "right": 491,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 264,
+      "bottom": 328,
+      "right": 428,
+      "top": 361,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 264,
+      "bottom": 328,
+      "right": 428,
+      "top": 361,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 36,
+      "bottom": 293,
+      "right": 157,
+      "top": 321,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 36,
+      "bottom": 293,
+      "right": 157,
+      "top": 321,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 353,
+      "bottom": 288,
+      "right": 502,
+      "top": 321,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 533,
+      "bottom": 288,
+      "right": 639,
+      "top": 323,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 36,
+      "bottom": 252,
+      "right": 142,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "@6.0%",
+      "left": 36,
+      "bottom": 252,
+      "right": 142,
+      "top": 280,
+      "page": 0
+    },
+    {
+      "text": "234.63",
+      "left": 413,
+      "bottom": 252,
+      "right": 505,
+      "top": 281,
+      "page": 0
+    },
+    {
+      "text": "14.09",
+      "left": 566,
+      "bottom": 253,
+      "right": 637,
+      "top": 282,
+      "page": 0
+    },
+    {
+      "text": "Z",
+      "left": 36,
+      "bottom": 213,
+      "right": 145,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "@0.0%",
+      "left": 36,
+      "bottom": 213,
+      "right": 145,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "425.27",
+      "left": 414,
+      "bottom": 216,
+      "right": 505,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 579,
+      "bottom": 216,
+      "right": 639,
+      "top": 242,
+      "page": 0
+    },
+    {
+      "text": "REF",
+      "left": 141,
+      "bottom": 93,
+      "right": 521,
+      "top": 121,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 141,
+      "bottom": 93,
+      "right": 521,
+      "top": 121,
+      "page": 0
+    },
+    {
+      "text": "00600666580062513",
+      "left": 141,
+      "bottom": 93,
+      "right": 521,
+      "top": 121,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 83,
+      "bottom": 54,
+      "right": 580,
+      "top": 80,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 83,
+      "bottom": 54,
+      "right": 580,
+      "top": 80,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 83,
+      "bottom": 54,
+      "right": 580,
+      "top": 80,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 83,
+      "bottom": 54,
+      "right": 580,
+      "top": 80,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE.",
+      "left": 83,
+      "bottom": 54,
+      "right": 580,
+      "top": 80,
+      "page": 0
+    },
+    {
+      "text": "TQ",
+      "left": 83,
+      "bottom": 54,
+      "right": 580,
+      "top": 80,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 237,
+      "bottom": 1655,
+      "right": 343,
+      "top": 1685,
+      "page": 0
+    },
+    {
+      "text": "62513",
+      "left": 237,
+      "bottom": 1655,
+      "right": 343,
+      "top": 1685,
+      "page": 0
+    }
+  ]
+}

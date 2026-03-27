@@ -1,0 +1,992 @@
+{
+  "image_path": "train/X51006620414.jpg",
+  "text": "SUSHI Q EDEN IMPRESSION SDN BHD (894996-D) LOT NO : 20, LEVEL UG1, PUBLIKA SOLARIS DUTAMAS. NO 1, JALAN DUTAMAS, 50480 KL TEL: 03-62062378 (GST ID:000926818304) TAX INVOICE DATE: 20/10/2016 TIME: 3:08:19PM INV NO: 388171 TABLE: COUNTER: C1 PAX: 1 STAFF: DESCRIPTION UNIT PRICE UNIT DISCOUNT AMOUNT TAX COD ALACARTE SUSHI 2.80 RM 2.80 2 0.00 RM5.60 SR ALACARTE SUSHI 1.80 RM 1.80 2 0.00 RM3.60 SR QTY: 4 TOTAL EXCL GST RM9.20 DISCOUNT: RM0.00 AFTER DISCOUNT: RM9.20 SERVICE CHARGE (EXCL GST): RM0.00 GST: RM0.55 ITEM VALUE ADJ: RM0.00 TOTAL SALES: RM9.75 TENDERED: RM10.00 CHANGE : RM0.25 GST SUMMARY EXCL AMOUNT(RM) TAX(RM) SR = 6% 9.20 0.55 *SETTLED AT 20/10/2016 3:08:19 PM* THANK YOU AND PLEASE COME AGAIN -TAKE AWAY NG XIN YEE",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SUSHI",
+      "left": 376,
+      "bottom": 1768,
+      "right": 538,
+      "top": 1811,
+      "page": 0
+    },
+    {
+      "text": "Q",
+      "left": 376,
+      "bottom": 1768,
+      "right": 538,
+      "top": 1811,
+      "page": 0
+    },
+    {
+      "text": "EDEN",
+      "left": 242,
+      "bottom": 1732,
+      "right": 678,
+      "top": 1764,
+      "page": 0
+    },
+    {
+      "text": "IMPRESSION",
+      "left": 242,
+      "bottom": 1732,
+      "right": 678,
+      "top": 1764,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 242,
+      "bottom": 1732,
+      "right": 678,
+      "top": 1764,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 242,
+      "bottom": 1732,
+      "right": 678,
+      "top": 1764,
+      "page": 0
+    },
+    {
+      "text": "(894996-D)",
+      "left": 373,
+      "bottom": 1686,
+      "right": 550,
+      "top": 1722,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 165,
+      "bottom": 1647,
+      "right": 748,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 165,
+      "bottom": 1647,
+      "right": 748,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 165,
+      "bottom": 1647,
+      "right": 748,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "20,",
+      "left": 165,
+      "bottom": 1647,
+      "right": 748,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 165,
+      "bottom": 1647,
+      "right": 748,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "UG1,",
+      "left": 165,
+      "bottom": 1647,
+      "right": 748,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "PUBLIKA",
+      "left": 165,
+      "bottom": 1647,
+      "right": 748,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "SOLARIS",
+      "left": 165,
+      "bottom": 1647,
+      "right": 748,
+      "top": 1682,
+      "page": 0
+    },
+    {
+      "text": "DUTAMAS.",
+      "left": 390,
+      "bottom": 1609,
+      "right": 528,
+      "top": 1640,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 226,
+      "bottom": 1563,
+      "right": 693,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "1,",
+      "left": 226,
+      "bottom": 1563,
+      "right": 693,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 226,
+      "bottom": 1563,
+      "right": 693,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "DUTAMAS,",
+      "left": 226,
+      "bottom": 1563,
+      "right": 693,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "50480",
+      "left": 226,
+      "bottom": 1563,
+      "right": 693,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "KL",
+      "left": 226,
+      "bottom": 1563,
+      "right": 693,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 324,
+      "bottom": 1525,
+      "right": 595,
+      "top": 1558,
+      "page": 0
+    },
+    {
+      "text": "03-62062378",
+      "left": 324,
+      "bottom": 1525,
+      "right": 595,
+      "top": 1558,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 280,
+      "bottom": 1477,
+      "right": 656,
+      "top": 1517,
+      "page": 0
+    },
+    {
+      "text": "ID:000926818304)",
+      "left": 280,
+      "bottom": 1477,
+      "right": 656,
+      "top": 1517,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 312,
+      "bottom": 1419,
+      "right": 612,
+      "top": 1466,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 312,
+      "bottom": 1419,
+      "right": 612,
+      "top": 1466,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 113,
+      "bottom": 1293,
+      "right": 194,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "20/10/2016",
+      "left": 252,
+      "bottom": 1289,
+      "right": 427,
+      "top": 1327,
+      "page": 0
+    },
+    {
+      "text": "TIME:",
+      "left": 441,
+      "bottom": 1293,
+      "right": 530,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "3:08:19PM",
+      "left": 610,
+      "bottom": 1295,
+      "right": 774,
+      "top": 1327,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 111,
+      "bottom": 1240,
+      "right": 366,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 111,
+      "bottom": 1240,
+      "right": 366,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "388171",
+      "left": 111,
+      "bottom": 1240,
+      "right": 366,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "TABLE:",
+      "left": 112,
+      "bottom": 1188,
+      "right": 208,
+      "top": 1227,
+      "page": 0
+    },
+    {
+      "text": "COUNTER:",
+      "left": 114,
+      "bottom": 1139,
+      "right": 409,
+      "top": 1173,
+      "page": 0
+    },
+    {
+      "text": "C1",
+      "left": 114,
+      "bottom": 1139,
+      "right": 409,
+      "top": 1173,
+      "page": 0
+    },
+    {
+      "text": "PAX:",
+      "left": 114,
+      "bottom": 1139,
+      "right": 409,
+      "top": 1173,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 114,
+      "bottom": 1139,
+      "right": 409,
+      "top": 1173,
+      "page": 0
+    },
+    {
+      "text": "STAFF:",
+      "left": 110,
+      "bottom": 1089,
+      "right": 199,
+      "top": 1123,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 114,
+      "bottom": 1013,
+      "right": 285,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "UNIT",
+      "left": 115,
+      "bottom": 968,
+      "right": 260,
+      "top": 1000,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 115,
+      "bottom": 968,
+      "right": 260,
+      "top": 1000,
+      "page": 0
+    },
+    {
+      "text": "UNIT",
+      "left": 283,
+      "bottom": 969,
+      "right": 486,
+      "top": 1000,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 283,
+      "bottom": 969,
+      "right": 486,
+      "top": 1000,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 703,
+      "bottom": 969,
+      "right": 826,
+      "top": 1003,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 837,
+      "bottom": 990,
+      "right": 893,
+      "top": 1021,
+      "page": 0
+    },
+    {
+      "text": "COD",
+      "left": 838,
+      "bottom": 950,
+      "right": 900,
+      "top": 982,
+      "page": 0
+    },
+    {
+      "text": "ALACARTE",
+      "left": 114,
+      "bottom": 897,
+      "right": 533,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "SUSHI",
+      "left": 114,
+      "bottom": 897,
+      "right": 533,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "2.80",
+      "left": 114,
+      "bottom": 897,
+      "right": 533,
+      "top": 934,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 113,
+      "bottom": 850,
+      "right": 241,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "2.80",
+      "left": 113,
+      "bottom": 850,
+      "right": 241,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 290,
+      "bottom": 852,
+      "right": 310,
+      "top": 880,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 355,
+      "bottom": 850,
+      "right": 425,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "RM5.60",
+      "left": 716,
+      "bottom": 850,
+      "right": 880,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 716,
+      "bottom": 850,
+      "right": 880,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "ALACARTE",
+      "left": 115,
+      "bottom": 788,
+      "right": 535,
+      "top": 824,
+      "page": 0
+    },
+    {
+      "text": "SUSHI",
+      "left": 115,
+      "bottom": 788,
+      "right": 535,
+      "top": 824,
+      "page": 0
+    },
+    {
+      "text": "1.80",
+      "left": 115,
+      "bottom": 788,
+      "right": 535,
+      "top": 824,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 113,
+      "bottom": 741,
+      "right": 243,
+      "top": 774,
+      "page": 0
+    },
+    {
+      "text": "1.80",
+      "left": 113,
+      "bottom": 741,
+      "right": 243,
+      "top": 774,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 290,
+      "bottom": 742,
+      "right": 311,
+      "top": 773,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 355,
+      "bottom": 744,
+      "right": 427,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "RM3.60",
+      "left": 718,
+      "bottom": 743,
+      "right": 885,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 718,
+      "bottom": 743,
+      "right": 885,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "QTY:",
+      "left": 116,
+      "bottom": 684,
+      "right": 179,
+      "top": 721,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 254,
+      "bottom": 690,
+      "right": 279,
+      "top": 720,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 377,
+      "bottom": 679,
+      "right": 593,
+      "top": 717,
+      "page": 0
+    },
+    {
+      "text": "EXCL",
+      "left": 377,
+      "bottom": 679,
+      "right": 593,
+      "top": 717,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 377,
+      "bottom": 679,
+      "right": 593,
+      "top": 717,
+      "page": 0
+    },
+    {
+      "text": "RM9.20",
+      "left": 718,
+      "bottom": 683,
+      "right": 837,
+      "top": 714,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT:",
+      "left": 447,
+      "bottom": 639,
+      "right": 593,
+      "top": 669,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 719,
+      "bottom": 642,
+      "right": 835,
+      "top": 669,
+      "page": 0
+    },
+    {
+      "text": "AFTER",
+      "left": 366,
+      "bottom": 595,
+      "right": 592,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT:",
+      "left": 366,
+      "bottom": 595,
+      "right": 592,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "RM9.20",
+      "left": 721,
+      "bottom": 597,
+      "right": 836,
+      "top": 625,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 194,
+      "bottom": 550,
+      "right": 594,
+      "top": 586,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 194,
+      "bottom": 550,
+      "right": 594,
+      "top": 586,
+      "page": 0
+    },
+    {
+      "text": "(EXCL",
+      "left": 194,
+      "bottom": 550,
+      "right": 594,
+      "top": 586,
+      "page": 0
+    },
+    {
+      "text": "GST):",
+      "left": 194,
+      "bottom": 550,
+      "right": 594,
+      "top": 586,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 722,
+      "bottom": 552,
+      "right": 835,
+      "top": 585,
+      "page": 0
+    },
+    {
+      "text": "GST:",
+      "left": 519,
+      "bottom": 514,
+      "right": 595,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "RM0.55",
+      "left": 718,
+      "bottom": 515,
+      "right": 834,
+      "top": 547,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 328,
+      "bottom": 470,
+      "right": 591,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "VALUE",
+      "left": 328,
+      "bottom": 470,
+      "right": 591,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "ADJ:",
+      "left": 328,
+      "bottom": 470,
+      "right": 591,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 721,
+      "bottom": 474,
+      "right": 837,
+      "top": 505,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 219,
+      "bottom": 410,
+      "right": 454,
+      "top": 451,
+      "page": 0
+    },
+    {
+      "text": "SALES:",
+      "left": 219,
+      "bottom": 410,
+      "right": 454,
+      "top": 451,
+      "page": 0
+    },
+    {
+      "text": "RM9.75",
+      "left": 668,
+      "bottom": 407,
+      "right": 839,
+      "top": 452,
+      "page": 0
+    },
+    {
+      "text": "TENDERED:",
+      "left": 423,
+      "bottom": 341,
+      "right": 636,
+      "top": 378,
+      "page": 0
+    },
+    {
+      "text": "RM10.00",
+      "left": 647,
+      "bottom": 343,
+      "right": 834,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 476,
+      "bottom": 286,
+      "right": 664,
+      "top": 331,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 476,
+      "bottom": 286,
+      "right": 664,
+      "top": 331,
+      "page": 0
+    },
+    {
+      "text": "RM0.25",
+      "left": 678,
+      "bottom": 292,
+      "right": 837,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 117,
+      "bottom": 195,
+      "right": 339,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 117,
+      "bottom": 195,
+      "right": 339,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "EXCL",
+      "left": 367,
+      "bottom": 198,
+      "right": 623,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 367,
+      "bottom": 198,
+      "right": 623,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 712,
+      "bottom": 199,
+      "right": 838,
+      "top": 232,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 121,
+      "bottom": 153,
+      "right": 264,
+      "top": 186,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 121,
+      "bottom": 153,
+      "right": 264,
+      "top": 186,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 121,
+      "bottom": 153,
+      "right": 264,
+      "top": 186,
+      "page": 0
+    },
+    {
+      "text": "9.20",
+      "left": 545,
+      "bottom": 155,
+      "right": 617,
+      "top": 187,
+      "page": 0
+    },
+    {
+      "text": "0.55",
+      "left": 764,
+      "bottom": 156,
+      "right": 836,
+      "top": 186,
+      "page": 0
+    },
+    {
+      "text": "*SETTLED",
+      "left": 214,
+      "bottom": 96,
+      "right": 747,
+      "top": 133,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 214,
+      "bottom": 96,
+      "right": 747,
+      "top": 133,
+      "page": 0
+    },
+    {
+      "text": "20/10/2016",
+      "left": 214,
+      "bottom": 96,
+      "right": 747,
+      "top": 133,
+      "page": 0
+    },
+    {
+      "text": "3:08:19",
+      "left": 214,
+      "bottom": 96,
+      "right": 747,
+      "top": 133,
+      "page": 0
+    },
+    {
+      "text": "PM*",
+      "left": 214,
+      "bottom": 96,
+      "right": 747,
+      "top": 133,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 190,
+      "bottom": 59,
+      "right": 773,
+      "top": 92,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 190,
+      "bottom": 59,
+      "right": 773,
+      "top": 92,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 190,
+      "bottom": 59,
+      "right": 773,
+      "top": 92,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 190,
+      "bottom": 59,
+      "right": 773,
+      "top": 92,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 190,
+      "bottom": 59,
+      "right": 773,
+      "top": 92,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 190,
+      "bottom": 59,
+      "right": 773,
+      "top": 92,
+      "page": 0
+    },
+    {
+      "text": "-TAKE",
+      "left": 248,
+      "bottom": 1173,
+      "right": 493,
+      "top": 1224,
+      "page": 0
+    },
+    {
+      "text": "AWAY",
+      "left": 248,
+      "bottom": 1173,
+      "right": 493,
+      "top": 1224,
+      "page": 0
+    },
+    {
+      "text": "NG",
+      "left": 253,
+      "bottom": 1091,
+      "right": 435,
+      "top": 1125,
+      "page": 0
+    },
+    {
+      "text": "XIN",
+      "left": 253,
+      "bottom": 1091,
+      "right": 435,
+      "top": 1125,
+      "page": 0
+    },
+    {
+      "text": "YEE",
+      "left": 253,
+      "bottom": 1091,
+      "right": 435,
+      "top": 1125,
+      "page": 0
+    }
+  ]
+}

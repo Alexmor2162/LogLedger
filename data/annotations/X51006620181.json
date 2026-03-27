@@ -1,0 +1,504 @@
+{
+  "image_path": "train/X51006620181.jpg",
+  "text": "NADEJE PLATINUM SDN BHD GK101,GND FLR,ONE UTAMA SHOPPING CENTRE NO.1,LEBUH BANDAR UTAMA, 47800 PETALING JAYA, SELANGOR. TEL:03-7710 0302 GST ID:001151160320 BILL NO.: 000-049909 DATE: 2016/05/01 14:11:20 TAKE OUT DOUBLECOCO SLICE MOTHER'S SLICES TIRAMISU SLICE CHEESE SLICE 1 1 1 1 RM12.60 RM13.50 RM12.60 RM12.60 GRAND TOTAL RM51.30 (BILL INCLUSIVE OF 6% GST : RM2.90) CASH RM51.30 002-2016/05/01 14:13:10 ELIN (1) 000-049909 [1]",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "NADEJE",
+      "left": 196,
+      "bottom": 1111,
+      "right": 654,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "PLATINUM",
+      "left": 196,
+      "bottom": 1111,
+      "right": 654,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 196,
+      "bottom": 1111,
+      "right": 654,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 196,
+      "bottom": 1111,
+      "right": 654,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "GK101,GND",
+      "left": 43,
+      "bottom": 1065,
+      "right": 792,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "FLR,ONE",
+      "left": 43,
+      "bottom": 1065,
+      "right": 792,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 43,
+      "bottom": 1065,
+      "right": 792,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 43,
+      "bottom": 1065,
+      "right": 792,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "CENTRE",
+      "left": 43,
+      "bottom": 1065,
+      "right": 792,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "NO.1,LEBUH",
+      "left": 175,
+      "bottom": 1020,
+      "right": 659,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 175,
+      "bottom": 1020,
+      "right": 659,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "UTAMA,",
+      "left": 175,
+      "bottom": 1020,
+      "right": 659,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "47800",
+      "left": 142,
+      "bottom": 976,
+      "right": 713,
+      "top": 1016,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 142,
+      "bottom": 976,
+      "right": 713,
+      "top": 1016,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 142,
+      "bottom": 976,
+      "right": 713,
+      "top": 1016,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR.",
+      "left": 142,
+      "bottom": 976,
+      "right": 713,
+      "top": 1016,
+      "page": 0
+    },
+    {
+      "text": "TEL:03-7710",
+      "left": 274,
+      "bottom": 932,
+      "right": 584,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "0302",
+      "left": 274,
+      "bottom": 932,
+      "right": 584,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 233,
+      "bottom": 885,
+      "right": 608,
+      "top": 928,
+      "page": 0
+    },
+    {
+      "text": "ID:001151160320",
+      "left": 233,
+      "bottom": 885,
+      "right": 608,
+      "top": 928,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 39,
+      "bottom": 712,
+      "right": 433,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 39,
+      "bottom": 712,
+      "right": 433,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "000-049909",
+      "left": 39,
+      "bottom": 712,
+      "right": 433,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 43,
+      "bottom": 665,
+      "right": 530,
+      "top": 705,
+      "page": 0
+    },
+    {
+      "text": "2016/05/01",
+      "left": 43,
+      "bottom": 665,
+      "right": 530,
+      "top": 705,
+      "page": 0
+    },
+    {
+      "text": "14:11:20",
+      "left": 43,
+      "bottom": 665,
+      "right": 530,
+      "top": 705,
+      "page": 0
+    },
+    {
+      "text": "TAKE",
+      "left": 654,
+      "bottom": 711,
+      "right": 815,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "OUT",
+      "left": 654,
+      "bottom": 711,
+      "right": 815,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "DOUBLECOCO",
+      "left": 44,
+      "bottom": 579,
+      "right": 353,
+      "top": 618,
+      "page": 0
+    },
+    {
+      "text": "SLICE",
+      "left": 44,
+      "bottom": 579,
+      "right": 353,
+      "top": 618,
+      "page": 0
+    },
+    {
+      "text": "MOTHER'S",
+      "left": 37,
+      "bottom": 532,
+      "right": 333,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "SLICES",
+      "left": 37,
+      "bottom": 532,
+      "right": 333,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "TIRAMISU",
+      "left": 43,
+      "bottom": 493,
+      "right": 313,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "SLICE",
+      "left": 43,
+      "bottom": 493,
+      "right": 313,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "CHEESE",
+      "left": 39,
+      "bottom": 448,
+      "right": 276,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "SLICE",
+      "left": 39,
+      "bottom": 448,
+      "right": 276,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 603,
+      "bottom": 577,
+      "right": 627,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 602,
+      "bottom": 540,
+      "right": 624,
+      "top": 570,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 603,
+      "bottom": 491,
+      "right": 622,
+      "top": 524,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 604,
+      "bottom": 447,
+      "right": 620,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "RM12.60",
+      "left": 676,
+      "bottom": 582,
+      "right": 812,
+      "top": 615,
+      "page": 0
+    },
+    {
+      "text": "RM13.50",
+      "left": 673,
+      "bottom": 534,
+      "right": 813,
+      "top": 572,
+      "page": 0
+    },
+    {
+      "text": "RM12.60",
+      "left": 672,
+      "bottom": 493,
+      "right": 812,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "RM12.60",
+      "left": 675,
+      "bottom": 449,
+      "right": 818,
+      "top": 485,
+      "page": 0
+    },
+    {
+      "text": "GRAND",
+      "left": 346,
+      "bottom": 326,
+      "right": 812,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 346,
+      "bottom": 326,
+      "right": 812,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "RM51.30",
+      "left": 346,
+      "bottom": 326,
+      "right": 812,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "(BILL",
+      "left": 44,
+      "bottom": 243,
+      "right": 716,
+      "top": 286,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 44,
+      "bottom": 243,
+      "right": 716,
+      "top": 286,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 44,
+      "bottom": 243,
+      "right": 716,
+      "top": 286,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 44,
+      "bottom": 243,
+      "right": 716,
+      "top": 286,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 44,
+      "bottom": 243,
+      "right": 716,
+      "top": 286,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 44,
+      "bottom": 243,
+      "right": 716,
+      "top": 286,
+      "page": 0
+    },
+    {
+      "text": "RM2.90)",
+      "left": 44,
+      "bottom": 243,
+      "right": 716,
+      "top": 286,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 478,
+      "bottom": 154,
+      "right": 569,
+      "top": 197,
+      "page": 0
+    },
+    {
+      "text": "RM51.30",
+      "left": 673,
+      "bottom": 155,
+      "right": 812,
+      "top": 194,
+      "page": 0
+    },
+    {
+      "text": "002-2016/05/01",
+      "left": 43,
+      "bottom": 74,
+      "right": 353,
+      "top": 110,
+      "page": 0
+    },
+    {
+      "text": "14:13:10",
+      "left": 43,
+      "bottom": 74,
+      "right": 353,
+      "top": 110,
+      "page": 0
+    },
+    {
+      "text": "ELIN",
+      "left": 375,
+      "bottom": 73,
+      "right": 483,
+      "top": 107,
+      "page": 0
+    },
+    {
+      "text": "(1)",
+      "left": 375,
+      "bottom": 73,
+      "right": 483,
+      "top": 107,
+      "page": 0
+    },
+    {
+      "text": "000-049909",
+      "left": 534,
+      "bottom": 74,
+      "right": 723,
+      "top": 109,
+      "page": 0
+    },
+    {
+      "text": "[1]",
+      "left": 534,
+      "bottom": 74,
+      "right": 723,
+      "top": 109,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "image_path": "train/X51006555072.jpg",
+  "text": "DIGI TELECOMMUNICATIONS SDN BHD (201283-M) LOT LG 315, 1-UTAMA SHOPPING CENTRE, LEBUH BANDAR UTAMA-BANDAR UTAMA, PETALING JAYA, 47800 SELANGOR TAX INVOICE GST REG NUMBER: 001211957248 13/10/2017 12:35 POS LOGIN ID: DMGR34013 STORE NAME: DS001-BP009 OSCAR COLOUR LAB & TELECOMMUNICATION SDN. BHD. (523847-W) BILL PAYMENT PAID AMOUNT 234.40 SUB TOTAL AMOUNT 234.40 TOTAL AMOUNT 234.40 CREDIT CARD 234.40 CREDIT CARD NO.:XXXX XXXX XXXX 6974 TOTAL AMOUNT COLLECTED 234.40 CUSTOMER NAME: LIM RUEY CHYI MOBILE NO.: 60143149319 ACCOUNT NO.: 1000004587104 CUSTOMER COPY THANK YOU HAVE A NICE DAY 34013001929120171013",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "DIGI",
+      "left": 106,
+      "bottom": 778,
+      "right": 502,
+      "top": 803,
+      "page": 0
+    },
+    {
+      "text": "TELECOMMUNICATIONS",
+      "left": 106,
+      "bottom": 778,
+      "right": 502,
+      "top": 803,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 106,
+      "bottom": 778,
+      "right": 502,
+      "top": 803,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 106,
+      "bottom": 778,
+      "right": 502,
+      "top": 803,
+      "page": 0
+    },
+    {
+      "text": "(201283-M)",
+      "left": 239,
+      "bottom": 751,
+      "right": 364,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 80,
+      "bottom": 726,
+      "right": 539,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "LG",
+      "left": 80,
+      "bottom": 726,
+      "right": 539,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "315,",
+      "left": 80,
+      "bottom": 726,
+      "right": 539,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "1-UTAMA",
+      "left": 80,
+      "bottom": 726,
+      "right": 539,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 80,
+      "bottom": 726,
+      "right": 539,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "CENTRE,",
+      "left": 80,
+      "bottom": 726,
+      "right": 539,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "LEBUH",
+      "left": 98,
+      "bottom": 702,
+      "right": 499,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 98,
+      "bottom": 702,
+      "right": 499,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "UTAMA-BANDAR",
+      "left": 98,
+      "bottom": 702,
+      "right": 499,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "UTAMA,",
+      "left": 98,
+      "bottom": 702,
+      "right": 499,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 172,
+      "bottom": 675,
+      "right": 429,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 172,
+      "bottom": 675,
+      "right": 429,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "47800",
+      "left": 172,
+      "bottom": 675,
+      "right": 429,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 247,
+      "bottom": 654,
+      "right": 350,
+      "top": 677,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 236,
+      "bottom": 602,
+      "right": 375,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 236,
+      "bottom": 602,
+      "right": 375,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 72,
+      "bottom": 576,
+      "right": 261,
+      "top": 602,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 72,
+      "bottom": 576,
+      "right": 261,
+      "top": 602,
+      "page": 0
+    },
+    {
+      "text": "NUMBER:",
+      "left": 72,
+      "bottom": 576,
+      "right": 261,
+      "top": 602,
+      "page": 0
+    },
+    {
+      "text": "001211957248",
+      "left": 335,
+      "bottom": 577,
+      "right": 490,
+      "top": 601,
+      "page": 0
+    },
+    {
+      "text": "13/10/2017",
+      "left": 48,
+      "bottom": 531,
+      "right": 177,
+      "top": 553,
+      "page": 0
+    },
+    {
+      "text": "12:35",
+      "left": 487,
+      "bottom": 529,
+      "right": 552,
+      "top": 555,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 48,
+      "bottom": 503,
+      "right": 338,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "LOGIN",
+      "left": 48,
+      "bottom": 503,
+      "right": 338,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "ID:",
+      "left": 48,
+      "bottom": 503,
+      "right": 338,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "DMGR34013",
+      "left": 48,
+      "bottom": 503,
+      "right": 338,
+      "top": 530,
+      "page": 0
+    },
+    {
+      "text": "STORE",
+      "left": 48,
+      "bottom": 479,
+      "right": 553,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "NAME:",
+      "left": 48,
+      "bottom": 479,
+      "right": 553,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "DS001-BP009",
+      "left": 48,
+      "bottom": 479,
+      "right": 553,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "OSCAR",
+      "left": 48,
+      "bottom": 479,
+      "right": 553,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "COLOUR",
+      "left": 48,
+      "bottom": 479,
+      "right": 553,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "LAB",
+      "left": 48,
+      "bottom": 479,
+      "right": 553,
+      "top": 502,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 57,
+      "bottom": 452,
+      "right": 550,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "TELECOMMUNICATION",
+      "left": 57,
+      "bottom": 452,
+      "right": 550,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "SDN.",
+      "left": 57,
+      "bottom": 452,
+      "right": 550,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "BHD.",
+      "left": 57,
+      "bottom": 452,
+      "right": 550,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "(523847-W)",
+      "left": 57,
+      "bottom": 452,
+      "right": 550,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 223,
+      "bottom": 406,
+      "right": 374,
+      "top": 431,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 223,
+      "bottom": 406,
+      "right": 374,
+      "top": 431,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 47,
+      "bottom": 379,
+      "right": 190,
+      "top": 403,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 47,
+      "bottom": 379,
+      "right": 190,
+      "top": 403,
+      "page": 0
+    },
+    {
+      "text": "234.40",
+      "left": 422,
+      "bottom": 379,
+      "right": 501,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 46,
+      "bottom": 354,
+      "right": 253,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 46,
+      "bottom": 354,
+      "right": 253,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 46,
+      "bottom": 354,
+      "right": 253,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "234.40",
+      "left": 424,
+      "bottom": 354,
+      "right": 503,
+      "top": 378,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 49,
+      "bottom": 329,
+      "right": 204,
+      "top": 353,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 49,
+      "bottom": 329,
+      "right": 204,
+      "top": 353,
+      "page": 0
+    },
+    {
+      "text": "234.40",
+      "left": 422,
+      "bottom": 329,
+      "right": 502,
+      "top": 353,
+      "page": 0
+    },
+    {
+      "text": "CREDIT",
+      "left": 45,
+      "bottom": 304,
+      "right": 189,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 45,
+      "bottom": 304,
+      "right": 189,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "234.40",
+      "left": 421,
+      "bottom": 304,
+      "right": 502,
+      "top": 329,
+      "page": 0
+    },
+    {
+      "text": "CREDIT",
+      "left": 74,
+      "bottom": 278,
+      "right": 516,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 74,
+      "bottom": 278,
+      "right": 516,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "NO.:XXXX",
+      "left": 74,
+      "bottom": 278,
+      "right": 516,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "XXXX",
+      "left": 74,
+      "bottom": 278,
+      "right": 516,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "XXXX",
+      "left": 74,
+      "bottom": 278,
+      "right": 516,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "6974",
+      "left": 74,
+      "bottom": 278,
+      "right": 516,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 48,
+      "bottom": 227,
+      "right": 325,
+      "top": 252,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 48,
+      "bottom": 227,
+      "right": 325,
+      "top": 252,
+      "page": 0
+    },
+    {
+      "text": "COLLECTED",
+      "left": 48,
+      "bottom": 227,
+      "right": 325,
+      "top": 252,
+      "page": 0
+    },
+    {
+      "text": "234.40",
+      "left": 424,
+      "bottom": 229,
+      "right": 498,
+      "top": 252,
+      "page": 0
+    },
+    {
+      "text": "CUSTOMER",
+      "left": 48,
+      "bottom": 203,
+      "right": 402,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "NAME:",
+      "left": 48,
+      "bottom": 203,
+      "right": 402,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "LIM",
+      "left": 48,
+      "bottom": 203,
+      "right": 402,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "RUEY",
+      "left": 48,
+      "bottom": 203,
+      "right": 402,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "CHYI",
+      "left": 48,
+      "bottom": 203,
+      "right": 402,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "MOBILE",
+      "left": 45,
+      "bottom": 176,
+      "right": 186,
+      "top": 201,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 45,
+      "bottom": 176,
+      "right": 186,
+      "top": 201,
+      "page": 0
+    },
+    {
+      "text": "60143149319",
+      "left": 199,
+      "bottom": 177,
+      "right": 340,
+      "top": 200,
+      "page": 0
+    },
+    {
+      "text": "ACCOUNT",
+      "left": 48,
+      "bottom": 151,
+      "right": 200,
+      "top": 177,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 48,
+      "bottom": 151,
+      "right": 200,
+      "top": 177,
+      "page": 0
+    },
+    {
+      "text": "1000004587104",
+      "left": 212,
+      "bottom": 150,
+      "right": 378,
+      "top": 177,
+      "page": 0
+    },
+    {
+      "text": "CUSTOMER",
+      "left": 222,
+      "bottom": 120,
+      "right": 391,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "COPY",
+      "left": 222,
+      "bottom": 120,
+      "right": 391,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 250,
+      "bottom": 73,
+      "right": 368,
+      "top": 101,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 250,
+      "bottom": 73,
+      "right": 368,
+      "top": 101,
+      "page": 0
+    },
+    {
+      "text": "HAVE",
+      "left": 208,
+      "bottom": 48,
+      "right": 401,
+      "top": 75,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 208,
+      "bottom": 48,
+      "right": 401,
+      "top": 75,
+      "page": 0
+    },
+    {
+      "text": "NICE",
+      "left": 208,
+      "bottom": 48,
+      "right": 401,
+      "top": 75,
+      "page": 0
+    },
+    {
+      "text": "DAY",
+      "left": 208,
+      "bottom": 48,
+      "right": 401,
+      "top": 75,
+      "page": 0
+    },
+    {
+      "text": "34013001929120171013",
+      "left": 172,
+      "bottom": 23,
+      "right": 425,
+      "top": 49,
+      "page": 0
+    }
+  ]
+}

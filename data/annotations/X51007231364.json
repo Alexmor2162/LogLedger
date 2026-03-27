@@ -1,0 +1,640 @@
+{
+  "image_path": "data/test/X51007231364.jpg",
+  "text": "GERBANG ALAF RESTAURANTS SDN BHD (65351-M) LICENSEE OF MCDONALD'S LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR (GST ID NO: 000504664064) MCDONALD'S UTM SKUDAI DT (#202) TEL NO. 07-5548-942 TAX INVOICE MFY SIDE 1 INV# 002022100003912 ORD #32 -REG #21- 26/05/2018 02:16:13 QTY ITEM TOTAL 1 M SPICYDELUXE 12.95 1 M MILO 2.00 1 M FRIES 1 MCCHICDELUXE 7.50 2 CHEESEBURGER 9.80 TAKEOUT TOTAL (INCL GST) 32.25 VISA 32.25 TOTAL INCLUDES 6% GST 1.83 132",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "GERBANG",
+      "left": 1386,
+      "bottom": 5007,
+      "right": 2684,
+      "top": 5121,
+      "page": 0
+    },
+    {
+      "text": "ALAF",
+      "left": 1386,
+      "bottom": 5007,
+      "right": 2684,
+      "top": 5121,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANTS",
+      "left": 1386,
+      "bottom": 5007,
+      "right": 2684,
+      "top": 5121,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 1386,
+      "bottom": 5007,
+      "right": 2684,
+      "top": 5121,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 1386,
+      "bottom": 5007,
+      "right": 2684,
+      "top": 5121,
+      "page": 0
+    },
+    {
+      "text": "(65351-M)",
+      "left": 1863,
+      "bottom": 4909,
+      "right": 2229,
+      "top": 5023,
+      "page": 0
+    },
+    {
+      "text": "LICENSEE",
+      "left": 1578,
+      "bottom": 4815,
+      "right": 2493,
+      "top": 4917,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 1578,
+      "bottom": 4815,
+      "right": 2493,
+      "top": 4917,
+      "page": 0
+    },
+    {
+      "text": "MCDONALD'S",
+      "left": 1578,
+      "bottom": 4815,
+      "right": 2493,
+      "top": 4917,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 1253,
+      "bottom": 4717,
+      "right": 2856,
+      "top": 4815,
+      "page": 0
+    },
+    {
+      "text": "6,",
+      "left": 1253,
+      "bottom": 4717,
+      "right": 2856,
+      "top": 4815,
+      "page": 0
+    },
+    {
+      "text": "BANGUNAN",
+      "left": 1253,
+      "bottom": 4717,
+      "right": 2856,
+      "top": 4815,
+      "page": 0
+    },
+    {
+      "text": "TH,",
+      "left": 1253,
+      "bottom": 4717,
+      "right": 2856,
+      "top": 4815,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA",
+      "left": 1253,
+      "bottom": 4717,
+      "right": 2856,
+      "top": 4815,
+      "page": 0
+    },
+    {
+      "text": "UPTOWN3",
+      "left": 1253,
+      "bottom": 4717,
+      "right": 2856,
+      "top": 4815,
+      "page": 0
+    },
+    {
+      "text": "NO.3,",
+      "left": 1278,
+      "bottom": 4607,
+      "right": 2831,
+      "top": 4715,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 1278,
+      "bottom": 4607,
+      "right": 2831,
+      "top": 4715,
+      "page": 0
+    },
+    {
+      "text": "SS21/39,47400",
+      "left": 1278,
+      "bottom": 4607,
+      "right": 2831,
+      "top": 4715,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 1278,
+      "bottom": 4607,
+      "right": 2831,
+      "top": 4715,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 1278,
+      "bottom": 4607,
+      "right": 2831,
+      "top": 4715,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 1868,
+      "bottom": 4522,
+      "right": 2197,
+      "top": 4609,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 1559,
+      "bottom": 4423,
+      "right": 2550,
+      "top": 4518,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 1559,
+      "bottom": 4423,
+      "right": 2550,
+      "top": 4518,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 1559,
+      "bottom": 4423,
+      "right": 2550,
+      "top": 4518,
+      "page": 0
+    },
+    {
+      "text": "000504664064)",
+      "left": 1559,
+      "bottom": 4423,
+      "right": 2550,
+      "top": 4518,
+      "page": 0
+    },
+    {
+      "text": "MCDONALD'S",
+      "left": 1438,
+      "bottom": 4327,
+      "right": 2668,
+      "top": 4416,
+      "page": 0
+    },
+    {
+      "text": "UTM",
+      "left": 1438,
+      "bottom": 4327,
+      "right": 2668,
+      "top": 4416,
+      "page": 0
+    },
+    {
+      "text": "SKUDAI",
+      "left": 1438,
+      "bottom": 4327,
+      "right": 2668,
+      "top": 4416,
+      "page": 0
+    },
+    {
+      "text": "DT",
+      "left": 1438,
+      "bottom": 4327,
+      "right": 2668,
+      "top": 4416,
+      "page": 0
+    },
+    {
+      "text": "(#202)",
+      "left": 1438,
+      "bottom": 4327,
+      "right": 2668,
+      "top": 4416,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 1634,
+      "bottom": 4230,
+      "right": 2453,
+      "top": 4310,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 1634,
+      "bottom": 4230,
+      "right": 2453,
+      "top": 4310,
+      "page": 0
+    },
+    {
+      "text": "07-5548-942",
+      "left": 1634,
+      "bottom": 4230,
+      "right": 2453,
+      "top": 4310,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 1835,
+      "bottom": 4127,
+      "right": 2274,
+      "top": 4229,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1835,
+      "bottom": 4127,
+      "right": 2274,
+      "top": 4229,
+      "page": 0
+    },
+    {
+      "text": "MFY",
+      "left": 1871,
+      "bottom": 3928,
+      "right": 2280,
+      "top": 4022,
+      "page": 0
+    },
+    {
+      "text": "SIDE",
+      "left": 1871,
+      "bottom": 3928,
+      "right": 2280,
+      "top": 4022,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1871,
+      "bottom": 3928,
+      "right": 2280,
+      "top": 4022,
+      "page": 0
+    },
+    {
+      "text": "INV#",
+      "left": 1283,
+      "bottom": 3732,
+      "right": 2080,
+      "top": 3819,
+      "page": 0
+    },
+    {
+      "text": "002022100003912",
+      "left": 1283,
+      "bottom": 3732,
+      "right": 2080,
+      "top": 3819,
+      "page": 0
+    },
+    {
+      "text": "ORD",
+      "left": 1286,
+      "bottom": 3633,
+      "right": 2760,
+      "top": 3732,
+      "page": 0
+    },
+    {
+      "text": "#32",
+      "left": 1286,
+      "bottom": 3633,
+      "right": 2760,
+      "top": 3732,
+      "page": 0
+    },
+    {
+      "text": "-REG",
+      "left": 1286,
+      "bottom": 3633,
+      "right": 2760,
+      "top": 3732,
+      "page": 0
+    },
+    {
+      "text": "#21-",
+      "left": 1286,
+      "bottom": 3633,
+      "right": 2760,
+      "top": 3732,
+      "page": 0
+    },
+    {
+      "text": "26/05/2018",
+      "left": 1286,
+      "bottom": 3633,
+      "right": 2760,
+      "top": 3732,
+      "page": 0
+    },
+    {
+      "text": "02:16:13",
+      "left": 1286,
+      "bottom": 3633,
+      "right": 2760,
+      "top": 3732,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1286,
+      "bottom": 3531,
+      "right": 1615,
+      "top": 3616,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1286,
+      "bottom": 3531,
+      "right": 1615,
+      "top": 3616,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2634,
+      "bottom": 3561,
+      "right": 2847,
+      "top": 3638,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1365,
+      "bottom": 3437,
+      "right": 1976,
+      "top": 3522,
+      "page": 0
+    },
+    {
+      "text": "M",
+      "left": 1365,
+      "bottom": 3437,
+      "right": 1976,
+      "top": 3522,
+      "page": 0
+    },
+    {
+      "text": "SPICYDELUXE",
+      "left": 1365,
+      "bottom": 3437,
+      "right": 1976,
+      "top": 3522,
+      "page": 0
+    },
+    {
+      "text": "12.95",
+      "left": 2644,
+      "bottom": 3457,
+      "right": 2840,
+      "top": 3539,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1450,
+      "bottom": 3336,
+      "right": 1776,
+      "top": 3418,
+      "page": 0
+    },
+    {
+      "text": "M",
+      "left": 1450,
+      "bottom": 3336,
+      "right": 1776,
+      "top": 3418,
+      "page": 0
+    },
+    {
+      "text": "MILO",
+      "left": 1450,
+      "bottom": 3336,
+      "right": 1776,
+      "top": 3418,
+      "page": 0
+    },
+    {
+      "text": "2.00",
+      "left": 2673,
+      "bottom": 3360,
+      "right": 2845,
+      "top": 3440,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1450,
+      "bottom": 3232,
+      "right": 1810,
+      "top": 3314,
+      "page": 0
+    },
+    {
+      "text": "M",
+      "left": 1450,
+      "bottom": 3232,
+      "right": 1810,
+      "top": 3314,
+      "page": 0
+    },
+    {
+      "text": "FRIES",
+      "left": 1450,
+      "bottom": 3232,
+      "right": 1810,
+      "top": 3314,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1383,
+      "bottom": 3127,
+      "right": 1940,
+      "top": 3229,
+      "page": 0
+    },
+    {
+      "text": "MCCHICDELUXE",
+      "left": 1383,
+      "bottom": 3127,
+      "right": 1940,
+      "top": 3229,
+      "page": 0
+    },
+    {
+      "text": "7.50",
+      "left": 2673,
+      "bottom": 3155,
+      "right": 2849,
+      "top": 3249,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 1370,
+      "bottom": 3033,
+      "right": 1926,
+      "top": 3118,
+      "page": 0
+    },
+    {
+      "text": "CHEESEBURGER",
+      "left": 1370,
+      "bottom": 3033,
+      "right": 1926,
+      "top": 3118,
+      "page": 0
+    },
+    {
+      "text": "9.80",
+      "left": 2680,
+      "bottom": 3063,
+      "right": 2839,
+      "top": 3145,
+      "page": 0
+    },
+    {
+      "text": "TAKEOUT",
+      "left": 1293,
+      "bottom": 2840,
+      "right": 2240,
+      "top": 2939,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1293,
+      "bottom": 2840,
+      "right": 2240,
+      "top": 2939,
+      "page": 0
+    },
+    {
+      "text": "(INCL",
+      "left": 1293,
+      "bottom": 2840,
+      "right": 2240,
+      "top": 2939,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 1293,
+      "bottom": 2840,
+      "right": 2240,
+      "top": 2939,
+      "page": 0
+    },
+    {
+      "text": "32.25",
+      "left": 2634,
+      "bottom": 2864,
+      "right": 2844,
+      "top": 2951,
+      "page": 0
+    },
+    {
+      "text": "VISA",
+      "left": 1288,
+      "bottom": 2743,
+      "right": 1457,
+      "top": 2823,
+      "page": 0
+    },
+    {
+      "text": "32.25",
+      "left": 2639,
+      "bottom": 2765,
+      "right": 2847,
+      "top": 2850,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1290,
+      "bottom": 2536,
+      "right": 2143,
+      "top": 2640,
+      "page": 0
+    },
+    {
+      "text": "INCLUDES",
+      "left": 1290,
+      "bottom": 2536,
+      "right": 2143,
+      "top": 2640,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 1290,
+      "bottom": 2536,
+      "right": 2143,
+      "top": 2640,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1290,
+      "bottom": 2536,
+      "right": 2143,
+      "top": 2640,
+      "page": 0
+    },
+    {
+      "text": "1.83",
+      "left": 2682,
+      "bottom": 2567,
+      "right": 2849,
+      "top": 2649,
+      "page": 0
+    },
+    {
+      "text": "132",
+      "left": 1996,
+      "bottom": 5211,
+      "right": 2242,
+      "top": 5361,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "image_path": "data/test/X51005763964.jpg",
+  "text": "YONG CEN ENTERPRISE 9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR TEL: 012-9719498 GST NO: 001147981824 CASH RECEIPT #: CS00668594 DATE: 06/01/2018 SALESPERSON : TIME: 10:47:00 COUNTER : ITEM QTY U/P AMOUNT 9555223500000 24 2.58 61.99 SR:CHAMPIGNONS MUSHROOMS 425G(2 5833X TOTAL QUANTITY 24 SUB-TOTAL 61.99 DISC 0.00 GST 3.72 TAX 0.00 ROUNDING -0.01 TOTAL 65.70 CASH 65.70 CHANGE 0.00 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "YONG",
+      "left": 36,
+      "bottom": 976,
+      "right": 387,
+      "top": 1006,
+      "page": 0
+    },
+    {
+      "text": "CEN",
+      "left": 36,
+      "bottom": 976,
+      "right": 387,
+      "top": 1006,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 36,
+      "bottom": 976,
+      "right": 387,
+      "top": 1006,
+      "page": 0
+    },
+    {
+      "text": "9,",
+      "left": 36,
+      "bottom": 940,
+      "right": 408,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 36,
+      "bottom": 940,
+      "right": 408,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 36,
+      "bottom": 940,
+      "right": 408,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "JASA",
+      "left": 36,
+      "bottom": 940,
+      "right": 408,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "3,",
+      "left": 36,
+      "bottom": 940,
+      "right": 408,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "40150",
+      "left": 37,
+      "bottom": 908,
+      "right": 476,
+      "top": 938,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 37,
+      "bottom": 908,
+      "right": 476,
+      "top": 938,
+      "page": 0
+    },
+    {
+      "text": "ALAM,",
+      "left": 37,
+      "bottom": 908,
+      "right": 476,
+      "top": 938,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 37,
+      "bottom": 908,
+      "right": 476,
+      "top": 938,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 36,
+      "bottom": 877,
+      "right": 280,
+      "top": 905,
+      "page": 0
+    },
+    {
+      "text": "012-9719498",
+      "left": 36,
+      "bottom": 877,
+      "right": 280,
+      "top": 905,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 38,
+      "bottom": 844,
+      "right": 359,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 38,
+      "bottom": 844,
+      "right": 359,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "001147981824",
+      "left": 38,
+      "bottom": 844,
+      "right": 359,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 38,
+      "bottom": 780,
+      "right": 118,
+      "top": 804,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 37,
+      "bottom": 713,
+      "right": 626,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "#:",
+      "left": 37,
+      "bottom": 713,
+      "right": 626,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "CS00668594",
+      "left": 37,
+      "bottom": 713,
+      "right": 626,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 37,
+      "bottom": 713,
+      "right": 626,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "06/01/2018",
+      "left": 37,
+      "bottom": 713,
+      "right": 626,
+      "top": 743,
+      "page": 0
+    },
+    {
+      "text": "SALESPERSON",
+      "left": 36,
+      "bottom": 677,
+      "right": 272,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 36,
+      "bottom": 677,
+      "right": 272,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": "TIME:",
+      "left": 348,
+      "bottom": 682,
+      "right": 549,
+      "top": 709,
+      "page": 0
+    },
+    {
+      "text": "10:47:00",
+      "left": 348,
+      "bottom": 682,
+      "right": 549,
+      "top": 709,
+      "page": 0
+    },
+    {
+      "text": "COUNTER",
+      "left": 38,
+      "bottom": 647,
+      "right": 195,
+      "top": 673,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 38,
+      "bottom": 647,
+      "right": 195,
+      "top": 673,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 37,
+      "bottom": 582,
+      "right": 104,
+      "top": 607,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 219,
+      "bottom": 580,
+      "right": 278,
+      "top": 608,
+      "page": 0
+    },
+    {
+      "text": "U/P",
+      "left": 319,
+      "bottom": 582,
+      "right": 369,
+      "top": 605,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 390,
+      "bottom": 583,
+      "right": 521,
+      "top": 608,
+      "page": 0
+    },
+    {
+      "text": "9555223500000",
+      "left": 37,
+      "bottom": 548,
+      "right": 252,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "24",
+      "left": 290,
+      "bottom": 550,
+      "right": 324,
+      "top": 574,
+      "page": 0
+    },
+    {
+      "text": "2.58",
+      "left": 363,
+      "bottom": 550,
+      "right": 425,
+      "top": 576,
+      "page": 0
+    },
+    {
+      "text": "61.99",
+      "left": 456,
+      "bottom": 552,
+      "right": 531,
+      "top": 576,
+      "page": 0
+    },
+    {
+      "text": "SR:CHAMPIGNONS",
+      "left": 37,
+      "bottom": 517,
+      "right": 717,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "MUSHROOMS",
+      "left": 37,
+      "bottom": 517,
+      "right": 717,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "425G(2",
+      "left": 37,
+      "bottom": 517,
+      "right": 717,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "5833X",
+      "left": 37,
+      "bottom": 517,
+      "right": 717,
+      "top": 546,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 35,
+      "bottom": 451,
+      "right": 279,
+      "top": 476,
+      "page": 0
+    },
+    {
+      "text": "QUANTITY",
+      "left": 35,
+      "bottom": 451,
+      "right": 279,
+      "top": 476,
+      "page": 0
+    },
+    {
+      "text": "24",
+      "left": 355,
+      "bottom": 454,
+      "right": 394,
+      "top": 478,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 38,
+      "bottom": 412,
+      "right": 197,
+      "top": 439,
+      "page": 0
+    },
+    {
+      "text": "61.99",
+      "left": 237,
+      "bottom": 416,
+      "right": 310,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 38,
+      "bottom": 382,
+      "right": 108,
+      "top": 407,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 195,
+      "bottom": 383,
+      "right": 256,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 37,
+      "bottom": 349,
+      "right": 98,
+      "top": 374,
+      "page": 0
+    },
+    {
+      "text": "3.72",
+      "left": 194,
+      "bottom": 349,
+      "right": 254,
+      "top": 374,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 33,
+      "bottom": 316,
+      "right": 92,
+      "top": 342,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 189,
+      "bottom": 319,
+      "right": 248,
+      "top": 343,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 38,
+      "bottom": 284,
+      "right": 192,
+      "top": 309,
+      "page": 0
+    },
+    {
+      "text": "-0.01",
+      "left": 242,
+      "bottom": 285,
+      "right": 306,
+      "top": 310,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 36,
+      "bottom": 250,
+      "right": 127,
+      "top": 278,
+      "page": 0
+    },
+    {
+      "text": "65.70",
+      "left": 198,
+      "bottom": 253,
+      "right": 274,
+      "top": 277,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 33,
+      "bottom": 220,
+      "right": 120,
+      "top": 244,
+      "page": 0
+    },
+    {
+      "text": "65.70",
+      "left": 201,
+      "bottom": 221,
+      "right": 278,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 37,
+      "bottom": 186,
+      "right": 163,
+      "top": 212,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 236,
+      "bottom": 188,
+      "right": 296,
+      "top": 211,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 38,
+      "bottom": 118,
+      "right": 584,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 38,
+      "bottom": 118,
+      "right": 584,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 38,
+      "bottom": 118,
+      "right": 584,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 38,
+      "bottom": 118,
+      "right": 584,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE,",
+      "left": 38,
+      "bottom": 118,
+      "right": 584,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 38,
+      "bottom": 87,
+      "right": 212,
+      "top": 113,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 38,
+      "bottom": 87,
+      "right": 212,
+      "top": 113,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,736 @@
+{
+  "image_path": "train/X51008099044.jpg",
+  "text": "RESTORAN WAN SHENG 002043319-W NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR GST REG NO: 001335787520 TAX INVOICE INV NO.: 1199976 CASHIER: NICOLE DATE : 18-06-2018 16:15:47 DESCRIPTION QTY U.PRICE TOTAL TAX TEH (B) 1 X 2.10 2.10 ZRL CHAM (B) 1 X 2.10 2.10 ZRL SOYA BEAN 1 X 1.70 1.70 ZRL TAKE AWAY 3 X 0.20 0.60 ZRL TOTAL QTY: 6 TOTAL (EXCLUDING GST): 6.50 TOTAL (INCLUSIVE OF GST): 6.50 TOTAL : 6.50 CASH : 6.50 GST SUMMARY AMOUNT(RM) TAX(RM) ZRL (@ 0%) 6.50 0.00",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "RESTORAN",
+      "left": 238,
+      "bottom": 1522,
+      "right": 562,
+      "top": 1559,
+      "page": 0
+    },
+    {
+      "text": "WAN",
+      "left": 238,
+      "bottom": 1522,
+      "right": 562,
+      "top": 1559,
+      "page": 0
+    },
+    {
+      "text": "SHENG",
+      "left": 238,
+      "bottom": 1522,
+      "right": 562,
+      "top": 1559,
+      "page": 0
+    },
+    {
+      "text": "002043319-W",
+      "left": 297,
+      "bottom": 1479,
+      "right": 501,
+      "top": 1516,
+      "page": 0
+    },
+    {
+      "text": "NO.2,",
+      "left": 148,
+      "bottom": 1430,
+      "right": 651,
+      "top": 1472,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 148,
+      "bottom": 1430,
+      "right": 651,
+      "top": 1472,
+      "page": 0
+    },
+    {
+      "text": "TEMENGGUNG",
+      "left": 148,
+      "bottom": 1430,
+      "right": 651,
+      "top": 1472,
+      "page": 0
+    },
+    {
+      "text": "19/9,",
+      "left": 148,
+      "bottom": 1430,
+      "right": 651,
+      "top": 1472,
+      "page": 0
+    },
+    {
+      "text": "SEKSYEN",
+      "left": 117,
+      "bottom": 1388,
+      "right": 700,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "9,",
+      "left": 117,
+      "bottom": 1388,
+      "right": 700,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 117,
+      "bottom": 1388,
+      "right": 700,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "MAHKOTA",
+      "left": 117,
+      "bottom": 1388,
+      "right": 700,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "CHERAS,",
+      "left": 117,
+      "bottom": 1388,
+      "right": 700,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "43200",
+      "left": 209,
+      "bottom": 1347,
+      "right": 597,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "CHERAS,",
+      "left": 209,
+      "bottom": 1347,
+      "right": 597,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 209,
+      "bottom": 1347,
+      "right": 597,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 183,
+      "bottom": 1307,
+      "right": 621,
+      "top": 1347,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 183,
+      "bottom": 1307,
+      "right": 621,
+      "top": 1347,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 183,
+      "bottom": 1307,
+      "right": 621,
+      "top": 1347,
+      "page": 0
+    },
+    {
+      "text": "001335787520",
+      "left": 183,
+      "bottom": 1307,
+      "right": 621,
+      "top": 1347,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 190,
+      "bottom": 1216,
+      "right": 577,
+      "top": 1258,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 190,
+      "bottom": 1216,
+      "right": 577,
+      "top": 1258,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 39,
+      "bottom": 1132,
+      "right": 332,
+      "top": 1175,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 39,
+      "bottom": 1132,
+      "right": 332,
+      "top": 1175,
+      "page": 0
+    },
+    {
+      "text": "1199976",
+      "left": 39,
+      "bottom": 1132,
+      "right": 332,
+      "top": 1175,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 368,
+      "bottom": 1136,
+      "right": 641,
+      "top": 1169,
+      "page": 0
+    },
+    {
+      "text": "NICOLE",
+      "left": 368,
+      "bottom": 1136,
+      "right": 641,
+      "top": 1169,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 45,
+      "bottom": 1088,
+      "right": 122,
+      "top": 1127,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 171,
+      "bottom": 1090,
+      "right": 548,
+      "top": 1127,
+      "page": 0
+    },
+    {
+      "text": "18-06-2018",
+      "left": 171,
+      "bottom": 1090,
+      "right": 548,
+      "top": 1127,
+      "page": 0
+    },
+    {
+      "text": "16:15:47",
+      "left": 171,
+      "bottom": 1090,
+      "right": 548,
+      "top": 1127,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 48,
+      "bottom": 1002,
+      "right": 247,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 312,
+      "bottom": 1001,
+      "right": 367,
+      "top": 1043,
+      "page": 0
+    },
+    {
+      "text": "U.PRICE",
+      "left": 431,
+      "bottom": 1005,
+      "right": 563,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 593,
+      "bottom": 1008,
+      "right": 686,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 701,
+      "bottom": 1005,
+      "right": 762,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "TEH",
+      "left": 49,
+      "bottom": 919,
+      "right": 177,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "(B)",
+      "left": 49,
+      "bottom": 919,
+      "right": 177,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 295,
+      "bottom": 876,
+      "right": 356,
+      "top": 916,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 295,
+      "bottom": 876,
+      "right": 356,
+      "top": 916,
+      "page": 0
+    },
+    {
+      "text": "2.10",
+      "left": 450,
+      "bottom": 880,
+      "right": 535,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "2.10",
+      "left": 606,
+      "bottom": 882,
+      "right": 689,
+      "top": 917,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 701,
+      "bottom": 880,
+      "right": 756,
+      "top": 919,
+      "page": 0
+    },
+    {
+      "text": "CHAM",
+      "left": 45,
+      "bottom": 830,
+      "right": 190,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "(B)",
+      "left": 45,
+      "bottom": 830,
+      "right": 190,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 298,
+      "bottom": 793,
+      "right": 351,
+      "top": 830,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 298,
+      "bottom": 793,
+      "right": 351,
+      "top": 830,
+      "page": 0
+    },
+    {
+      "text": "2.10",
+      "left": 450,
+      "bottom": 792,
+      "right": 533,
+      "top": 837,
+      "page": 0
+    },
+    {
+      "text": "2.10",
+      "left": 611,
+      "bottom": 793,
+      "right": 689,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 702,
+      "bottom": 793,
+      "right": 757,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "SOYA",
+      "left": 48,
+      "bottom": 750,
+      "right": 213,
+      "top": 791,
+      "page": 0
+    },
+    {
+      "text": "BEAN",
+      "left": 48,
+      "bottom": 750,
+      "right": 213,
+      "top": 791,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 287,
+      "bottom": 711,
+      "right": 355,
+      "top": 752,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 287,
+      "bottom": 711,
+      "right": 355,
+      "top": 752,
+      "page": 0
+    },
+    {
+      "text": "1.70",
+      "left": 454,
+      "bottom": 707,
+      "right": 530,
+      "top": 746,
+      "page": 0
+    },
+    {
+      "text": "1.70",
+      "left": 613,
+      "bottom": 707,
+      "right": 689,
+      "top": 746,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 700,
+      "bottom": 711,
+      "right": 758,
+      "top": 746,
+      "page": 0
+    },
+    {
+      "text": "TAKE",
+      "left": 48,
+      "bottom": 664,
+      "right": 213,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "AWAY",
+      "left": 48,
+      "bottom": 664,
+      "right": 213,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 294,
+      "bottom": 625,
+      "right": 355,
+      "top": 661,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 294,
+      "bottom": 625,
+      "right": 355,
+      "top": 661,
+      "page": 0
+    },
+    {
+      "text": "0.20",
+      "left": 450,
+      "bottom": 628,
+      "right": 530,
+      "top": 661,
+      "page": 0
+    },
+    {
+      "text": "0.60",
+      "left": 612,
+      "bottom": 624,
+      "right": 686,
+      "top": 667,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 702,
+      "bottom": 626,
+      "right": 757,
+      "top": 663,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 48,
+      "bottom": 540,
+      "right": 265,
+      "top": 579,
+      "page": 0
+    },
+    {
+      "text": "QTY:",
+      "left": 48,
+      "bottom": 540,
+      "right": 265,
+      "top": 579,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 48,
+      "bottom": 540,
+      "right": 265,
+      "top": 579,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 46,
+      "bottom": 496,
+      "right": 438,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "(EXCLUDING",
+      "left": 46,
+      "bottom": 496,
+      "right": 438,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "GST):",
+      "left": 46,
+      "bottom": 496,
+      "right": 438,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "6.50",
+      "left": 677,
+      "bottom": 500,
+      "right": 762,
+      "top": 537,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 48,
+      "bottom": 455,
+      "right": 492,
+      "top": 495,
+      "page": 0
+    },
+    {
+      "text": "(INCLUSIVE",
+      "left": 48,
+      "bottom": 455,
+      "right": 492,
+      "top": 495,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 48,
+      "bottom": 455,
+      "right": 492,
+      "top": 495,
+      "page": 0
+    },
+    {
+      "text": "GST):",
+      "left": 48,
+      "bottom": 455,
+      "right": 492,
+      "top": 495,
+      "page": 0
+    },
+    {
+      "text": "6.50",
+      "left": 683,
+      "bottom": 456,
+      "right": 759,
+      "top": 492,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 49,
+      "bottom": 413,
+      "right": 257,
+      "top": 455,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 49,
+      "bottom": 413,
+      "right": 257,
+      "top": 455,
+      "page": 0
+    },
+    {
+      "text": "6.50",
+      "left": 609,
+      "bottom": 409,
+      "right": 760,
+      "top": 454,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 43,
+      "bottom": 330,
+      "right": 156,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 43,
+      "bottom": 330,
+      "right": 156,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "6.50",
+      "left": 680,
+      "bottom": 328,
+      "right": 760,
+      "top": 370,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 49,
+      "bottom": 201,
+      "right": 251,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 49,
+      "bottom": 201,
+      "right": 251,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 401,
+      "bottom": 202,
+      "right": 584,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 634,
+      "bottom": 199,
+      "right": 759,
+      "top": 239,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 48,
+      "bottom": 162,
+      "right": 106,
+      "top": 198,
+      "page": 0
+    },
+    {
+      "text": "(@",
+      "left": 224,
+      "bottom": 159,
+      "right": 332,
+      "top": 198,
+      "page": 0
+    },
+    {
+      "text": "0%)",
+      "left": 224,
+      "bottom": 159,
+      "right": 332,
+      "top": 198,
+      "page": 0
+    },
+    {
+      "text": "6.50",
+      "left": 508,
+      "bottom": 160,
+      "right": 581,
+      "top": 196,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 683,
+      "bottom": 159,
+      "right": 760,
+      "top": 195,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "image_path": "train/X51007231370.jpg",
+  "text": "THE MARCO POLO KITCH BUKIT INDAH GST REG NO: 001403346944 TAX INVOICE TABLE:T10 PAX:1 OP:RAO RUBY POS TITLE:POS001 RCPT#:A18000010451 POS:POS001 06/05/2018 14:29 1 ICE MOCHA 12.99 SUBTOTAL SVR CHRG 10% GST 6% 12.99 1.30 0.86 TOTAL RM 15.15 TOTAL ITEM :1 TOTAL QTY :1 CASH CHANGE 100.15 85.00 CLOSED BILL 06/05/2018 15:33 TEL:07-2343 111 NO 35,JALAN INDAH 15/2,BUKIT INDAH 81200 JOHOR BAHRU,JOHOR RM RM RM RM RM RM",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "THE",
+      "left": 1614,
+      "bottom": 5478,
+      "right": 3029,
+      "top": 5586,
+      "page": 0
+    },
+    {
+      "text": "MARCO",
+      "left": 1614,
+      "bottom": 5478,
+      "right": 3029,
+      "top": 5586,
+      "page": 0
+    },
+    {
+      "text": "POLO",
+      "left": 1614,
+      "bottom": 5478,
+      "right": 3029,
+      "top": 5586,
+      "page": 0
+    },
+    {
+      "text": "KITCH",
+      "left": 1614,
+      "bottom": 5478,
+      "right": 3029,
+      "top": 5586,
+      "page": 0
+    },
+    {
+      "text": "BUKIT",
+      "left": 1965,
+      "bottom": 5416,
+      "right": 2743,
+      "top": 5501,
+      "page": 0
+    },
+    {
+      "text": "INDAH",
+      "left": 1965,
+      "bottom": 5416,
+      "right": 2743,
+      "top": 5501,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1892,
+      "bottom": 5340,
+      "right": 2749,
+      "top": 5425,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 1892,
+      "bottom": 5340,
+      "right": 2749,
+      "top": 5425,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 1892,
+      "bottom": 5340,
+      "right": 2749,
+      "top": 5425,
+      "page": 0
+    },
+    {
+      "text": "001403346944",
+      "left": 1892,
+      "bottom": 5340,
+      "right": 2749,
+      "top": 5425,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 2143,
+      "bottom": 5267,
+      "right": 2544,
+      "top": 5343,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 2143,
+      "bottom": 5267,
+      "right": 2544,
+      "top": 5343,
+      "page": 0
+    },
+    {
+      "text": "TABLE:T10",
+      "left": 2047,
+      "bottom": 5171,
+      "right": 2684,
+      "top": 5253,
+      "page": 0
+    },
+    {
+      "text": "PAX:1",
+      "left": 1611,
+      "bottom": 5075,
+      "right": 1798,
+      "top": 5151,
+      "page": 0
+    },
+    {
+      "text": "OP:RAO",
+      "left": 2105,
+      "bottom": 5095,
+      "right": 2332,
+      "top": 5163,
+      "page": 0
+    },
+    {
+      "text": "RUBY",
+      "left": 2673,
+      "bottom": 5110,
+      "right": 2823,
+      "top": 5182,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 1619,
+      "bottom": 5005,
+      "right": 2182,
+      "top": 5092,
+      "page": 0
+    },
+    {
+      "text": "TITLE:POS001",
+      "left": 1619,
+      "bottom": 5005,
+      "right": 2182,
+      "top": 5092,
+      "page": 0
+    },
+    {
+      "text": "RCPT#:A18000010451",
+      "left": 1621,
+      "bottom": 4923,
+      "right": 2255,
+      "top": 5012,
+      "page": 0
+    },
+    {
+      "text": "POS:POS001",
+      "left": 2675,
+      "bottom": 5042,
+      "right": 3023,
+      "top": 5105,
+      "page": 0
+    },
+    {
+      "text": "06/05/2018",
+      "left": 2467,
+      "bottom": 4948,
+      "right": 3040,
+      "top": 5042,
+      "page": 0
+    },
+    {
+      "text": "14:29",
+      "left": 2467,
+      "bottom": 4948,
+      "right": 3040,
+      "top": 5042,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1699,
+      "bottom": 4783,
+      "right": 2093,
+      "top": 4860,
+      "page": 0
+    },
+    {
+      "text": "ICE",
+      "left": 1699,
+      "bottom": 4783,
+      "right": 2093,
+      "top": 4860,
+      "page": 0
+    },
+    {
+      "text": "MOCHA",
+      "left": 1699,
+      "bottom": 4783,
+      "right": 2093,
+      "top": 4860,
+      "page": 0
+    },
+    {
+      "text": "12.99",
+      "left": 2861,
+      "bottom": 4817,
+      "right": 3037,
+      "top": 4892,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 1771,
+      "bottom": 4636,
+      "right": 2051,
+      "top": 4718,
+      "page": 0
+    },
+    {
+      "text": "SVR",
+      "left": 1762,
+      "bottom": 4565,
+      "right": 2202,
+      "top": 4645,
+      "page": 0
+    },
+    {
+      "text": "CHRG",
+      "left": 1762,
+      "bottom": 4565,
+      "right": 2202,
+      "top": 4645,
+      "page": 0
+    },
+    {
+      "text": "10%",
+      "left": 1762,
+      "bottom": 4565,
+      "right": 2202,
+      "top": 4645,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1762,
+      "bottom": 4486,
+      "right": 1996,
+      "top": 4561,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 1762,
+      "bottom": 4486,
+      "right": 1996,
+      "top": 4561,
+      "page": 0
+    },
+    {
+      "text": "12.99",
+      "left": 2864,
+      "bottom": 4674,
+      "right": 3043,
+      "top": 4737,
+      "page": 0
+    },
+    {
+      "text": "1.30",
+      "left": 2897,
+      "bottom": 4605,
+      "right": 3040,
+      "top": 4665,
+      "page": 0
+    },
+    {
+      "text": "0.86",
+      "left": 2885,
+      "bottom": 4517,
+      "right": 3035,
+      "top": 4592,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1769,
+      "bottom": 4348,
+      "right": 2127,
+      "top": 4418,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2402,
+      "bottom": 4360,
+      "right": 2547,
+      "top": 4430,
+      "page": 0
+    },
+    {
+      "text": "15.15",
+      "left": 2697,
+      "bottom": 4368,
+      "right": 3038,
+      "top": 4450,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1779,
+      "bottom": 4271,
+      "right": 2231,
+      "top": 4348,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1779,
+      "bottom": 4271,
+      "right": 2231,
+      "top": 4348,
+      "page": 0
+    },
+    {
+      "text": ":1",
+      "left": 1779,
+      "bottom": 4271,
+      "right": 2231,
+      "top": 4348,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2614,
+      "bottom": 4296,
+      "right": 3041,
+      "top": 4374,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 2614,
+      "bottom": 4296,
+      "right": 3041,
+      "top": 4374,
+      "page": 0
+    },
+    {
+      "text": ":1",
+      "left": 2614,
+      "bottom": 4296,
+      "right": 3041,
+      "top": 4374,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 1769,
+      "bottom": 4186,
+      "right": 1919,
+      "top": 4271,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1774,
+      "bottom": 4122,
+      "right": 1994,
+      "top": 4194,
+      "page": 0
+    },
+    {
+      "text": "100.15",
+      "left": 2835,
+      "bottom": 4232,
+      "right": 3055,
+      "top": 4297,
+      "page": 0
+    },
+    {
+      "text": "85.00",
+      "left": 2866,
+      "bottom": 4145,
+      "right": 3045,
+      "top": 4227,
+      "page": 0
+    },
+    {
+      "text": "CLOSED",
+      "left": 2160,
+      "bottom": 3983,
+      "right": 2559,
+      "top": 4065,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 2160,
+      "bottom": 3983,
+      "right": 2559,
+      "top": 4065,
+      "page": 0
+    },
+    {
+      "text": "06/05/2018",
+      "left": 2064,
+      "bottom": 3899,
+      "right": 2632,
+      "top": 3993,
+      "page": 0
+    },
+    {
+      "text": "15:33",
+      "left": 2064,
+      "bottom": 3899,
+      "right": 2632,
+      "top": 3993,
+      "page": 0
+    },
+    {
+      "text": "TEL:07-2343",
+      "left": 2139,
+      "bottom": 3759,
+      "right": 2661,
+      "top": 3846,
+      "page": 0
+    },
+    {
+      "text": "111",
+      "left": 2139,
+      "bottom": 3759,
+      "right": 2661,
+      "top": 3846,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 1745,
+      "bottom": 3669,
+      "right": 2958,
+      "top": 3778,
+      "page": 0
+    },
+    {
+      "text": "35,JALAN",
+      "left": 1745,
+      "bottom": 3669,
+      "right": 2958,
+      "top": 3778,
+      "page": 0
+    },
+    {
+      "text": "INDAH",
+      "left": 1745,
+      "bottom": 3669,
+      "right": 2958,
+      "top": 3778,
+      "page": 0
+    },
+    {
+      "text": "15/2,BUKIT",
+      "left": 1745,
+      "bottom": 3669,
+      "right": 2958,
+      "top": 3778,
+      "page": 0
+    },
+    {
+      "text": "INDAH",
+      "left": 1745,
+      "bottom": 3669,
+      "right": 2958,
+      "top": 3778,
+      "page": 0
+    },
+    {
+      "text": "81200",
+      "left": 1924,
+      "bottom": 3597,
+      "right": 2741,
+      "top": 3698,
+      "page": 0
+    },
+    {
+      "text": "JOHOR",
+      "left": 1924,
+      "bottom": 3597,
+      "right": 2741,
+      "top": 3698,
+      "page": 0
+    },
+    {
+      "text": "BAHRU,JOHOR",
+      "left": 1924,
+      "bottom": 3597,
+      "right": 2741,
+      "top": 3698,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2711,
+      "bottom": 4810,
+      "right": 2793,
+      "top": 4892,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2714,
+      "bottom": 4665,
+      "right": 2801,
+      "top": 4740,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2750,
+      "bottom": 4593,
+      "right": 2835,
+      "top": 4665,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2750,
+      "bottom": 4519,
+      "right": 2835,
+      "top": 4587,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2690,
+      "bottom": 4225,
+      "right": 2765,
+      "top": 4290,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2721,
+      "bottom": 4148,
+      "right": 2801,
+      "top": 4223,
+      "page": 0
+    }
+  ]
+}

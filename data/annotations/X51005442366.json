@@ -1,0 +1,608 @@
+{
+  "image_path": "data/test/X51005442366.jpg",
+  "text": "TRIPLE SIX POINT ENTERPRISE 666 NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAYA TEL : 016-7574666 RECEIPT NO: REC-0014888 DATE: 22-03-2018 04:01:20 PM PAYMENT TYPE: CASH RECEIPT (RECEIPT NO.: REC-0014888) QTY ITEM PRICE TOTAL (RM) (RM) 1X VS FUJ1500ML 10.00 10.00 1X APOLLO CAKE 6.80 6.50 ORIGINAL 30S (DISO: 0.3000) 1X TG CASHEW 4.20 4.20 NUTS MIXWD ALMOND SMOKE 1X TG COATED 1.90 1.90 COCONUT PEANUTS DISCOUNT 0.30 TOTAL AMOUNT 22.60 TENDERED 22.60",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TRIPLE",
+      "left": 444,
+      "bottom": 1063,
+      "right": 686,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "SIX",
+      "left": 444,
+      "bottom": 1063,
+      "right": 686,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "POINT",
+      "left": 444,
+      "bottom": 1063,
+      "right": 686,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 444,
+      "bottom": 1063,
+      "right": 686,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "666",
+      "left": 444,
+      "bottom": 1063,
+      "right": 686,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "14&",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "16",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "4/3",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "BARU",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 387,
+      "bottom": 1042,
+      "right": 736,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 504,
+      "bottom": 1028,
+      "right": 625,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 504,
+      "bottom": 1028,
+      "right": 625,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "016-7574666",
+      "left": 504,
+      "bottom": 1028,
+      "right": 625,
+      "top": 1044,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 488,
+      "bottom": 1011,
+      "right": 640,
+      "top": 1027,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 488,
+      "bottom": 1011,
+      "right": 640,
+      "top": 1027,
+      "page": 0
+    },
+    {
+      "text": "REC-0014888",
+      "left": 488,
+      "bottom": 1011,
+      "right": 640,
+      "top": 1027,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 462,
+      "bottom": 993,
+      "right": 665,
+      "top": 1011,
+      "page": 0
+    },
+    {
+      "text": "22-03-2018",
+      "left": 462,
+      "bottom": 993,
+      "right": 665,
+      "top": 1011,
+      "page": 0
+    },
+    {
+      "text": "04:01:20",
+      "left": 462,
+      "bottom": 993,
+      "right": 665,
+      "top": 1011,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 462,
+      "bottom": 993,
+      "right": 665,
+      "top": 1011,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 494,
+      "bottom": 974,
+      "right": 632,
+      "top": 992,
+      "page": 0
+    },
+    {
+      "text": "TYPE:",
+      "left": 494,
+      "bottom": 974,
+      "right": 632,
+      "top": 992,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 494,
+      "bottom": 974,
+      "right": 632,
+      "top": 992,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 528,
+      "bottom": 949,
+      "right": 597,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "(RECEIPT",
+      "left": 480,
+      "bottom": 931,
+      "right": 643,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 480,
+      "bottom": 931,
+      "right": 643,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "REC-0014888)",
+      "left": 480,
+      "bottom": 931,
+      "right": 643,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 370,
+      "bottom": 921,
+      "right": 434,
+      "top": 936,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 370,
+      "bottom": 921,
+      "right": 434,
+      "top": 936,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 566,
+      "bottom": 918,
+      "right": 604,
+      "top": 930,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 628,
+      "bottom": 917,
+      "right": 668,
+      "top": 929,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 575,
+      "bottom": 902,
+      "right": 604,
+      "top": 917,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 639,
+      "bottom": 900,
+      "right": 668,
+      "top": 914,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 370,
+      "bottom": 881,
+      "right": 390,
+      "top": 897,
+      "page": 0
+    },
+    {
+      "text": "VS",
+      "left": 405,
+      "bottom": 878,
+      "right": 520,
+      "top": 897,
+      "page": 0
+    },
+    {
+      "text": "FUJ1500ML",
+      "left": 405,
+      "bottom": 878,
+      "right": 520,
+      "top": 897,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 558,
+      "bottom": 878,
+      "right": 603,
+      "top": 894,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 622,
+      "bottom": 877,
+      "right": 666,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 370,
+      "bottom": 853,
+      "right": 389,
+      "top": 868,
+      "page": 0
+    },
+    {
+      "text": "APOLLO",
+      "left": 403,
+      "bottom": 850,
+      "right": 494,
+      "top": 868,
+      "page": 0
+    },
+    {
+      "text": "CAKE",
+      "left": 403,
+      "bottom": 850,
+      "right": 494,
+      "top": 868,
+      "page": 0
+    },
+    {
+      "text": "6.80",
+      "left": 565,
+      "bottom": 851,
+      "right": 600,
+      "top": 866,
+      "page": 0
+    },
+    {
+      "text": "6.50",
+      "left": 629,
+      "bottom": 848,
+      "right": 665,
+      "top": 865,
+      "page": 0
+    },
+    {
+      "text": "ORIGINAL",
+      "left": 403,
+      "bottom": 829,
+      "right": 494,
+      "top": 847,
+      "page": 0
+    },
+    {
+      "text": "30S",
+      "left": 403,
+      "bottom": 829,
+      "right": 494,
+      "top": 847,
+      "page": 0
+    },
+    {
+      "text": "(DISO:",
+      "left": 402,
+      "bottom": 803,
+      "right": 513,
+      "top": 824,
+      "page": 0
+    },
+    {
+      "text": "0.3000)",
+      "left": 402,
+      "bottom": 803,
+      "right": 513,
+      "top": 824,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 368,
+      "bottom": 781,
+      "right": 386,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "TG",
+      "left": 401,
+      "bottom": 779,
+      "right": 494,
+      "top": 798,
+      "page": 0
+    },
+    {
+      "text": "CASHEW",
+      "left": 401,
+      "bottom": 779,
+      "right": 494,
+      "top": 798,
+      "page": 0
+    },
+    {
+      "text": "4.20",
+      "left": 565,
+      "bottom": 778,
+      "right": 598,
+      "top": 793,
+      "page": 0
+    },
+    {
+      "text": "4.20",
+      "left": 628,
+      "bottom": 777,
+      "right": 662,
+      "top": 792,
+      "page": 0
+    },
+    {
+      "text": "NUTS",
+      "left": 400,
+      "bottom": 758,
+      "right": 495,
+      "top": 774,
+      "page": 0
+    },
+    {
+      "text": "MIXWD",
+      "left": 400,
+      "bottom": 758,
+      "right": 495,
+      "top": 774,
+      "page": 0
+    },
+    {
+      "text": "ALMOND",
+      "left": 399,
+      "bottom": 737,
+      "right": 524,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "SMOKE",
+      "left": 399,
+      "bottom": 737,
+      "right": 524,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 366,
+      "bottom": 711,
+      "right": 384,
+      "top": 726,
+      "page": 0
+    },
+    {
+      "text": "TG",
+      "left": 399,
+      "bottom": 707,
+      "right": 491,
+      "top": 726,
+      "page": 0
+    },
+    {
+      "text": "COATED",
+      "left": 399,
+      "bottom": 707,
+      "right": 491,
+      "top": 726,
+      "page": 0
+    },
+    {
+      "text": "1.90",
+      "left": 562,
+      "bottom": 706,
+      "right": 597,
+      "top": 721,
+      "page": 0
+    },
+    {
+      "text": "1.90",
+      "left": 626,
+      "bottom": 705,
+      "right": 660,
+      "top": 721,
+      "page": 0
+    },
+    {
+      "text": "COCONUT",
+      "left": 398,
+      "bottom": 688,
+      "right": 461,
+      "top": 705,
+      "page": 0
+    },
+    {
+      "text": "PEANUTS",
+      "left": 396,
+      "bottom": 665,
+      "right": 461,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 397,
+      "bottom": 635,
+      "right": 454,
+      "top": 650,
+      "page": 0
+    },
+    {
+      "text": "0.30",
+      "left": 631,
+      "bottom": 633,
+      "right": 659,
+      "top": 645,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 396,
+      "bottom": 607,
+      "right": 500,
+      "top": 626,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 396,
+      "bottom": 607,
+      "right": 500,
+      "top": 626,
+      "page": 0
+    },
+    {
+      "text": "22.60",
+      "left": 612,
+      "bottom": 607,
+      "right": 659,
+      "top": 621,
+      "page": 0
+    },
+    {
+      "text": "TENDERED",
+      "left": 396,
+      "bottom": 588,
+      "right": 470,
+      "top": 604,
+      "page": 0
+    },
+    {
+      "text": "22.60",
+      "left": 612,
+      "bottom": 584,
+      "right": 657,
+      "top": 600,
+      "page": 0
+    }
+  ]
+}

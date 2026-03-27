@@ -1,0 +1,760 @@
+{
+  "image_path": "data/test/X00016469671.jpg",
+  "text": "TAN CHAY YEE OJC MARKETING SDN BHD ROC NO: 538358-H NO 2 & 4, JALAN BAYU 4, BANDAR SERI ALAM, 81750 MASAI, JOHOR TEL:07-388 2218 FAX:07-388 8218 EMAIL: NG@OJCGROUP.COM CASH BILL INVOICE NO : PEGIV-1030531 DATE 02/01/2019 2:47:14 PM CASHIER : RHYS TAN SALES PERSON : FATIN DESCRIPTION QTY PRICE AMOUNT 000000111 1 170.00 170.00 KINGS SAFETY P004 SHOES KWD 805 QTY: 1 TOTAL ITEM DISCOUNT: 0.00 TOTAL AMOUNT: 170.00 ROUND AMT: 0.00 TOTAL: 170.00 VISA CARD 170.00 XXXXXXXXXXXX4318 APPROVAL CODE: 123 GOODS SOLD ARE NOT RETURNABLE & REFUNDABLE ****THANK YOU, PLEASE COME AGAIN.****",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TAN",
+      "left": 114,
+      "bottom": 684,
+      "right": 326,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "CHAY",
+      "left": 114,
+      "bottom": 684,
+      "right": 326,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "YEE",
+      "left": 114,
+      "bottom": 684,
+      "right": 326,
+      "top": 722,
+      "page": 0
+    },
+    {
+      "text": "OJC",
+      "left": 60,
+      "bottom": 640,
+      "right": 300,
+      "top": 657,
+      "page": 0
+    },
+    {
+      "text": "MARKETING",
+      "left": 60,
+      "bottom": 640,
+      "right": 300,
+      "top": 657,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 60,
+      "bottom": 640,
+      "right": 300,
+      "top": 657,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 60,
+      "bottom": 640,
+      "right": 300,
+      "top": 657,
+      "page": 0
+    },
+    {
+      "text": "ROC",
+      "left": 100,
+      "bottom": 614,
+      "right": 267,
+      "top": 637,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 100,
+      "bottom": 614,
+      "right": 267,
+      "top": 637,
+      "page": 0
+    },
+    {
+      "text": "538358-H",
+      "left": 100,
+      "bottom": 614,
+      "right": 267,
+      "top": 637,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 83,
+      "bottom": 593,
+      "right": 277,
+      "top": 613,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 83,
+      "bottom": 593,
+      "right": 277,
+      "top": 613,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 83,
+      "bottom": 593,
+      "right": 277,
+      "top": 613,
+      "page": 0
+    },
+    {
+      "text": "4,",
+      "left": 83,
+      "bottom": 593,
+      "right": 277,
+      "top": 613,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 83,
+      "bottom": 593,
+      "right": 277,
+      "top": 613,
+      "page": 0
+    },
+    {
+      "text": "BAYU",
+      "left": 83,
+      "bottom": 593,
+      "right": 277,
+      "top": 613,
+      "page": 0
+    },
+    {
+      "text": "4,",
+      "left": 83,
+      "bottom": 593,
+      "right": 277,
+      "top": 613,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 101,
+      "bottom": 572,
+      "right": 269,
+      "top": 592,
+      "page": 0
+    },
+    {
+      "text": "SERI",
+      "left": 101,
+      "bottom": 572,
+      "right": 269,
+      "top": 592,
+      "page": 0
+    },
+    {
+      "text": "ALAM,",
+      "left": 101,
+      "bottom": 572,
+      "right": 269,
+      "top": 592,
+      "page": 0
+    },
+    {
+      "text": "81750",
+      "left": 97,
+      "bottom": 552,
+      "right": 268,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "MASAI,",
+      "left": 97,
+      "bottom": 552,
+      "right": 268,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "JOHOR",
+      "left": 97,
+      "bottom": 552,
+      "right": 268,
+      "top": 568,
+      "page": 0
+    },
+    {
+      "text": "TEL:07-388",
+      "left": 48,
+      "bottom": 527,
+      "right": 314,
+      "top": 549,
+      "page": 0
+    },
+    {
+      "text": "2218",
+      "left": 48,
+      "bottom": 527,
+      "right": 314,
+      "top": 549,
+      "page": 0
+    },
+    {
+      "text": "FAX:07-388",
+      "left": 48,
+      "bottom": 527,
+      "right": 314,
+      "top": 549,
+      "page": 0
+    },
+    {
+      "text": "8218",
+      "left": 48,
+      "bottom": 527,
+      "right": 314,
+      "top": 549,
+      "page": 0
+    },
+    {
+      "text": "EMAIL:",
+      "left": 87,
+      "bottom": 507,
+      "right": 274,
+      "top": 525,
+      "page": 0
+    },
+    {
+      "text": "NG@OJCGROUP.COM",
+      "left": 87,
+      "bottom": 507,
+      "right": 274,
+      "top": 525,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 143,
+      "bottom": 466,
+      "right": 229,
+      "top": 484,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 143,
+      "bottom": 466,
+      "right": 229,
+      "top": 484,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 26,
+      "bottom": 432,
+      "right": 104,
+      "top": 453,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 26,
+      "bottom": 432,
+      "right": 104,
+      "top": 453,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 124,
+      "bottom": 433,
+      "right": 240,
+      "top": 451,
+      "page": 0
+    },
+    {
+      "text": "PEGIV-1030531",
+      "left": 124,
+      "bottom": 433,
+      "right": 240,
+      "top": 451,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 26,
+      "bottom": 412,
+      "right": 69,
+      "top": 430,
+      "page": 0
+    },
+    {
+      "text": "02/01/2019",
+      "left": 128,
+      "bottom": 413,
+      "right": 317,
+      "top": 431,
+      "page": 0
+    },
+    {
+      "text": "2:47:14",
+      "left": 128,
+      "bottom": 413,
+      "right": 317,
+      "top": 431,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 128,
+      "bottom": 413,
+      "right": 317,
+      "top": 431,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 21,
+      "bottom": 390,
+      "right": 84,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 118,
+      "bottom": 392,
+      "right": 218,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": "RHYS",
+      "left": 118,
+      "bottom": 392,
+      "right": 218,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": "TAN",
+      "left": 118,
+      "bottom": 392,
+      "right": 218,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 24,
+      "bottom": 366,
+      "right": 184,
+      "top": 387,
+      "page": 0
+    },
+    {
+      "text": "PERSON",
+      "left": 24,
+      "bottom": 366,
+      "right": 184,
+      "top": 387,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 24,
+      "bottom": 366,
+      "right": 184,
+      "top": 387,
+      "page": 0
+    },
+    {
+      "text": "FATIN",
+      "left": 24,
+      "bottom": 366,
+      "right": 184,
+      "top": 387,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 26,
+      "bottom": 327,
+      "right": 109,
+      "top": 349,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 151,
+      "bottom": 326,
+      "right": 180,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 207,
+      "bottom": 328,
+      "right": 247,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 260,
+      "bottom": 328,
+      "right": 320,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "000000111",
+      "left": 21,
+      "bottom": 307,
+      "right": 97,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 165,
+      "bottom": 310,
+      "right": 181,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "170.00",
+      "left": 191,
+      "bottom": 308,
+      "right": 245,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "170.00",
+      "left": 263,
+      "bottom": 306,
+      "right": 316,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "KINGS",
+      "left": 22,
+      "bottom": 289,
+      "right": 121,
+      "top": 307,
+      "page": 0
+    },
+    {
+      "text": "SAFETY",
+      "left": 22,
+      "bottom": 289,
+      "right": 121,
+      "top": 307,
+      "page": 0
+    },
+    {
+      "text": "P004",
+      "left": 168,
+      "bottom": 287,
+      "right": 208,
+      "top": 302,
+      "page": 0
+    },
+    {
+      "text": "SHOES",
+      "left": 21,
+      "bottom": 270,
+      "right": 136,
+      "top": 288,
+      "page": 0
+    },
+    {
+      "text": "KWD",
+      "left": 21,
+      "bottom": 270,
+      "right": 136,
+      "top": 288,
+      "page": 0
+    },
+    {
+      "text": "805",
+      "left": 21,
+      "bottom": 270,
+      "right": 136,
+      "top": 288,
+      "page": 0
+    },
+    {
+      "text": "QTY:",
+      "left": 22,
+      "bottom": 238,
+      "right": 223,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 22,
+      "bottom": 238,
+      "right": 223,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 22,
+      "bottom": 238,
+      "right": 223,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 22,
+      "bottom": 238,
+      "right": 223,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT:",
+      "left": 22,
+      "bottom": 238,
+      "right": 223,
+      "top": 256,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 279,
+      "bottom": 238,
+      "right": 320,
+      "top": 258,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 119,
+      "bottom": 217,
+      "right": 221,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT:",
+      "left": 119,
+      "bottom": 217,
+      "right": 221,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "170.00",
+      "left": 265,
+      "bottom": 217,
+      "right": 317,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "ROUND",
+      "left": 135,
+      "bottom": 196,
+      "right": 220,
+      "top": 217,
+      "page": 0
+    },
+    {
+      "text": "AMT:",
+      "left": 135,
+      "bottom": 196,
+      "right": 220,
+      "top": 217,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 276,
+      "bottom": 197,
+      "right": 321,
+      "top": 215,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 152,
+      "bottom": 167,
+      "right": 222,
+      "top": 191,
+      "page": 0
+    },
+    {
+      "text": "170.00",
+      "left": 250,
+      "bottom": 170,
+      "right": 318,
+      "top": 192,
+      "page": 0
+    },
+    {
+      "text": "VISA",
+      "left": 126,
+      "bottom": 143,
+      "right": 207,
+      "top": 164,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 126,
+      "bottom": 143,
+      "right": 207,
+      "top": 164,
+      "page": 0
+    },
+    {
+      "text": "170.00",
+      "left": 261,
+      "bottom": 143,
+      "right": 318,
+      "top": 163,
+      "page": 0
+    },
+    {
+      "text": "XXXXXXXXXXXX4318",
+      "left": 76,
+      "bottom": 123,
+      "right": 201,
+      "top": 138,
+      "page": 0
+    },
+    {
+      "text": "APPROVAL",
+      "left": 70,
+      "bottom": 102,
+      "right": 200,
+      "top": 118,
+      "page": 0
+    },
+    {
+      "text": "CODE:",
+      "left": 70,
+      "bottom": 102,
+      "right": 200,
+      "top": 118,
+      "page": 0
+    },
+    {
+      "text": "123",
+      "left": 70,
+      "bottom": 102,
+      "right": 200,
+      "top": 118,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 28,
+      "bottom": 27,
+      "right": 333,
+      "top": 48,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 28,
+      "bottom": 27,
+      "right": 333,
+      "top": 48,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 28,
+      "bottom": 27,
+      "right": 333,
+      "top": 48,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 28,
+      "bottom": 27,
+      "right": 333,
+      "top": 48,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE",
+      "left": 28,
+      "bottom": 27,
+      "right": 333,
+      "top": 48,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 28,
+      "bottom": 27,
+      "right": 333,
+      "top": 48,
+      "page": 0
+    },
+    {
+      "text": "REFUNDABLE",
+      "left": 28,
+      "bottom": 27,
+      "right": 333,
+      "top": 48,
+      "page": 0
+    },
+    {
+      "text": "****THANK",
+      "left": 42,
+      "bottom": 7,
+      "right": 323,
+      "top": 29,
+      "page": 0
+    },
+    {
+      "text": "YOU,",
+      "left": 42,
+      "bottom": 7,
+      "right": 323,
+      "top": 29,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 42,
+      "bottom": 7,
+      "right": 323,
+      "top": 29,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 42,
+      "bottom": 7,
+      "right": 323,
+      "top": 29,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.****",
+      "left": 42,
+      "bottom": 7,
+      "right": 323,
+      "top": 29,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "image_path": "train/X51006387847.jpg",
+  "text": "POSTED BEMED (SP) SDN. BHD. NO.49, JALAN DINAR G U3/G, SUBANG PERDANA, 40150 SHAH ALAM, SELANGOR D.E. 03-7845 8155 GST REG : 001734164480 CASH RECEIPT CB# : 83679570476 15/APR/2017 04:56:46 CASHIER : BE () QTY CODE&DESC PRICE TOTAL PRISTIN OMEGA-3 FISH OIL 2X150'S(V/P) 1 269250 300.00 300 SR 2 184810 165.00 330 SR 1 178104 5.00 5 ZRL PLEASE COME AGAIN. THANK YOU. 1,124 ALPHA LIPID LIFE LINE 450MG 450G 8O-(DERMAPRO OINT) 15G 4 TYPE: 3 SUBTOTAL: 635.00 ROUNDING ADJ : 0.00 TOTAL INCLUSIVE GST: 635.00 MASTER 635.00 GST SUMMARY: AMOUNT TAX (MYR) (MYR) SR ZRL 594.34 35.66 5.00 0.00 ONG GUAT CHYE POINTS :",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "POSTED",
+      "left": 450,
+      "bottom": 1506,
+      "right": 645,
+      "top": 1567,
+      "page": 0
+    },
+    {
+      "text": "BEMED",
+      "left": 136,
+      "bottom": 1420,
+      "right": 520,
+      "top": 1456,
+      "page": 0
+    },
+    {
+      "text": "(SP)",
+      "left": 136,
+      "bottom": 1420,
+      "right": 520,
+      "top": 1456,
+      "page": 0
+    },
+    {
+      "text": "SDN.",
+      "left": 136,
+      "bottom": 1420,
+      "right": 520,
+      "top": 1456,
+      "page": 0
+    },
+    {
+      "text": "BHD.",
+      "left": 136,
+      "bottom": 1420,
+      "right": 520,
+      "top": 1456,
+      "page": 0
+    },
+    {
+      "text": "NO.49,",
+      "left": 164,
+      "bottom": 1385,
+      "right": 497,
+      "top": 1415,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 164,
+      "bottom": 1385,
+      "right": 497,
+      "top": 1415,
+      "page": 0
+    },
+    {
+      "text": "DINAR",
+      "left": 164,
+      "bottom": 1385,
+      "right": 497,
+      "top": 1415,
+      "page": 0
+    },
+    {
+      "text": "G",
+      "left": 164,
+      "bottom": 1385,
+      "right": 497,
+      "top": 1415,
+      "page": 0
+    },
+    {
+      "text": "U3/G,",
+      "left": 164,
+      "bottom": 1385,
+      "right": 497,
+      "top": 1415,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 225,
+      "bottom": 1340,
+      "right": 437,
+      "top": 1373,
+      "page": 0
+    },
+    {
+      "text": "PERDANA,",
+      "left": 225,
+      "bottom": 1340,
+      "right": 437,
+      "top": 1373,
+      "page": 0
+    },
+    {
+      "text": "40150",
+      "left": 130,
+      "bottom": 1305,
+      "right": 533,
+      "top": 1338,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 130,
+      "bottom": 1305,
+      "right": 533,
+      "top": 1338,
+      "page": 0
+    },
+    {
+      "text": "ALAM,",
+      "left": 130,
+      "bottom": 1305,
+      "right": 533,
+      "top": 1338,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 130,
+      "bottom": 1305,
+      "right": 533,
+      "top": 1338,
+      "page": 0
+    },
+    {
+      "text": "D.E.",
+      "left": 130,
+      "bottom": 1305,
+      "right": 533,
+      "top": 1338,
+      "page": 0
+    },
+    {
+      "text": "03-7845",
+      "left": 246,
+      "bottom": 1267,
+      "right": 414,
+      "top": 1298,
+      "page": 0
+    },
+    {
+      "text": "8155",
+      "left": 246,
+      "bottom": 1267,
+      "right": 414,
+      "top": 1298,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 170,
+      "bottom": 1229,
+      "right": 485,
+      "top": 1262,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 170,
+      "bottom": 1229,
+      "right": 485,
+      "top": 1262,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 170,
+      "bottom": 1229,
+      "right": 485,
+      "top": 1262,
+      "page": 0
+    },
+    {
+      "text": "001734164480",
+      "left": 170,
+      "bottom": 1229,
+      "right": 485,
+      "top": 1262,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 206,
+      "bottom": 1184,
+      "right": 451,
+      "top": 1211,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 206,
+      "bottom": 1184,
+      "right": 451,
+      "top": 1211,
+      "page": 0
+    },
+    {
+      "text": "CB#",
+      "left": 43,
+      "bottom": 1136,
+      "right": 318,
+      "top": 1169,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 43,
+      "bottom": 1136,
+      "right": 318,
+      "top": 1169,
+      "page": 0
+    },
+    {
+      "text": "83679570476",
+      "left": 43,
+      "bottom": 1136,
+      "right": 318,
+      "top": 1169,
+      "page": 0
+    },
+    {
+      "text": "15/APR/2017",
+      "left": 363,
+      "bottom": 1133,
+      "right": 621,
+      "top": 1171,
+      "page": 0
+    },
+    {
+      "text": "04:56:46",
+      "left": 363,
+      "bottom": 1133,
+      "right": 621,
+      "top": 1171,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 44,
+      "bottom": 1093,
+      "right": 241,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 44,
+      "bottom": 1093,
+      "right": 241,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": "BE",
+      "left": 44,
+      "bottom": 1093,
+      "right": 241,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": "()",
+      "left": 44,
+      "bottom": 1093,
+      "right": 241,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 44,
+      "bottom": 1055,
+      "right": 93,
+      "top": 1088,
+      "page": 0
+    },
+    {
+      "text": "CODE&DESC",
+      "left": 121,
+      "bottom": 1056,
+      "right": 285,
+      "top": 1086,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 406,
+      "bottom": 1057,
+      "right": 478,
+      "top": 1085,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 507,
+      "bottom": 1059,
+      "right": 585,
+      "top": 1087,
+      "page": 0
+    },
+    {
+      "text": "PRISTIN",
+      "left": 45,
+      "bottom": 1013,
+      "right": 646,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "OMEGA-3",
+      "left": 45,
+      "bottom": 1013,
+      "right": 646,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "FISH",
+      "left": 45,
+      "bottom": 1013,
+      "right": 646,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "OIL",
+      "left": 45,
+      "bottom": 1013,
+      "right": 646,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "2X150'S(V/P)",
+      "left": 45,
+      "bottom": 1013,
+      "right": 646,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 68,
+      "bottom": 966,
+      "right": 81,
+      "top": 996,
+      "page": 0
+    },
+    {
+      "text": "269250",
+      "left": 100,
+      "bottom": 966,
+      "right": 205,
+      "top": 994,
+      "page": 0
+    },
+    {
+      "text": "300.00",
+      "left": 381,
+      "bottom": 966,
+      "right": 481,
+      "top": 994,
+      "page": 0
+    },
+    {
+      "text": "300",
+      "left": 527,
+      "bottom": 970,
+      "right": 631,
+      "top": 1000,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 527,
+      "bottom": 970,
+      "right": 631,
+      "top": 1000,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 65,
+      "bottom": 869,
+      "right": 84,
+      "top": 898,
+      "page": 0
+    },
+    {
+      "text": "184810",
+      "left": 103,
+      "bottom": 868,
+      "right": 207,
+      "top": 896,
+      "page": 0
+    },
+    {
+      "text": "165.00",
+      "left": 383,
+      "bottom": 869,
+      "right": 477,
+      "top": 898,
+      "page": 0
+    },
+    {
+      "text": "330",
+      "left": 528,
+      "bottom": 872,
+      "right": 629,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 528,
+      "bottom": 872,
+      "right": 629,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 67,
+      "bottom": 778,
+      "right": 82,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "178104",
+      "left": 104,
+      "bottom": 776,
+      "right": 206,
+      "top": 806,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 417,
+      "bottom": 778,
+      "right": 476,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 562,
+      "bottom": 784,
+      "right": 637,
+      "top": 814,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 562,
+      "bottom": 784,
+      "right": 637,
+      "top": 814,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 180,
+      "bottom": 33,
+      "right": 505,
+      "top": 70,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 180,
+      "bottom": 33,
+      "right": 505,
+      "top": 70,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 180,
+      "bottom": 33,
+      "right": 505,
+      "top": 70,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 251,
+      "bottom": 74,
+      "right": 433,
+      "top": 111,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 251,
+      "bottom": 74,
+      "right": 433,
+      "top": 111,
+      "page": 0
+    },
+    {
+      "text": "1,124",
+      "left": 46,
+      "bottom": 101,
+      "right": 123,
+      "top": 131,
+      "page": 0
+    },
+    {
+      "text": "ALPHA",
+      "left": 43,
+      "bottom": 914,
+      "right": 574,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "LIPID",
+      "left": 43,
+      "bottom": 914,
+      "right": 574,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "LIFE",
+      "left": 43,
+      "bottom": 914,
+      "right": 574,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "LINE",
+      "left": 43,
+      "bottom": 914,
+      "right": 574,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "450MG",
+      "left": 43,
+      "bottom": 914,
+      "right": 574,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "450G",
+      "left": 43,
+      "bottom": 914,
+      "right": 574,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "8O-(DERMAPRO",
+      "left": 46,
+      "bottom": 818,
+      "right": 455,
+      "top": 852,
+      "page": 0
+    },
+    {
+      "text": "OINT)",
+      "left": 46,
+      "bottom": 818,
+      "right": 455,
+      "top": 852,
+      "page": 0
+    },
+    {
+      "text": "15G",
+      "left": 46,
+      "bottom": 818,
+      "right": 455,
+      "top": 852,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 65,
+      "bottom": 724,
+      "right": 85,
+      "top": 752,
+      "page": 0
+    },
+    {
+      "text": "TYPE:",
+      "left": 124,
+      "bottom": 720,
+      "right": 201,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 239,
+      "bottom": 723,
+      "right": 258,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL:",
+      "left": 46,
+      "bottom": 676,
+      "right": 175,
+      "top": 705,
+      "page": 0
+    },
+    {
+      "text": "635.00",
+      "left": 527,
+      "bottom": 679,
+      "right": 624,
+      "top": 708,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 44,
+      "bottom": 631,
+      "right": 243,
+      "top": 666,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 44,
+      "bottom": 631,
+      "right": 243,
+      "top": 666,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 44,
+      "bottom": 631,
+      "right": 243,
+      "top": 666,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 561,
+      "bottom": 640,
+      "right": 624,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 103,
+      "bottom": 582,
+      "right": 413,
+      "top": 618,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 103,
+      "bottom": 582,
+      "right": 413,
+      "top": 618,
+      "page": 0
+    },
+    {
+      "text": "GST:",
+      "left": 103,
+      "bottom": 582,
+      "right": 413,
+      "top": 618,
+      "page": 0
+    },
+    {
+      "text": "635.00",
+      "left": 494,
+      "bottom": 587,
+      "right": 624,
+      "top": 619,
+      "page": 0
+    },
+    {
+      "text": "MASTER",
+      "left": 42,
+      "bottom": 543,
+      "right": 174,
+      "top": 572,
+      "page": 0
+    },
+    {
+      "text": "635.00",
+      "left": 526,
+      "bottom": 544,
+      "right": 623,
+      "top": 573,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 45,
+      "bottom": 471,
+      "right": 255,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY:",
+      "left": 45,
+      "bottom": 471,
+      "right": 255,
+      "top": 506,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 377,
+      "bottom": 479,
+      "right": 487,
+      "top": 505,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 578,
+      "bottom": 482,
+      "right": 631,
+      "top": 510,
+      "page": 0
+    },
+    {
+      "text": "(MYR)",
+      "left": 397,
+      "bottom": 436,
+      "right": 486,
+      "top": 472,
+      "page": 0
+    },
+    {
+      "text": "(MYR)",
+      "left": 542,
+      "bottom": 440,
+      "right": 630,
+      "top": 475,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 46,
+      "bottom": 390,
+      "right": 88,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 44,
+      "bottom": 279,
+      "right": 101,
+      "top": 310,
+      "page": 0
+    },
+    {
+      "text": "594.34",
+      "left": 390,
+      "bottom": 391,
+      "right": 487,
+      "top": 420,
+      "page": 0
+    },
+    {
+      "text": "35.66",
+      "left": 558,
+      "bottom": 394,
+      "right": 634,
+      "top": 423,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 423,
+      "bottom": 281,
+      "right": 486,
+      "top": 313,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 572,
+      "bottom": 284,
+      "right": 634,
+      "top": 313,
+      "page": 0
+    },
+    {
+      "text": "ONG",
+      "left": 43,
+      "bottom": 181,
+      "right": 298,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "GUAT",
+      "left": 43,
+      "bottom": 181,
+      "right": 298,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "CHYE",
+      "left": 43,
+      "bottom": 181,
+      "right": 298,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 43,
+      "bottom": 131,
+      "right": 147,
+      "top": 163,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 43,
+      "bottom": 131,
+      "right": 147,
+      "top": 163,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "image_path": "train/X51006679222.jpg",
+  "text": "P 8 OZ EIGHT OUNCE COFFEE EIGHT OUNCE COFFEE CO. THE GARDENS MALL F.K06, FIRST FLOOR, THE GARDENS MALL, MID VALLEY CITY, LINGKARAN SYED PUTRA, 59200 KUALA LUMPUR. GST NO. 002063339520 TAX INVOICE INVOICE.NO: POS022881 DATE: 24-05-2018 4:29 PM TRANSACTION BY: CASHIER TAKEAWAY NO DESCRIPTION AMT (RM) CODE 1 13.00 SR 1 13.00 SR 1 13.90 SR TOTAL SALES INCLUSIVE 6% GST (3) 39.90 TOTAL 39.90 CASH 50.00 CHANGE 10.10 GST SUMMARY AMOUNT TAX SR @ GST 6% 37.64 2.26 THANK YOU PLEASE COME AGAIN! POWERED BY GENIUS POS WWW.GENIUSPOS.COM.MY CO HOT CHOCOLATE CAPPUCINO CARAMEL ALMOND CREPE",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "P",
+      "left": 47,
+      "bottom": 1176,
+      "right": 61,
+      "top": 1197,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 297,
+      "bottom": 1114,
+      "right": 339,
+      "top": 1177,
+      "page": 0
+    },
+    {
+      "text": "OZ",
+      "left": 341,
+      "bottom": 1160,
+      "right": 365,
+      "top": 1176,
+      "page": 0
+    },
+    {
+      "text": "EIGHT",
+      "left": 199,
+      "bottom": 1077,
+      "right": 434,
+      "top": 1107,
+      "page": 0
+    },
+    {
+      "text": "OUNCE",
+      "left": 199,
+      "bottom": 1077,
+      "right": 434,
+      "top": 1107,
+      "page": 0
+    },
+    {
+      "text": "COFFEE",
+      "left": 236,
+      "bottom": 1038,
+      "right": 375,
+      "top": 1069,
+      "page": 0
+    },
+    {
+      "text": "EIGHT",
+      "left": 81,
+      "bottom": 1003,
+      "right": 540,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "OUNCE",
+      "left": 81,
+      "bottom": 1003,
+      "right": 540,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "COFFEE",
+      "left": 81,
+      "bottom": 1003,
+      "right": 540,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "CO.",
+      "left": 81,
+      "bottom": 1003,
+      "right": 540,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 81,
+      "bottom": 1003,
+      "right": 540,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "GARDENS",
+      "left": 81,
+      "bottom": 1003,
+      "right": 540,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "MALL",
+      "left": 81,
+      "bottom": 1003,
+      "right": 540,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "F.K06,",
+      "left": 91,
+      "bottom": 973,
+      "right": 527,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "FIRST",
+      "left": 91,
+      "bottom": 973,
+      "right": 527,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "FLOOR,",
+      "left": 91,
+      "bottom": 973,
+      "right": 527,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 91,
+      "bottom": 973,
+      "right": 527,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "GARDENS",
+      "left": 91,
+      "bottom": 973,
+      "right": 527,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "MALL,",
+      "left": 91,
+      "bottom": 973,
+      "right": 527,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "MID",
+      "left": 92,
+      "bottom": 942,
+      "right": 538,
+      "top": 972,
+      "page": 0
+    },
+    {
+      "text": "VALLEY",
+      "left": 92,
+      "bottom": 942,
+      "right": 538,
+      "top": 972,
+      "page": 0
+    },
+    {
+      "text": "CITY,",
+      "left": 92,
+      "bottom": 942,
+      "right": 538,
+      "top": 972,
+      "page": 0
+    },
+    {
+      "text": "LINGKARAN",
+      "left": 92,
+      "bottom": 942,
+      "right": 538,
+      "top": 972,
+      "page": 0
+    },
+    {
+      "text": "SYED",
+      "left": 92,
+      "bottom": 942,
+      "right": 538,
+      "top": 972,
+      "page": 0
+    },
+    {
+      "text": "PUTRA,",
+      "left": 92,
+      "bottom": 942,
+      "right": 538,
+      "top": 972,
+      "page": 0
+    },
+    {
+      "text": "59200",
+      "left": 197,
+      "bottom": 915,
+      "right": 423,
+      "top": 942,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 197,
+      "bottom": 915,
+      "right": 423,
+      "top": 942,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR.",
+      "left": 197,
+      "bottom": 915,
+      "right": 423,
+      "top": 942,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 197,
+      "bottom": 859,
+      "right": 436,
+      "top": 883,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 197,
+      "bottom": 859,
+      "right": 436,
+      "top": 883,
+      "page": 0
+    },
+    {
+      "text": "002063339520",
+      "left": 197,
+      "bottom": 859,
+      "right": 436,
+      "top": 883,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 243,
+      "bottom": 800,
+      "right": 377,
+      "top": 825,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 243,
+      "bottom": 800,
+      "right": 377,
+      "top": 825,
+      "page": 0
+    },
+    {
+      "text": "INVOICE.NO:",
+      "left": 47,
+      "bottom": 770,
+      "right": 537,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "POS022881",
+      "left": 47,
+      "bottom": 770,
+      "right": 537,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 45,
+      "bottom": 741,
+      "right": 333,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "24-05-2018",
+      "left": 45,
+      "bottom": 741,
+      "right": 333,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "4:29",
+      "left": 45,
+      "bottom": 741,
+      "right": 333,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 45,
+      "bottom": 741,
+      "right": 333,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "TRANSACTION",
+      "left": 46,
+      "bottom": 710,
+      "right": 317,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "BY:",
+      "left": 46,
+      "bottom": 710,
+      "right": 317,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 46,
+      "bottom": 710,
+      "right": 317,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "TAKEAWAY",
+      "left": 46,
+      "bottom": 655,
+      "right": 233,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 46,
+      "bottom": 628,
+      "right": 212,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 46,
+      "bottom": 628,
+      "right": 212,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 433,
+      "bottom": 629,
+      "right": 589,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 433,
+      "bottom": 629,
+      "right": 589,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 433,
+      "bottom": 629,
+      "right": 589,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 47,
+      "bottom": 574,
+      "right": 60,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "13.00",
+      "left": 472,
+      "bottom": 572,
+      "right": 533,
+      "top": 595,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 564,
+      "bottom": 571,
+      "right": 591,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 47,
+      "bottom": 542,
+      "right": 58,
+      "top": 566,
+      "page": 0
+    },
+    {
+      "text": "13.00",
+      "left": 472,
+      "bottom": 544,
+      "right": 532,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 563,
+      "bottom": 541,
+      "right": 588,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 46,
+      "bottom": 514,
+      "right": 59,
+      "top": 538,
+      "page": 0
+    },
+    {
+      "text": "13.90",
+      "left": 473,
+      "bottom": 514,
+      "right": 530,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 564,
+      "bottom": 515,
+      "right": 590,
+      "top": 538,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 46,
+      "bottom": 452,
+      "right": 424,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 46,
+      "bottom": 452,
+      "right": 424,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 46,
+      "bottom": 452,
+      "right": 424,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 46,
+      "bottom": 452,
+      "right": 424,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 46,
+      "bottom": 452,
+      "right": 424,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "(3)",
+      "left": 46,
+      "bottom": 452,
+      "right": 424,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "39.90",
+      "left": 528,
+      "bottom": 454,
+      "right": 590,
+      "top": 478,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 115,
+      "bottom": 374,
+      "right": 230,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "39.90",
+      "left": 468,
+      "bottom": 371,
+      "right": 588,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 116,
+      "bottom": 343,
+      "right": 167,
+      "top": 368,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 527,
+      "bottom": 343,
+      "right": 591,
+      "top": 367,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 117,
+      "bottom": 292,
+      "right": 260,
+      "top": 340,
+      "page": 0
+    },
+    {
+      "text": "10.10",
+      "left": 475,
+      "bottom": 295,
+      "right": 588,
+      "top": 338,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 44,
+      "bottom": 237,
+      "right": 179,
+      "top": 262,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 44,
+      "bottom": 237,
+      "right": 179,
+      "top": 262,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 212,
+      "bottom": 239,
+      "right": 284,
+      "top": 261,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 482,
+      "bottom": 238,
+      "right": 520,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 44,
+      "bottom": 209,
+      "right": 181,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 44,
+      "bottom": 209,
+      "right": 181,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 44,
+      "bottom": 209,
+      "right": 181,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 44,
+      "bottom": 209,
+      "right": 181,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "37.64",
+      "left": 209,
+      "bottom": 210,
+      "right": 271,
+      "top": 235,
+      "page": 0
+    },
+    {
+      "text": "2.26",
+      "left": 481,
+      "bottom": 209,
+      "right": 532,
+      "top": 233,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 151,
+      "bottom": 150,
+      "right": 483,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 151,
+      "bottom": 150,
+      "right": 483,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 151,
+      "bottom": 150,
+      "right": 483,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 151,
+      "bottom": 150,
+      "right": 483,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "AGAIN!",
+      "left": 151,
+      "bottom": 150,
+      "right": 483,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "POWERED",
+      "left": 187,
+      "bottom": 121,
+      "right": 437,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 187,
+      "bottom": 121,
+      "right": 437,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "GENIUS",
+      "left": 187,
+      "bottom": 121,
+      "right": 437,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 187,
+      "bottom": 121,
+      "right": 437,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "WWW.GENIUSPOS.COM.MY",
+      "left": 195,
+      "bottom": 93,
+      "right": 440,
+      "top": 117,
+      "page": 0
+    },
+    {
+      "text": "CO",
+      "left": 378,
+      "bottom": 1056,
+      "right": 397,
+      "top": 1072,
+      "page": 0
+    },
+    {
+      "text": "HOT",
+      "left": 80,
+      "bottom": 570,
+      "right": 236,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "CHOCOLATE",
+      "left": 80,
+      "bottom": 570,
+      "right": 236,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "CAPPUCINO",
+      "left": 80,
+      "bottom": 541,
+      "right": 190,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "CARAMEL",
+      "left": 82,
+      "bottom": 511,
+      "right": 318,
+      "top": 539,
+      "page": 0
+    },
+    {
+      "text": "ALMOND",
+      "left": 82,
+      "bottom": 511,
+      "right": 318,
+      "top": 539,
+      "page": 0
+    },
+    {
+      "text": "CREPE",
+      "left": 82,
+      "bottom": 511,
+      "right": 318,
+      "top": 539,
+      "page": 0
+    }
+  ]
+}

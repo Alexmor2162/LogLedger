@@ -1,0 +1,800 @@
+{
+  "image_path": "data/test/X51006828199.jpg",
+  "text": "PU TIEN (M) SDN BHD (894015P) LOT 2-25, SUNWAY VELOCITY MALL LINGKARAN SV, SUNWAY VELOCITY 55100 KUALA LUMPUR TEL: 03-9286 7228 GST ID.:001010892800 TAX INVOICE DATE: 12/10/2017 TIME: 12:42 PM OPERATOR: APPLE TRANS.#: 6186 TILL: PUTIEN VC TILL 1ST SHIFT 12/10/2017 TABLE NO.26 CHECK # 1340 GUESTS: 1 STIR FRIED YAM,XS 1 12.90 LOR MEE,XS 1 13.90 CHRYSANTHEMUM TEA,ICED 1 4.90 SUBTOTAL: RM31.70 SRV CHRG 10% RM3.17 GST: 6% RM34.87 RM2.09 TOTAL RM36.96 B RM36.96 ROUNDED : RM36.95 NUMBER OF ITEMS: 3 GST SUMMARY AMOUNT (RM TAX (RM) GST: 6% RM34.87 RM2.09 THANK YOU POWERED BY BEPOZ ANCE :",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "PU",
+      "left": 65,
+      "bottom": 1710,
+      "right": 746,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "TIEN",
+      "left": 65,
+      "bottom": 1710,
+      "right": 746,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "(M)",
+      "left": 65,
+      "bottom": 1710,
+      "right": 746,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 65,
+      "bottom": 1710,
+      "right": 746,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 65,
+      "bottom": 1710,
+      "right": 746,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "(894015P)",
+      "left": 322,
+      "bottom": 1669,
+      "right": 482,
+      "top": 1706,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 143,
+      "bottom": 1623,
+      "right": 680,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "2-25,",
+      "left": 143,
+      "bottom": 1623,
+      "right": 680,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "SUNWAY",
+      "left": 143,
+      "bottom": 1623,
+      "right": 680,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "VELOCITY",
+      "left": 143,
+      "bottom": 1623,
+      "right": 680,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "MALL",
+      "left": 143,
+      "bottom": 1623,
+      "right": 680,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "LINGKARAN",
+      "left": 144,
+      "bottom": 1576,
+      "right": 666,
+      "top": 1618,
+      "page": 0
+    },
+    {
+      "text": "SV,",
+      "left": 144,
+      "bottom": 1576,
+      "right": 666,
+      "top": 1618,
+      "page": 0
+    },
+    {
+      "text": "SUNWAY",
+      "left": 144,
+      "bottom": 1576,
+      "right": 666,
+      "top": 1618,
+      "page": 0
+    },
+    {
+      "text": "VELOCITY",
+      "left": 144,
+      "bottom": 1576,
+      "right": 666,
+      "top": 1618,
+      "page": 0
+    },
+    {
+      "text": "55100",
+      "left": 252,
+      "bottom": 1537,
+      "right": 573,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 252,
+      "bottom": 1537,
+      "right": 573,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 252,
+      "bottom": 1537,
+      "right": 573,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 248,
+      "bottom": 1495,
+      "right": 558,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "03-9286",
+      "left": 248,
+      "bottom": 1495,
+      "right": 558,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "7228",
+      "left": 248,
+      "bottom": 1495,
+      "right": 558,
+      "top": 1533,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 229,
+      "bottom": 1452,
+      "right": 592,
+      "top": 1491,
+      "page": 0
+    },
+    {
+      "text": "ID.:001010892800",
+      "left": 229,
+      "bottom": 1452,
+      "right": 592,
+      "top": 1491,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 334,
+      "bottom": 1409,
+      "right": 539,
+      "top": 1448,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 334,
+      "bottom": 1409,
+      "right": 539,
+      "top": 1448,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 38,
+      "bottom": 1322,
+      "right": 323,
+      "top": 1362,
+      "page": 0
+    },
+    {
+      "text": "12/10/2017",
+      "left": 38,
+      "bottom": 1322,
+      "right": 323,
+      "top": 1362,
+      "page": 0
+    },
+    {
+      "text": "TIME:",
+      "left": 534,
+      "bottom": 1322,
+      "right": 784,
+      "top": 1360,
+      "page": 0
+    },
+    {
+      "text": "12:42",
+      "left": 534,
+      "bottom": 1322,
+      "right": 784,
+      "top": 1360,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 534,
+      "bottom": 1322,
+      "right": 784,
+      "top": 1360,
+      "page": 0
+    },
+    {
+      "text": "OPERATOR:",
+      "left": 36,
+      "bottom": 1280,
+      "right": 309,
+      "top": 1318,
+      "page": 0
+    },
+    {
+      "text": "APPLE",
+      "left": 36,
+      "bottom": 1280,
+      "right": 309,
+      "top": 1318,
+      "page": 0
+    },
+    {
+      "text": "TRANS.#:",
+      "left": 549,
+      "bottom": 1279,
+      "right": 787,
+      "top": 1318,
+      "page": 0
+    },
+    {
+      "text": "6186",
+      "left": 549,
+      "bottom": 1279,
+      "right": 787,
+      "top": 1318,
+      "page": 0
+    },
+    {
+      "text": "TILL:",
+      "left": 39,
+      "bottom": 1238,
+      "right": 397,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "PUTIEN",
+      "left": 39,
+      "bottom": 1238,
+      "right": 397,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "VC",
+      "left": 39,
+      "bottom": 1238,
+      "right": 397,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "TILL",
+      "left": 39,
+      "bottom": 1238,
+      "right": 397,
+      "top": 1277,
+      "page": 0
+    },
+    {
+      "text": "1ST",
+      "left": 433,
+      "bottom": 1237,
+      "right": 786,
+      "top": 1274,
+      "page": 0
+    },
+    {
+      "text": "SHIFT",
+      "left": 433,
+      "bottom": 1237,
+      "right": 786,
+      "top": 1274,
+      "page": 0
+    },
+    {
+      "text": "12/10/2017",
+      "left": 433,
+      "bottom": 1237,
+      "right": 786,
+      "top": 1274,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 35,
+      "bottom": 1151,
+      "right": 429,
+      "top": 1195,
+      "page": 0
+    },
+    {
+      "text": "NO.26",
+      "left": 35,
+      "bottom": 1151,
+      "right": 429,
+      "top": 1195,
+      "page": 0
+    },
+    {
+      "text": "CHECK",
+      "left": 37,
+      "bottom": 1110,
+      "right": 253,
+      "top": 1146,
+      "page": 0
+    },
+    {
+      "text": "#",
+      "left": 37,
+      "bottom": 1110,
+      "right": 253,
+      "top": 1146,
+      "page": 0
+    },
+    {
+      "text": "1340",
+      "left": 37,
+      "bottom": 1110,
+      "right": 253,
+      "top": 1146,
+      "page": 0
+    },
+    {
+      "text": "GUESTS:",
+      "left": 35,
+      "bottom": 1066,
+      "right": 198,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 35,
+      "bottom": 1066,
+      "right": 198,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "STIR",
+      "left": 38,
+      "bottom": 937,
+      "right": 344,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "FRIED",
+      "left": 38,
+      "bottom": 937,
+      "right": 344,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "YAM,XS",
+      "left": 38,
+      "bottom": 937,
+      "right": 344,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 554,
+      "bottom": 939,
+      "right": 570,
+      "top": 974,
+      "page": 0
+    },
+    {
+      "text": "12.90",
+      "left": 696,
+      "bottom": 933,
+      "right": 786,
+      "top": 974,
+      "page": 0
+    },
+    {
+      "text": "LOR",
+      "left": 36,
+      "bottom": 895,
+      "right": 220,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "MEE,XS",
+      "left": 36,
+      "bottom": 895,
+      "right": 220,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 556,
+      "bottom": 893,
+      "right": 572,
+      "top": 929,
+      "page": 0
+    },
+    {
+      "text": "13.90",
+      "left": 697,
+      "bottom": 894,
+      "right": 783,
+      "top": 931,
+      "page": 0
+    },
+    {
+      "text": "CHRYSANTHEMUM",
+      "left": 32,
+      "bottom": 850,
+      "right": 432,
+      "top": 888,
+      "page": 0
+    },
+    {
+      "text": "TEA,ICED",
+      "left": 32,
+      "bottom": 850,
+      "right": 432,
+      "top": 888,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 552,
+      "bottom": 853,
+      "right": 570,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "4.90",
+      "left": 709,
+      "bottom": 849,
+      "right": 782,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL:",
+      "left": 35,
+      "bottom": 724,
+      "right": 197,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "RM31.70",
+      "left": 655,
+      "bottom": 724,
+      "right": 781,
+      "top": 756,
+      "page": 0
+    },
+    {
+      "text": "SRV",
+      "left": 31,
+      "bottom": 637,
+      "right": 254,
+      "top": 673,
+      "page": 0
+    },
+    {
+      "text": "CHRG",
+      "left": 31,
+      "bottom": 637,
+      "right": 254,
+      "top": 673,
+      "page": 0
+    },
+    {
+      "text": "10%",
+      "left": 31,
+      "bottom": 637,
+      "right": 254,
+      "top": 673,
+      "page": 0
+    },
+    {
+      "text": "RM3.17",
+      "left": 672,
+      "bottom": 637,
+      "right": 783,
+      "top": 675,
+      "page": 0
+    },
+    {
+      "text": "GST:",
+      "left": 35,
+      "bottom": 595,
+      "right": 171,
+      "top": 630,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 35,
+      "bottom": 595,
+      "right": 171,
+      "top": 630,
+      "page": 0
+    },
+    {
+      "text": "RM34.87",
+      "left": 373,
+      "bottom": 592,
+      "right": 501,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "RM2.09",
+      "left": 676,
+      "bottom": 592,
+      "right": 785,
+      "top": 630,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 39,
+      "bottom": 550,
+      "right": 214,
+      "top": 591,
+      "page": 0
+    },
+    {
+      "text": "RM36.96",
+      "left": 534,
+      "bottom": 546,
+      "right": 782,
+      "top": 588,
+      "page": 0
+    },
+    {
+      "text": "B",
+      "left": 38,
+      "bottom": 423,
+      "right": 73,
+      "top": 461,
+      "page": 0
+    },
+    {
+      "text": "RM36.96",
+      "left": 534,
+      "bottom": 421,
+      "right": 779,
+      "top": 462,
+      "page": 0
+    },
+    {
+      "text": "ROUNDED",
+      "left": 38,
+      "bottom": 380,
+      "right": 316,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 38,
+      "bottom": 380,
+      "right": 316,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "RM36.95",
+      "left": 534,
+      "bottom": 378,
+      "right": 781,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "NUMBER",
+      "left": 128,
+      "bottom": 295,
+      "right": 451,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 128,
+      "bottom": 295,
+      "right": 451,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "ITEMS:",
+      "left": 128,
+      "bottom": 295,
+      "right": 451,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 128,
+      "bottom": 295,
+      "right": 451,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 32,
+      "bottom": 209,
+      "right": 238,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 32,
+      "bottom": 209,
+      "right": 238,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 317,
+      "bottom": 209,
+      "right": 502,
+      "top": 245,
+      "page": 0
+    },
+    {
+      "text": "(RM",
+      "left": 317,
+      "bottom": 209,
+      "right": 502,
+      "top": 245,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 640,
+      "bottom": 210,
+      "right": 781,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 640,
+      "bottom": 210,
+      "right": 781,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "GST:",
+      "left": 37,
+      "bottom": 169,
+      "right": 167,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 37,
+      "bottom": 169,
+      "right": 167,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "RM34.87",
+      "left": 373,
+      "bottom": 167,
+      "right": 501,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "RM2.09",
+      "left": 672,
+      "bottom": 162,
+      "right": 785,
+      "top": 205,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 248,
+      "bottom": 81,
+      "right": 577,
+      "top": 123,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 248,
+      "bottom": 81,
+      "right": 577,
+      "top": 123,
+      "page": 0
+    },
+    {
+      "text": "POWERED",
+      "left": 265,
+      "bottom": 37,
+      "right": 556,
+      "top": 76,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 265,
+      "bottom": 37,
+      "right": 556,
+      "top": 76,
+      "page": 0
+    },
+    {
+      "text": "BEPOZ",
+      "left": 265,
+      "bottom": 37,
+      "right": 556,
+      "top": 76,
+      "page": 0
+    },
+    {
+      "text": "ANCE",
+      "left": 148,
+      "bottom": 422,
+      "right": 315,
+      "top": 453,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 148,
+      "bottom": 422,
+      "right": 315,
+      "top": 453,
+      "page": 0
+    }
+  ]
+}

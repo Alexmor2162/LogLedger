@@ -1,0 +1,824 @@
+{
+  "image_path": "train/X51005453729.jpg",
+  "text": "3180303 LIAN HING STATIONERY SDN BHD (162761-M) NO.32 & 33,JALAN SR 1/9. SEKSYEN 9. TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN GST ID : 002139201536 TAX INVOICE 27/03/2018 NO.: CS-20242 QTY TAX RM DURSFILE H399(110 X 95MM) 100 SR 58.30 NAME BADGE (H) @ 0.5500 809 METAL NAME BADGE CLIP 1 SR 21.20 100'S @ 20.0000 TOTAL AMT INCL. GST @ 6%: 79.50 ROUNDING ADJUSTMENT: TOTAL AMT PAYABLE: 79.50 PAID AMOUNT: 100.00 CHANGE: 20.50 TOTAL QTY TENDER: 101 GST SUMMARY AMOUNT TAX (RM) (RM) SR @ A 75.00 4.50 TOTAL 75.00 4.50 THANK YOU FOR ANY ENQUIRY, PLEASE CONTACT US;",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "3180303",
+      "left": 12,
+      "bottom": 886,
+      "right": 122,
+      "top": 910,
+      "page": 0
+    },
+    {
+      "text": "LIAN",
+      "left": 151,
+      "bottom": 776,
+      "right": 470,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "HING",
+      "left": 151,
+      "bottom": 776,
+      "right": 470,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "STATIONERY",
+      "left": 151,
+      "bottom": 776,
+      "right": 470,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 151,
+      "bottom": 776,
+      "right": 470,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 151,
+      "bottom": 776,
+      "right": 470,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "(162761-M)",
+      "left": 260,
+      "bottom": 750,
+      "right": 359,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "NO.32",
+      "left": 127,
+      "bottom": 728,
+      "right": 489,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 127,
+      "bottom": 728,
+      "right": 489,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "33,JALAN",
+      "left": 127,
+      "bottom": 728,
+      "right": 489,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 127,
+      "bottom": 728,
+      "right": 489,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "1/9.",
+      "left": 127,
+      "bottom": 728,
+      "right": 489,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "SEKSYEN",
+      "left": 127,
+      "bottom": 728,
+      "right": 489,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "9.",
+      "left": 127,
+      "bottom": 728,
+      "right": 489,
+      "top": 749,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 193,
+      "bottom": 706,
+      "right": 429,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "SERDANG",
+      "left": 193,
+      "bottom": 706,
+      "right": 429,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "RAYA,",
+      "left": 193,
+      "bottom": 706,
+      "right": 429,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "43300",
+      "left": 134,
+      "bottom": 684,
+      "right": 490,
+      "top": 702,
+      "page": 0
+    },
+    {
+      "text": "SERI",
+      "left": 134,
+      "bottom": 684,
+      "right": 490,
+      "top": 702,
+      "page": 0
+    },
+    {
+      "text": "KEMBANGAN,",
+      "left": 134,
+      "bottom": 684,
+      "right": 490,
+      "top": 702,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 134,
+      "bottom": 684,
+      "right": 490,
+      "top": 702,
+      "page": 0
+    },
+    {
+      "text": "DARUL",
+      "left": 242,
+      "bottom": 660,
+      "right": 383,
+      "top": 679,
+      "page": 0
+    },
+    {
+      "text": "EHSAN",
+      "left": 242,
+      "bottom": 660,
+      "right": 383,
+      "top": 679,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 188,
+      "bottom": 634,
+      "right": 436,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 188,
+      "bottom": 634,
+      "right": 436,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 188,
+      "bottom": 634,
+      "right": 436,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "002139201536",
+      "left": 188,
+      "bottom": 634,
+      "right": 436,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 251,
+      "bottom": 602,
+      "right": 370,
+      "top": 623,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 251,
+      "bottom": 602,
+      "right": 370,
+      "top": 623,
+      "page": 0
+    },
+    {
+      "text": "27/03/2018",
+      "left": 113,
+      "bottom": 576,
+      "right": 208,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 368,
+      "bottom": 572,
+      "right": 501,
+      "top": 593,
+      "page": 0
+    },
+    {
+      "text": "CS-20242",
+      "left": 368,
+      "bottom": 572,
+      "right": 501,
+      "top": 593,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 375,
+      "bottom": 524,
+      "right": 409,
+      "top": 545,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 416,
+      "bottom": 529,
+      "right": 451,
+      "top": 547,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 492,
+      "bottom": 529,
+      "right": 522,
+      "top": 547,
+      "page": 0
+    },
+    {
+      "text": "DURSFILE",
+      "left": 107,
+      "bottom": 503,
+      "right": 351,
+      "top": 525,
+      "page": 0
+    },
+    {
+      "text": "H399(110",
+      "left": 107,
+      "bottom": 503,
+      "right": 351,
+      "top": 525,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 107,
+      "bottom": 503,
+      "right": 351,
+      "top": 525,
+      "page": 0
+    },
+    {
+      "text": "95MM)",
+      "left": 107,
+      "bottom": 503,
+      "right": 351,
+      "top": 525,
+      "page": 0
+    },
+    {
+      "text": "100",
+      "left": 381,
+      "bottom": 507,
+      "right": 411,
+      "top": 525,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 425,
+      "bottom": 506,
+      "right": 450,
+      "top": 524,
+      "page": 0
+    },
+    {
+      "text": "58.30",
+      "left": 475,
+      "bottom": 506,
+      "right": 523,
+      "top": 524,
+      "page": 0
+    },
+    {
+      "text": "NAME",
+      "left": 104,
+      "bottom": 480,
+      "right": 346,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "BADGE",
+      "left": 104,
+      "bottom": 480,
+      "right": 346,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "(H)",
+      "left": 104,
+      "bottom": 480,
+      "right": 346,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 104,
+      "bottom": 480,
+      "right": 346,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "0.5500",
+      "left": 104,
+      "bottom": 480,
+      "right": 346,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "809",
+      "left": 105,
+      "bottom": 446,
+      "right": 348,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "METAL",
+      "left": 105,
+      "bottom": 446,
+      "right": 348,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "NAME",
+      "left": 105,
+      "bottom": 446,
+      "right": 348,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "BADGE",
+      "left": 105,
+      "bottom": 446,
+      "right": 348,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "CLIP",
+      "left": 105,
+      "bottom": 446,
+      "right": 348,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 392,
+      "bottom": 451,
+      "right": 402,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 422,
+      "bottom": 449,
+      "right": 451,
+      "top": 469,
+      "page": 0
+    },
+    {
+      "text": "21.20",
+      "left": 471,
+      "bottom": 449,
+      "right": 524,
+      "top": 468,
+      "page": 0
+    },
+    {
+      "text": "100'S",
+      "left": 120,
+      "bottom": 425,
+      "right": 265,
+      "top": 447,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 120,
+      "bottom": 425,
+      "right": 265,
+      "top": 447,
+      "page": 0
+    },
+    {
+      "text": "20.0000",
+      "left": 120,
+      "bottom": 425,
+      "right": 265,
+      "top": 447,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 127,
+      "bottom": 379,
+      "right": 375,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 127,
+      "bottom": 379,
+      "right": 375,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "INCL.",
+      "left": 127,
+      "bottom": 379,
+      "right": 375,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 127,
+      "bottom": 379,
+      "right": 375,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 127,
+      "bottom": 379,
+      "right": 375,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "6%:",
+      "left": 127,
+      "bottom": 379,
+      "right": 375,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "79.50",
+      "left": 452,
+      "bottom": 380,
+      "right": 499,
+      "top": 399,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 177,
+      "bottom": 344,
+      "right": 372,
+      "top": 364,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT:",
+      "left": 177,
+      "bottom": 344,
+      "right": 372,
+      "top": 364,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 196,
+      "bottom": 312,
+      "right": 371,
+      "top": 331,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 196,
+      "bottom": 312,
+      "right": 371,
+      "top": 331,
+      "page": 0
+    },
+    {
+      "text": "PAYABLE:",
+      "left": 196,
+      "bottom": 312,
+      "right": 371,
+      "top": 331,
+      "page": 0
+    },
+    {
+      "text": "79.50",
+      "left": 447,
+      "bottom": 314,
+      "right": 499,
+      "top": 332,
+      "page": 0
+    },
+    {
+      "text": "PAID",
+      "left": 251,
+      "bottom": 281,
+      "right": 369,
+      "top": 300,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT:",
+      "left": 251,
+      "bottom": 281,
+      "right": 369,
+      "top": 300,
+      "page": 0
+    },
+    {
+      "text": "100.00",
+      "left": 442,
+      "bottom": 281,
+      "right": 497,
+      "top": 299,
+      "page": 0
+    },
+    {
+      "text": "CHANGE:",
+      "left": 290,
+      "bottom": 245,
+      "right": 370,
+      "top": 266,
+      "page": 0
+    },
+    {
+      "text": "20.50",
+      "left": 453,
+      "bottom": 248,
+      "right": 498,
+      "top": 266,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 209,
+      "bottom": 211,
+      "right": 368,
+      "top": 233,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 209,
+      "bottom": 211,
+      "right": 368,
+      "top": 233,
+      "page": 0
+    },
+    {
+      "text": "TENDER:",
+      "left": 209,
+      "bottom": 211,
+      "right": 368,
+      "top": 233,
+      "page": 0
+    },
+    {
+      "text": "101",
+      "left": 469,
+      "bottom": 213,
+      "right": 496,
+      "top": 230,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 122,
+      "bottom": 160,
+      "right": 251,
+      "top": 181,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 122,
+      "bottom": 160,
+      "right": 251,
+      "top": 181,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 288,
+      "bottom": 163,
+      "right": 354,
+      "top": 181,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 440,
+      "bottom": 163,
+      "right": 475,
+      "top": 182,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 312,
+      "bottom": 138,
+      "right": 355,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 431,
+      "bottom": 139,
+      "right": 476,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 122,
+      "bottom": 109,
+      "right": 194,
+      "top": 128,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 122,
+      "bottom": 109,
+      "right": 194,
+      "top": 128,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 122,
+      "bottom": 109,
+      "right": 194,
+      "top": 128,
+      "page": 0
+    },
+    {
+      "text": "75.00",
+      "left": 314,
+      "bottom": 110,
+      "right": 361,
+      "top": 128,
+      "page": 0
+    },
+    {
+      "text": "4.50",
+      "left": 436,
+      "bottom": 110,
+      "right": 474,
+      "top": 126,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 121,
+      "bottom": 84,
+      "right": 165,
+      "top": 101,
+      "page": 0
+    },
+    {
+      "text": "75.00",
+      "left": 315,
+      "bottom": 85,
+      "right": 362,
+      "top": 103,
+      "page": 0
+    },
+    {
+      "text": "4.50",
+      "left": 436,
+      "bottom": 85,
+      "right": 473,
+      "top": 103,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 239,
+      "bottom": 44,
+      "right": 357,
+      "top": 61,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 239,
+      "bottom": 44,
+      "right": 357,
+      "top": 61,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 156,
+      "bottom": 22,
+      "right": 452,
+      "top": 37,
+      "page": 0
+    },
+    {
+      "text": "ANY",
+      "left": 156,
+      "bottom": 22,
+      "right": 452,
+      "top": 37,
+      "page": 0
+    },
+    {
+      "text": "ENQUIRY,",
+      "left": 156,
+      "bottom": 22,
+      "right": 452,
+      "top": 37,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 156,
+      "bottom": 22,
+      "right": 452,
+      "top": 37,
+      "page": 0
+    },
+    {
+      "text": "CONTACT",
+      "left": 156,
+      "bottom": 22,
+      "right": 452,
+      "top": 37,
+      "page": 0
+    },
+    {
+      "text": "US;",
+      "left": 156,
+      "bottom": 22,
+      "right": 452,
+      "top": 37,
+      "page": 0
+    }
+  ]
+}

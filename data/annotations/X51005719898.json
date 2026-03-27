@@ -1,0 +1,864 @@
+{
+  "image_path": "data/test/X51005719898.jpg",
+  "text": "MR. D.I.Y. (KUCHAI) SDN BHD (CO REG : 750441-W) LOT 1851-A & 1851-B , JALAN KPB 6 , KAWASAN PERINDUSTRIAN BALAKONG , 43300 SERI KEMBANGAN , SELANGOR (GST ID NO : 000473792512) (TESCO MENJALARA KEPONG, HQ) TAX INVOICE CUSHION 45*45CM PLAIN EZ09 - 5/60 9064525 1 X 11.90 *S 11.90 QTY(S) : 1 ITEM (S) : 1 TOTAL INCO. GST @6% CASH CHANGE RM RM RM 11.90 22.00 10.10 GST SUMMARY GST S@6% AMT (RM) 11.23 TAX (RM) 0.67 19-03-18 13 : 09 SH01 B026 T3 R000129969 OPERATOR THQT - AIDA NOR HAFIDZA EXCHANGE ARE ALLOWED WITHIN 7 DAYS WITH RECEIPT . STRICTLY NO CASH REFUND .",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "MR.",
+      "left": 181,
+      "bottom": 1291,
+      "right": 716,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "D.I.Y.",
+      "left": 181,
+      "bottom": 1291,
+      "right": 716,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "(KUCHAI)",
+      "left": 181,
+      "bottom": 1291,
+      "right": 716,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 181,
+      "bottom": 1291,
+      "right": 716,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 181,
+      "bottom": 1291,
+      "right": 716,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "(CO",
+      "left": 247,
+      "bottom": 1246,
+      "right": 630,
+      "top": 1284,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 247,
+      "bottom": 1246,
+      "right": 630,
+      "top": 1284,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 247,
+      "bottom": 1246,
+      "right": 630,
+      "top": 1284,
+      "page": 0
+    },
+    {
+      "text": "750441-W)",
+      "left": 247,
+      "bottom": 1246,
+      "right": 630,
+      "top": 1284,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": "1851-A",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": "1851-B",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": "KPB",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 98,
+      "bottom": 1203,
+      "right": 776,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": "KAWASAN",
+      "left": 118,
+      "bottom": 1162,
+      "right": 753,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": "PERINDUSTRIAN",
+      "left": 118,
+      "bottom": 1162,
+      "right": 753,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": "BALAKONG",
+      "left": 118,
+      "bottom": 1162,
+      "right": 753,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 118,
+      "bottom": 1162,
+      "right": 753,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": "43300",
+      "left": 142,
+      "bottom": 1118,
+      "right": 756,
+      "top": 1155,
+      "page": 0
+    },
+    {
+      "text": "SERI",
+      "left": 142,
+      "bottom": 1118,
+      "right": 756,
+      "top": 1155,
+      "page": 0
+    },
+    {
+      "text": "KEMBANGAN",
+      "left": 142,
+      "bottom": 1118,
+      "right": 756,
+      "top": 1155,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 142,
+      "bottom": 1118,
+      "right": 756,
+      "top": 1155,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 142,
+      "bottom": 1118,
+      "right": 756,
+      "top": 1155,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 181,
+      "bottom": 1076,
+      "right": 692,
+      "top": 1116,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 181,
+      "bottom": 1076,
+      "right": 692,
+      "top": 1116,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 181,
+      "bottom": 1076,
+      "right": 692,
+      "top": 1116,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 181,
+      "bottom": 1076,
+      "right": 692,
+      "top": 1116,
+      "page": 0
+    },
+    {
+      "text": "000473792512)",
+      "left": 181,
+      "bottom": 1076,
+      "right": 692,
+      "top": 1116,
+      "page": 0
+    },
+    {
+      "text": "(TESCO",
+      "left": 161,
+      "bottom": 1034,
+      "right": 713,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "MENJALARA",
+      "left": 161,
+      "bottom": 1034,
+      "right": 713,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "KEPONG,",
+      "left": 161,
+      "bottom": 1034,
+      "right": 713,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "HQ)",
+      "left": 161,
+      "bottom": 1034,
+      "right": 713,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 326,
+      "bottom": 994,
+      "right": 549,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 326,
+      "bottom": 994,
+      "right": 549,
+      "top": 1030,
+      "page": 0
+    },
+    {
+      "text": "CUSHION",
+      "left": 36,
+      "bottom": 908,
+      "right": 470,
+      "top": 948,
+      "page": 0
+    },
+    {
+      "text": "45*45CM",
+      "left": 36,
+      "bottom": 908,
+      "right": 470,
+      "top": 948,
+      "page": 0
+    },
+    {
+      "text": "PLAIN",
+      "left": 36,
+      "bottom": 908,
+      "right": 470,
+      "top": 948,
+      "page": 0
+    },
+    {
+      "text": "EZ09",
+      "left": 37,
+      "bottom": 867,
+      "right": 264,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 37,
+      "bottom": 867,
+      "right": 264,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "5/60",
+      "left": 37,
+      "bottom": 867,
+      "right": 264,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "9064525",
+      "left": 35,
+      "bottom": 825,
+      "right": 182,
+      "top": 862,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 494,
+      "bottom": 823,
+      "right": 674,
+      "top": 860,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 494,
+      "bottom": 823,
+      "right": 674,
+      "top": 860,
+      "page": 0
+    },
+    {
+      "text": "11.90",
+      "left": 494,
+      "bottom": 823,
+      "right": 674,
+      "top": 860,
+      "page": 0
+    },
+    {
+      "text": "*S",
+      "left": 822,
+      "bottom": 908,
+      "right": 862,
+      "top": 944,
+      "page": 0
+    },
+    {
+      "text": "11.90",
+      "left": 717,
+      "bottom": 823,
+      "right": 819,
+      "top": 860,
+      "page": 0
+    },
+    {
+      "text": "QTY(S)",
+      "left": 655,
+      "bottom": 737,
+      "right": 856,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 655,
+      "bottom": 737,
+      "right": 856,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 655,
+      "bottom": 737,
+      "right": 856,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 38,
+      "bottom": 740,
+      "right": 259,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "(S)",
+      "left": 38,
+      "bottom": 740,
+      "right": 259,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 38,
+      "bottom": 740,
+      "right": 259,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 38,
+      "bottom": 740,
+      "right": 259,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 38,
+      "bottom": 657,
+      "right": 428,
+      "top": 693,
+      "page": 0
+    },
+    {
+      "text": "INCO.",
+      "left": 38,
+      "bottom": 657,
+      "right": 428,
+      "top": 693,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 38,
+      "bottom": 657,
+      "right": 428,
+      "top": 693,
+      "page": 0
+    },
+    {
+      "text": "@6%",
+      "left": 38,
+      "bottom": 657,
+      "right": 428,
+      "top": 693,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 35,
+      "bottom": 618,
+      "right": 121,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 34,
+      "bottom": 575,
+      "right": 160,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 696,
+      "bottom": 656,
+      "right": 737,
+      "top": 691,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 696,
+      "bottom": 613,
+      "right": 738,
+      "top": 649,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 693,
+      "bottom": 572,
+      "right": 737,
+      "top": 608,
+      "page": 0
+    },
+    {
+      "text": "11.90",
+      "left": 761,
+      "bottom": 654,
+      "right": 861,
+      "top": 690,
+      "page": 0
+    },
+    {
+      "text": "22.00",
+      "left": 757,
+      "bottom": 617,
+      "right": 861,
+      "top": 650,
+      "page": 0
+    },
+    {
+      "text": "10.10",
+      "left": 763,
+      "bottom": 575,
+      "right": 862,
+      "top": 605,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 36,
+      "bottom": 487,
+      "right": 262,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 36,
+      "bottom": 487,
+      "right": 262,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 36,
+      "bottom": 449,
+      "right": 203,
+      "top": 486,
+      "page": 0
+    },
+    {
+      "text": "S@6%",
+      "left": 36,
+      "bottom": 449,
+      "right": 203,
+      "top": 486,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 406,
+      "bottom": 487,
+      "right": 549,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 406,
+      "bottom": 487,
+      "right": 549,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "11.23",
+      "left": 496,
+      "bottom": 448,
+      "right": 593,
+      "top": 484,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 616,
+      "bottom": 487,
+      "right": 755,
+      "top": 524,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 616,
+      "bottom": 487,
+      "right": 755,
+      "top": 524,
+      "page": 0
+    },
+    {
+      "text": "0.67",
+      "left": 716,
+      "bottom": 448,
+      "right": 800,
+      "top": 481,
+      "page": 0
+    },
+    {
+      "text": "19-03-18",
+      "left": 40,
+      "bottom": 324,
+      "right": 530,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "13",
+      "left": 40,
+      "bottom": 324,
+      "right": 530,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 40,
+      "bottom": 324,
+      "right": 530,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "09",
+      "left": 40,
+      "bottom": 324,
+      "right": 530,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "SH01",
+      "left": 40,
+      "bottom": 324,
+      "right": 530,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "B026",
+      "left": 40,
+      "bottom": 324,
+      "right": 530,
+      "top": 359,
+      "page": 0
+    },
+    {
+      "text": "T3",
+      "left": 594,
+      "bottom": 321,
+      "right": 861,
+      "top": 356,
+      "page": 0
+    },
+    {
+      "text": "R000129969",
+      "left": 594,
+      "bottom": 321,
+      "right": 861,
+      "top": 356,
+      "page": 0
+    },
+    {
+      "text": "OPERATOR",
+      "left": 38,
+      "bottom": 280,
+      "right": 694,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "THQT",
+      "left": 38,
+      "bottom": 280,
+      "right": 694,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 38,
+      "bottom": 280,
+      "right": 694,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "AIDA",
+      "left": 38,
+      "bottom": 280,
+      "right": 694,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "NOR",
+      "left": 38,
+      "bottom": 280,
+      "right": 694,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "HAFIDZA",
+      "left": 38,
+      "bottom": 280,
+      "right": 694,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "EXCHANGE",
+      "left": 163,
+      "bottom": 194,
+      "right": 716,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 163,
+      "bottom": 194,
+      "right": 716,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "ALLOWED",
+      "left": 163,
+      "bottom": 194,
+      "right": 716,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "WITHIN",
+      "left": 163,
+      "bottom": 194,
+      "right": 716,
+      "top": 231,
+      "page": 0
+    },
+    {
+      "text": "7",
+      "left": 244,
+      "bottom": 153,
+      "right": 651,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "DAYS",
+      "left": 244,
+      "bottom": 153,
+      "right": 651,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "WITH",
+      "left": 244,
+      "bottom": 153,
+      "right": 651,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 244,
+      "bottom": 153,
+      "right": 651,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 244,
+      "bottom": 153,
+      "right": 651,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "STRICTLY",
+      "left": 203,
+      "bottom": 111,
+      "right": 692,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 203,
+      "bottom": 111,
+      "right": 692,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 203,
+      "bottom": 111,
+      "right": 692,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": "REFUND",
+      "left": 203,
+      "bottom": 111,
+      "right": 692,
+      "top": 149,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 203,
+      "bottom": 111,
+      "right": 692,
+      "top": 149,
+      "page": 0
+    }
+  ]
+}

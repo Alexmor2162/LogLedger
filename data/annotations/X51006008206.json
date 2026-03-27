@@ -1,0 +1,648 @@
+{
+  "image_path": "data/test/X51006008206.jpg",
+  "text": "BURGER KING LOT SATMZ 23, MEZZANINE LEVEL SATELLITE BUILDING KUALA LUMPUR INTERNATIONAL AIRPORT DEWINA HOST SDN BHD (434286-P) GST ID 000806879232 TEL : 603-87766625 TAX INVOICE: 001-731709 DINE IN DATE: 2018/03/27 23:38:45 WHOPPER JR. 4 RM40.60 ICE LEMON TEA(L) 2 RM12.80 COKE (L) 1 RM5.30 AMERICANO(L) 1 RM5.20 TOTAL AFTER ROUNDING RM63.90 (BILL INCLUSIVE OF 6% GST : RM3.62) CASH RM70.00 CHANGE RM6.10 THANK YOU,PLEASE COME AGAIN. FREE OPEN WIFI @BURGER KING NO PASSWORD NEEDED 001-2018/03/27 23:39:28 AZLINDA 001-731709 [1]",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "BURGER",
+      "left": 223,
+      "bottom": 1089,
+      "right": 386,
+      "top": 1121,
+      "page": 0
+    },
+    {
+      "text": "KING",
+      "left": 223,
+      "bottom": 1089,
+      "right": 386,
+      "top": 1121,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 101,
+      "bottom": 1057,
+      "right": 512,
+      "top": 1088,
+      "page": 0
+    },
+    {
+      "text": "SATMZ",
+      "left": 101,
+      "bottom": 1057,
+      "right": 512,
+      "top": 1088,
+      "page": 0
+    },
+    {
+      "text": "23,",
+      "left": 101,
+      "bottom": 1057,
+      "right": 512,
+      "top": 1088,
+      "page": 0
+    },
+    {
+      "text": "MEZZANINE",
+      "left": 101,
+      "bottom": 1057,
+      "right": 512,
+      "top": 1088,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 101,
+      "bottom": 1057,
+      "right": 512,
+      "top": 1088,
+      "page": 0
+    },
+    {
+      "text": "SATELLITE",
+      "left": 183,
+      "bottom": 1019,
+      "right": 443,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "BUILDING",
+      "left": 183,
+      "bottom": 1019,
+      "right": 443,
+      "top": 1051,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 70,
+      "bottom": 987,
+      "right": 557,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 70,
+      "bottom": 987,
+      "right": 557,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "INTERNATIONAL",
+      "left": 70,
+      "bottom": 987,
+      "right": 557,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "AIRPORT",
+      "left": 70,
+      "bottom": 987,
+      "right": 557,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "DEWINA",
+      "left": 100,
+      "bottom": 950,
+      "right": 528,
+      "top": 980,
+      "page": 0
+    },
+    {
+      "text": "HOST",
+      "left": 100,
+      "bottom": 950,
+      "right": 528,
+      "top": 980,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 100,
+      "bottom": 950,
+      "right": 528,
+      "top": 980,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 100,
+      "bottom": 950,
+      "right": 528,
+      "top": 980,
+      "page": 0
+    },
+    {
+      "text": "(434286-P)",
+      "left": 100,
+      "bottom": 950,
+      "right": 528,
+      "top": 980,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 169,
+      "bottom": 915,
+      "right": 444,
+      "top": 946,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 169,
+      "bottom": 915,
+      "right": 444,
+      "top": 946,
+      "page": 0
+    },
+    {
+      "text": "000806879232",
+      "left": 169,
+      "bottom": 915,
+      "right": 444,
+      "top": 946,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 186,
+      "bottom": 881,
+      "right": 429,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 186,
+      "bottom": 881,
+      "right": 429,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "603-87766625",
+      "left": 186,
+      "bottom": 881,
+      "right": 429,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 28,
+      "bottom": 741,
+      "right": 360,
+      "top": 772,
+      "page": 0
+    },
+    {
+      "text": "INVOICE:",
+      "left": 28,
+      "bottom": 741,
+      "right": 360,
+      "top": 772,
+      "page": 0
+    },
+    {
+      "text": "001-731709",
+      "left": 28,
+      "bottom": 741,
+      "right": 360,
+      "top": 772,
+      "page": 0
+    },
+    {
+      "text": "DINE",
+      "left": 493,
+      "bottom": 741,
+      "right": 600,
+      "top": 772,
+      "page": 0
+    },
+    {
+      "text": "IN",
+      "left": 493,
+      "bottom": 741,
+      "right": 600,
+      "top": 772,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 28,
+      "bottom": 706,
+      "right": 386,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "2018/03/27",
+      "left": 28,
+      "bottom": 706,
+      "right": 386,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "23:38:45",
+      "left": 28,
+      "bottom": 706,
+      "right": 386,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "WHOPPER",
+      "left": 28,
+      "bottom": 636,
+      "right": 185,
+      "top": 663,
+      "page": 0
+    },
+    {
+      "text": "JR.",
+      "left": 28,
+      "bottom": 636,
+      "right": 185,
+      "top": 663,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 441,
+      "bottom": 636,
+      "right": 457,
+      "top": 667,
+      "page": 0
+    },
+    {
+      "text": "RM40.60",
+      "left": 494,
+      "bottom": 637,
+      "right": 598,
+      "top": 667,
+      "page": 0
+    },
+    {
+      "text": "ICE",
+      "left": 31,
+      "bottom": 600,
+      "right": 256,
+      "top": 632,
+      "page": 0
+    },
+    {
+      "text": "LEMON",
+      "left": 31,
+      "bottom": 600,
+      "right": 256,
+      "top": 632,
+      "page": 0
+    },
+    {
+      "text": "TEA(L)",
+      "left": 31,
+      "bottom": 600,
+      "right": 256,
+      "top": 632,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 438,
+      "bottom": 601,
+      "right": 457,
+      "top": 630,
+      "page": 0
+    },
+    {
+      "text": "RM12.80",
+      "left": 494,
+      "bottom": 600,
+      "right": 600,
+      "top": 630,
+      "page": 0
+    },
+    {
+      "text": "COKE",
+      "left": 29,
+      "bottom": 562,
+      "right": 144,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "(L)",
+      "left": 29,
+      "bottom": 562,
+      "right": 144,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 445,
+      "bottom": 563,
+      "right": 454,
+      "top": 595,
+      "page": 0
+    },
+    {
+      "text": "RM5.30",
+      "left": 511,
+      "bottom": 565,
+      "right": 598,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "AMERICANO(L)",
+      "left": 27,
+      "bottom": 527,
+      "right": 200,
+      "top": 558,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 443,
+      "bottom": 529,
+      "right": 455,
+      "top": 562,
+      "page": 0
+    },
+    {
+      "text": "RM5.20",
+      "left": 509,
+      "bottom": 530,
+      "right": 599,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 128,
+      "bottom": 434,
+      "right": 603,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "AFTER",
+      "left": 128,
+      "bottom": 434,
+      "right": 603,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 128,
+      "bottom": 434,
+      "right": 603,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "RM63.90",
+      "left": 128,
+      "bottom": 434,
+      "right": 603,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "(BILL",
+      "left": 30,
+      "bottom": 364,
+      "right": 525,
+      "top": 401,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 30,
+      "bottom": 364,
+      "right": 525,
+      "top": 401,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 30,
+      "bottom": 364,
+      "right": 525,
+      "top": 401,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 30,
+      "bottom": 364,
+      "right": 525,
+      "top": 401,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 30,
+      "bottom": 364,
+      "right": 525,
+      "top": 401,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 30,
+      "bottom": 364,
+      "right": 525,
+      "top": 401,
+      "page": 0
+    },
+    {
+      "text": "RM3.62)",
+      "left": 30,
+      "bottom": 364,
+      "right": 525,
+      "top": 401,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 353,
+      "bottom": 299,
+      "right": 414,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "RM70.00",
+      "left": 494,
+      "bottom": 300,
+      "right": 599,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 326,
+      "bottom": 260,
+      "right": 414,
+      "top": 293,
+      "page": 0
+    },
+    {
+      "text": "RM6.10",
+      "left": 509,
+      "bottom": 262,
+      "right": 601,
+      "top": 295,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 115,
+      "bottom": 192,
+      "right": 510,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "YOU,PLEASE",
+      "left": 115,
+      "bottom": 192,
+      "right": 510,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 115,
+      "bottom": 192,
+      "right": 510,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 115,
+      "bottom": 192,
+      "right": 510,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "FREE",
+      "left": 111,
+      "bottom": 154,
+      "right": 501,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "OPEN",
+      "left": 111,
+      "bottom": 154,
+      "right": 501,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "WIFI",
+      "left": 111,
+      "bottom": 154,
+      "right": 501,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "@BURGER",
+      "left": 111,
+      "bottom": 154,
+      "right": 501,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "KING",
+      "left": 111,
+      "bottom": 154,
+      "right": 501,
+      "top": 188,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 184,
+      "bottom": 122,
+      "right": 444,
+      "top": 152,
+      "page": 0
+    },
+    {
+      "text": "PASSWORD",
+      "left": 184,
+      "bottom": 122,
+      "right": 444,
+      "top": 152,
+      "page": 0
+    },
+    {
+      "text": "NEEDED",
+      "left": 184,
+      "bottom": 122,
+      "right": 444,
+      "top": 152,
+      "page": 0
+    },
+    {
+      "text": "001-2018/03/27",
+      "left": 29,
+      "bottom": 57,
+      "right": 279,
+      "top": 82,
+      "page": 0
+    },
+    {
+      "text": "23:39:28",
+      "left": 29,
+      "bottom": 57,
+      "right": 279,
+      "top": 82,
+      "page": 0
+    },
+    {
+      "text": "AZLINDA",
+      "left": 294,
+      "bottom": 56,
+      "right": 372,
+      "top": 86,
+      "page": 0
+    },
+    {
+      "text": "001-731709",
+      "left": 422,
+      "bottom": 55,
+      "right": 574,
+      "top": 84,
+      "page": 0
+    },
+    {
+      "text": "[1]",
+      "left": 422,
+      "bottom": 55,
+      "right": 574,
+      "top": 84,
+      "page": 0
+    }
+  ]
+}

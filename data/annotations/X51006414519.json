@@ -1,0 +1,840 @@
+{
+  "image_path": "train/X51006414519.jpg",
+  "text": "HASHA PETROKIOSK COMPANY NO: LOT PTD 198718 TMN SIERRA P 81750 MASAI JOHOR SITE: 2591 TELEPHONE: GST NO: RECEIPT INVOICE NUMBER 22.73 LITRE PUMP # 02 FUELSAVE 95 RM 50.00 C 2.200 RM / LITRE TOTAL RM 50.00 CASH RM 50.00 RELIEF GST C RM 0.00 TOTAL GROSS C RM 50.00 2018-04-06 17:36:35 CUSTOMER COPY TERMINAL ID: 84259112 ID/STAN: 274961/000000 ENTRY MODE: MSR/1 CARD: ATTENDANT TAG CARD XXXXXXXXX0053 RESPONSE:- 000 APPROVED ATTENDANT: MRIFAN DATE TIME NUM OPT 06/04/18 DIESEL & PETROL RON95 GIVEN RELIEF UNDER SECTION 56 (3) (B) GST ACT 2014 THANK YOU PLEASE COME AGAIN JM0032980-V 073000190 000908345344 60000437782 17:36 41766 02",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "HASHA",
+      "left": 2262,
+      "bottom": 5214,
+      "right": 2885,
+      "top": 5293,
+      "page": 0
+    },
+    {
+      "text": "PETROKIOSK",
+      "left": 2262,
+      "bottom": 5214,
+      "right": 2885,
+      "top": 5293,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 2271,
+      "bottom": 5145,
+      "right": 2675,
+      "top": 5216,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 2271,
+      "bottom": 5145,
+      "right": 2675,
+      "top": 5216,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 2259,
+      "bottom": 5075,
+      "right": 3293,
+      "top": 5174,
+      "page": 0
+    },
+    {
+      "text": "PTD",
+      "left": 2259,
+      "bottom": 5075,
+      "right": 3293,
+      "top": 5174,
+      "page": 0
+    },
+    {
+      "text": "198718",
+      "left": 2259,
+      "bottom": 5075,
+      "right": 3293,
+      "top": 5174,
+      "page": 0
+    },
+    {
+      "text": "TMN",
+      "left": 2259,
+      "bottom": 5075,
+      "right": 3293,
+      "top": 5174,
+      "page": 0
+    },
+    {
+      "text": "SIERRA",
+      "left": 2259,
+      "bottom": 5075,
+      "right": 3293,
+      "top": 5174,
+      "page": 0
+    },
+    {
+      "text": "P",
+      "left": 2259,
+      "bottom": 5075,
+      "right": 3293,
+      "top": 5174,
+      "page": 0
+    },
+    {
+      "text": "81750",
+      "left": 2266,
+      "bottom": 5009,
+      "right": 2918,
+      "top": 5081,
+      "page": 0
+    },
+    {
+      "text": "MASAI",
+      "left": 2266,
+      "bottom": 5009,
+      "right": 2918,
+      "top": 5081,
+      "page": 0
+    },
+    {
+      "text": "JOHOR",
+      "left": 2266,
+      "bottom": 5009,
+      "right": 2918,
+      "top": 5081,
+      "page": 0
+    },
+    {
+      "text": "SITE:",
+      "left": 2278,
+      "bottom": 4932,
+      "right": 2616,
+      "top": 5004,
+      "page": 0
+    },
+    {
+      "text": "2591",
+      "left": 2278,
+      "bottom": 4932,
+      "right": 2616,
+      "top": 5004,
+      "page": 0
+    },
+    {
+      "text": "TELEPHONE:",
+      "left": 2281,
+      "bottom": 4862,
+      "right": 2648,
+      "top": 4926,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 2275,
+      "bottom": 4787,
+      "right": 2537,
+      "top": 4853,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 2275,
+      "bottom": 4787,
+      "right": 2537,
+      "top": 4853,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 2589,
+      "bottom": 4651,
+      "right": 2853,
+      "top": 4726,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 2284,
+      "bottom": 4573,
+      "right": 2817,
+      "top": 4648,
+      "page": 0
+    },
+    {
+      "text": "NUMBER",
+      "left": 2284,
+      "bottom": 4573,
+      "right": 2817,
+      "top": 4648,
+      "page": 0
+    },
+    {
+      "text": "22.73",
+      "left": 2439,
+      "bottom": 4445,
+      "right": 3247,
+      "top": 4533,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 2439,
+      "bottom": 4445,
+      "right": 3247,
+      "top": 4533,
+      "page": 0
+    },
+    {
+      "text": "PUMP",
+      "left": 2439,
+      "bottom": 4445,
+      "right": 3247,
+      "top": 4533,
+      "page": 0
+    },
+    {
+      "text": "#",
+      "left": 2439,
+      "bottom": 4445,
+      "right": 3247,
+      "top": 4533,
+      "page": 0
+    },
+    {
+      "text": "02",
+      "left": 2439,
+      "bottom": 4445,
+      "right": 3247,
+      "top": 4533,
+      "page": 0
+    },
+    {
+      "text": "FUELSAVE",
+      "left": 2293,
+      "bottom": 4360,
+      "right": 2729,
+      "top": 4437,
+      "page": 0
+    },
+    {
+      "text": "95",
+      "left": 2293,
+      "bottom": 4360,
+      "right": 2729,
+      "top": 4437,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2864,
+      "bottom": 4389,
+      "right": 2943,
+      "top": 4449,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 3056,
+      "bottom": 4394,
+      "right": 3320,
+      "top": 4463,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 3056,
+      "bottom": 4394,
+      "right": 3320,
+      "top": 4463,
+      "page": 0
+    },
+    {
+      "text": "2.200",
+      "left": 2445,
+      "bottom": 4299,
+      "right": 2638,
+      "top": 4363,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2715,
+      "bottom": 4313,
+      "right": 2795,
+      "top": 4375,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 2870,
+      "bottom": 4319,
+      "right": 2901,
+      "top": 4386,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 2943,
+      "bottom": 4322,
+      "right": 3132,
+      "top": 4382,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2303,
+      "bottom": 4219,
+      "right": 2483,
+      "top": 4288,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2867,
+      "bottom": 4239,
+      "right": 2947,
+      "top": 4313,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 3063,
+      "bottom": 4258,
+      "right": 3250,
+      "top": 4322,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 2301,
+      "bottom": 4148,
+      "right": 2456,
+      "top": 4212,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2874,
+      "bottom": 4176,
+      "right": 2947,
+      "top": 4238,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 3061,
+      "bottom": 4182,
+      "right": 3256,
+      "top": 4249,
+      "page": 0
+    },
+    {
+      "text": "RELIEF",
+      "left": 2306,
+      "bottom": 4082,
+      "right": 2684,
+      "top": 4155,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 2306,
+      "bottom": 4082,
+      "right": 2684,
+      "top": 4155,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 2795,
+      "bottom": 4096,
+      "right": 2958,
+      "top": 4165,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2795,
+      "bottom": 4096,
+      "right": 2958,
+      "top": 4165,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 3098,
+      "bottom": 4118,
+      "right": 3259,
+      "top": 4182,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2307,
+      "bottom": 4004,
+      "right": 2728,
+      "top": 4080,
+      "page": 0
+    },
+    {
+      "text": "GROSS",
+      "left": 2307,
+      "bottom": 4004,
+      "right": 2728,
+      "top": 4080,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 2800,
+      "bottom": 4030,
+      "right": 2957,
+      "top": 4092,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2800,
+      "bottom": 4030,
+      "right": 2957,
+      "top": 4092,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 3074,
+      "bottom": 4039,
+      "right": 3259,
+      "top": 4101,
+      "page": 0
+    },
+    {
+      "text": "2018-04-06",
+      "left": 2460,
+      "bottom": 3873,
+      "right": 2838,
+      "top": 3946,
+      "page": 0
+    },
+    {
+      "text": "17:36:35",
+      "left": 2889,
+      "bottom": 3890,
+      "right": 3194,
+      "top": 3961,
+      "page": 0
+    },
+    {
+      "text": "CUSTOMER",
+      "left": 2572,
+      "bottom": 3809,
+      "right": 3093,
+      "top": 3878,
+      "page": 0
+    },
+    {
+      "text": "COPY",
+      "left": 2572,
+      "bottom": 3809,
+      "right": 3093,
+      "top": 3878,
+      "page": 0
+    },
+    {
+      "text": "TERMINAL",
+      "left": 2317,
+      "bottom": 3720,
+      "right": 2764,
+      "top": 3804,
+      "page": 0
+    },
+    {
+      "text": "ID:",
+      "left": 2317,
+      "bottom": 3720,
+      "right": 2764,
+      "top": 3804,
+      "page": 0
+    },
+    {
+      "text": "84259112",
+      "left": 3036,
+      "bottom": 3762,
+      "right": 3344,
+      "top": 3829,
+      "page": 0
+    },
+    {
+      "text": "ID/STAN:",
+      "left": 2320,
+      "bottom": 3657,
+      "right": 2615,
+      "top": 3724,
+      "page": 0
+    },
+    {
+      "text": "274961/000000",
+      "left": 2855,
+      "bottom": 3676,
+      "right": 3345,
+      "top": 3756,
+      "page": 0
+    },
+    {
+      "text": "ENTRY",
+      "left": 2315,
+      "bottom": 3580,
+      "right": 2728,
+      "top": 3649,
+      "page": 0
+    },
+    {
+      "text": "MODE:",
+      "left": 2315,
+      "bottom": 3580,
+      "right": 2728,
+      "top": 3649,
+      "page": 0
+    },
+    {
+      "text": "MSR/1",
+      "left": 3154,
+      "bottom": 3619,
+      "right": 3346,
+      "top": 3692,
+      "page": 0
+    },
+    {
+      "text": "CARD:",
+      "left": 2323,
+      "bottom": 3513,
+      "right": 2503,
+      "top": 3577,
+      "page": 0
+    },
+    {
+      "text": "ATTENDANT",
+      "left": 2668,
+      "bottom": 3522,
+      "right": 3348,
+      "top": 3610,
+      "page": 0
+    },
+    {
+      "text": "TAG",
+      "left": 2668,
+      "bottom": 3522,
+      "right": 3348,
+      "top": 3610,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 2668,
+      "bottom": 3522,
+      "right": 3348,
+      "top": 3610,
+      "page": 0
+    },
+    {
+      "text": "XXXXXXXXX0053",
+      "left": 2855,
+      "bottom": 3465,
+      "right": 3358,
+      "top": 3548,
+      "page": 0
+    },
+    {
+      "text": "RESPONSE:-",
+      "left": 2327,
+      "bottom": 3364,
+      "right": 2697,
+      "top": 3439,
+      "page": 0
+    },
+    {
+      "text": "000",
+      "left": 2901,
+      "bottom": 3401,
+      "right": 3363,
+      "top": 3472,
+      "page": 0
+    },
+    {
+      "text": "APPROVED",
+      "left": 2901,
+      "bottom": 3401,
+      "right": 3363,
+      "top": 3472,
+      "page": 0
+    },
+    {
+      "text": "ATTENDANT:",
+      "left": 2337,
+      "bottom": 3151,
+      "right": 2700,
+      "top": 3220,
+      "page": 0
+    },
+    {
+      "text": "MRIFAN",
+      "left": 2341,
+      "bottom": 3079,
+      "right": 2565,
+      "top": 3156,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 2344,
+      "bottom": 2947,
+      "right": 2492,
+      "top": 3007,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 2685,
+      "bottom": 2962,
+      "right": 2831,
+      "top": 3029,
+      "page": 0
+    },
+    {
+      "text": "NUM",
+      "left": 2911,
+      "bottom": 2967,
+      "right": 3029,
+      "top": 3031,
+      "page": 0
+    },
+    {
+      "text": "OPT",
+      "left": 3141,
+      "bottom": 2979,
+      "right": 3248,
+      "top": 3048,
+      "page": 0
+    },
+    {
+      "text": "06/04/18",
+      "left": 2335,
+      "bottom": 2866,
+      "right": 2651,
+      "top": 2945,
+      "page": 0
+    },
+    {
+      "text": "DIESEL",
+      "left": 2348,
+      "bottom": 2663,
+      "right": 3148,
+      "top": 2749,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 2348,
+      "bottom": 2663,
+      "right": 3148,
+      "top": 2749,
+      "page": 0
+    },
+    {
+      "text": "PETROL",
+      "left": 2348,
+      "bottom": 2663,
+      "right": 3148,
+      "top": 2749,
+      "page": 0
+    },
+    {
+      "text": "RON95",
+      "left": 2348,
+      "bottom": 2663,
+      "right": 3148,
+      "top": 2749,
+      "page": 0
+    },
+    {
+      "text": "GIVEN",
+      "left": 2352,
+      "bottom": 2581,
+      "right": 3345,
+      "top": 2688,
+      "page": 0
+    },
+    {
+      "text": "RELIEF",
+      "left": 2352,
+      "bottom": 2581,
+      "right": 3345,
+      "top": 2688,
+      "page": 0
+    },
+    {
+      "text": "UNDER",
+      "left": 2352,
+      "bottom": 2581,
+      "right": 3345,
+      "top": 2688,
+      "page": 0
+    },
+    {
+      "text": "SECTION",
+      "left": 2352,
+      "bottom": 2581,
+      "right": 3345,
+      "top": 2688,
+      "page": 0
+    },
+    {
+      "text": "56",
+      "left": 2352,
+      "bottom": 2509,
+      "right": 3233,
+      "top": 2612,
+      "page": 0
+    },
+    {
+      "text": "(3)",
+      "left": 2352,
+      "bottom": 2509,
+      "right": 3233,
+      "top": 2612,
+      "page": 0
+    },
+    {
+      "text": "(B)",
+      "left": 2352,
+      "bottom": 2509,
+      "right": 3233,
+      "top": 2612,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 2352,
+      "bottom": 2509,
+      "right": 3233,
+      "top": 2612,
+      "page": 0
+    },
+    {
+      "text": "ACT",
+      "left": 2352,
+      "bottom": 2509,
+      "right": 3233,
+      "top": 2612,
+      "page": 0
+    },
+    {
+      "text": "2014",
+      "left": 2352,
+      "bottom": 2509,
+      "right": 3233,
+      "top": 2612,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 2356,
+      "bottom": 2373,
+      "right": 2699,
+      "top": 2453,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 2356,
+      "bottom": 2373,
+      "right": 2699,
+      "top": 2453,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 2354,
+      "bottom": 2303,
+      "right": 3009,
+      "top": 2385,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 2354,
+      "bottom": 2303,
+      "right": 3009,
+      "top": 2385,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 2354,
+      "bottom": 2303,
+      "right": 3009,
+      "top": 2385,
+      "page": 0
+    },
+    {
+      "text": "JM0032980-V",
+      "left": 2735,
+      "bottom": 5160,
+      "right": 3148,
+      "top": 5244,
+      "page": 0
+    },
+    {
+      "text": "073000190",
+      "left": 2696,
+      "bottom": 4883,
+      "right": 3038,
+      "top": 4950,
+      "page": 0
+    },
+    {
+      "text": "000908345344",
+      "left": 2582,
+      "bottom": 4806,
+      "right": 3044,
+      "top": 4877,
+      "page": 0
+    },
+    {
+      "text": "60000437782",
+      "left": 2894,
+      "bottom": 4604,
+      "right": 3319,
+      "top": 4681,
+      "page": 0
+    },
+    {
+      "text": "17:36",
+      "left": 2688,
+      "bottom": 2894,
+      "right": 2879,
+      "top": 2954,
+      "page": 0
+    },
+    {
+      "text": "41766",
+      "left": 2915,
+      "bottom": 2902,
+      "right": 3115,
+      "top": 2964,
+      "page": 0
+    },
+    {
+      "text": "02",
+      "left": 3139,
+      "bottom": 2906,
+      "right": 3229,
+      "top": 2966,
+      "page": 0
+    }
+  ]
+}

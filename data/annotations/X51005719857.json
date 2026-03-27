@@ -1,0 +1,936 @@
+{
+  "image_path": "data/test/X51005719857.jpg",
+  "text": "SALON DU CHOCOLAT ALI BABA INTERNATIONAL SDN BHD (955950-H) PUBLIKA SHOPPING GALLERY LOT 26-27, LEVEL G2, JLN DUTAMAS 1, SOLARIS DUTAMAS,50480 KL. TEL : +603 6211 2300 (GST REG. NO : 000895864832) GUEST CHECK TABLE 11 CHECK # : 186242 DATE : 19-02-2018 14:19:38 PAX(S) : 3 CASHIER : CASHIER DESCRIPTION QTY U.PRICE TOTAL TAX MINERAL WATER 1 X CHOCOLATE WAFFLE-HALF MOON 1 X 2.50 17.90 2.50 17.90 SR SR TOTAL (EXCLUDING GST) : SERV. CHARGE (10%) : GST PAYABLE : TOTAL (INCLUSIVE OF GST) : ROUNDING ADJ : 20.40 2.04 1.35 23.79 0.01 TOTAL : 23.80 CLOSED : SERVER : CASHIER 19-02-2018 GST SUMMARY AMOUNT (RM) TAX (RM) **** THANK YOU **** PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SALON",
+      "left": 261,
+      "bottom": 1880,
+      "right": 564,
+      "top": 1916,
+      "page": 0
+    },
+    {
+      "text": "DU",
+      "left": 261,
+      "bottom": 1880,
+      "right": 564,
+      "top": 1916,
+      "page": 0
+    },
+    {
+      "text": "CHOCOLAT",
+      "left": 261,
+      "bottom": 1880,
+      "right": 564,
+      "top": 1916,
+      "page": 0
+    },
+    {
+      "text": "ALI",
+      "left": 49,
+      "bottom": 1833,
+      "right": 755,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "BABA",
+      "left": 49,
+      "bottom": 1833,
+      "right": 755,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "INTERNATIONAL",
+      "left": 49,
+      "bottom": 1833,
+      "right": 755,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 49,
+      "bottom": 1833,
+      "right": 755,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 49,
+      "bottom": 1833,
+      "right": 755,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "(955950-H)",
+      "left": 49,
+      "bottom": 1833,
+      "right": 755,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "PUBLIKA",
+      "left": 191,
+      "bottom": 1787,
+      "right": 616,
+      "top": 1830,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 191,
+      "bottom": 1787,
+      "right": 616,
+      "top": 1830,
+      "page": 0
+    },
+    {
+      "text": "GALLERY",
+      "left": 191,
+      "bottom": 1787,
+      "right": 616,
+      "top": 1830,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 117,
+      "bottom": 1743,
+      "right": 704,
+      "top": 1787,
+      "page": 0
+    },
+    {
+      "text": "26-27,",
+      "left": 117,
+      "bottom": 1743,
+      "right": 704,
+      "top": 1787,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 117,
+      "bottom": 1743,
+      "right": 704,
+      "top": 1787,
+      "page": 0
+    },
+    {
+      "text": "G2,",
+      "left": 117,
+      "bottom": 1743,
+      "right": 704,
+      "top": 1787,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 117,
+      "bottom": 1743,
+      "right": 704,
+      "top": 1787,
+      "page": 0
+    },
+    {
+      "text": "DUTAMAS",
+      "left": 117,
+      "bottom": 1743,
+      "right": 704,
+      "top": 1787,
+      "page": 0
+    },
+    {
+      "text": "1,",
+      "left": 117,
+      "bottom": 1743,
+      "right": 704,
+      "top": 1787,
+      "page": 0
+    },
+    {
+      "text": "SOLARIS",
+      "left": 190,
+      "bottom": 1706,
+      "right": 631,
+      "top": 1743,
+      "page": 0
+    },
+    {
+      "text": "DUTAMAS,50480",
+      "left": 190,
+      "bottom": 1706,
+      "right": 631,
+      "top": 1743,
+      "page": 0
+    },
+    {
+      "text": "KL.",
+      "left": 190,
+      "bottom": 1706,
+      "right": 631,
+      "top": 1743,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 228,
+      "bottom": 1665,
+      "right": 565,
+      "top": 1704,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 228,
+      "bottom": 1665,
+      "right": 565,
+      "top": 1704,
+      "page": 0
+    },
+    {
+      "text": "+603",
+      "left": 228,
+      "bottom": 1665,
+      "right": 565,
+      "top": 1704,
+      "page": 0
+    },
+    {
+      "text": "6211",
+      "left": 228,
+      "bottom": 1665,
+      "right": 565,
+      "top": 1704,
+      "page": 0
+    },
+    {
+      "text": "2300",
+      "left": 228,
+      "bottom": 1665,
+      "right": 565,
+      "top": 1704,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 155,
+      "bottom": 1619,
+      "right": 651,
+      "top": 1662,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 155,
+      "bottom": 1619,
+      "right": 651,
+      "top": 1662,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 155,
+      "bottom": 1619,
+      "right": 651,
+      "top": 1662,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 155,
+      "bottom": 1619,
+      "right": 651,
+      "top": 1662,
+      "page": 0
+    },
+    {
+      "text": "000895864832)",
+      "left": 155,
+      "bottom": 1619,
+      "right": 651,
+      "top": 1662,
+      "page": 0
+    },
+    {
+      "text": "GUEST",
+      "left": 191,
+      "bottom": 1536,
+      "right": 580,
+      "top": 1576,
+      "page": 0
+    },
+    {
+      "text": "CHECK",
+      "left": 191,
+      "bottom": 1536,
+      "right": 580,
+      "top": 1576,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 47,
+      "bottom": 1419,
+      "right": 327,
+      "top": 1491,
+      "page": 0
+    },
+    {
+      "text": "11",
+      "left": 47,
+      "bottom": 1419,
+      "right": 327,
+      "top": 1491,
+      "page": 0
+    },
+    {
+      "text": "CHECK",
+      "left": 50,
+      "bottom": 1338,
+      "right": 321,
+      "top": 1374,
+      "page": 0
+    },
+    {
+      "text": "#",
+      "left": 50,
+      "bottom": 1338,
+      "right": 321,
+      "top": 1374,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 50,
+      "bottom": 1338,
+      "right": 321,
+      "top": 1374,
+      "page": 0
+    },
+    {
+      "text": "186242",
+      "left": 50,
+      "bottom": 1338,
+      "right": 321,
+      "top": 1374,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 48,
+      "bottom": 1295,
+      "right": 548,
+      "top": 1333,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 48,
+      "bottom": 1295,
+      "right": 548,
+      "top": 1333,
+      "page": 0
+    },
+    {
+      "text": "19-02-2018",
+      "left": 48,
+      "bottom": 1295,
+      "right": 548,
+      "top": 1333,
+      "page": 0
+    },
+    {
+      "text": "14:19:38",
+      "left": 48,
+      "bottom": 1295,
+      "right": 548,
+      "top": 1333,
+      "page": 0
+    },
+    {
+      "text": "PAX(S)",
+      "left": 509,
+      "bottom": 1335,
+      "right": 671,
+      "top": 1373,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 509,
+      "bottom": 1335,
+      "right": 671,
+      "top": 1373,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 509,
+      "bottom": 1335,
+      "right": 671,
+      "top": 1373,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 49,
+      "bottom": 1252,
+      "right": 335,
+      "top": 1290,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 49,
+      "bottom": 1252,
+      "right": 335,
+      "top": 1290,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 49,
+      "bottom": 1252,
+      "right": 335,
+      "top": 1290,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 50,
+      "bottom": 1165,
+      "right": 245,
+      "top": 1204,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 315,
+      "bottom": 1164,
+      "right": 372,
+      "top": 1202,
+      "page": 0
+    },
+    {
+      "text": "U.PRICE",
+      "left": 438,
+      "bottom": 1160,
+      "right": 566,
+      "top": 1205,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 597,
+      "bottom": 1166,
+      "right": 684,
+      "top": 1205,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 706,
+      "bottom": 1166,
+      "right": 758,
+      "top": 1205,
+      "page": 0
+    },
+    {
+      "text": "MINERAL",
+      "left": 49,
+      "bottom": 1082,
+      "right": 279,
+      "top": 1119,
+      "page": 0
+    },
+    {
+      "text": "WATER",
+      "left": 49,
+      "bottom": 1082,
+      "right": 279,
+      "top": 1119,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 301,
+      "bottom": 1037,
+      "right": 353,
+      "top": 1078,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 301,
+      "bottom": 1037,
+      "right": 353,
+      "top": 1078,
+      "page": 0
+    },
+    {
+      "text": "CHOCOLATE",
+      "left": 49,
+      "bottom": 993,
+      "right": 512,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "WAFFLE-HALF",
+      "left": 49,
+      "bottom": 993,
+      "right": 512,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "MOON",
+      "left": 49,
+      "bottom": 993,
+      "right": 512,
+      "top": 1035,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 300,
+      "bottom": 953,
+      "right": 352,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 300,
+      "bottom": 953,
+      "right": 352,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 457,
+      "bottom": 1038,
+      "right": 528,
+      "top": 1077,
+      "page": 0
+    },
+    {
+      "text": "17.90",
+      "left": 441,
+      "bottom": 951,
+      "right": 526,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 614,
+      "bottom": 1038,
+      "right": 689,
+      "top": 1075,
+      "page": 0
+    },
+    {
+      "text": "17.90",
+      "left": 602,
+      "bottom": 949,
+      "right": 688,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 723,
+      "bottom": 1040,
+      "right": 760,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 722,
+      "bottom": 950,
+      "right": 763,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 48,
+      "bottom": 865,
+      "right": 437,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "(EXCLUDING",
+      "left": 48,
+      "bottom": 865,
+      "right": 437,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 48,
+      "bottom": 865,
+      "right": 437,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 48,
+      "bottom": 865,
+      "right": 437,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "SERV.",
+      "left": 44,
+      "bottom": 821,
+      "right": 383,
+      "top": 863,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 44,
+      "bottom": 821,
+      "right": 383,
+      "top": 863,
+      "page": 0
+    },
+    {
+      "text": "(10%)",
+      "left": 44,
+      "bottom": 821,
+      "right": 383,
+      "top": 863,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 44,
+      "bottom": 821,
+      "right": 383,
+      "top": 863,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 50,
+      "bottom": 781,
+      "right": 260,
+      "top": 823,
+      "page": 0
+    },
+    {
+      "text": "PAYABLE",
+      "left": 50,
+      "bottom": 781,
+      "right": 260,
+      "top": 823,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 50,
+      "bottom": 781,
+      "right": 260,
+      "top": 823,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 51,
+      "bottom": 737,
+      "right": 490,
+      "top": 779,
+      "page": 0
+    },
+    {
+      "text": "(INCLUSIVE",
+      "left": 51,
+      "bottom": 737,
+      "right": 490,
+      "top": 779,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 51,
+      "bottom": 737,
+      "right": 490,
+      "top": 779,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 51,
+      "bottom": 737,
+      "right": 490,
+      "top": 779,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 51,
+      "bottom": 737,
+      "right": 490,
+      "top": 779,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 48,
+      "bottom": 694,
+      "right": 279,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 48,
+      "bottom": 694,
+      "right": 279,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 48,
+      "bottom": 694,
+      "right": 279,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "20.40",
+      "left": 670,
+      "bottom": 867,
+      "right": 759,
+      "top": 904,
+      "page": 0
+    },
+    {
+      "text": "2.04",
+      "left": 683,
+      "bottom": 826,
+      "right": 757,
+      "top": 859,
+      "page": 0
+    },
+    {
+      "text": "1.35",
+      "left": 690,
+      "bottom": 782,
+      "right": 757,
+      "top": 818,
+      "page": 0
+    },
+    {
+      "text": "23.79",
+      "left": 667,
+      "bottom": 740,
+      "right": 758,
+      "top": 776,
+      "page": 0
+    },
+    {
+      "text": "0.01",
+      "left": 684,
+      "bottom": 699,
+      "right": 753,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 50,
+      "bottom": 585,
+      "right": 251,
+      "top": 648,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 50,
+      "bottom": 585,
+      "right": 251,
+      "top": 648,
+      "page": 0
+    },
+    {
+      "text": "23.80",
+      "left": 579,
+      "bottom": 583,
+      "right": 756,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "CLOSED",
+      "left": 49,
+      "bottom": 502,
+      "right": 172,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 49,
+      "bottom": 502,
+      "right": 172,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": "SERVER",
+      "left": 47,
+      "bottom": 460,
+      "right": 317,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 47,
+      "bottom": 460,
+      "right": 317,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 47,
+      "bottom": 460,
+      "right": 317,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "19-02-2018",
+      "left": 390,
+      "bottom": 499,
+      "right": 565,
+      "top": 540,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 48,
+      "bottom": 286,
+      "right": 246,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 48,
+      "bottom": 286,
+      "right": 246,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 400,
+      "bottom": 288,
+      "right": 579,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 400,
+      "bottom": 288,
+      "right": 579,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 633,
+      "bottom": 288,
+      "right": 755,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 633,
+      "bottom": 288,
+      "right": 755,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "****",
+      "left": 224,
+      "bottom": 78,
+      "right": 567,
+      "top": 112,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 224,
+      "bottom": 78,
+      "right": 567,
+      "top": 112,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 224,
+      "bottom": 78,
+      "right": 567,
+      "top": 112,
+      "page": 0
+    },
+    {
+      "text": "****",
+      "left": 224,
+      "bottom": 78,
+      "right": 567,
+      "top": 112,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 254,
+      "bottom": 33,
+      "right": 565,
+      "top": 73,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 254,
+      "bottom": 33,
+      "right": 565,
+      "top": 73,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 254,
+      "bottom": 33,
+      "right": 565,
+      "top": 73,
+      "page": 0
+    }
+  ]
+}

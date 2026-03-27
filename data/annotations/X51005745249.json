@@ -1,0 +1,888 @@
+{
+  "image_path": "train/X51005745249.jpg",
+  "text": "SUBWAY#42210-0 PHONE 03-78870693 URBAN IDEA SDN BHD (417940-M), A-G-06, DATARAN GLOMAC, JALAN SS6/5A, PUSAT BANDAR KELANA JAYA, 47301 PETALING JAYA, SELANGOR, MALAYSIA SERVED BY: ROJAN 27/02/2018 15:32:47 TAX INVOICE# 1/A-42210-140220 GST ID : 000220499968 QTY SIZE ITEM PRICE 1 1 1 BAG FEE (MY) EDV MEAL 6\" -MEATBALL SUB -16OZ FOUNTAIN DRIMK -1 COOKIES (MY) EDV MEAL 6\" -BBQ CHICKEN STRIPS SUB -16OZ FOUNTAIN DRINK -1 COOKIES RM0.20 RM11.90 RM11.90 CASH ROUNDING TOTAL (EAT IN) CASH CHANGE -RM0.01 RM24.00 RM30.00 RM6.00 TAX INFO : GST 6% (6) TOTAL-EXCL-GST RM1.36 RM22.65 TAKE OUR 1 MINUTE SURVEY AT WWW.TELLSUBWAY.MY AND GET A FREE COOKIE WITH NEXT PURCHASE.REDEMPTION OF 1 COOKIE PER TRANSACTION",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SUBWAY#42210-0",
+      "left": 99,
+      "bottom": 1583,
+      "right": 615,
+      "top": 1620,
+      "page": 0
+    },
+    {
+      "text": "PHONE",
+      "left": 99,
+      "bottom": 1583,
+      "right": 615,
+      "top": 1620,
+      "page": 0
+    },
+    {
+      "text": "03-78870693",
+      "left": 99,
+      "bottom": 1583,
+      "right": 615,
+      "top": 1620,
+      "page": 0
+    },
+    {
+      "text": "URBAN",
+      "left": 116,
+      "bottom": 1542,
+      "right": 592,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": "IDEA",
+      "left": 116,
+      "bottom": 1542,
+      "right": 592,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 116,
+      "bottom": 1542,
+      "right": 592,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 116,
+      "bottom": 1542,
+      "right": 592,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": "(417940-M),",
+      "left": 116,
+      "bottom": 1542,
+      "right": 592,
+      "top": 1580,
+      "page": 0
+    },
+    {
+      "text": "A-G-06,",
+      "left": 169,
+      "bottom": 1504,
+      "right": 539,
+      "top": 1537,
+      "page": 0
+    },
+    {
+      "text": "DATARAN",
+      "left": 169,
+      "bottom": 1504,
+      "right": 539,
+      "top": 1537,
+      "page": 0
+    },
+    {
+      "text": "GLOMAC,",
+      "left": 169,
+      "bottom": 1504,
+      "right": 539,
+      "top": 1537,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 43,
+      "bottom": 1463,
+      "right": 665,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "SS6/5A,",
+      "left": 43,
+      "bottom": 1463,
+      "right": 665,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "PUSAT",
+      "left": 43,
+      "bottom": 1463,
+      "right": 665,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 43,
+      "bottom": 1463,
+      "right": 665,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "KELANA",
+      "left": 43,
+      "bottom": 1463,
+      "right": 665,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 43,
+      "bottom": 1463,
+      "right": 665,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "47301",
+      "left": 43,
+      "bottom": 1424,
+      "right": 669,
+      "top": 1459,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 43,
+      "bottom": 1424,
+      "right": 669,
+      "top": 1459,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 43,
+      "bottom": 1424,
+      "right": 669,
+      "top": 1459,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR,",
+      "left": 43,
+      "bottom": 1424,
+      "right": 669,
+      "top": 1459,
+      "page": 0
+    },
+    {
+      "text": "MALAYSIA",
+      "left": 43,
+      "bottom": 1424,
+      "right": 669,
+      "top": 1459,
+      "page": 0
+    },
+    {
+      "text": "SERVED",
+      "left": 67,
+      "bottom": 1386,
+      "right": 646,
+      "top": 1420,
+      "page": 0
+    },
+    {
+      "text": "BY:",
+      "left": 67,
+      "bottom": 1386,
+      "right": 646,
+      "top": 1420,
+      "page": 0
+    },
+    {
+      "text": "ROJAN",
+      "left": 67,
+      "bottom": 1386,
+      "right": 646,
+      "top": 1420,
+      "page": 0
+    },
+    {
+      "text": "27/02/2018",
+      "left": 67,
+      "bottom": 1386,
+      "right": 646,
+      "top": 1420,
+      "page": 0
+    },
+    {
+      "text": "15:32:47",
+      "left": 67,
+      "bottom": 1386,
+      "right": 646,
+      "top": 1420,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 123,
+      "bottom": 1345,
+      "right": 590,
+      "top": 1380,
+      "page": 0
+    },
+    {
+      "text": "INVOICE#",
+      "left": 123,
+      "bottom": 1345,
+      "right": 590,
+      "top": 1380,
+      "page": 0
+    },
+    {
+      "text": "1/A-42210-140220",
+      "left": 123,
+      "bottom": 1345,
+      "right": 590,
+      "top": 1380,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 196,
+      "bottom": 1269,
+      "right": 514,
+      "top": 1301,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 196,
+      "bottom": 1269,
+      "right": 514,
+      "top": 1301,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 196,
+      "bottom": 1269,
+      "right": 514,
+      "top": 1301,
+      "page": 0
+    },
+    {
+      "text": "000220499968",
+      "left": 196,
+      "bottom": 1269,
+      "right": 514,
+      "top": 1301,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 12,
+      "bottom": 1190,
+      "right": 64,
+      "top": 1222,
+      "page": 0
+    },
+    {
+      "text": "SIZE",
+      "left": 78,
+      "bottom": 1191,
+      "right": 143,
+      "top": 1223,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 157,
+      "bottom": 1190,
+      "right": 224,
+      "top": 1223,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 573,
+      "bottom": 1193,
+      "right": 655,
+      "top": 1225,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 48,
+      "bottom": 1114,
+      "right": 62,
+      "top": 1143,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 47,
+      "bottom": 1071,
+      "right": 60,
+      "top": 1112,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 47,
+      "bottom": 918,
+      "right": 64,
+      "top": 947,
+      "page": 0
+    },
+    {
+      "text": "BAG",
+      "left": 155,
+      "bottom": 1110,
+      "right": 272,
+      "top": 1144,
+      "page": 0
+    },
+    {
+      "text": "FEE",
+      "left": 155,
+      "bottom": 1110,
+      "right": 272,
+      "top": 1144,
+      "page": 0
+    },
+    {
+      "text": "(MY)",
+      "left": 162,
+      "bottom": 1072,
+      "right": 363,
+      "top": 1108,
+      "page": 0
+    },
+    {
+      "text": "EDV",
+      "left": 162,
+      "bottom": 1072,
+      "right": 363,
+      "top": 1108,
+      "page": 0
+    },
+    {
+      "text": "MEAL",
+      "left": 162,
+      "bottom": 1072,
+      "right": 363,
+      "top": 1108,
+      "page": 0
+    },
+    {
+      "text": "6\"",
+      "left": 106,
+      "bottom": 1036,
+      "right": 366,
+      "top": 1068,
+      "page": 0
+    },
+    {
+      "text": "-MEATBALL",
+      "left": 106,
+      "bottom": 1036,
+      "right": 366,
+      "top": 1068,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 106,
+      "bottom": 1036,
+      "right": 366,
+      "top": 1068,
+      "page": 0
+    },
+    {
+      "text": "-16OZ",
+      "left": 173,
+      "bottom": 998,
+      "right": 494,
+      "top": 1028,
+      "page": 0
+    },
+    {
+      "text": "FOUNTAIN",
+      "left": 173,
+      "bottom": 998,
+      "right": 494,
+      "top": 1028,
+      "page": 0
+    },
+    {
+      "text": "DRIMK",
+      "left": 173,
+      "bottom": 998,
+      "right": 494,
+      "top": 1028,
+      "page": 0
+    },
+    {
+      "text": "-1",
+      "left": 175,
+      "bottom": 957,
+      "right": 333,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "COOKIES",
+      "left": 175,
+      "bottom": 957,
+      "right": 333,
+      "top": 989,
+      "page": 0
+    },
+    {
+      "text": "(MY)",
+      "left": 158,
+      "bottom": 918,
+      "right": 365,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "EDV",
+      "left": 158,
+      "bottom": 918,
+      "right": 365,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "MEAL",
+      "left": 158,
+      "bottom": 918,
+      "right": 365,
+      "top": 951,
+      "page": 0
+    },
+    {
+      "text": "6\"",
+      "left": 110,
+      "bottom": 873,
+      "right": 531,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "-BBQ",
+      "left": 110,
+      "bottom": 873,
+      "right": 531,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "CHICKEN",
+      "left": 110,
+      "bottom": 873,
+      "right": 531,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "STRIPS",
+      "left": 110,
+      "bottom": 873,
+      "right": 531,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 110,
+      "bottom": 873,
+      "right": 531,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "-16OZ",
+      "left": 176,
+      "bottom": 839,
+      "right": 494,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "FOUNTAIN",
+      "left": 176,
+      "bottom": 839,
+      "right": 494,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "DRINK",
+      "left": 176,
+      "bottom": 839,
+      "right": 494,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "-1",
+      "left": 175,
+      "bottom": 799,
+      "right": 335,
+      "top": 831,
+      "page": 0
+    },
+    {
+      "text": "COOKIES",
+      "left": 175,
+      "bottom": 799,
+      "right": 335,
+      "top": 831,
+      "page": 0
+    },
+    {
+      "text": "RM0.20",
+      "left": 559,
+      "bottom": 1118,
+      "right": 655,
+      "top": 1147,
+      "page": 0
+    },
+    {
+      "text": "RM11.90",
+      "left": 542,
+      "bottom": 1077,
+      "right": 655,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "RM11.90",
+      "left": 540,
+      "bottom": 921,
+      "right": 653,
+      "top": 950,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 15,
+      "bottom": 721,
+      "right": 223,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 15,
+      "bottom": 721,
+      "right": 223,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 13,
+      "bottom": 680,
+      "right": 234,
+      "top": 716,
+      "page": 0
+    },
+    {
+      "text": "(EAT",
+      "left": 13,
+      "bottom": 680,
+      "right": 234,
+      "top": 716,
+      "page": 0
+    },
+    {
+      "text": "IN)",
+      "left": 13,
+      "bottom": 680,
+      "right": 234,
+      "top": 716,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 14,
+      "bottom": 645,
+      "right": 80,
+      "top": 676,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 15,
+      "bottom": 602,
+      "right": 109,
+      "top": 637,
+      "page": 0
+    },
+    {
+      "text": "-RM0.01",
+      "left": 543,
+      "bottom": 726,
+      "right": 651,
+      "top": 756,
+      "page": 0
+    },
+    {
+      "text": "RM24.00",
+      "left": 541,
+      "bottom": 683,
+      "right": 655,
+      "top": 718,
+      "page": 0
+    },
+    {
+      "text": "RM30.00",
+      "left": 539,
+      "bottom": 646,
+      "right": 653,
+      "top": 678,
+      "page": 0
+    },
+    {
+      "text": "RM6.00",
+      "left": 556,
+      "bottom": 605,
+      "right": 654,
+      "top": 640,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 14,
+      "bottom": 487,
+      "right": 155,
+      "top": 519,
+      "page": 0
+    },
+    {
+      "text": "INFO",
+      "left": 14,
+      "bottom": 487,
+      "right": 155,
+      "top": 519,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 14,
+      "bottom": 487,
+      "right": 155,
+      "top": 519,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 11,
+      "bottom": 407,
+      "right": 188,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 11,
+      "bottom": 407,
+      "right": 188,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "(6)",
+      "left": 11,
+      "bottom": 407,
+      "right": 188,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "TOTAL-EXCL-GST",
+      "left": 12,
+      "bottom": 368,
+      "right": 238,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": "RM1.36",
+      "left": 556,
+      "bottom": 411,
+      "right": 654,
+      "top": 443,
+      "page": 0
+    },
+    {
+      "text": "RM22.65",
+      "left": 542,
+      "bottom": 373,
+      "right": 656,
+      "top": 402,
+      "page": 0
+    },
+    {
+      "text": "TAKE",
+      "left": 15,
+      "bottom": 291,
+      "right": 447,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "OUR",
+      "left": 15,
+      "bottom": 291,
+      "right": 447,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 15,
+      "bottom": 291,
+      "right": 447,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "MINUTE",
+      "left": 15,
+      "bottom": 291,
+      "right": 447,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "SURVEY",
+      "left": 15,
+      "bottom": 291,
+      "right": 447,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 15,
+      "bottom": 291,
+      "right": 447,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "WWW.TELLSUBWAY.MY",
+      "left": 15,
+      "bottom": 252,
+      "right": 641,
+      "top": 289,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 15,
+      "bottom": 252,
+      "right": 641,
+      "top": 289,
+      "page": 0
+    },
+    {
+      "text": "GET",
+      "left": 15,
+      "bottom": 252,
+      "right": 641,
+      "top": 289,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 15,
+      "bottom": 252,
+      "right": 641,
+      "top": 289,
+      "page": 0
+    },
+    {
+      "text": "FREE",
+      "left": 15,
+      "bottom": 252,
+      "right": 641,
+      "top": 289,
+      "page": 0
+    },
+    {
+      "text": "COOKIE",
+      "left": 15,
+      "bottom": 252,
+      "right": 641,
+      "top": 289,
+      "page": 0
+    },
+    {
+      "text": "WITH",
+      "left": 14,
+      "bottom": 210,
+      "right": 556,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "NEXT",
+      "left": 14,
+      "bottom": 210,
+      "right": 556,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "PURCHASE.REDEMPTION",
+      "left": 14,
+      "bottom": 210,
+      "right": 556,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 14,
+      "bottom": 210,
+      "right": 556,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 14,
+      "bottom": 210,
+      "right": 556,
+      "top": 247,
+      "page": 0
+    },
+    {
+      "text": "COOKIE",
+      "left": 15,
+      "bottom": 172,
+      "right": 369,
+      "top": 207,
+      "page": 0
+    },
+    {
+      "text": "PER",
+      "left": 15,
+      "bottom": 172,
+      "right": 369,
+      "top": 207,
+      "page": 0
+    },
+    {
+      "text": "TRANSACTION",
+      "left": 15,
+      "bottom": 172,
+      "right": 369,
+      "top": 207,
+      "page": 0
+    }
+  ]
+}

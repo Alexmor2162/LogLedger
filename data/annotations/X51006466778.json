@@ -1,0 +1,440 @@
+{
+  "image_path": "train/X51006466778.jpg",
+  "text": "3180502 THE ROTI MAN BAKERY 000965911·P 117, JALAN RADIN BAGUS, SRI PETALING TEL:03-9054 3785 GST 000292065280 MC #01 REG C01 04-05-2018 16:07 456277 BACON RM4.90 S WALNUT RAISIN RM8.60 S DARK RYE BUN RM6.90 S 3 NO SUBTOTAL RM20.40 CASH RM20.40 TAX INVOICE NO. 223894 THANK YOU PLEASE COME AGAIN PRICE INCLSIVE 6% GST",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "3180502",
+      "left": 21,
+      "bottom": 864,
+      "right": 158,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 284,
+      "bottom": 782,
+      "right": 333,
+      "top": 807,
+      "page": 0
+    },
+    {
+      "text": "ROTI",
+      "left": 190,
+      "bottom": 723,
+      "right": 415,
+      "top": 799,
+      "page": 0
+    },
+    {
+      "text": "MAN",
+      "left": 192,
+      "bottom": 677,
+      "right": 416,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "BAKERY",
+      "left": 273,
+      "bottom": 644,
+      "right": 411,
+      "top": 678,
+      "page": 0
+    },
+    {
+      "text": "000965911·P",
+      "left": 434,
+      "bottom": 646,
+      "right": 545,
+      "top": 671,
+      "page": 0
+    },
+    {
+      "text": "117,",
+      "left": 123,
+      "bottom": 615,
+      "right": 493,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 123,
+      "bottom": 615,
+      "right": 493,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "RADIN",
+      "left": 123,
+      "bottom": 615,
+      "right": 493,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "BAGUS,",
+      "left": 123,
+      "bottom": 615,
+      "right": 493,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "SRI",
+      "left": 123,
+      "bottom": 615,
+      "right": 493,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 123,
+      "bottom": 615,
+      "right": 493,
+      "top": 643,
+      "page": 0
+    },
+    {
+      "text": "TEL:03-9054",
+      "left": 210,
+      "bottom": 588,
+      "right": 386,
+      "top": 610,
+      "page": 0
+    },
+    {
+      "text": "3785",
+      "left": 210,
+      "bottom": 588,
+      "right": 386,
+      "top": 610,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 164,
+      "bottom": 521,
+      "right": 380,
+      "top": 549,
+      "page": 0
+    },
+    {
+      "text": "000292065280",
+      "left": 164,
+      "bottom": 521,
+      "right": 380,
+      "top": 549,
+      "page": 0
+    },
+    {
+      "text": "MC",
+      "left": 431,
+      "bottom": 457,
+      "right": 511,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "#01",
+      "left": 431,
+      "bottom": 457,
+      "right": 511,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 58,
+      "bottom": 424,
+      "right": 103,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "C01",
+      "left": 127,
+      "bottom": 424,
+      "right": 178,
+      "top": 451,
+      "page": 0
+    },
+    {
+      "text": "04-05-2018",
+      "left": 245,
+      "bottom": 425,
+      "right": 460,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "16:07",
+      "left": 245,
+      "bottom": 425,
+      "right": 460,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "456277",
+      "left": 510,
+      "bottom": 425,
+      "right": 594,
+      "top": 450,
+      "page": 0
+    },
+    {
+      "text": "BACON",
+      "left": 139,
+      "bottom": 360,
+      "right": 208,
+      "top": 386,
+      "page": 0
+    },
+    {
+      "text": "RM4.90",
+      "left": 458,
+      "bottom": 361,
+      "right": 542,
+      "top": 386,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 565,
+      "bottom": 362,
+      "right": 582,
+      "top": 386,
+      "page": 0
+    },
+    {
+      "text": "WALNUT",
+      "left": 139,
+      "bottom": 328,
+      "right": 315,
+      "top": 353,
+      "page": 0
+    },
+    {
+      "text": "RAISIN",
+      "left": 139,
+      "bottom": 328,
+      "right": 315,
+      "top": 353,
+      "page": 0
+    },
+    {
+      "text": "RM8.60",
+      "left": 457,
+      "bottom": 330,
+      "right": 541,
+      "top": 355,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 565,
+      "bottom": 331,
+      "right": 582,
+      "top": 354,
+      "page": 0
+    },
+    {
+      "text": "DARK",
+      "left": 139,
+      "bottom": 297,
+      "right": 302,
+      "top": 322,
+      "page": 0
+    },
+    {
+      "text": "RYE",
+      "left": 139,
+      "bottom": 297,
+      "right": 302,
+      "top": 322,
+      "page": 0
+    },
+    {
+      "text": "BUN",
+      "left": 139,
+      "bottom": 297,
+      "right": 302,
+      "top": 322,
+      "page": 0
+    },
+    {
+      "text": "RM6.90",
+      "left": 458,
+      "bottom": 300,
+      "right": 541,
+      "top": 325,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 564,
+      "bottom": 300,
+      "right": 582,
+      "top": 325,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 367,
+      "bottom": 267,
+      "right": 422,
+      "top": 293,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 367,
+      "bottom": 267,
+      "right": 422,
+      "top": 293,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 140,
+      "bottom": 232,
+      "right": 248,
+      "top": 260,
+      "page": 0
+    },
+    {
+      "text": "RM20.40",
+      "left": 354,
+      "bottom": 235,
+      "right": 540,
+      "top": 260,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 141,
+      "bottom": 202,
+      "right": 248,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "RM20.40",
+      "left": 445,
+      "bottom": 202,
+      "right": 543,
+      "top": 228,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 140,
+      "bottom": 136,
+      "right": 335,
+      "top": 162,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 140,
+      "bottom": 136,
+      "right": 335,
+      "top": 162,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 140,
+      "bottom": 136,
+      "right": 335,
+      "top": 162,
+      "page": 0
+    },
+    {
+      "text": "223894",
+      "left": 459,
+      "bottom": 136,
+      "right": 542,
+      "top": 164,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 61,
+      "bottom": 72,
+      "right": 184,
+      "top": 99,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 61,
+      "bottom": 72,
+      "right": 184,
+      "top": 99,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 218,
+      "bottom": 71,
+      "right": 451,
+      "top": 100,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 218,
+      "bottom": 71,
+      "right": 451,
+      "top": 100,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 218,
+      "bottom": 71,
+      "right": 451,
+      "top": 100,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 99,
+      "bottom": 41,
+      "right": 381,
+      "top": 67,
+      "page": 0
+    },
+    {
+      "text": "INCLSIVE",
+      "left": 99,
+      "bottom": 41,
+      "right": 381,
+      "top": 67,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 99,
+      "bottom": 41,
+      "right": 381,
+      "top": 67,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 99,
+      "bottom": 41,
+      "right": 381,
+      "top": 67,
+      "page": 0
+    }
+  ]
+}

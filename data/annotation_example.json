@@ -1,0 +1,31 @@
+{
+  "image_path": "raw/invoice_001.jpg",
+  "text": "INVOICE #INV-2024-001\n\nFrom: ABC Company Inc.\n123 Main Street\nNew York, NY 10001\n\nBill To: XYZ Corporation\n456 Business Ave\nLos Angeles, CA 90001\n\nDate: 2024-01-15\n\nItem    Description    Quantity    Price    Total\n1       Product A      10          $50.00   $500.00\n2       Product B      5           $30.00   $150.00\n\nSubtotal: $650.00\nTax: $52.00\nTotal Amount: $702.00\n\nThank you for your business!",
+  "document_type": "invoice",
+  "metadata": {
+    "invoice_number": "INV-2024-001",
+    "date": "2024-01-15",
+    "total_amount": 702.00,
+    "currency": "USD",
+    "vendor_name": "ABC Company Inc.",
+    "customer_name": "XYZ Corporation",
+    "items": [
+      {
+        "description": "Product A",
+        "quantity": 10,
+        "price": 50.00,
+        "total": 500.00
+      },
+      {
+        "description": "Product B",
+        "quantity": 5,
+        "price": 30.00,
+        "total": 150.00
+      }
+    ],
+    "quality_score": 0.95,
+    "annotator": "annotator_001",
+    "annotation_date": "2024-01-20",
+    "notes": "High quality scan, clear text"
+  }
+}

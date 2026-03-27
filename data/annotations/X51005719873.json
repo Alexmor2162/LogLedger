@@ -1,0 +1,920 @@
+{
+  "image_path": "train/X51005719873.jpg",
+  "text": "YOUR ORDER NUMBER IS 7290 TEALIVE CT281 - TEALIVE SHELL KEPONG OTTOGO ENTERPRISE 002570632-X GST ID:001018802176 SHELL STATION PT15944, MUKIM BATU, JLN BESAR KEPONG TAX INVOICE COUNTER: BILL NO: DATE: SALES REMARKS: 394024495 21/01/2018 TAKE AWAY COMPLETED 15:46:09 ITEM NAME HAZELNUT COCO -L :PEARL QTY 1 1 PRICE(RM) 7.50 1.10 SR SUB TOTAL ROUNDING RM8.60 RM0.00 TOTAL SALES INCL GST @ 6% RM8.60 CASH TENDERED CHANGE 8.60 9.00 0.40 CODE SR @ 6% AMOUNT 8.12 TAX 0.48 YOU HAVE JUST MISSED OUT 8 POINTS SIGN UP FOR A TEALIVE UNITEA CARD TODAY TO ENJOY EXCLUSIVE MEMBER PROMOTIONS AND COLLECT BPOINTS TO REDEEM ON FUTURE PURCHASES THANK YOU PLEASE COME AGAIN PRINTED AT:21/01/2018 15:46:09 7290",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "YOUR",
+      "left": 88,
+      "bottom": 2595,
+      "right": 795,
+      "top": 2655,
+      "page": 0
+    },
+    {
+      "text": "ORDER",
+      "left": 88,
+      "bottom": 2595,
+      "right": 795,
+      "top": 2655,
+      "page": 0
+    },
+    {
+      "text": "NUMBER",
+      "left": 88,
+      "bottom": 2595,
+      "right": 795,
+      "top": 2655,
+      "page": 0
+    },
+    {
+      "text": "IS",
+      "left": 88,
+      "bottom": 2595,
+      "right": 795,
+      "top": 2655,
+      "page": 0
+    },
+    {
+      "text": "7290",
+      "left": 341,
+      "bottom": 2464,
+      "right": 544,
+      "top": 2541,
+      "page": 0
+    },
+    {
+      "text": "TEALIVE",
+      "left": 189,
+      "bottom": 2184,
+      "right": 692,
+      "top": 2322,
+      "page": 0
+    },
+    {
+      "text": "CT281",
+      "left": 215,
+      "bottom": 2117,
+      "right": 673,
+      "top": 2152,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 215,
+      "bottom": 2117,
+      "right": 673,
+      "top": 2152,
+      "page": 0
+    },
+    {
+      "text": "TEALIVE",
+      "left": 215,
+      "bottom": 2117,
+      "right": 673,
+      "top": 2152,
+      "page": 0
+    },
+    {
+      "text": "SHELL",
+      "left": 215,
+      "bottom": 2117,
+      "right": 673,
+      "top": 2152,
+      "page": 0
+    },
+    {
+      "text": "KEPONG",
+      "left": 215,
+      "bottom": 2117,
+      "right": 673,
+      "top": 2152,
+      "page": 0
+    },
+    {
+      "text": "OTTOGO",
+      "left": 314,
+      "bottom": 2046,
+      "right": 586,
+      "top": 2085,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 314,
+      "bottom": 2046,
+      "right": 586,
+      "top": 2085,
+      "page": 0
+    },
+    {
+      "text": "002570632-X",
+      "left": 339,
+      "bottom": 1976,
+      "right": 567,
+      "top": 2007,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 256,
+      "bottom": 1923,
+      "right": 644,
+      "top": 1957,
+      "page": 0
+    },
+    {
+      "text": "ID:001018802176",
+      "left": 256,
+      "bottom": 1923,
+      "right": 644,
+      "top": 1957,
+      "page": 0
+    },
+    {
+      "text": "SHELL",
+      "left": 178,
+      "bottom": 1881,
+      "right": 713,
+      "top": 1914,
+      "page": 0
+    },
+    {
+      "text": "STATION",
+      "left": 178,
+      "bottom": 1881,
+      "right": 713,
+      "top": 1914,
+      "page": 0
+    },
+    {
+      "text": "PT15944,",
+      "left": 178,
+      "bottom": 1881,
+      "right": 713,
+      "top": 1914,
+      "page": 0
+    },
+    {
+      "text": "MUKIM",
+      "left": 178,
+      "bottom": 1881,
+      "right": 713,
+      "top": 1914,
+      "page": 0
+    },
+    {
+      "text": "BATU,",
+      "left": 405,
+      "bottom": 1841,
+      "right": 487,
+      "top": 1872,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 308,
+      "bottom": 1799,
+      "right": 581,
+      "top": 1834,
+      "page": 0
+    },
+    {
+      "text": "BESAR",
+      "left": 308,
+      "bottom": 1799,
+      "right": 581,
+      "top": 1834,
+      "page": 0
+    },
+    {
+      "text": "KEPONG",
+      "left": 308,
+      "bottom": 1799,
+      "right": 581,
+      "top": 1834,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 290,
+      "bottom": 1719,
+      "right": 604,
+      "top": 1763,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 290,
+      "bottom": 1719,
+      "right": 604,
+      "top": 1763,
+      "page": 0
+    },
+    {
+      "text": "COUNTER:",
+      "left": 64,
+      "bottom": 1652,
+      "right": 219,
+      "top": 1687,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 65,
+      "bottom": 1583,
+      "right": 192,
+      "top": 1619,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 65,
+      "bottom": 1583,
+      "right": 192,
+      "top": 1619,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 66,
+      "bottom": 1513,
+      "right": 159,
+      "top": 1549,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 65,
+      "bottom": 1446,
+      "right": 345,
+      "top": 1480,
+      "page": 0
+    },
+    {
+      "text": "REMARKS:",
+      "left": 65,
+      "bottom": 1446,
+      "right": 345,
+      "top": 1480,
+      "page": 0
+    },
+    {
+      "text": "394024495",
+      "left": 239,
+      "bottom": 1582,
+      "right": 433,
+      "top": 1618,
+      "page": 0
+    },
+    {
+      "text": "21/01/2018",
+      "left": 218,
+      "bottom": 1514,
+      "right": 416,
+      "top": 1547,
+      "page": 0
+    },
+    {
+      "text": "TAKE",
+      "left": 562,
+      "bottom": 1646,
+      "right": 757,
+      "top": 1688,
+      "page": 0
+    },
+    {
+      "text": "AWAY",
+      "left": 562,
+      "bottom": 1646,
+      "right": 757,
+      "top": 1688,
+      "page": 0
+    },
+    {
+      "text": "COMPLETED",
+      "left": 506,
+      "bottom": 1582,
+      "right": 755,
+      "top": 1617,
+      "page": 0
+    },
+    {
+      "text": "15:46:09",
+      "left": 614,
+      "bottom": 1515,
+      "right": 764,
+      "top": 1548,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 63,
+      "bottom": 1320,
+      "right": 258,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "NAME",
+      "left": 63,
+      "bottom": 1320,
+      "right": 258,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "HAZELNUT",
+      "left": 81,
+      "bottom": 1252,
+      "right": 389,
+      "top": 1286,
+      "page": 0
+    },
+    {
+      "text": "COCO",
+      "left": 81,
+      "bottom": 1252,
+      "right": 389,
+      "top": 1286,
+      "page": 0
+    },
+    {
+      "text": "-L",
+      "left": 81,
+      "bottom": 1252,
+      "right": 389,
+      "top": 1286,
+      "page": 0
+    },
+    {
+      "text": ":PEARL",
+      "left": 111,
+      "bottom": 1199,
+      "right": 214,
+      "top": 1233,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 514,
+      "bottom": 1315,
+      "right": 576,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 529,
+      "bottom": 1254,
+      "right": 551,
+      "top": 1287,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 532,
+      "bottom": 1202,
+      "right": 553,
+      "top": 1233,
+      "page": 0
+    },
+    {
+      "text": "PRICE(RM)",
+      "left": 597,
+      "bottom": 1317,
+      "right": 763,
+      "top": 1354,
+      "page": 0
+    },
+    {
+      "text": "7.50",
+      "left": 695,
+      "bottom": 1254,
+      "right": 772,
+      "top": 1287,
+      "page": 0
+    },
+    {
+      "text": "1.10",
+      "left": 691,
+      "bottom": 1201,
+      "right": 767,
+      "top": 1234,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 804,
+      "bottom": 1253,
+      "right": 861,
+      "top": 1286,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 342,
+      "bottom": 1119,
+      "right": 520,
+      "top": 1153,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 342,
+      "bottom": 1119,
+      "right": 520,
+      "top": 1153,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 343,
+      "bottom": 1063,
+      "right": 516,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "RM8.60",
+      "left": 631,
+      "bottom": 1120,
+      "right": 769,
+      "top": 1152,
+      "page": 0
+    },
+    {
+      "text": "RM0.00",
+      "left": 632,
+      "bottom": 1070,
+      "right": 767,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 63,
+      "bottom": 983,
+      "right": 468,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 63,
+      "bottom": 983,
+      "right": 468,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "INCL",
+      "left": 63,
+      "bottom": 983,
+      "right": 468,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 63,
+      "bottom": 983,
+      "right": 468,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 63,
+      "bottom": 983,
+      "right": 468,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 63,
+      "bottom": 983,
+      "right": 468,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "RM8.60",
+      "left": 569,
+      "bottom": 967,
+      "right": 767,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 392,
+      "bottom": 857,
+      "right": 469,
+      "top": 888,
+      "page": 0
+    },
+    {
+      "text": "TENDERED",
+      "left": 327,
+      "bottom": 816,
+      "right": 472,
+      "top": 850,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 356,
+      "bottom": 775,
+      "right": 467,
+      "top": 811,
+      "page": 0
+    },
+    {
+      "text": "8.60",
+      "left": 704,
+      "bottom": 858,
+      "right": 769,
+      "top": 887,
+      "page": 0
+    },
+    {
+      "text": "9.00",
+      "left": 702,
+      "bottom": 818,
+      "right": 770,
+      "top": 848,
+      "page": 0
+    },
+    {
+      "text": "0.40",
+      "left": 701,
+      "bottom": 781,
+      "right": 767,
+      "top": 812,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 63,
+      "bottom": 639,
+      "right": 161,
+      "top": 676,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 71,
+      "bottom": 560,
+      "right": 222,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 71,
+      "bottom": 560,
+      "right": 222,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 71,
+      "bottom": 560,
+      "right": 222,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 443,
+      "bottom": 638,
+      "right": 587,
+      "top": 672,
+      "page": 0
+    },
+    {
+      "text": "8.12",
+      "left": 517,
+      "bottom": 566,
+      "right": 587,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 730,
+      "bottom": 638,
+      "right": 798,
+      "top": 673,
+      "page": 0
+    },
+    {
+      "text": "0.48",
+      "left": 730,
+      "bottom": 560,
+      "right": 799,
+      "top": 590,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 115,
+      "bottom": 391,
+      "right": 718,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "HAVE",
+      "left": 115,
+      "bottom": 391,
+      "right": 718,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "JUST",
+      "left": 115,
+      "bottom": 391,
+      "right": 718,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "MISSED",
+      "left": 115,
+      "bottom": 391,
+      "right": 718,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "OUT",
+      "left": 115,
+      "bottom": 391,
+      "right": 718,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 115,
+      "bottom": 391,
+      "right": 718,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 115,
+      "bottom": 391,
+      "right": 718,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "SIGN",
+      "left": 115,
+      "bottom": 338,
+      "right": 723,
+      "top": 380,
+      "page": 0
+    },
+    {
+      "text": "UP",
+      "left": 115,
+      "bottom": 338,
+      "right": 723,
+      "top": 380,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 115,
+      "bottom": 338,
+      "right": 723,
+      "top": 380,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 115,
+      "bottom": 338,
+      "right": 723,
+      "top": 380,
+      "page": 0
+    },
+    {
+      "text": "TEALIVE",
+      "left": 115,
+      "bottom": 338,
+      "right": 723,
+      "top": 380,
+      "page": 0
+    },
+    {
+      "text": "UNITEA",
+      "left": 115,
+      "bottom": 338,
+      "right": 723,
+      "top": 380,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 115,
+      "bottom": 338,
+      "right": 723,
+      "top": 380,
+      "page": 0
+    },
+    {
+      "text": "TODAY",
+      "left": 124,
+      "bottom": 292,
+      "right": 712,
+      "top": 336,
+      "page": 0
+    },
+    {
+      "text": "TO",
+      "left": 124,
+      "bottom": 292,
+      "right": 712,
+      "top": 336,
+      "page": 0
+    },
+    {
+      "text": "ENJOY",
+      "left": 124,
+      "bottom": 292,
+      "right": 712,
+      "top": 336,
+      "page": 0
+    },
+    {
+      "text": "EXCLUSIVE",
+      "left": 124,
+      "bottom": 292,
+      "right": 712,
+      "top": 336,
+      "page": 0
+    },
+    {
+      "text": "MEMBER",
+      "left": 124,
+      "bottom": 292,
+      "right": 712,
+      "top": 336,
+      "page": 0
+    },
+    {
+      "text": "PROMOTIONS",
+      "left": 117,
+      "bottom": 246,
+      "right": 720,
+      "top": 287,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 117,
+      "bottom": 246,
+      "right": 720,
+      "top": 287,
+      "page": 0
+    },
+    {
+      "text": "COLLECT",
+      "left": 117,
+      "bottom": 246,
+      "right": 720,
+      "top": 287,
+      "page": 0
+    },
+    {
+      "text": "BPOINTS",
+      "left": 117,
+      "bottom": 246,
+      "right": 720,
+      "top": 287,
+      "page": 0
+    },
+    {
+      "text": "TO",
+      "left": 117,
+      "bottom": 246,
+      "right": 720,
+      "top": 287,
+      "page": 0
+    },
+    {
+      "text": "REDEEM",
+      "left": 164,
+      "bottom": 199,
+      "right": 672,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "ON",
+      "left": 164,
+      "bottom": 199,
+      "right": 672,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "FUTURE",
+      "left": 164,
+      "bottom": 199,
+      "right": 672,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "PURCHASES",
+      "left": 164,
+      "bottom": 199,
+      "right": 672,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 139,
+      "bottom": 54,
+      "right": 696,
+      "top": 99,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 139,
+      "bottom": 54,
+      "right": 696,
+      "top": 99,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 139,
+      "bottom": 54,
+      "right": 696,
+      "top": 99,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 139,
+      "bottom": 54,
+      "right": 696,
+      "top": 99,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 139,
+      "bottom": 54,
+      "right": 696,
+      "top": 99,
+      "page": 0
+    },
+    {
+      "text": "PRINTED",
+      "left": 161,
+      "bottom": 10,
+      "right": 679,
+      "top": 44,
+      "page": 0
+    },
+    {
+      "text": "AT:21/01/2018",
+      "left": 161,
+      "bottom": 10,
+      "right": 679,
+      "top": 44,
+      "page": 0
+    },
+    {
+      "text": "15:46:09",
+      "left": 161,
+      "bottom": 10,
+      "right": 679,
+      "top": 44,
+      "page": 0
+    },
+    {
+      "text": "7290",
+      "left": 237,
+      "bottom": 1653,
+      "right": 325,
+      "top": 1687,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "image_path": "train/X51008128062.jpg",
+  "text": "RESTAURANT JIAWEI JIAWEI HOUSE 002693074-K 13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI 57000 KL INVOICE INVOICE :13834 CASHIER:ADMIN POS NO:1 DATE : 11/5/2018 13:14:32 TABLE : ITEM QTY U/P(RM) DISC(%) AMT(RM) BUTTER CREAM CHICKEN RICE 3 9.00 0.00 2 SUB TOTAL BEFORE DISCOUNT RM 27.00 SERVICE CHARGE RM 0.00 TOTAL SALES RM 27.00 ROUNDING ADJUSTMENT : RM 0.00 TOTAL RM 27.00 CASH RM 50.00 CHANGE RM 23.00 T. AWAY 1",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "RESTAURANT",
+      "left": 258,
+      "bottom": 1352,
+      "right": 677,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "JIAWEI",
+      "left": 258,
+      "bottom": 1352,
+      "right": 677,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "JIAWEI",
+      "left": 308,
+      "bottom": 1300,
+      "right": 605,
+      "top": 1341,
+      "page": 0
+    },
+    {
+      "text": "HOUSE",
+      "left": 308,
+      "bottom": 1300,
+      "right": 605,
+      "top": 1341,
+      "page": 0
+    },
+    {
+      "text": "002693074-K",
+      "left": 334,
+      "bottom": 1250,
+      "right": 607,
+      "top": 1290,
+      "page": 0
+    },
+    {
+      "text": "13,",
+      "left": 242,
+      "bottom": 1205,
+      "right": 672,
+      "top": 1241,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 242,
+      "bottom": 1205,
+      "right": 672,
+      "top": 1241,
+      "page": 0
+    },
+    {
+      "text": "TASIK",
+      "left": 242,
+      "bottom": 1205,
+      "right": 672,
+      "top": 1241,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 242,
+      "bottom": 1205,
+      "right": 672,
+      "top": 1241,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 242,
+      "bottom": 1205,
+      "right": 672,
+      "top": 1241,
+      "page": 0
+    },
+    {
+      "text": "MEDAN",
+      "left": 197,
+      "bottom": 1164,
+      "right": 708,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": "NIAGA",
+      "left": 197,
+      "bottom": 1164,
+      "right": 708,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": "DAMAI",
+      "left": 197,
+      "bottom": 1164,
+      "right": 708,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": "SG",
+      "left": 197,
+      "bottom": 1164,
+      "right": 708,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": "BESI",
+      "left": 197,
+      "bottom": 1164,
+      "right": 708,
+      "top": 1199,
+      "page": 0
+    },
+    {
+      "text": "57000",
+      "left": 362,
+      "bottom": 1123,
+      "right": 526,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "KL",
+      "left": 362,
+      "bottom": 1123,
+      "right": 526,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 390,
+      "bottom": 1052,
+      "right": 557,
+      "top": 1093,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 39,
+      "bottom": 938,
+      "right": 177,
+      "top": 972,
+      "page": 0
+    },
+    {
+      "text": ":13834",
+      "left": 201,
+      "bottom": 936,
+      "right": 318,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:ADMIN",
+      "left": 443,
+      "bottom": 933,
+      "right": 711,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 32,
+      "bottom": 897,
+      "right": 193,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "NO:1",
+      "left": 32,
+      "bottom": 897,
+      "right": 193,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 31,
+      "bottom": 857,
+      "right": 118,
+      "top": 888,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 140,
+      "bottom": 857,
+      "right": 152,
+      "top": 880,
+      "page": 0
+    },
+    {
+      "text": "11/5/2018",
+      "left": 180,
+      "bottom": 854,
+      "right": 547,
+      "top": 888,
+      "page": 0
+    },
+    {
+      "text": "13:14:32",
+      "left": 180,
+      "bottom": 854,
+      "right": 547,
+      "top": 888,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 34,
+      "bottom": 780,
+      "right": 237,
+      "top": 843,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 332,
+      "bottom": 781,
+      "right": 350,
+      "top": 825,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 74,
+      "bottom": 697,
+      "right": 149,
+      "top": 729,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 280,
+      "bottom": 696,
+      "right": 338,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "U/P(RM)",
+      "left": 396,
+      "bottom": 696,
+      "right": 521,
+      "top": 729,
+      "page": 0
+    },
+    {
+      "text": "DISC(%)",
+      "left": 567,
+      "bottom": 692,
+      "right": 695,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "AMT(RM)",
+      "left": 740,
+      "bottom": 693,
+      "right": 866,
+      "top": 729,
+      "page": 0
+    },
+    {
+      "text": "BUTTER",
+      "left": 71,
+      "bottom": 616,
+      "right": 589,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "CREAM",
+      "left": 71,
+      "bottom": 616,
+      "right": 589,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "CHICKEN",
+      "left": 71,
+      "bottom": 616,
+      "right": 589,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 71,
+      "bottom": 616,
+      "right": 589,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 403,
+      "bottom": 574,
+      "right": 424,
+      "top": 607,
+      "page": 0
+    },
+    {
+      "text": "9.00",
+      "left": 528,
+      "bottom": 573,
+      "right": 609,
+      "top": 605,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 710,
+      "bottom": 575,
+      "right": 795,
+      "top": 605,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 853,
+      "bottom": 572,
+      "right": 880,
+      "top": 606,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 115,
+      "bottom": 492,
+      "right": 626,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 115,
+      "bottom": 492,
+      "right": 626,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "BEFORE",
+      "left": 115,
+      "bottom": 492,
+      "right": 626,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 115,
+      "bottom": 492,
+      "right": 626,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 690,
+      "bottom": 492,
+      "right": 857,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "27.00",
+      "left": 690,
+      "bottom": 492,
+      "right": 857,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 115,
+      "bottom": 447,
+      "right": 404,
+      "top": 485,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 115,
+      "bottom": 447,
+      "right": 404,
+      "top": 485,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 712,
+      "bottom": 451,
+      "right": 859,
+      "top": 484,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 712,
+      "bottom": 451,
+      "right": 859,
+      "top": 484,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 115,
+      "bottom": 410,
+      "right": 340,
+      "top": 445,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 115,
+      "bottom": 410,
+      "right": 340,
+      "top": 445,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 691,
+      "bottom": 408,
+      "right": 860,
+      "top": 444,
+      "page": 0
+    },
+    {
+      "text": "27.00",
+      "left": 691,
+      "bottom": 408,
+      "right": 860,
+      "top": 444,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 114,
+      "bottom": 365,
+      "right": 545,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 114,
+      "bottom": 365,
+      "right": 545,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 114,
+      "bottom": 365,
+      "right": 545,
+      "top": 404,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 710,
+      "bottom": 368,
+      "right": 856,
+      "top": 402,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 710,
+      "bottom": 368,
+      "right": 856,
+      "top": 402,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 111,
+      "bottom": 261,
+      "right": 299,
+      "top": 319,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 569,
+      "bottom": 259,
+      "right": 871,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "27.00",
+      "left": 569,
+      "bottom": 259,
+      "right": 871,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 109,
+      "bottom": 184,
+      "right": 261,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 568,
+      "bottom": 185,
+      "right": 872,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 568,
+      "bottom": 185,
+      "right": 872,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 109,
+      "bottom": 110,
+      "right": 341,
+      "top": 167,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 566,
+      "bottom": 109,
+      "right": 871,
+      "top": 165,
+      "page": 0
+    },
+    {
+      "text": "23.00",
+      "left": 566,
+      "bottom": 109,
+      "right": 871,
+      "top": 165,
+      "page": 0
+    },
+    {
+      "text": "T.",
+      "left": 404,
+      "bottom": 779,
+      "right": 648,
+      "top": 845,
+      "page": 0
+    },
+    {
+      "text": "AWAY",
+      "left": 404,
+      "bottom": 779,
+      "right": 648,
+      "top": 845,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 694,
+      "bottom": 778,
+      "right": 723,
+      "top": 840,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "image_path": "train/X51006466056.jpg",
+  "text": "3180404 BERRY'S CAKE HOUSE (CO NO. 315481-T) GST NO. 001287233536 NO.1, JLN PUTERI 1/6, BANDAR PUTERI, 47100 PUCHONG, SELANGOR OUTLET:03-80626265 CARELINE:03-56381988 18/04/2018 5:18:08 P SESSION:11444 USER:1 TAX INVOICE NO:14551 POS:2 DESC & CODE QTY PRICE AMOUNT 00014960 RAISIN ALMOND BREAD 1.00 4.55 4.55 00002493 CHEESE ROLL (4) 1.00 3.90 3.90 00002479 BUTTER ROLL (4) 1.00 2.80 2.80 TOTAL INCLUSIVE OF TAX 11.25 ROUNDING ADJUSTMENT 0.00 SUBTOTAL 11.25 RINGGIT M'SIA PAYMENT -20.00 CHANGE 8.75 ITEM COUNT 3 ITEM TOTAL 3 GST SUMMARY AMOUNT GST GST 0% * 0.00 0.00 GST 6% 10.61 0.64 RECEIPT/TRX NO 14551/1582555 ALL BERRY'S PRODUCTS ARE AVAILABLE AT BERRY'S OUTLET ONLY. CUSTOMERSERVICE@BERRYS.COM.MY WWW.BERRYS.COM.MY 20.00",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "3180404",
+      "left": 10,
+      "bottom": 1428,
+      "right": 147,
+      "top": 1459,
+      "page": 0
+    },
+    {
+      "text": "BERRY'S",
+      "left": 38,
+      "bottom": 1327,
+      "right": 255,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "CAKE",
+      "left": 38,
+      "bottom": 1327,
+      "right": 255,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "HOUSE",
+      "left": 38,
+      "bottom": 1327,
+      "right": 255,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "(CO",
+      "left": 37,
+      "bottom": 1293,
+      "right": 491,
+      "top": 1321,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 37,
+      "bottom": 1293,
+      "right": 491,
+      "top": 1321,
+      "page": 0
+    },
+    {
+      "text": "315481-T)",
+      "left": 37,
+      "bottom": 1293,
+      "right": 491,
+      "top": 1321,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 37,
+      "bottom": 1293,
+      "right": 491,
+      "top": 1321,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 37,
+      "bottom": 1293,
+      "right": 491,
+      "top": 1321,
+      "page": 0
+    },
+    {
+      "text": "001287233536",
+      "left": 37,
+      "bottom": 1293,
+      "right": 491,
+      "top": 1321,
+      "page": 0
+    },
+    {
+      "text": "NO.1,",
+      "left": 37,
+      "bottom": 1255,
+      "right": 98,
+      "top": 1286,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 38,
+      "bottom": 1222,
+      "right": 217,
+      "top": 1252,
+      "page": 0
+    },
+    {
+      "text": "PUTERI",
+      "left": 38,
+      "bottom": 1222,
+      "right": 217,
+      "top": 1252,
+      "page": 0
+    },
+    {
+      "text": "1/6,",
+      "left": 38,
+      "bottom": 1222,
+      "right": 217,
+      "top": 1252,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 40,
+      "bottom": 1190,
+      "right": 203,
+      "top": 1220,
+      "page": 0
+    },
+    {
+      "text": "PUTERI,",
+      "left": 40,
+      "bottom": 1190,
+      "right": 203,
+      "top": 1220,
+      "page": 0
+    },
+    {
+      "text": "47100",
+      "left": 38,
+      "bottom": 1156,
+      "right": 203,
+      "top": 1186,
+      "page": 0
+    },
+    {
+      "text": "PUCHONG,",
+      "left": 38,
+      "bottom": 1156,
+      "right": 203,
+      "top": 1186,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 38,
+      "bottom": 1125,
+      "right": 135,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "OUTLET:03-80626265",
+      "left": 38,
+      "bottom": 1096,
+      "right": 504,
+      "top": 1125,
+      "page": 0
+    },
+    {
+      "text": "CARELINE:03-56381988",
+      "left": 38,
+      "bottom": 1096,
+      "right": 504,
+      "top": 1125,
+      "page": 0
+    },
+    {
+      "text": "18/04/2018",
+      "left": 41,
+      "bottom": 1030,
+      "right": 279,
+      "top": 1058,
+      "page": 0
+    },
+    {
+      "text": "5:18:08",
+      "left": 41,
+      "bottom": 1030,
+      "right": 279,
+      "top": 1058,
+      "page": 0
+    },
+    {
+      "text": "P",
+      "left": 41,
+      "bottom": 1030,
+      "right": 279,
+      "top": 1058,
+      "page": 0
+    },
+    {
+      "text": "SESSION:11444",
+      "left": 358,
+      "bottom": 1032,
+      "right": 517,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "USER:1",
+      "left": 38,
+      "bottom": 1000,
+      "right": 110,
+      "top": 1025,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 181,
+      "bottom": 999,
+      "right": 418,
+      "top": 1025,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 181,
+      "bottom": 999,
+      "right": 418,
+      "top": 1025,
+      "page": 0
+    },
+    {
+      "text": "NO:14551",
+      "left": 181,
+      "bottom": 999,
+      "right": 418,
+      "top": 1025,
+      "page": 0
+    },
+    {
+      "text": "POS:2",
+      "left": 451,
+      "bottom": 1000,
+      "right": 514,
+      "top": 1025,
+      "page": 0
+    },
+    {
+      "text": "DESC",
+      "left": 39,
+      "bottom": 933,
+      "right": 172,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 39,
+      "bottom": 933,
+      "right": 172,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 39,
+      "bottom": 933,
+      "right": 172,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 227,
+      "bottom": 927,
+      "right": 269,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 321,
+      "bottom": 933,
+      "right": 384,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 427,
+      "bottom": 933,
+      "right": 503,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "00014960",
+      "left": 38,
+      "bottom": 867,
+      "right": 371,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "RAISIN",
+      "left": 38,
+      "bottom": 867,
+      "right": 371,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "ALMOND",
+      "left": 38,
+      "bottom": 867,
+      "right": 371,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "BREAD",
+      "left": 38,
+      "bottom": 867,
+      "right": 371,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 40,
+      "bottom": 837,
+      "right": 89,
+      "top": 860,
+      "page": 0
+    },
+    {
+      "text": "4.55",
+      "left": 321,
+      "bottom": 837,
+      "right": 372,
+      "top": 860,
+      "page": 0
+    },
+    {
+      "text": "4.55",
+      "left": 451,
+      "bottom": 837,
+      "right": 503,
+      "top": 860,
+      "page": 0
+    },
+    {
+      "text": "00002493",
+      "left": 38,
+      "bottom": 803,
+      "right": 324,
+      "top": 828,
+      "page": 0
+    },
+    {
+      "text": "CHEESE",
+      "left": 38,
+      "bottom": 803,
+      "right": 324,
+      "top": 828,
+      "page": 0
+    },
+    {
+      "text": "ROLL",
+      "left": 38,
+      "bottom": 803,
+      "right": 324,
+      "top": 828,
+      "page": 0
+    },
+    {
+      "text": "(4)",
+      "left": 38,
+      "bottom": 803,
+      "right": 324,
+      "top": 828,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 40,
+      "bottom": 773,
+      "right": 89,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "3.90",
+      "left": 322,
+      "bottom": 773,
+      "right": 372,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "3.90",
+      "left": 451,
+      "bottom": 773,
+      "right": 502,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "00002479",
+      "left": 38,
+      "bottom": 740,
+      "right": 323,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "BUTTER",
+      "left": 38,
+      "bottom": 740,
+      "right": 323,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "ROLL",
+      "left": 38,
+      "bottom": 740,
+      "right": 323,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "(4)",
+      "left": 38,
+      "bottom": 740,
+      "right": 323,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 40,
+      "bottom": 708,
+      "right": 89,
+      "top": 733,
+      "page": 0
+    },
+    {
+      "text": "2.80",
+      "left": 323,
+      "bottom": 708,
+      "right": 372,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "2.80",
+      "left": 452,
+      "bottom": 708,
+      "right": 503,
+      "top": 733,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 38,
+      "bottom": 640,
+      "right": 302,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 38,
+      "bottom": 640,
+      "right": 302,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 38,
+      "bottom": 640,
+      "right": 302,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 38,
+      "bottom": 640,
+      "right": 302,
+      "top": 668,
+      "page": 0
+    },
+    {
+      "text": "11.25",
+      "left": 439,
+      "bottom": 640,
+      "right": 505,
+      "top": 667,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 39,
+      "bottom": 603,
+      "right": 267,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 39,
+      "bottom": 603,
+      "right": 267,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 450,
+      "bottom": 608,
+      "right": 503,
+      "top": 632,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 39,
+      "bottom": 574,
+      "right": 137,
+      "top": 600,
+      "page": 0
+    },
+    {
+      "text": "11.25",
+      "left": 439,
+      "bottom": 574,
+      "right": 505,
+      "top": 601,
+      "page": 0
+    },
+    {
+      "text": "RINGGIT",
+      "left": 37,
+      "bottom": 542,
+      "right": 196,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "M'SIA",
+      "left": 37,
+      "bottom": 542,
+      "right": 196,
+      "top": 567,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 38,
+      "bottom": 506,
+      "right": 125,
+      "top": 534,
+      "page": 0
+    },
+    {
+      "text": "-20.00",
+      "left": 427,
+      "bottom": 511,
+      "right": 503,
+      "top": 534,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 38,
+      "bottom": 443,
+      "right": 113,
+      "top": 472,
+      "page": 0
+    },
+    {
+      "text": "8.75",
+      "left": 452,
+      "bottom": 445,
+      "right": 503,
+      "top": 471,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 40,
+      "bottom": 380,
+      "right": 161,
+      "top": 405,
+      "page": 0
+    },
+    {
+      "text": "COUNT",
+      "left": 40,
+      "bottom": 380,
+      "right": 161,
+      "top": 405,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 251,
+      "bottom": 381,
+      "right": 268,
+      "top": 405,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 40,
+      "bottom": 346,
+      "right": 160,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 40,
+      "bottom": 346,
+      "right": 160,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 253,
+      "bottom": 348,
+      "right": 268,
+      "top": 372,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 38,
+      "bottom": 279,
+      "right": 172,
+      "top": 308,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 38,
+      "bottom": 279,
+      "right": 172,
+      "top": 308,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 252,
+      "bottom": 284,
+      "right": 326,
+      "top": 308,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 476,
+      "bottom": 284,
+      "right": 513,
+      "top": 308,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 38,
+      "bottom": 251,
+      "right": 136,
+      "top": 277,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 38,
+      "bottom": 251,
+      "right": 136,
+      "top": 277,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 38,
+      "bottom": 251,
+      "right": 136,
+      "top": 277,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 252,
+      "bottom": 252,
+      "right": 304,
+      "top": 276,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 465,
+      "bottom": 253,
+      "right": 514,
+      "top": 275,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 39,
+      "bottom": 219,
+      "right": 114,
+      "top": 243,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 39,
+      "bottom": 219,
+      "right": 114,
+      "top": 243,
+      "page": 0
+    },
+    {
+      "text": "10.61",
+      "left": 254,
+      "bottom": 220,
+      "right": 313,
+      "top": 244,
+      "page": 0
+    },
+    {
+      "text": "0.64",
+      "left": 465,
+      "bottom": 221,
+      "right": 515,
+      "top": 244,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT/TRX",
+      "left": 38,
+      "bottom": 151,
+      "right": 209,
+      "top": 180,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 38,
+      "bottom": 151,
+      "right": 209,
+      "top": 180,
+      "page": 0
+    },
+    {
+      "text": "14551/1582555",
+      "left": 346,
+      "bottom": 156,
+      "right": 502,
+      "top": 180,
+      "page": 0
+    },
+    {
+      "text": "ALL",
+      "left": 38,
+      "bottom": 119,
+      "right": 445,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "BERRY'S",
+      "left": 38,
+      "bottom": 119,
+      "right": 445,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "PRODUCTS",
+      "left": 38,
+      "bottom": 119,
+      "right": 445,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 38,
+      "bottom": 119,
+      "right": 445,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "AVAILABLE",
+      "left": 38,
+      "bottom": 119,
+      "right": 445,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 39,
+      "bottom": 85,
+      "right": 310,
+      "top": 115,
+      "page": 0
+    },
+    {
+      "text": "BERRY'S",
+      "left": 39,
+      "bottom": 85,
+      "right": 310,
+      "top": 115,
+      "page": 0
+    },
+    {
+      "text": "OUTLET",
+      "left": 39,
+      "bottom": 85,
+      "right": 310,
+      "top": 115,
+      "page": 0
+    },
+    {
+      "text": "ONLY.",
+      "left": 39,
+      "bottom": 85,
+      "right": 310,
+      "top": 115,
+      "page": 0
+    },
+    {
+      "text": "CUSTOMERSERVICE@BERRYS.COM.MY",
+      "left": 39,
+      "bottom": 52,
+      "right": 385,
+      "top": 82,
+      "page": 0
+    },
+    {
+      "text": "WWW.BERRYS.COM.MY",
+      "left": 39,
+      "bottom": 20,
+      "right": 245,
+      "top": 49,
+      "page": 0
+    },
+    {
+      "text": "20.00",
+      "left": 252,
+      "bottom": 543,
+      "right": 314,
+      "top": 567,
+      "page": 0
+    }
+  ]
+}

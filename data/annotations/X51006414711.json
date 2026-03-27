@@ -1,0 +1,1432 @@
+{
+  "image_path": "train/X51006414711.jpg",
+  "text": "TAX INVOICE DOMINO'S PIZZA GST REF NO : 001694261248 DOMINO'S PIZZA TAMAN UNIVERSITI 30, JLN KEBUDAYAAN 7, TMN UNIVERSITI 81300 SKUDAI, JOHOR CARRY OUT NOW PAY BY : CASH ORDER : 8554 BY : 5586 ORDER TIME : 13:14:55 DATE : 28/04/18 NAME : MRS YUEN PICKUP TIME : 13:29:55 QTY MENU DESC COUPON DISC PRICE 1 6\"HT (KB) LSF1-PSI 15.60 1 6\"HT (KB) LSF1-PSI 15.60 1 CWAH AOA1-ADI 14.50 14.80 45.70 TOTAL ITEMS : SUB-TOTAL : 45.70 COUPON DISCOUNT : 14.80 GRAND TOTAL : 30.90 PAYMENT : 101.00 CHANGE DUE : 70.10 *6% GST INCLUDED : 1.75 SUPPORT OUR SMILE CAMPAIGN : ) DID WE SMILE AT YOU? LET US KNOW AT WWW.DOMINOS.COM.MY/SMILE AND RECEIVE A 30% OFF SIDE ITEM E-COUPON UPON SURVEY SUBMISSION SURVEY CODE : CBD280740855414 THANK YOU FOR VISITING DOMINO'S. PLEASE COME AGAIN! 1 - 3 0 0 - 8 8 8 - 3 3 3 WWW.DOMINOS.COM.MY WE ARE COMPLIANT TO THE PDPA 2010. VISIT WWW.DOMINOS.COM.MY/TERMS TO VIEW OUR PERSONAL DATE PROTECTION POLICY. OWNED BY DOMMAL FOOD SERVICES SDN BHD CO. NO. 419060-A 1",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TAX",
+      "left": 2239,
+      "bottom": 6247,
+      "right": 2665,
+      "top": 6309,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 2239,
+      "bottom": 6247,
+      "right": 2665,
+      "top": 6309,
+      "page": 0
+    },
+    {
+      "text": "DOMINO'S",
+      "left": 2199,
+      "bottom": 6161,
+      "right": 2728,
+      "top": 6225,
+      "page": 0
+    },
+    {
+      "text": "PIZZA",
+      "left": 2199,
+      "bottom": 6161,
+      "right": 2728,
+      "top": 6225,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1960,
+      "bottom": 6058,
+      "right": 2957,
+      "top": 6120,
+      "page": 0
+    },
+    {
+      "text": "REF",
+      "left": 1960,
+      "bottom": 6058,
+      "right": 2957,
+      "top": 6120,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 1960,
+      "bottom": 6058,
+      "right": 2957,
+      "top": 6120,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1960,
+      "bottom": 6058,
+      "right": 2957,
+      "top": 6120,
+      "page": 0
+    },
+    {
+      "text": "001694261248",
+      "left": 1960,
+      "bottom": 6058,
+      "right": 2957,
+      "top": 6120,
+      "page": 0
+    },
+    {
+      "text": "DOMINO'S",
+      "left": 1826,
+      "bottom": 5955,
+      "right": 3065,
+      "top": 6021,
+      "page": 0
+    },
+    {
+      "text": "PIZZA",
+      "left": 1826,
+      "bottom": 5955,
+      "right": 3065,
+      "top": 6021,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 1826,
+      "bottom": 5955,
+      "right": 3065,
+      "top": 6021,
+      "page": 0
+    },
+    {
+      "text": "UNIVERSITI",
+      "left": 1826,
+      "bottom": 5955,
+      "right": 3065,
+      "top": 6021,
+      "page": 0
+    },
+    {
+      "text": "30,",
+      "left": 1731,
+      "bottom": 5851,
+      "right": 3170,
+      "top": 5926,
+      "page": 0
+    },
+    {
+      "text": "JLN",
+      "left": 1731,
+      "bottom": 5851,
+      "right": 3170,
+      "top": 5926,
+      "page": 0
+    },
+    {
+      "text": "KEBUDAYAAN",
+      "left": 1731,
+      "bottom": 5851,
+      "right": 3170,
+      "top": 5926,
+      "page": 0
+    },
+    {
+      "text": "7,",
+      "left": 1731,
+      "bottom": 5851,
+      "right": 3170,
+      "top": 5926,
+      "page": 0
+    },
+    {
+      "text": "TMN",
+      "left": 1731,
+      "bottom": 5851,
+      "right": 3170,
+      "top": 5926,
+      "page": 0
+    },
+    {
+      "text": "UNIVERSITI",
+      "left": 1731,
+      "bottom": 5851,
+      "right": 3170,
+      "top": 5926,
+      "page": 0
+    },
+    {
+      "text": "81300",
+      "left": 2076,
+      "bottom": 5762,
+      "right": 2843,
+      "top": 5832,
+      "page": 0
+    },
+    {
+      "text": "SKUDAI,",
+      "left": 2076,
+      "bottom": 5762,
+      "right": 2843,
+      "top": 5832,
+      "page": 0
+    },
+    {
+      "text": "JOHOR",
+      "left": 2076,
+      "bottom": 5762,
+      "right": 2843,
+      "top": 5832,
+      "page": 0
+    },
+    {
+      "text": "CARRY",
+      "left": 1703,
+      "bottom": 5421,
+      "right": 2239,
+      "top": 5485,
+      "page": 0
+    },
+    {
+      "text": "OUT",
+      "left": 1703,
+      "bottom": 5421,
+      "right": 2239,
+      "top": 5485,
+      "page": 0
+    },
+    {
+      "text": "NOW",
+      "left": 1703,
+      "bottom": 5421,
+      "right": 2239,
+      "top": 5485,
+      "page": 0
+    },
+    {
+      "text": "PAY",
+      "left": 2601,
+      "bottom": 5417,
+      "right": 3084,
+      "top": 5494,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 2601,
+      "bottom": 5417,
+      "right": 3084,
+      "top": 5494,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2601,
+      "bottom": 5417,
+      "right": 3084,
+      "top": 5494,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 2601,
+      "bottom": 5417,
+      "right": 3084,
+      "top": 5494,
+      "page": 0
+    },
+    {
+      "text": "ORDER",
+      "left": 1703,
+      "bottom": 5180,
+      "right": 1910,
+      "top": 5237,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2133,
+      "bottom": 5186,
+      "right": 2348,
+      "top": 5241,
+      "page": 0
+    },
+    {
+      "text": "8554",
+      "left": 2133,
+      "bottom": 5186,
+      "right": 2348,
+      "top": 5241,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 2605,
+      "bottom": 5175,
+      "right": 2691,
+      "top": 5245,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2810,
+      "bottom": 5191,
+      "right": 3012,
+      "top": 5250,
+      "page": 0
+    },
+    {
+      "text": "5586",
+      "left": 2810,
+      "bottom": 5191,
+      "right": 3012,
+      "top": 5250,
+      "page": 0
+    },
+    {
+      "text": "ORDER",
+      "left": 1700,
+      "bottom": 5079,
+      "right": 2504,
+      "top": 5149,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 1700,
+      "bottom": 5079,
+      "right": 2504,
+      "top": 5149,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1700,
+      "bottom": 5079,
+      "right": 2504,
+      "top": 5149,
+      "page": 0
+    },
+    {
+      "text": "13:14:55",
+      "left": 1700,
+      "bottom": 5079,
+      "right": 2504,
+      "top": 5149,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 2592,
+      "bottom": 5091,
+      "right": 3170,
+      "top": 5155,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2592,
+      "bottom": 5091,
+      "right": 3170,
+      "top": 5155,
+      "page": 0
+    },
+    {
+      "text": "28/04/18",
+      "left": 2592,
+      "bottom": 5091,
+      "right": 3170,
+      "top": 5155,
+      "page": 0
+    },
+    {
+      "text": "NAME",
+      "left": 1698,
+      "bottom": 4938,
+      "right": 2265,
+      "top": 4997,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1698,
+      "bottom": 4938,
+      "right": 2265,
+      "top": 4997,
+      "page": 0
+    },
+    {
+      "text": "MRS",
+      "left": 1698,
+      "bottom": 4938,
+      "right": 2265,
+      "top": 4997,
+      "page": 0
+    },
+    {
+      "text": "YUEN",
+      "left": 1698,
+      "bottom": 4938,
+      "right": 2265,
+      "top": 4997,
+      "page": 0
+    },
+    {
+      "text": "PICKUP",
+      "left": 1705,
+      "bottom": 4830,
+      "right": 2553,
+      "top": 4909,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 1705,
+      "bottom": 4830,
+      "right": 2553,
+      "top": 4909,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1705,
+      "bottom": 4830,
+      "right": 2553,
+      "top": 4909,
+      "page": 0
+    },
+    {
+      "text": "13:29:55",
+      "left": 1705,
+      "bottom": 4830,
+      "right": 2553,
+      "top": 4909,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1700,
+      "bottom": 4663,
+      "right": 1821,
+      "top": 4729,
+      "page": 0
+    },
+    {
+      "text": "MENU",
+      "left": 1854,
+      "bottom": 4672,
+      "right": 2023,
+      "top": 4731,
+      "page": 0
+    },
+    {
+      "text": "DESC",
+      "left": 2149,
+      "bottom": 4671,
+      "right": 2328,
+      "top": 4733,
+      "page": 0
+    },
+    {
+      "text": "COUPON",
+      "left": 2403,
+      "bottom": 4667,
+      "right": 2649,
+      "top": 4731,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 2742,
+      "bottom": 4681,
+      "right": 2913,
+      "top": 4740,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 3010,
+      "bottom": 4683,
+      "right": 3223,
+      "top": 4742,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1722,
+      "bottom": 4540,
+      "right": 1773,
+      "top": 4597,
+      "page": 0
+    },
+    {
+      "text": "6\"HT",
+      "left": 1859,
+      "bottom": 4536,
+      "right": 2028,
+      "top": 4595,
+      "page": 0
+    },
+    {
+      "text": "(KB)",
+      "left": 2111,
+      "bottom": 4531,
+      "right": 2258,
+      "top": 4599,
+      "page": 0
+    },
+    {
+      "text": "LSF1-PSI",
+      "left": 2397,
+      "bottom": 4540,
+      "right": 2713,
+      "top": 4595,
+      "page": 0
+    },
+    {
+      "text": "15.60",
+      "left": 2990,
+      "bottom": 4544,
+      "right": 3197,
+      "top": 4608,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1722,
+      "bottom": 4417,
+      "right": 1777,
+      "top": 4479,
+      "page": 0
+    },
+    {
+      "text": "6\"HT",
+      "left": 1852,
+      "bottom": 4415,
+      "right": 2023,
+      "top": 4479,
+      "page": 0
+    },
+    {
+      "text": "(KB)",
+      "left": 2111,
+      "bottom": 4410,
+      "right": 2258,
+      "top": 4476,
+      "page": 0
+    },
+    {
+      "text": "LSF1-PSI",
+      "left": 2395,
+      "bottom": 4420,
+      "right": 2711,
+      "top": 4479,
+      "page": 0
+    },
+    {
+      "text": "15.60",
+      "left": 2994,
+      "bottom": 4423,
+      "right": 3198,
+      "top": 4485,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1727,
+      "bottom": 4301,
+      "right": 1771,
+      "top": 4356,
+      "page": 0
+    },
+    {
+      "text": "CWAH",
+      "left": 1854,
+      "bottom": 4301,
+      "right": 2023,
+      "top": 4356,
+      "page": 0
+    },
+    {
+      "text": "AOA1-ADI",
+      "left": 2392,
+      "bottom": 4303,
+      "right": 2708,
+      "top": 4362,
+      "page": 0
+    },
+    {
+      "text": "14.50",
+      "left": 2994,
+      "bottom": 4310,
+      "right": 3196,
+      "top": 4367,
+      "page": 0
+    },
+    {
+      "text": "14.80",
+      "left": 2735,
+      "bottom": 4136,
+      "right": 2937,
+      "top": 4191,
+      "page": 0
+    },
+    {
+      "text": "45.70",
+      "left": 2985,
+      "bottom": 4134,
+      "right": 3187,
+      "top": 4189,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1685,
+      "bottom": 4009,
+      "right": 2140,
+      "top": 4068,
+      "page": 0
+    },
+    {
+      "text": "ITEMS",
+      "left": 1685,
+      "bottom": 4009,
+      "right": 2140,
+      "top": 4068,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2544,
+      "bottom": 4019,
+      "right": 2584,
+      "top": 4063,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 1685,
+      "bottom": 3894,
+      "right": 2052,
+      "top": 3958,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2546,
+      "bottom": 3898,
+      "right": 2577,
+      "top": 3949,
+      "page": 0
+    },
+    {
+      "text": "45.70",
+      "left": 2832,
+      "bottom": 3896,
+      "right": 3036,
+      "top": 3960,
+      "page": 0
+    },
+    {
+      "text": "COUPON",
+      "left": 1685,
+      "bottom": 3769,
+      "right": 2291,
+      "top": 3837,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 1685,
+      "bottom": 3769,
+      "right": 2291,
+      "top": 3837,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2542,
+      "bottom": 3787,
+      "right": 2575,
+      "top": 3831,
+      "page": 0
+    },
+    {
+      "text": "14.80",
+      "left": 2832,
+      "bottom": 3780,
+      "right": 3032,
+      "top": 3846,
+      "page": 0
+    },
+    {
+      "text": "GRAND",
+      "left": 1681,
+      "bottom": 3664,
+      "right": 2125,
+      "top": 3723,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1681,
+      "bottom": 3664,
+      "right": 2125,
+      "top": 3723,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2537,
+      "bottom": 3671,
+      "right": 2574,
+      "top": 3719,
+      "page": 0
+    },
+    {
+      "text": "30.90",
+      "left": 2821,
+      "bottom": 3663,
+      "right": 3032,
+      "top": 3725,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 1674,
+      "bottom": 3536,
+      "right": 1964,
+      "top": 3600,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2542,
+      "bottom": 3556,
+      "right": 2571,
+      "top": 3600,
+      "page": 0
+    },
+    {
+      "text": "101.00",
+      "left": 2783,
+      "bottom": 3550,
+      "right": 3029,
+      "top": 3609,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1676,
+      "bottom": 3420,
+      "right": 2085,
+      "top": 3488,
+      "page": 0
+    },
+    {
+      "text": "DUE",
+      "left": 1676,
+      "bottom": 3420,
+      "right": 2085,
+      "top": 3488,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2533,
+      "bottom": 3431,
+      "right": 2568,
+      "top": 3484,
+      "page": 0
+    },
+    {
+      "text": "70.10",
+      "left": 2821,
+      "bottom": 3433,
+      "right": 3025,
+      "top": 3497,
+      "page": 0
+    },
+    {
+      "text": "*6%",
+      "left": 1683,
+      "bottom": 3315,
+      "right": 2327,
+      "top": 3374,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1683,
+      "bottom": 3315,
+      "right": 2327,
+      "top": 3374,
+      "page": 0
+    },
+    {
+      "text": "INCLUDED",
+      "left": 1683,
+      "bottom": 3315,
+      "right": 2327,
+      "top": 3374,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 2535,
+      "bottom": 3325,
+      "right": 2566,
+      "top": 3369,
+      "page": 0
+    },
+    {
+      "text": "1.75",
+      "left": 2854,
+      "bottom": 3318,
+      "right": 3025,
+      "top": 3382,
+      "page": 0
+    },
+    {
+      "text": "SUPPORT",
+      "left": 1817,
+      "bottom": 3123,
+      "right": 3008,
+      "top": 3191,
+      "page": 0
+    },
+    {
+      "text": "OUR",
+      "left": 1817,
+      "bottom": 3123,
+      "right": 3008,
+      "top": 3191,
+      "page": 0
+    },
+    {
+      "text": "SMILE",
+      "left": 1817,
+      "bottom": 3123,
+      "right": 3008,
+      "top": 3191,
+      "page": 0
+    },
+    {
+      "text": "CAMPAIGN",
+      "left": 1817,
+      "bottom": 3123,
+      "right": 3008,
+      "top": 3191,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1817,
+      "bottom": 3123,
+      "right": 3008,
+      "top": 3191,
+      "page": 0
+    },
+    {
+      "text": ")",
+      "left": 1817,
+      "bottom": 3123,
+      "right": 3008,
+      "top": 3191,
+      "page": 0
+    },
+    {
+      "text": "DID",
+      "left": 2012,
+      "bottom": 3002,
+      "right": 2827,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "WE",
+      "left": 2012,
+      "bottom": 3002,
+      "right": 2827,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "SMILE",
+      "left": 2012,
+      "bottom": 3002,
+      "right": 2827,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 2012,
+      "bottom": 3002,
+      "right": 2827,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "YOU?",
+      "left": 2012,
+      "bottom": 3002,
+      "right": 2827,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "LET",
+      "left": 2131,
+      "bottom": 2913,
+      "right": 2711,
+      "top": 2972,
+      "page": 0
+    },
+    {
+      "text": "US",
+      "left": 2131,
+      "bottom": 2913,
+      "right": 2711,
+      "top": 2972,
+      "page": 0
+    },
+    {
+      "text": "KNOW",
+      "left": 2131,
+      "bottom": 2913,
+      "right": 2711,
+      "top": 2972,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 2131,
+      "bottom": 2913,
+      "right": 2711,
+      "top": 2972,
+      "page": 0
+    },
+    {
+      "text": "WWW.DOMINOS.COM.MY/SMILE",
+      "left": 1894,
+      "bottom": 2810,
+      "right": 2935,
+      "top": 2880,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 1894,
+      "bottom": 2810,
+      "right": 2935,
+      "top": 2880,
+      "page": 0
+    },
+    {
+      "text": "RECEIVE",
+      "left": 1716,
+      "bottom": 2709,
+      "right": 3151,
+      "top": 2779,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 1716,
+      "bottom": 2709,
+      "right": 3151,
+      "top": 2779,
+      "page": 0
+    },
+    {
+      "text": "30%",
+      "left": 1716,
+      "bottom": 2709,
+      "right": 3151,
+      "top": 2779,
+      "page": 0
+    },
+    {
+      "text": "OFF",
+      "left": 1716,
+      "bottom": 2709,
+      "right": 3151,
+      "top": 2779,
+      "page": 0
+    },
+    {
+      "text": "SIDE",
+      "left": 1716,
+      "bottom": 2709,
+      "right": 3151,
+      "top": 2779,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1716,
+      "bottom": 2709,
+      "right": 3151,
+      "top": 2779,
+      "page": 0
+    },
+    {
+      "text": "E-COUPON",
+      "left": 1716,
+      "bottom": 2709,
+      "right": 3151,
+      "top": 2779,
+      "page": 0
+    },
+    {
+      "text": "UPON",
+      "left": 1968,
+      "bottom": 2610,
+      "right": 2856,
+      "top": 2682,
+      "page": 0
+    },
+    {
+      "text": "SURVEY",
+      "left": 1968,
+      "bottom": 2610,
+      "right": 2856,
+      "top": 2682,
+      "page": 0
+    },
+    {
+      "text": "SUBMISSION",
+      "left": 1968,
+      "bottom": 2610,
+      "right": 2856,
+      "top": 2682,
+      "page": 0
+    },
+    {
+      "text": "SURVEY",
+      "left": 1852,
+      "bottom": 2514,
+      "right": 2975,
+      "top": 2589,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 1852,
+      "bottom": 2514,
+      "right": 2975,
+      "top": 2589,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1852,
+      "bottom": 2514,
+      "right": 2975,
+      "top": 2589,
+      "page": 0
+    },
+    {
+      "text": "CBD280740855414",
+      "left": 1852,
+      "bottom": 2514,
+      "right": 2975,
+      "top": 2589,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 1722,
+      "bottom": 2372,
+      "right": 2994,
+      "top": 2440,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 1722,
+      "bottom": 2372,
+      "right": 2994,
+      "top": 2440,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 1722,
+      "bottom": 2372,
+      "right": 2994,
+      "top": 2440,
+      "page": 0
+    },
+    {
+      "text": "VISITING",
+      "left": 1722,
+      "bottom": 2372,
+      "right": 2994,
+      "top": 2440,
+      "page": 0
+    },
+    {
+      "text": "DOMINO'S.",
+      "left": 1722,
+      "bottom": 2372,
+      "right": 2994,
+      "top": 2440,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 1993,
+      "bottom": 2277,
+      "right": 2720,
+      "top": 2343,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 1993,
+      "bottom": 2277,
+      "right": 2720,
+      "top": 2343,
+      "page": 0
+    },
+    {
+      "text": "AGAIN!",
+      "left": 1993,
+      "bottom": 2277,
+      "right": 2720,
+      "top": 2343,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "8",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 1852,
+      "bottom": 2174,
+      "right": 2858,
+      "top": 2236,
+      "page": 0
+    },
+    {
+      "text": "WWW.DOMINOS.COM.MY",
+      "left": 1990,
+      "bottom": 2071,
+      "right": 2717,
+      "top": 2141,
+      "page": 0
+    },
+    {
+      "text": "WE",
+      "left": 1676,
+      "bottom": 1911,
+      "right": 3023,
+      "top": 1979,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 1676,
+      "bottom": 1911,
+      "right": 3023,
+      "top": 1979,
+      "page": 0
+    },
+    {
+      "text": "COMPLIANT",
+      "left": 1676,
+      "bottom": 1911,
+      "right": 3023,
+      "top": 1979,
+      "page": 0
+    },
+    {
+      "text": "TO",
+      "left": 1676,
+      "bottom": 1911,
+      "right": 3023,
+      "top": 1979,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 1676,
+      "bottom": 1911,
+      "right": 3023,
+      "top": 1979,
+      "page": 0
+    },
+    {
+      "text": "PDPA",
+      "left": 1676,
+      "bottom": 1911,
+      "right": 3023,
+      "top": 1979,
+      "page": 0
+    },
+    {
+      "text": "2010.",
+      "left": 1676,
+      "bottom": 1911,
+      "right": 3023,
+      "top": 1979,
+      "page": 0
+    },
+    {
+      "text": "VISIT",
+      "left": 1745,
+      "bottom": 1825,
+      "right": 2954,
+      "top": 1890,
+      "page": 0
+    },
+    {
+      "text": "WWW.DOMINOS.COM.MY/TERMS",
+      "left": 1745,
+      "bottom": 1825,
+      "right": 2954,
+      "top": 1890,
+      "page": 0
+    },
+    {
+      "text": "TO",
+      "left": 1852,
+      "bottom": 1741,
+      "right": 2854,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "VIEW",
+      "left": 1852,
+      "bottom": 1741,
+      "right": 2854,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "OUR",
+      "left": 1852,
+      "bottom": 1741,
+      "right": 2854,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "PERSONAL",
+      "left": 1852,
+      "bottom": 1741,
+      "right": 2854,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 1852,
+      "bottom": 1741,
+      "right": 2854,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "PROTECTION",
+      "left": 1988,
+      "bottom": 1657,
+      "right": 2704,
+      "top": 1729,
+      "page": 0
+    },
+    {
+      "text": "POLICY.",
+      "left": 1988,
+      "bottom": 1657,
+      "right": 2704,
+      "top": 1729,
+      "page": 0
+    },
+    {
+      "text": "OWNED",
+      "left": 2181,
+      "bottom": 1521,
+      "right": 2511,
+      "top": 1596,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 2181,
+      "bottom": 1521,
+      "right": 2511,
+      "top": 1596,
+      "page": 0
+    },
+    {
+      "text": "DOMMAL",
+      "left": 1786,
+      "bottom": 1449,
+      "right": 2909,
+      "top": 1508,
+      "page": 0
+    },
+    {
+      "text": "FOOD",
+      "left": 1786,
+      "bottom": 1449,
+      "right": 2909,
+      "top": 1508,
+      "page": 0
+    },
+    {
+      "text": "SERVICES",
+      "left": 1786,
+      "bottom": 1449,
+      "right": 2909,
+      "top": 1508,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 1786,
+      "bottom": 1449,
+      "right": 2909,
+      "top": 1508,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 1786,
+      "bottom": 1449,
+      "right": 2909,
+      "top": 1508,
+      "page": 0
+    },
+    {
+      "text": "CO.",
+      "left": 2023,
+      "bottom": 1352,
+      "right": 2680,
+      "top": 1418,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 2023,
+      "bottom": 1352,
+      "right": 2680,
+      "top": 1418,
+      "page": 0
+    },
+    {
+      "text": "419060-A",
+      "left": 2023,
+      "bottom": 1352,
+      "right": 2680,
+      "top": 1418,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 3082,
+      "bottom": 1362,
+      "right": 3130,
+      "top": 1421,
+      "page": 0
+    }
+  ]
+}

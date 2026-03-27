@@ -1,0 +1,944 @@
+{
+  "image_path": "data/test/X51006828201.jpg",
+  "text": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD. COMPANY NO.:441970-H UNIT G047, GROUND FLOOR MID VALLEY MEGAMALL MID VALLEY CITY, LINGKARAN SYED PUT 59200 KUALA LUMPUR GST NO.:000384106496 TAX INVOICE 15/12/2017 18:01 A546756 QTY DESCRIPTIONS AMOUNT 1 ICED CAFE LATTE -R 12.08 T 1 ICED DOUBLE CHOC-S 11.14 T BLACKFOREST CHZ 10.84 T STTL 34.06 10% SVC CHG 3.41 6% GST 2.25 TTL 39.72 ROUNDING ADJ. -0.02 3 TOTAL 39.70 CASH 39.70 CHANGE 0.00 GST SUMMARY AMOUNT TAX T 37.47 2.25 Z:ZERO RATED 0.00 0.00 SIMPLY THE BEST! I BEAN POINTS EARNED FROM JAN-DEC WILL EXPIRE BY 31ST MARCH THE FOLLOWING YEAR SCAN AND PROVIDE US YOUR FEEDBACK! TBL10 CSH:F0106 OL-BICKY RANA 600 POS:T002 SHF:201712151 GST",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "THE",
+      "left": 256,
+      "bottom": 2620,
+      "right": 508,
+      "top": 2656,
+      "page": 0
+    },
+    {
+      "text": "COFFEE",
+      "left": 256,
+      "bottom": 2620,
+      "right": 508,
+      "top": 2656,
+      "page": 0
+    },
+    {
+      "text": "BEAN",
+      "left": 256,
+      "bottom": 2620,
+      "right": 508,
+      "top": 2656,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 190,
+      "bottom": 2567,
+      "right": 586,
+      "top": 2602,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 190,
+      "bottom": 2567,
+      "right": 586,
+      "top": 2602,
+      "page": 0
+    },
+    {
+      "text": "LEAF",
+      "left": 190,
+      "bottom": 2567,
+      "right": 586,
+      "top": 2602,
+      "page": 0
+    },
+    {
+      "text": "(M)",
+      "left": 190,
+      "bottom": 2567,
+      "right": 586,
+      "top": 2602,
+      "page": 0
+    },
+    {
+      "text": "SDN.",
+      "left": 190,
+      "bottom": 2567,
+      "right": 586,
+      "top": 2602,
+      "page": 0
+    },
+    {
+      "text": "BHD.",
+      "left": 190,
+      "bottom": 2567,
+      "right": 586,
+      "top": 2602,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 206,
+      "bottom": 2517,
+      "right": 542,
+      "top": 2551,
+      "page": 0
+    },
+    {
+      "text": "NO.:441970-H",
+      "left": 206,
+      "bottom": 2517,
+      "right": 542,
+      "top": 2551,
+      "page": 0
+    },
+    {
+      "text": "UNIT",
+      "left": 190,
+      "bottom": 2467,
+      "right": 567,
+      "top": 2501,
+      "page": 0
+    },
+    {
+      "text": "G047,",
+      "left": 190,
+      "bottom": 2467,
+      "right": 567,
+      "top": 2501,
+      "page": 0
+    },
+    {
+      "text": "GROUND",
+      "left": 190,
+      "bottom": 2467,
+      "right": 567,
+      "top": 2501,
+      "page": 0
+    },
+    {
+      "text": "FLOOR",
+      "left": 190,
+      "bottom": 2467,
+      "right": 567,
+      "top": 2501,
+      "page": 0
+    },
+    {
+      "text": "MID",
+      "left": 227,
+      "bottom": 2416,
+      "right": 534,
+      "top": 2451,
+      "page": 0
+    },
+    {
+      "text": "VALLEY",
+      "left": 227,
+      "bottom": 2416,
+      "right": 534,
+      "top": 2451,
+      "page": 0
+    },
+    {
+      "text": "MEGAMALL",
+      "left": 227,
+      "bottom": 2416,
+      "right": 534,
+      "top": 2451,
+      "page": 0
+    },
+    {
+      "text": "MID",
+      "left": 96,
+      "bottom": 2367,
+      "right": 668,
+      "top": 2401,
+      "page": 0
+    },
+    {
+      "text": "VALLEY",
+      "left": 96,
+      "bottom": 2367,
+      "right": 668,
+      "top": 2401,
+      "page": 0
+    },
+    {
+      "text": "CITY,",
+      "left": 96,
+      "bottom": 2367,
+      "right": 668,
+      "top": 2401,
+      "page": 0
+    },
+    {
+      "text": "LINGKARAN",
+      "left": 96,
+      "bottom": 2367,
+      "right": 668,
+      "top": 2401,
+      "page": 0
+    },
+    {
+      "text": "SYED",
+      "left": 96,
+      "bottom": 2367,
+      "right": 668,
+      "top": 2401,
+      "page": 0
+    },
+    {
+      "text": "PUT",
+      "left": 96,
+      "bottom": 2367,
+      "right": 668,
+      "top": 2401,
+      "page": 0
+    },
+    {
+      "text": "59200",
+      "left": 242,
+      "bottom": 2317,
+      "right": 537,
+      "top": 2351,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 242,
+      "bottom": 2317,
+      "right": 537,
+      "top": 2351,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 242,
+      "bottom": 2317,
+      "right": 537,
+      "top": 2351,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 225,
+      "bottom": 2271,
+      "right": 557,
+      "top": 2303,
+      "page": 0
+    },
+    {
+      "text": "NO.:000384106496",
+      "left": 225,
+      "bottom": 2271,
+      "right": 557,
+      "top": 2303,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 292,
+      "bottom": 2218,
+      "right": 474,
+      "top": 2253,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 292,
+      "bottom": 2218,
+      "right": 474,
+      "top": 2253,
+      "page": 0
+    },
+    {
+      "text": "15/12/2017",
+      "left": 84,
+      "bottom": 2170,
+      "right": 341,
+      "top": 2202,
+      "page": 0
+    },
+    {
+      "text": "18:01",
+      "left": 84,
+      "bottom": 2170,
+      "right": 341,
+      "top": 2202,
+      "page": 0
+    },
+    {
+      "text": "A546756",
+      "left": 437,
+      "bottom": 2171,
+      "right": 746,
+      "top": 2208,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 81,
+      "bottom": 2116,
+      "right": 136,
+      "top": 2150,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTIONS",
+      "left": 192,
+      "bottom": 2116,
+      "right": 391,
+      "top": 2153,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 566,
+      "bottom": 2120,
+      "right": 665,
+      "top": 2151,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 81,
+      "bottom": 2014,
+      "right": 98,
+      "top": 2048,
+      "page": 0
+    },
+    {
+      "text": "ICED",
+      "left": 195,
+      "bottom": 2011,
+      "right": 489,
+      "top": 2050,
+      "page": 0
+    },
+    {
+      "text": "CAFE",
+      "left": 195,
+      "bottom": 2011,
+      "right": 489,
+      "top": 2050,
+      "page": 0
+    },
+    {
+      "text": "LATTE",
+      "left": 195,
+      "bottom": 2011,
+      "right": 489,
+      "top": 2050,
+      "page": 0
+    },
+    {
+      "text": "-R",
+      "left": 195,
+      "bottom": 2011,
+      "right": 489,
+      "top": 2050,
+      "page": 0
+    },
+    {
+      "text": "12.08",
+      "left": 583,
+      "bottom": 2014,
+      "right": 697,
+      "top": 2051,
+      "page": 0
+    },
+    {
+      "text": "T",
+      "left": 583,
+      "bottom": 2014,
+      "right": 697,
+      "top": 2051,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 81,
+      "bottom": 1966,
+      "right": 101,
+      "top": 1995,
+      "page": 0
+    },
+    {
+      "text": "ICED",
+      "left": 196,
+      "bottom": 1962,
+      "right": 495,
+      "top": 1998,
+      "page": 0
+    },
+    {
+      "text": "DOUBLE",
+      "left": 196,
+      "bottom": 1962,
+      "right": 495,
+      "top": 1998,
+      "page": 0
+    },
+    {
+      "text": "CHOC-S",
+      "left": 196,
+      "bottom": 1962,
+      "right": 495,
+      "top": 1998,
+      "page": 0
+    },
+    {
+      "text": "11.14",
+      "left": 586,
+      "bottom": 1966,
+      "right": 700,
+      "top": 1997,
+      "page": 0
+    },
+    {
+      "text": "T",
+      "left": 586,
+      "bottom": 1966,
+      "right": 700,
+      "top": 1997,
+      "page": 0
+    },
+    {
+      "text": "BLACKFOREST",
+      "left": 194,
+      "bottom": 1917,
+      "right": 441,
+      "top": 1948,
+      "page": 0
+    },
+    {
+      "text": "CHZ",
+      "left": 194,
+      "bottom": 1917,
+      "right": 441,
+      "top": 1948,
+      "page": 0
+    },
+    {
+      "text": "10.84",
+      "left": 582,
+      "bottom": 1912,
+      "right": 699,
+      "top": 1948,
+      "page": 0
+    },
+    {
+      "text": "T",
+      "left": 582,
+      "bottom": 1912,
+      "right": 699,
+      "top": 1948,
+      "page": 0
+    },
+    {
+      "text": "STTL",
+      "left": 190,
+      "bottom": 1815,
+      "right": 372,
+      "top": 1856,
+      "page": 0
+    },
+    {
+      "text": "34.06",
+      "left": 582,
+      "bottom": 1816,
+      "right": 806,
+      "top": 1862,
+      "page": 0
+    },
+    {
+      "text": "10%",
+      "left": 200,
+      "bottom": 1767,
+      "right": 384,
+      "top": 1797,
+      "page": 0
+    },
+    {
+      "text": "SVC",
+      "left": 200,
+      "bottom": 1767,
+      "right": 384,
+      "top": 1797,
+      "page": 0
+    },
+    {
+      "text": "CHG",
+      "left": 200,
+      "bottom": 1767,
+      "right": 384,
+      "top": 1797,
+      "page": 0
+    },
+    {
+      "text": "3.41",
+      "left": 605,
+      "bottom": 1767,
+      "right": 671,
+      "top": 1802,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 194,
+      "bottom": 1717,
+      "right": 295,
+      "top": 1752,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 194,
+      "bottom": 1717,
+      "right": 295,
+      "top": 1752,
+      "page": 0
+    },
+    {
+      "text": "2.25",
+      "left": 596,
+      "bottom": 1717,
+      "right": 666,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "TTL",
+      "left": 194,
+      "bottom": 1615,
+      "right": 245,
+      "top": 1652,
+      "page": 0
+    },
+    {
+      "text": "39.72",
+      "left": 585,
+      "bottom": 1616,
+      "right": 667,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 194,
+      "bottom": 1565,
+      "right": 408,
+      "top": 1601,
+      "page": 0
+    },
+    {
+      "text": "ADJ.",
+      "left": 194,
+      "bottom": 1565,
+      "right": 408,
+      "top": 1601,
+      "page": 0
+    },
+    {
+      "text": "-0.02",
+      "left": 586,
+      "bottom": 1567,
+      "right": 668,
+      "top": 1599,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 80,
+      "bottom": 1517,
+      "right": 100,
+      "top": 1549,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 199,
+      "bottom": 1516,
+      "right": 413,
+      "top": 1556,
+      "page": 0
+    },
+    {
+      "text": "39.70",
+      "left": 585,
+      "bottom": 1516,
+      "right": 804,
+      "top": 1560,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 200,
+      "bottom": 1461,
+      "right": 269,
+      "top": 1496,
+      "page": 0
+    },
+    {
+      "text": "39.70",
+      "left": 590,
+      "bottom": 1465,
+      "right": 672,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 191,
+      "bottom": 1411,
+      "right": 461,
+      "top": 1452,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 632,
+      "bottom": 1410,
+      "right": 808,
+      "top": 1451,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 81,
+      "bottom": 1259,
+      "right": 265,
+      "top": 1296,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 81,
+      "bottom": 1259,
+      "right": 265,
+      "top": 1296,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 401,
+      "bottom": 1260,
+      "right": 510,
+      "top": 1292,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 618,
+      "bottom": 1260,
+      "right": 665,
+      "top": 1295,
+      "page": 0
+    },
+    {
+      "text": "T",
+      "left": 79,
+      "bottom": 1211,
+      "right": 104,
+      "top": 1246,
+      "page": 0
+    },
+    {
+      "text": "37.47",
+      "left": 417,
+      "bottom": 1210,
+      "right": 509,
+      "top": 1244,
+      "page": 0
+    },
+    {
+      "text": "2.25",
+      "left": 598,
+      "bottom": 1206,
+      "right": 664,
+      "top": 1240,
+      "page": 0
+    },
+    {
+      "text": "Z:ZERO",
+      "left": 81,
+      "bottom": 1158,
+      "right": 277,
+      "top": 1198,
+      "page": 0
+    },
+    {
+      "text": "RATED",
+      "left": 81,
+      "bottom": 1158,
+      "right": 277,
+      "top": 1198,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 437,
+      "bottom": 1157,
+      "right": 505,
+      "top": 1190,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 601,
+      "bottom": 1157,
+      "right": 666,
+      "top": 1189,
+      "page": 0
+    },
+    {
+      "text": "SIMPLY",
+      "left": 210,
+      "bottom": 1003,
+      "right": 475,
+      "top": 1040,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 210,
+      "bottom": 1003,
+      "right": 475,
+      "top": 1040,
+      "page": 0
+    },
+    {
+      "text": "BEST!",
+      "left": 210,
+      "bottom": 1003,
+      "right": 475,
+      "top": 1040,
+      "page": 0
+    },
+    {
+      "text": "I",
+      "left": 161,
+      "bottom": 949,
+      "right": 570,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "BEAN",
+      "left": 161,
+      "bottom": 949,
+      "right": 570,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 161,
+      "bottom": 949,
+      "right": 570,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "EARNED",
+      "left": 161,
+      "bottom": 949,
+      "right": 570,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "FROM",
+      "left": 161,
+      "bottom": 949,
+      "right": 570,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "JAN-DEC",
+      "left": 160,
+      "bottom": 902,
+      "right": 522,
+      "top": 943,
+      "page": 0
+    },
+    {
+      "text": "WILL",
+      "left": 160,
+      "bottom": 902,
+      "right": 522,
+      "top": 943,
+      "page": 0
+    },
+    {
+      "text": "EXPIRE",
+      "left": 160,
+      "bottom": 902,
+      "right": 522,
+      "top": 943,
+      "page": 0
+    },
+    {
+      "text": "BY",
+      "left": 160,
+      "bottom": 902,
+      "right": 522,
+      "top": 943,
+      "page": 0
+    },
+    {
+      "text": "31ST",
+      "left": 112,
+      "bottom": 851,
+      "right": 584,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "MARCH",
+      "left": 112,
+      "bottom": 851,
+      "right": 584,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 112,
+      "bottom": 851,
+      "right": 584,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "FOLLOWING",
+      "left": 112,
+      "bottom": 851,
+      "right": 584,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "YEAR",
+      "left": 112,
+      "bottom": 851,
+      "right": 584,
+      "top": 891,
+      "page": 0
+    },
+    {
+      "text": "SCAN",
+      "left": 129,
+      "bottom": 435,
+      "right": 734,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 129,
+      "bottom": 435,
+      "right": 734,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "PROVIDE",
+      "left": 129,
+      "bottom": 435,
+      "right": 734,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "US",
+      "left": 129,
+      "bottom": 435,
+      "right": 734,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "YOUR",
+      "left": 129,
+      "bottom": 435,
+      "right": 734,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "FEEDBACK!",
+      "left": 129,
+      "bottom": 435,
+      "right": 734,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "TBL10",
+      "left": 73,
+      "bottom": 301,
+      "right": 165,
+      "top": 332,
+      "page": 0
+    },
+    {
+      "text": "CSH:F0106",
+      "left": 72,
+      "bottom": 249,
+      "right": 516,
+      "top": 288,
+      "page": 0
+    },
+    {
+      "text": "OL-BICKY",
+      "left": 72,
+      "bottom": 249,
+      "right": 516,
+      "top": 288,
+      "page": 0
+    },
+    {
+      "text": "RANA",
+      "left": 72,
+      "bottom": 249,
+      "right": 516,
+      "top": 288,
+      "page": 0
+    },
+    {
+      "text": "600",
+      "left": 72,
+      "bottom": 249,
+      "right": 516,
+      "top": 288,
+      "page": 0
+    },
+    {
+      "text": "POS:T002",
+      "left": 72,
+      "bottom": 198,
+      "right": 433,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "SHF:201712151",
+      "left": 72,
+      "bottom": 198,
+      "right": 433,
+      "top": 234,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 164,
+      "bottom": 1212,
+      "right": 213,
+      "top": 1244,
+      "page": 0
+    }
+  ]
+}

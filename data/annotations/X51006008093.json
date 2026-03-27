@@ -1,0 +1,832 @@
+{
+  "image_path": "data/test/X51006008093.jpg",
+  "text": "POPULAR BOOK CO. (M) SDN BHD (CO. NO. 113825-W) (GST REG NO. 001492992000) NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA AEON SHAH ALAM TEL : 03-55235214 06/03/18 18:04 SUPERVISOR SLIP NO.: 8010180431 TRANS: 196798 MEMBER CARD NO: 1001016668849 CARD EXPIRY: 31/05/18 DESCRIPTION AMOUNT IC&LICENSE HOL 3552 30PC @ 0.45 MEMBER DISCOUNT TOTAL RM INCL. OF GST CASH 13.50 T -1.35 12.15 -12.15 ITEM COUNT GST SUMMARY T @ 6% AMOUNT (RM) 11.46 30 TAX (RM) 0.69 TOTAL SAVINGS -1.35 BE A POPULAR CARD MEMBER AND ENJOY SPECIAL DISCOUNTS THANK YOU. PLEASE COME AGAIN. WWW.POPULAR.COM.MY BUY CHINESE BOOKS ONLINE WWW.POPULARONLINE.COM.MY",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "POPULAR",
+      "left": 145,
+      "bottom": 1584,
+      "right": 563,
+      "top": 1637,
+      "page": 0
+    },
+    {
+      "text": "BOOK",
+      "left": 145,
+      "bottom": 1584,
+      "right": 563,
+      "top": 1637,
+      "page": 0
+    },
+    {
+      "text": "CO.",
+      "left": 111,
+      "bottom": 1516,
+      "right": 636,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "(M)",
+      "left": 111,
+      "bottom": 1516,
+      "right": 636,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 111,
+      "bottom": 1516,
+      "right": 636,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 111,
+      "bottom": 1516,
+      "right": 636,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "(CO.",
+      "left": 201,
+      "bottom": 1478,
+      "right": 512,
+      "top": 1509,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 201,
+      "bottom": 1478,
+      "right": 512,
+      "top": 1509,
+      "page": 0
+    },
+    {
+      "text": "113825-W)",
+      "left": 201,
+      "bottom": 1478,
+      "right": 512,
+      "top": 1509,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 130,
+      "bottom": 1440,
+      "right": 584,
+      "top": 1468,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 130,
+      "bottom": 1440,
+      "right": 584,
+      "top": 1468,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 130,
+      "bottom": 1440,
+      "right": 584,
+      "top": 1468,
+      "page": 0
+    },
+    {
+      "text": "001492992000)",
+      "left": 130,
+      "bottom": 1440,
+      "right": 584,
+      "top": 1468,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 58,
+      "bottom": 1399,
+      "right": 657,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "8,",
+      "left": 58,
+      "bottom": 1399,
+      "right": 657,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 58,
+      "bottom": 1399,
+      "right": 657,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "7/118B,",
+      "left": 58,
+      "bottom": 1399,
+      "right": 657,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "DESA",
+      "left": 58,
+      "bottom": 1399,
+      "right": 657,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "TUN",
+      "left": 58,
+      "bottom": 1399,
+      "right": 657,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "RAZAK",
+      "left": 58,
+      "bottom": 1399,
+      "right": 657,
+      "top": 1430,
+      "page": 0
+    },
+    {
+      "text": "56000",
+      "left": 110,
+      "bottom": 1359,
+      "right": 602,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 110,
+      "bottom": 1359,
+      "right": 602,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR,",
+      "left": 110,
+      "bottom": 1359,
+      "right": 602,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "MALAYSIA",
+      "left": 110,
+      "bottom": 1359,
+      "right": 602,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "AEON",
+      "left": 236,
+      "bottom": 1322,
+      "right": 481,
+      "top": 1351,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 236,
+      "bottom": 1322,
+      "right": 481,
+      "top": 1351,
+      "page": 0
+    },
+    {
+      "text": "ALAM",
+      "left": 236,
+      "bottom": 1322,
+      "right": 481,
+      "top": 1351,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 217,
+      "bottom": 1284,
+      "right": 515,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 217,
+      "bottom": 1284,
+      "right": 515,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": "03-55235214",
+      "left": 217,
+      "bottom": 1284,
+      "right": 515,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": "06/03/18",
+      "left": 43,
+      "bottom": 1202,
+      "right": 286,
+      "top": 1233,
+      "page": 0
+    },
+    {
+      "text": "18:04",
+      "left": 43,
+      "bottom": 1202,
+      "right": 286,
+      "top": 1233,
+      "page": 0
+    },
+    {
+      "text": "SUPERVISOR",
+      "left": 41,
+      "bottom": 1164,
+      "right": 216,
+      "top": 1192,
+      "page": 0
+    },
+    {
+      "text": "SLIP",
+      "left": 340,
+      "bottom": 1206,
+      "right": 689,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 340,
+      "bottom": 1206,
+      "right": 689,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "8010180431",
+      "left": 340,
+      "bottom": 1206,
+      "right": 689,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "TRANS:",
+      "left": 392,
+      "bottom": 1165,
+      "right": 623,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "196798",
+      "left": 392,
+      "bottom": 1165,
+      "right": 623,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "MEMBER",
+      "left": 76,
+      "bottom": 1085,
+      "right": 587,
+      "top": 1118,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 76,
+      "bottom": 1085,
+      "right": 587,
+      "top": 1118,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 76,
+      "bottom": 1085,
+      "right": 587,
+      "top": 1118,
+      "page": 0
+    },
+    {
+      "text": "1001016668849",
+      "left": 76,
+      "bottom": 1085,
+      "right": 587,
+      "top": 1118,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 127,
+      "bottom": 1045,
+      "right": 497,
+      "top": 1078,
+      "page": 0
+    },
+    {
+      "text": "EXPIRY:",
+      "left": 127,
+      "bottom": 1045,
+      "right": 497,
+      "top": 1078,
+      "page": 0
+    },
+    {
+      "text": "31/05/18",
+      "left": 127,
+      "bottom": 1045,
+      "right": 497,
+      "top": 1078,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 42,
+      "bottom": 968,
+      "right": 233,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 535,
+      "bottom": 973,
+      "right": 635,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "IC&LICENSE",
+      "left": 45,
+      "bottom": 891,
+      "right": 375,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "HOL",
+      "left": 45,
+      "bottom": 891,
+      "right": 375,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "3552",
+      "left": 45,
+      "bottom": 891,
+      "right": 375,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "30PC",
+      "left": 95,
+      "bottom": 853,
+      "right": 287,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 95,
+      "bottom": 853,
+      "right": 287,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "0.45",
+      "left": 95,
+      "bottom": 853,
+      "right": 287,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "MEMBER",
+      "left": 58,
+      "bottom": 811,
+      "right": 321,
+      "top": 842,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 58,
+      "bottom": 811,
+      "right": 321,
+      "top": 842,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 42,
+      "bottom": 737,
+      "right": 412,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 42,
+      "bottom": 737,
+      "right": 412,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "INCL.",
+      "left": 42,
+      "bottom": 737,
+      "right": 412,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 42,
+      "bottom": 737,
+      "right": 412,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 42,
+      "bottom": 737,
+      "right": 412,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 43,
+      "bottom": 696,
+      "right": 111,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": "13.50",
+      "left": 570,
+      "bottom": 857,
+      "right": 694,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "T",
+      "left": 570,
+      "bottom": 857,
+      "right": 694,
+      "top": 884,
+      "page": 0
+    },
+    {
+      "text": "-1.35",
+      "left": 570,
+      "bottom": 816,
+      "right": 658,
+      "top": 845,
+      "page": 0
+    },
+    {
+      "text": "12.15",
+      "left": 572,
+      "bottom": 737,
+      "right": 658,
+      "top": 768,
+      "page": 0
+    },
+    {
+      "text": "-12.15",
+      "left": 553,
+      "bottom": 700,
+      "right": 659,
+      "top": 729,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 45,
+      "bottom": 618,
+      "right": 215,
+      "top": 646,
+      "page": 0
+    },
+    {
+      "text": "COUNT",
+      "left": 45,
+      "bottom": 618,
+      "right": 215,
+      "top": 646,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 40,
+      "bottom": 579,
+      "right": 235,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 40,
+      "bottom": 579,
+      "right": 235,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "T",
+      "left": 40,
+      "bottom": 537,
+      "right": 149,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 40,
+      "bottom": 537,
+      "right": 149,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 40,
+      "bottom": 537,
+      "right": 149,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 272,
+      "bottom": 580,
+      "right": 461,
+      "top": 611,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 272,
+      "bottom": 580,
+      "right": 461,
+      "top": 611,
+      "page": 0
+    },
+    {
+      "text": "11.46",
+      "left": 379,
+      "bottom": 542,
+      "right": 463,
+      "top": 571,
+      "page": 0
+    },
+    {
+      "text": "30",
+      "left": 624,
+      "bottom": 624,
+      "right": 657,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 516,
+      "bottom": 584,
+      "right": 654,
+      "top": 614,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 516,
+      "bottom": 584,
+      "right": 654,
+      "top": 614,
+      "page": 0
+    },
+    {
+      "text": "0.69",
+      "left": 590,
+      "bottom": 543,
+      "right": 659,
+      "top": 570,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 41,
+      "bottom": 459,
+      "right": 268,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "SAVINGS",
+      "left": 41,
+      "bottom": 459,
+      "right": 268,
+      "top": 490,
+      "page": 0
+    },
+    {
+      "text": "-1.35",
+      "left": 571,
+      "bottom": 463,
+      "right": 656,
+      "top": 494,
+      "page": 0
+    },
+    {
+      "text": "BE",
+      "left": 147,
+      "bottom": 382,
+      "right": 572,
+      "top": 414,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 147,
+      "bottom": 382,
+      "right": 572,
+      "top": 414,
+      "page": 0
+    },
+    {
+      "text": "POPULAR",
+      "left": 147,
+      "bottom": 382,
+      "right": 572,
+      "top": 414,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 147,
+      "bottom": 382,
+      "right": 572,
+      "top": 414,
+      "page": 0
+    },
+    {
+      "text": "MEMBER",
+      "left": 147,
+      "bottom": 382,
+      "right": 572,
+      "top": 414,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 128,
+      "bottom": 343,
+      "right": 607,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "ENJOY",
+      "left": 128,
+      "bottom": 343,
+      "right": 607,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "SPECIAL",
+      "left": 128,
+      "bottom": 343,
+      "right": 607,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNTS",
+      "left": 128,
+      "bottom": 343,
+      "right": 607,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 110,
+      "bottom": 303,
+      "right": 616,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 110,
+      "bottom": 303,
+      "right": 616,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 110,
+      "bottom": 303,
+      "right": 616,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 110,
+      "bottom": 303,
+      "right": 616,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 110,
+      "bottom": 303,
+      "right": 616,
+      "top": 334,
+      "page": 0
+    },
+    {
+      "text": "WWW.POPULAR.COM.MY",
+      "left": 198,
+      "bottom": 262,
+      "right": 518,
+      "top": 292,
+      "page": 0
+    },
+    {
+      "text": "BUY",
+      "left": 145,
+      "bottom": 221,
+      "right": 571,
+      "top": 257,
+      "page": 0
+    },
+    {
+      "text": "CHINESE",
+      "left": 145,
+      "bottom": 221,
+      "right": 571,
+      "top": 257,
+      "page": 0
+    },
+    {
+      "text": "BOOKS",
+      "left": 145,
+      "bottom": 221,
+      "right": 571,
+      "top": 257,
+      "page": 0
+    },
+    {
+      "text": "ONLINE",
+      "left": 145,
+      "bottom": 221,
+      "right": 571,
+      "top": 257,
+      "page": 0
+    },
+    {
+      "text": "WWW.POPULARONLINE.COM.MY",
+      "left": 141,
+      "bottom": 182,
+      "right": 573,
+      "top": 215,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "image_path": "train/X51006328920.jpg",
+  "text": "B & BEST RESTAURANT (001610235-P) GST NO. : 001800839168 NO. AN SS4C/5,PETALING JAYA ANGOR DARUL EHSAN : 012-2060 778 **TAX INVOICE** BILL NO: 00127408 / POS01 BIZDATE: 20/03/2017 CASHIER: MANAGER PRINTED: 20/03/2017 11:12:35 AM RM 2 FISHBALL NOODLE @7.00 14.00 2 SUB TOTAL 14.00 GST 6% 0.84 ROUNDING ADJ 0.01 NET TOTAL 14.85 CASH 14.85 CHANGE 0.00 THANK YOU...PLEASE COME AGAIN... HTTPS://M.FACEBOOK.COM/B-BEST-RESTAURANT ALL ITEM WILL BE CHARGES GST",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "B",
+      "left": 107,
+      "bottom": 1152,
+      "right": 645,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 107,
+      "bottom": 1152,
+      "right": 645,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "BEST",
+      "left": 107,
+      "bottom": 1152,
+      "right": 645,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANT",
+      "left": 107,
+      "bottom": 1152,
+      "right": 645,
+      "top": 1181,
+      "page": 0
+    },
+    {
+      "text": "(001610235-P)",
+      "left": 266,
+      "bottom": 1114,
+      "right": 447,
+      "top": 1147,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 209,
+      "bottom": 1080,
+      "right": 521,
+      "top": 1109,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 209,
+      "bottom": 1080,
+      "right": 521,
+      "top": 1109,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 209,
+      "bottom": 1080,
+      "right": 521,
+      "top": 1109,
+      "page": 0
+    },
+    {
+      "text": "001800839168",
+      "left": 209,
+      "bottom": 1080,
+      "right": 521,
+      "top": 1109,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 137,
+      "bottom": 1047,
+      "right": 180,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "AN",
+      "left": 264,
+      "bottom": 1047,
+      "right": 593,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "SS4C/5,PETALING",
+      "left": 264,
+      "bottom": 1047,
+      "right": 593,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 264,
+      "bottom": 1047,
+      "right": 593,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "ANGOR",
+      "left": 261,
+      "bottom": 1011,
+      "right": 508,
+      "top": 1042,
+      "page": 0
+    },
+    {
+      "text": "DARUL",
+      "left": 261,
+      "bottom": 1011,
+      "right": 508,
+      "top": 1042,
+      "page": 0
+    },
+    {
+      "text": "EHSAN",
+      "left": 261,
+      "bottom": 1011,
+      "right": 508,
+      "top": 1042,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 297,
+      "bottom": 976,
+      "right": 493,
+      "top": 1004,
+      "page": 0
+    },
+    {
+      "text": "012-2060",
+      "left": 297,
+      "bottom": 976,
+      "right": 493,
+      "top": 1004,
+      "page": 0
+    },
+    {
+      "text": "778",
+      "left": 297,
+      "bottom": 976,
+      "right": 493,
+      "top": 1004,
+      "page": 0
+    },
+    {
+      "text": "**TAX",
+      "left": 255,
+      "bottom": 941,
+      "right": 467,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "INVOICE**",
+      "left": 255,
+      "bottom": 941,
+      "right": 467,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 24,
+      "bottom": 871,
+      "right": 376,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 24,
+      "bottom": 871,
+      "right": 376,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "00127408",
+      "left": 24,
+      "bottom": 871,
+      "right": 376,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 24,
+      "bottom": 871,
+      "right": 376,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "POS01",
+      "left": 24,
+      "bottom": 871,
+      "right": 376,
+      "top": 899,
+      "page": 0
+    },
+    {
+      "text": "BIZDATE:",
+      "left": 24,
+      "bottom": 834,
+      "right": 293,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "20/03/2017",
+      "left": 24,
+      "bottom": 834,
+      "right": 293,
+      "top": 870,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 26,
+      "bottom": 800,
+      "right": 252,
+      "top": 830,
+      "page": 0
+    },
+    {
+      "text": "MANAGER",
+      "left": 26,
+      "bottom": 800,
+      "right": 252,
+      "top": 830,
+      "page": 0
+    },
+    {
+      "text": "PRINTED:",
+      "left": 22,
+      "bottom": 764,
+      "right": 467,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "20/03/2017",
+      "left": 22,
+      "bottom": 764,
+      "right": 467,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "11:12:35",
+      "left": 22,
+      "bottom": 764,
+      "right": 467,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "AM",
+      "left": 22,
+      "bottom": 764,
+      "right": 467,
+      "top": 797,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 673,
+      "bottom": 766,
+      "right": 709,
+      "top": 796,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 24,
+      "bottom": 694,
+      "right": 42,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "FISHBALL",
+      "left": 166,
+      "bottom": 694,
+      "right": 466,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "NOODLE",
+      "left": 166,
+      "bottom": 694,
+      "right": 466,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "@7.00",
+      "left": 166,
+      "bottom": 694,
+      "right": 466,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "14.00",
+      "left": 634,
+      "bottom": 695,
+      "right": 706,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 24,
+      "bottom": 628,
+      "right": 43,
+      "top": 658,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 68,
+      "bottom": 628,
+      "right": 195,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 68,
+      "bottom": 628,
+      "right": 195,
+      "top": 656,
+      "page": 0
+    },
+    {
+      "text": "14.00",
+      "left": 636,
+      "bottom": 629,
+      "right": 704,
+      "top": 655,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 68,
+      "bottom": 591,
+      "right": 155,
+      "top": 620,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 68,
+      "bottom": 591,
+      "right": 155,
+      "top": 620,
+      "page": 0
+    },
+    {
+      "text": "0.84",
+      "left": 647,
+      "bottom": 593,
+      "right": 703,
+      "top": 619,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 69,
+      "bottom": 555,
+      "right": 237,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 69,
+      "bottom": 555,
+      "right": 237,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "0.01",
+      "left": 647,
+      "bottom": 556,
+      "right": 701,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "NET",
+      "left": 70,
+      "bottom": 464,
+      "right": 192,
+      "top": 493,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 70,
+      "bottom": 464,
+      "right": 192,
+      "top": 493,
+      "page": 0
+    },
+    {
+      "text": "14.85",
+      "left": 636,
+      "bottom": 465,
+      "right": 704,
+      "top": 513,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 69,
+      "bottom": 429,
+      "right": 124,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "14.85",
+      "left": 638,
+      "bottom": 433,
+      "right": 706,
+      "top": 459,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 69,
+      "bottom": 371,
+      "right": 154,
+      "top": 400,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 648,
+      "bottom": 375,
+      "right": 705,
+      "top": 422,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 139,
+      "bottom": 271,
+      "right": 590,
+      "top": 300,
+      "page": 0
+    },
+    {
+      "text": "YOU...PLEASE",
+      "left": 139,
+      "bottom": 271,
+      "right": 590,
+      "top": 300,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 139,
+      "bottom": 271,
+      "right": 590,
+      "top": 300,
+      "page": 0
+    },
+    {
+      "text": "AGAIN...",
+      "left": 139,
+      "bottom": 271,
+      "right": 590,
+      "top": 300,
+      "page": 0
+    },
+    {
+      "text": "HTTPS://M.FACEBOOK.COM/B-BEST-RESTAURANT",
+      "left": 78,
+      "bottom": 236,
+      "right": 648,
+      "top": 266,
+      "page": 0
+    },
+    {
+      "text": "ALL",
+      "left": 168,
+      "bottom": 201,
+      "right": 565,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 168,
+      "bottom": 201,
+      "right": 565,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "WILL",
+      "left": 168,
+      "bottom": 201,
+      "right": 565,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "BE",
+      "left": 168,
+      "bottom": 201,
+      "right": 565,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "CHARGES",
+      "left": 168,
+      "bottom": 201,
+      "right": 565,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 168,
+      "bottom": 201,
+      "right": 565,
+      "top": 229,
+      "page": 0
+    }
+  ]
+}

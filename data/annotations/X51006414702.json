@@ -1,0 +1,808 @@
+{
+  "image_path": "data/test/X51006414702.jpg",
+  "text": "TRIPLE SIX POINT ENTERPRISE 666 NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY TEL:016-7574666 RECEIPT NO: REC-0016614 DATE: 23-04-2018 06:29:01 PM PAYMENT TYPE: CASH RECEIPT (RECEIPT NO.: REC-0016614) QTY ITEM PRICE TOTAL 24 4.30 96.00 X JAPAN GREEN TEA 580ML (DISC: 7.2000) 1X HWA TAI LUXURY 3.90 3.90 COKLAT CREAM 1X HWA TAI LUXURY 3.90 3.90 PEANUTS CRACKER 2X HWA TAI LUXURY 3.90 7.80 LEMON CREAM 1X BENTO SWEET 12.90 12.90 SPICY 1X 30.90 30.90 20BARS 1X YEOS SOYA 1L 2.50 2.50 DISCOUNT 7.20 TOTAL AMOUNT 157.90 TENDERED 160.00 CHANGE 2 10 (RM) (RM) HEY SONG TANGO ALMONDS",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TRIPLE",
+      "left": 1898,
+      "bottom": 5428,
+      "right": 3016,
+      "top": 5527,
+      "page": 0
+    },
+    {
+      "text": "SIX",
+      "left": 1898,
+      "bottom": 5428,
+      "right": 3016,
+      "top": 5527,
+      "page": 0
+    },
+    {
+      "text": "POINT",
+      "left": 1898,
+      "bottom": 5428,
+      "right": 3016,
+      "top": 5527,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 1898,
+      "bottom": 5428,
+      "right": 3016,
+      "top": 5527,
+      "page": 0
+    },
+    {
+      "text": "666",
+      "left": 1898,
+      "bottom": 5428,
+      "right": 3016,
+      "top": 5527,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "14&",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "16",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "4/3",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "BARU",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "JAY",
+      "left": 1640,
+      "bottom": 5344,
+      "right": 3246,
+      "top": 5434,
+      "page": 0
+    },
+    {
+      "text": "TEL:016-7574666",
+      "left": 2183,
+      "bottom": 5276,
+      "right": 2744,
+      "top": 5346,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 2125,
+      "bottom": 5193,
+      "right": 2802,
+      "top": 5265,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 2125,
+      "bottom": 5193,
+      "right": 2802,
+      "top": 5265,
+      "page": 0
+    },
+    {
+      "text": "REC-0016614",
+      "left": 2125,
+      "bottom": 5193,
+      "right": 2802,
+      "top": 5265,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 1999,
+      "bottom": 5121,
+      "right": 2932,
+      "top": 5195,
+      "page": 0
+    },
+    {
+      "text": "23-04-2018",
+      "left": 1999,
+      "bottom": 5121,
+      "right": 2932,
+      "top": 5195,
+      "page": 0
+    },
+    {
+      "text": "06:29:01",
+      "left": 1999,
+      "bottom": 5121,
+      "right": 2932,
+      "top": 5195,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 1999,
+      "bottom": 5121,
+      "right": 2932,
+      "top": 5195,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 2155,
+      "bottom": 5023,
+      "right": 2782,
+      "top": 5111,
+      "page": 0
+    },
+    {
+      "text": "TYPE:",
+      "left": 2155,
+      "bottom": 5023,
+      "right": 2782,
+      "top": 5111,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 2155,
+      "bottom": 5023,
+      "right": 2782,
+      "top": 5111,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 2305,
+      "bottom": 4913,
+      "right": 2635,
+      "top": 5015,
+      "page": 0
+    },
+    {
+      "text": "(RECEIPT",
+      "left": 2093,
+      "bottom": 4833,
+      "right": 2846,
+      "top": 4901,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 2093,
+      "bottom": 4833,
+      "right": 2846,
+      "top": 4901,
+      "page": 0
+    },
+    {
+      "text": "REC-0016614)",
+      "left": 2093,
+      "bottom": 4833,
+      "right": 2846,
+      "top": 4901,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1584,
+      "bottom": 4759,
+      "right": 1886,
+      "top": 4821,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1584,
+      "bottom": 4759,
+      "right": 1886,
+      "top": 4821,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 2492,
+      "bottom": 4777,
+      "right": 2672,
+      "top": 4837,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2772,
+      "bottom": 4781,
+      "right": 2970,
+      "top": 4835,
+      "page": 0
+    },
+    {
+      "text": "24",
+      "left": 1592,
+      "bottom": 4573,
+      "right": 1694,
+      "top": 4645,
+      "page": 0
+    },
+    {
+      "text": "4.30",
+      "left": 2498,
+      "bottom": 4585,
+      "right": 2662,
+      "top": 4659,
+      "page": 0
+    },
+    {
+      "text": "96.00",
+      "left": 2748,
+      "bottom": 4593,
+      "right": 2962,
+      "top": 4667,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 1588,
+      "bottom": 4480,
+      "right": 1640,
+      "top": 4536,
+      "page": 0
+    },
+    {
+      "text": "JAPAN",
+      "left": 1749,
+      "bottom": 4466,
+      "right": 2208,
+      "top": 4552,
+      "page": 0
+    },
+    {
+      "text": "GREEN",
+      "left": 1749,
+      "bottom": 4466,
+      "right": 2208,
+      "top": 4552,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 1747,
+      "bottom": 4391,
+      "right": 2138,
+      "top": 4461,
+      "page": 0
+    },
+    {
+      "text": "580ML",
+      "left": 1747,
+      "bottom": 4391,
+      "right": 2138,
+      "top": 4461,
+      "page": 0
+    },
+    {
+      "text": "(DISC:",
+      "left": 1745,
+      "bottom": 4262,
+      "right": 2274,
+      "top": 4362,
+      "page": 0
+    },
+    {
+      "text": "7.2000)",
+      "left": 1745,
+      "bottom": 4262,
+      "right": 2274,
+      "top": 4362,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1597,
+      "bottom": 4141,
+      "right": 1694,
+      "top": 4216,
+      "page": 0
+    },
+    {
+      "text": "HWA",
+      "left": 1753,
+      "bottom": 4145,
+      "right": 2322,
+      "top": 4230,
+      "page": 0
+    },
+    {
+      "text": "TAI",
+      "left": 1753,
+      "bottom": 4145,
+      "right": 2322,
+      "top": 4230,
+      "page": 0
+    },
+    {
+      "text": "LUXURY",
+      "left": 1753,
+      "bottom": 4145,
+      "right": 2322,
+      "top": 4230,
+      "page": 0
+    },
+    {
+      "text": "3.90",
+      "left": 2498,
+      "bottom": 4162,
+      "right": 2670,
+      "top": 4238,
+      "page": 0
+    },
+    {
+      "text": "3.90",
+      "left": 2792,
+      "bottom": 4168,
+      "right": 2964,
+      "top": 4243,
+      "page": 0
+    },
+    {
+      "text": "COKLAT",
+      "left": 1752,
+      "bottom": 4056,
+      "right": 2223,
+      "top": 4131,
+      "page": 0
+    },
+    {
+      "text": "CREAM",
+      "left": 1752,
+      "bottom": 4056,
+      "right": 2223,
+      "top": 4131,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1602,
+      "bottom": 3918,
+      "right": 1694,
+      "top": 3986,
+      "page": 0
+    },
+    {
+      "text": "HWA",
+      "left": 1754,
+      "bottom": 3917,
+      "right": 2321,
+      "top": 3996,
+      "page": 0
+    },
+    {
+      "text": "TAI",
+      "left": 1754,
+      "bottom": 3917,
+      "right": 2321,
+      "top": 3996,
+      "page": 0
+    },
+    {
+      "text": "LUXURY",
+      "left": 1754,
+      "bottom": 3917,
+      "right": 2321,
+      "top": 3996,
+      "page": 0
+    },
+    {
+      "text": "3.90",
+      "left": 2501,
+      "bottom": 3936,
+      "right": 2674,
+      "top": 4009,
+      "page": 0
+    },
+    {
+      "text": "3.90",
+      "left": 2798,
+      "bottom": 3938,
+      "right": 2964,
+      "top": 4012,
+      "page": 0
+    },
+    {
+      "text": "PEANUTS",
+      "left": 1752,
+      "bottom": 3812,
+      "right": 2053,
+      "top": 3905,
+      "page": 0
+    },
+    {
+      "text": "CRACKER",
+      "left": 1751,
+      "bottom": 3735,
+      "right": 2027,
+      "top": 3811,
+      "page": 0
+    },
+    {
+      "text": "2X",
+      "left": 1598,
+      "bottom": 3593,
+      "right": 1696,
+      "top": 3665,
+      "page": 0
+    },
+    {
+      "text": "HWA",
+      "left": 1754,
+      "bottom": 3591,
+      "right": 2331,
+      "top": 3676,
+      "page": 0
+    },
+    {
+      "text": "TAI",
+      "left": 1754,
+      "bottom": 3591,
+      "right": 2331,
+      "top": 3676,
+      "page": 0
+    },
+    {
+      "text": "LUXURY",
+      "left": 1754,
+      "bottom": 3591,
+      "right": 2331,
+      "top": 3676,
+      "page": 0
+    },
+    {
+      "text": "3.90",
+      "left": 2506,
+      "bottom": 3607,
+      "right": 2674,
+      "top": 3683,
+      "page": 0
+    },
+    {
+      "text": "7.80",
+      "left": 2800,
+      "bottom": 3617,
+      "right": 2964,
+      "top": 3687,
+      "page": 0
+    },
+    {
+      "text": "LEMON",
+      "left": 1756,
+      "bottom": 3500,
+      "right": 2237,
+      "top": 3575,
+      "page": 0
+    },
+    {
+      "text": "CREAM",
+      "left": 1756,
+      "bottom": 3500,
+      "right": 2237,
+      "top": 3575,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1602,
+      "bottom": 3361,
+      "right": 1698,
+      "top": 3433,
+      "page": 0
+    },
+    {
+      "text": "BENTO",
+      "left": 1755,
+      "bottom": 3369,
+      "right": 2228,
+      "top": 3447,
+      "page": 0
+    },
+    {
+      "text": "SWEET",
+      "left": 1755,
+      "bottom": 3369,
+      "right": 2228,
+      "top": 3447,
+      "page": 0
+    },
+    {
+      "text": "12.90",
+      "left": 2464,
+      "bottom": 3377,
+      "right": 2680,
+      "top": 3453,
+      "page": 0
+    },
+    {
+      "text": "12.90",
+      "left": 2758,
+      "bottom": 3383,
+      "right": 2976,
+      "top": 3455,
+      "page": 0
+    },
+    {
+      "text": "SPICY",
+      "left": 1761,
+      "bottom": 3253,
+      "right": 1967,
+      "top": 3347,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1608,
+      "bottom": 3132,
+      "right": 1700,
+      "top": 3204,
+      "page": 0
+    },
+    {
+      "text": "30.90",
+      "left": 2464,
+      "bottom": 3151,
+      "right": 2680,
+      "top": 3223,
+      "page": 0
+    },
+    {
+      "text": "30.90",
+      "left": 2758,
+      "bottom": 3153,
+      "right": 2972,
+      "top": 3233,
+      "page": 0
+    },
+    {
+      "text": "20BARS",
+      "left": 1759,
+      "bottom": 3042,
+      "right": 2025,
+      "top": 3120,
+      "page": 0
+    },
+    {
+      "text": "1X",
+      "left": 1608,
+      "bottom": 2906,
+      "right": 1704,
+      "top": 2974,
+      "page": 0
+    },
+    {
+      "text": "YEOS",
+      "left": 1753,
+      "bottom": 2900,
+      "right": 2268,
+      "top": 2990,
+      "page": 0
+    },
+    {
+      "text": "SOYA",
+      "left": 1753,
+      "bottom": 2900,
+      "right": 2268,
+      "top": 2990,
+      "page": 0
+    },
+    {
+      "text": "1L",
+      "left": 1753,
+      "bottom": 2900,
+      "right": 2268,
+      "top": 2990,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 2510,
+      "bottom": 2920,
+      "right": 2680,
+      "top": 2996,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 2804,
+      "bottom": 2922,
+      "right": 2976,
+      "top": 3002,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 1753,
+      "bottom": 2762,
+      "right": 2037,
+      "top": 2834,
+      "page": 0
+    },
+    {
+      "text": "7.20",
+      "left": 2840,
+      "bottom": 2784,
+      "right": 2982,
+      "top": 2850,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1755,
+      "bottom": 2644,
+      "right": 2264,
+      "top": 2720,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 1755,
+      "bottom": 2644,
+      "right": 2264,
+      "top": 2720,
+      "page": 0
+    },
+    {
+      "text": "157.90",
+      "left": 2718,
+      "bottom": 2660,
+      "right": 2978,
+      "top": 2734,
+      "page": 0
+    },
+    {
+      "text": "TENDERED",
+      "left": 1757,
+      "bottom": 2546,
+      "right": 2110,
+      "top": 2626,
+      "page": 0
+    },
+    {
+      "text": "160.00",
+      "left": 2716,
+      "bottom": 2562,
+      "right": 2980,
+      "top": 2634,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1759,
+      "bottom": 2432,
+      "right": 2057,
+      "top": 2518,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 2806,
+      "bottom": 2460,
+      "right": 2974,
+      "top": 2534,
+      "page": 0
+    },
+    {
+      "text": "10",
+      "left": 2806,
+      "bottom": 2460,
+      "right": 2974,
+      "top": 2534,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 2532,
+      "bottom": 4703,
+      "right": 2674,
+      "top": 4767,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 2830,
+      "bottom": 4705,
+      "right": 2962,
+      "top": 4767,
+      "page": 0
+    },
+    {
+      "text": "HEY",
+      "left": 1745,
+      "bottom": 4563,
+      "right": 2108,
+      "top": 4651,
+      "page": 0
+    },
+    {
+      "text": "SONG",
+      "left": 1745,
+      "bottom": 4563,
+      "right": 2108,
+      "top": 4651,
+      "page": 0
+    },
+    {
+      "text": "TANGO",
+      "left": 1755,
+      "bottom": 3121,
+      "right": 2342,
+      "top": 3217,
+      "page": 0
+    },
+    {
+      "text": "ALMONDS",
+      "left": 1755,
+      "bottom": 3121,
+      "right": 2342,
+      "top": 3217,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "image_path": "train/X51006619780.jpg",
+  "text": "YAM FRESH NO.145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR TEL: (603) 6243 5520 GST ID=001817907200 INVOICE: 001-9822 DATE: 2016-07-31 13:48:37 DINE IN 208 YAM FRESH SIGNATURE-C :1 :MILK 1 RM7.90 SUB-TOTAL 6% GST ROUNDING RM7.90 RM0.47 -RM0.02 GRAND TOTAL RM8.35 CASH CHANGE RM10.50 RM2.15 THANK YOU. PLEASE VISIT US AT:- FACEBOOK:-YAM FRESH 001-2016-07-31 13:48:51 LIJIE 001-9822 [1]",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "YAM",
+      "left": 347,
+      "bottom": 1496,
+      "right": 523,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": "FRESH",
+      "left": 347,
+      "bottom": 1496,
+      "right": 523,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": "NO.145G,",
+      "left": 152,
+      "bottom": 1449,
+      "right": 707,
+      "top": 1492,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 152,
+      "bottom": 1449,
+      "right": 707,
+      "top": 1492,
+      "page": 0
+    },
+    {
+      "text": "RIMBUNAN",
+      "left": 152,
+      "bottom": 1449,
+      "right": 707,
+      "top": 1492,
+      "page": 0
+    },
+    {
+      "text": "RAYA",
+      "left": 152,
+      "bottom": 1449,
+      "right": 707,
+      "top": 1492,
+      "page": 0
+    },
+    {
+      "text": "1,",
+      "left": 152,
+      "bottom": 1449,
+      "right": 707,
+      "top": 1492,
+      "page": 0
+    },
+    {
+      "text": "LAMAN",
+      "left": 227,
+      "bottom": 1401,
+      "right": 616,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "RIMBUNAN",
+      "left": 227,
+      "bottom": 1401,
+      "right": 616,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "KEPONG,",
+      "left": 227,
+      "bottom": 1401,
+      "right": 616,
+      "top": 1444,
+      "page": 0
+    },
+    {
+      "text": "52100",
+      "left": 259,
+      "bottom": 1358,
+      "right": 585,
+      "top": 1400,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 259,
+      "bottom": 1358,
+      "right": 585,
+      "top": 1400,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 259,
+      "bottom": 1358,
+      "right": 585,
+      "top": 1400,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 246,
+      "bottom": 1312,
+      "right": 604,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "(603)",
+      "left": 246,
+      "bottom": 1312,
+      "right": 604,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "6243",
+      "left": 246,
+      "bottom": 1312,
+      "right": 604,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "5520",
+      "left": 246,
+      "bottom": 1312,
+      "right": 604,
+      "top": 1355,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 263,
+      "bottom": 1269,
+      "right": 605,
+      "top": 1310,
+      "page": 0
+    },
+    {
+      "text": "ID=001817907200",
+      "left": 263,
+      "bottom": 1269,
+      "right": 605,
+      "top": 1310,
+      "page": 0
+    },
+    {
+      "text": "INVOICE:",
+      "left": 19,
+      "bottom": 1061,
+      "right": 461,
+      "top": 1142,
+      "page": 0
+    },
+    {
+      "text": "001-9822",
+      "left": 19,
+      "bottom": 1061,
+      "right": 461,
+      "top": 1142,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 13,
+      "bottom": 1020,
+      "right": 470,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "2016-07-31",
+      "left": 13,
+      "bottom": 1020,
+      "right": 470,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "13:48:37",
+      "left": 13,
+      "bottom": 1020,
+      "right": 470,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "DINE",
+      "left": 722,
+      "bottom": 1055,
+      "right": 851,
+      "top": 1102,
+      "page": 0
+    },
+    {
+      "text": "IN",
+      "left": 722,
+      "bottom": 1055,
+      "right": 851,
+      "top": 1102,
+      "page": 0
+    },
+    {
+      "text": "208",
+      "left": 16,
+      "bottom": 932,
+      "right": 461,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "YAM",
+      "left": 16,
+      "bottom": 932,
+      "right": 461,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "FRESH",
+      "left": 16,
+      "bottom": 932,
+      "right": 461,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "SIGNATURE-C",
+      "left": 16,
+      "bottom": 932,
+      "right": 461,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": ":1",
+      "left": 42,
+      "bottom": 890,
+      "right": 71,
+      "top": 924,
+      "page": 0
+    },
+    {
+      "text": ":MILK",
+      "left": 37,
+      "bottom": 842,
+      "right": 127,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 657,
+      "bottom": 934,
+      "right": 675,
+      "top": 968,
+      "page": 0
+    },
+    {
+      "text": "RM7.90",
+      "left": 741,
+      "bottom": 931,
+      "right": 851,
+      "top": 969,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 456,
+      "bottom": 757,
+      "right": 623,
+      "top": 793,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 508,
+      "bottom": 707,
+      "right": 624,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 508,
+      "bottom": 707,
+      "right": 624,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 475,
+      "bottom": 664,
+      "right": 621,
+      "top": 705,
+      "page": 0
+    },
+    {
+      "text": "RM7.90",
+      "left": 740,
+      "bottom": 753,
+      "right": 849,
+      "top": 791,
+      "page": 0
+    },
+    {
+      "text": "RM0.47",
+      "left": 740,
+      "bottom": 711,
+      "right": 850,
+      "top": 748,
+      "page": 0
+    },
+    {
+      "text": "-RM0.02",
+      "left": 723,
+      "bottom": 668,
+      "right": 852,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "GRAND",
+      "left": 418,
+      "bottom": 550,
+      "right": 630,
+      "top": 587,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 418,
+      "bottom": 550,
+      "right": 630,
+      "top": 587,
+      "page": 0
+    },
+    {
+      "text": "RM8.35",
+      "left": 671,
+      "bottom": 545,
+      "right": 849,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 549,
+      "bottom": 422,
+      "right": 628,
+      "top": 459,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 511,
+      "bottom": 372,
+      "right": 621,
+      "top": 415,
+      "page": 0
+    },
+    {
+      "text": "RM10.50",
+      "left": 723,
+      "bottom": 423,
+      "right": 850,
+      "top": 462,
+      "page": 0
+    },
+    {
+      "text": "RM2.15",
+      "left": 739,
+      "bottom": 374,
+      "right": 854,
+      "top": 414,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 337,
+      "bottom": 289,
+      "right": 511,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 337,
+      "bottom": 289,
+      "right": 511,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 245,
+      "bottom": 244,
+      "right": 604,
+      "top": 283,
+      "page": 0
+    },
+    {
+      "text": "VISIT",
+      "left": 245,
+      "bottom": 244,
+      "right": 604,
+      "top": 283,
+      "page": 0
+    },
+    {
+      "text": "US",
+      "left": 245,
+      "bottom": 244,
+      "right": 604,
+      "top": 283,
+      "page": 0
+    },
+    {
+      "text": "AT:-",
+      "left": 245,
+      "bottom": 244,
+      "right": 604,
+      "top": 283,
+      "page": 0
+    },
+    {
+      "text": "FACEBOOK:-YAM",
+      "left": 265,
+      "bottom": 199,
+      "right": 605,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "FRESH",
+      "left": 265,
+      "bottom": 199,
+      "right": 605,
+      "top": 237,
+      "page": 0
+    },
+    {
+      "text": "001-2016-07-31",
+      "left": 16,
+      "bottom": 119,
+      "right": 322,
+      "top": 151,
+      "page": 0
+    },
+    {
+      "text": "13:48:51",
+      "left": 16,
+      "bottom": 119,
+      "right": 322,
+      "top": 151,
+      "page": 0
+    },
+    {
+      "text": "LIJIE",
+      "left": 349,
+      "bottom": 120,
+      "right": 419,
+      "top": 150,
+      "page": 0
+    },
+    {
+      "text": "001-9822",
+      "left": 508,
+      "bottom": 117,
+      "right": 672,
+      "top": 150,
+      "page": 0
+    },
+    {
+      "text": "[1]",
+      "left": 508,
+      "bottom": 117,
+      "right": 672,
+      "top": 150,
+      "page": 0
+    }
+  ]
+}

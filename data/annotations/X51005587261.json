@@ -1,0 +1,920 @@
+{
+  "image_path": "data/test/X51005587261.jpg",
+  "text": "CHOP YEW LIAN COMPANY NO: 000200101-A LOT PT 5121, PER, KLANG, SEK, 27 40000 SHAH ALAM, SELANGOR SITE: 1164 TELEPHONE: 03-51911239 GST NO: 000840966144 PRE-AUTHORISATION PRE AUTH CODE A01A1490249339 11.54 LITRE PUMP #01 V-POWER 97 RM 30.00 A 2.600 TOTAL RM 30.00 CASH RM 30.00 6.00% GST A RM 1.70 TOTAL GROSS A RM 30.00 SHELL LOYALTY CARD 6018840117325593 POINTS WILL BE AWARDED FOR ANY ELIGIBLE PURCHASES. PAY YOUR FUEL WITH POINTS! CASHIER: JAMALUDDIN THIS IS NOT THE FINAL FISCAL RECEIPT DATE TIME NUM POS CNO SHIFT 23/03/2017 14:08 17542 01 DIESEL & PETROL RON95 GLVEN RELIEF UNDER SECTION 56(3)(B) GST ACT 2014 THANK YOU AND PLEASE COME AGAIN RM / LITRE 8994 160",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "CHOP",
+      "left": 84,
+      "bottom": 1562,
+      "right": 290,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "YEW",
+      "left": 84,
+      "bottom": 1562,
+      "right": 290,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "LIAN",
+      "left": 84,
+      "bottom": 1562,
+      "right": 290,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 82,
+      "bottom": 1522,
+      "right": 461,
+      "top": 1567,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 82,
+      "bottom": 1522,
+      "right": 461,
+      "top": 1567,
+      "page": 0
+    },
+    {
+      "text": "000200101-A",
+      "left": 82,
+      "bottom": 1522,
+      "right": 461,
+      "top": 1567,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 81,
+      "bottom": 1486,
+      "right": 587,
+      "top": 1534,
+      "page": 0
+    },
+    {
+      "text": "PT",
+      "left": 81,
+      "bottom": 1486,
+      "right": 587,
+      "top": 1534,
+      "page": 0
+    },
+    {
+      "text": "5121,",
+      "left": 81,
+      "bottom": 1486,
+      "right": 587,
+      "top": 1534,
+      "page": 0
+    },
+    {
+      "text": "PER,",
+      "left": 81,
+      "bottom": 1486,
+      "right": 587,
+      "top": 1534,
+      "page": 0
+    },
+    {
+      "text": "KLANG,",
+      "left": 81,
+      "bottom": 1486,
+      "right": 587,
+      "top": 1534,
+      "page": 0
+    },
+    {
+      "text": "SEK,",
+      "left": 81,
+      "bottom": 1486,
+      "right": 587,
+      "top": 1534,
+      "page": 0
+    },
+    {
+      "text": "27",
+      "left": 81,
+      "bottom": 1486,
+      "right": 587,
+      "top": 1534,
+      "page": 0
+    },
+    {
+      "text": "40000",
+      "left": 80,
+      "bottom": 1457,
+      "right": 474,
+      "top": 1502,
+      "page": 0
+    },
+    {
+      "text": "SHAH",
+      "left": 80,
+      "bottom": 1457,
+      "right": 474,
+      "top": 1502,
+      "page": 0
+    },
+    {
+      "text": "ALAM,",
+      "left": 80,
+      "bottom": 1457,
+      "right": 474,
+      "top": 1502,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 80,
+      "bottom": 1457,
+      "right": 474,
+      "top": 1502,
+      "page": 0
+    },
+    {
+      "text": "SITE:",
+      "left": 74,
+      "bottom": 1437,
+      "right": 255,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "1164",
+      "left": 74,
+      "bottom": 1437,
+      "right": 255,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "TELEPHONE:",
+      "left": 78,
+      "bottom": 1400,
+      "right": 441,
+      "top": 1439,
+      "page": 0
+    },
+    {
+      "text": "03-51911239",
+      "left": 78,
+      "bottom": 1400,
+      "right": 441,
+      "top": 1439,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 77,
+      "bottom": 1367,
+      "right": 409,
+      "top": 1406,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 77,
+      "bottom": 1367,
+      "right": 409,
+      "top": 1406,
+      "page": 0
+    },
+    {
+      "text": "000840966144",
+      "left": 77,
+      "bottom": 1367,
+      "right": 409,
+      "top": 1406,
+      "page": 0
+    },
+    {
+      "text": "PRE-AUTHORISATION",
+      "left": 198,
+      "bottom": 1300,
+      "right": 469,
+      "top": 1340,
+      "page": 0
+    },
+    {
+      "text": "PRE",
+      "left": 70,
+      "bottom": 1240,
+      "right": 513,
+      "top": 1282,
+      "page": 0
+    },
+    {
+      "text": "AUTH",
+      "left": 70,
+      "bottom": 1240,
+      "right": 513,
+      "top": 1282,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 70,
+      "bottom": 1240,
+      "right": 513,
+      "top": 1282,
+      "page": 0
+    },
+    {
+      "text": "A01A1490249339",
+      "left": 70,
+      "bottom": 1240,
+      "right": 513,
+      "top": 1282,
+      "page": 0
+    },
+    {
+      "text": "11.54",
+      "left": 133,
+      "bottom": 1180,
+      "right": 460,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 133,
+      "bottom": 1180,
+      "right": 460,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "PUMP",
+      "left": 133,
+      "bottom": 1180,
+      "right": 460,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "#01",
+      "left": 133,
+      "bottom": 1180,
+      "right": 460,
+      "top": 1218,
+      "page": 0
+    },
+    {
+      "text": "V-POWER",
+      "left": 66,
+      "bottom": 1155,
+      "right": 227,
+      "top": 1190,
+      "page": 0
+    },
+    {
+      "text": "97",
+      "left": 66,
+      "bottom": 1155,
+      "right": 227,
+      "top": 1190,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 459,
+      "bottom": 1148,
+      "right": 494,
+      "top": 1174,
+      "page": 0
+    },
+    {
+      "text": "30.00",
+      "left": 585,
+      "bottom": 1141,
+      "right": 697,
+      "top": 1171,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 585,
+      "bottom": 1141,
+      "right": 697,
+      "top": 1171,
+      "page": 0
+    },
+    {
+      "text": "2.600",
+      "left": 127,
+      "bottom": 1127,
+      "right": 210,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 62,
+      "bottom": 1066,
+      "right": 138,
+      "top": 1094,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 454,
+      "bottom": 1055,
+      "right": 491,
+      "top": 1084,
+      "page": 0
+    },
+    {
+      "text": "30.00",
+      "left": 582,
+      "bottom": 1053,
+      "right": 661,
+      "top": 1078,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 63,
+      "bottom": 1034,
+      "right": 128,
+      "top": 1063,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 454,
+      "bottom": 1025,
+      "right": 490,
+      "top": 1054,
+      "page": 0
+    },
+    {
+      "text": "30.00",
+      "left": 579,
+      "bottom": 1017,
+      "right": 659,
+      "top": 1050,
+      "page": 0
+    },
+    {
+      "text": "6.00%",
+      "left": 60,
+      "bottom": 972,
+      "right": 202,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 60,
+      "bottom": 972,
+      "right": 202,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 280,
+      "bottom": 969,
+      "right": 297,
+      "top": 994,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 452,
+      "bottom": 963,
+      "right": 486,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "1.70",
+      "left": 595,
+      "bottom": 959,
+      "right": 657,
+      "top": 985,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 60,
+      "bottom": 936,
+      "right": 232,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "GROSS",
+      "left": 60,
+      "bottom": 936,
+      "right": 232,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 279,
+      "bottom": 937,
+      "right": 295,
+      "top": 962,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 451,
+      "bottom": 930,
+      "right": 485,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "30.00",
+      "left": 574,
+      "bottom": 926,
+      "right": 657,
+      "top": 954,
+      "page": 0
+    },
+    {
+      "text": "SHELL",
+      "left": 55,
+      "bottom": 811,
+      "right": 337,
+      "top": 847,
+      "page": 0
+    },
+    {
+      "text": "LOYALTY",
+      "left": 55,
+      "bottom": 811,
+      "right": 337,
+      "top": 847,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 55,
+      "bottom": 811,
+      "right": 337,
+      "top": 847,
+      "page": 0
+    },
+    {
+      "text": "6018840117325593",
+      "left": 52,
+      "bottom": 783,
+      "right": 304,
+      "top": 818,
+      "page": 0
+    },
+    {
+      "text": "POINTS",
+      "left": 50,
+      "bottom": 678,
+      "right": 664,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": "WILL",
+      "left": 50,
+      "bottom": 678,
+      "right": 664,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": "BE",
+      "left": 50,
+      "bottom": 678,
+      "right": 664,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": "AWARDED",
+      "left": 50,
+      "bottom": 678,
+      "right": 664,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 50,
+      "bottom": 678,
+      "right": 664,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": "ANY",
+      "left": 50,
+      "bottom": 678,
+      "right": 664,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": "ELIGIBLE",
+      "left": 50,
+      "bottom": 678,
+      "right": 664,
+      "top": 725,
+      "page": 0
+    },
+    {
+      "text": "PURCHASES.",
+      "left": 48,
+      "bottom": 660,
+      "right": 202,
+      "top": 689,
+      "page": 0
+    },
+    {
+      "text": "PAY",
+      "left": 45,
+      "bottom": 589,
+      "right": 452,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "YOUR",
+      "left": 45,
+      "bottom": 589,
+      "right": 452,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "FUEL",
+      "left": 45,
+      "bottom": 589,
+      "right": 452,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "WITH",
+      "left": 45,
+      "bottom": 589,
+      "right": 452,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "POINTS!",
+      "left": 45,
+      "bottom": 589,
+      "right": 452,
+      "top": 633,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 43,
+      "bottom": 480,
+      "right": 166,
+      "top": 510,
+      "page": 0
+    },
+    {
+      "text": "JAMALUDDIN",
+      "left": 41,
+      "bottom": 447,
+      "right": 199,
+      "top": 480,
+      "page": 0
+    },
+    {
+      "text": "THIS",
+      "left": 39,
+      "bottom": 371,
+      "right": 605,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "IS",
+      "left": 39,
+      "bottom": 371,
+      "right": 605,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 39,
+      "bottom": 371,
+      "right": 605,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 39,
+      "bottom": 371,
+      "right": 605,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "FINAL",
+      "left": 39,
+      "bottom": 371,
+      "right": 605,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "FISCAL",
+      "left": 39,
+      "bottom": 371,
+      "right": 605,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 39,
+      "bottom": 371,
+      "right": 605,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 39,
+      "bottom": 330,
+      "right": 102,
+      "top": 357,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 179,
+      "bottom": 325,
+      "right": 242,
+      "top": 354,
+      "page": 0
+    },
+    {
+      "text": "NUM",
+      "left": 272,
+      "bottom": 321,
+      "right": 322,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 368,
+      "bottom": 316,
+      "right": 571,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "CNO",
+      "left": 368,
+      "bottom": 316,
+      "right": 571,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "SHIFT",
+      "left": 368,
+      "bottom": 316,
+      "right": 571,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "23/03/2017",
+      "left": 37,
+      "bottom": 296,
+      "right": 163,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "14:08",
+      "left": 182,
+      "bottom": 295,
+      "right": 256,
+      "top": 321,
+      "page": 0
+    },
+    {
+      "text": "17542",
+      "left": 274,
+      "bottom": 291,
+      "right": 351,
+      "top": 317,
+      "page": 0
+    },
+    {
+      "text": "01",
+      "left": 368,
+      "bottom": 289,
+      "right": 400,
+      "top": 315,
+      "page": 0
+    },
+    {
+      "text": "DIESEL",
+      "left": 35,
+      "bottom": 220,
+      "right": 571,
+      "top": 264,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 35,
+      "bottom": 220,
+      "right": 571,
+      "top": 264,
+      "page": 0
+    },
+    {
+      "text": "PETROL",
+      "left": 35,
+      "bottom": 220,
+      "right": 571,
+      "top": 264,
+      "page": 0
+    },
+    {
+      "text": "RON95",
+      "left": 35,
+      "bottom": 220,
+      "right": 571,
+      "top": 264,
+      "page": 0
+    },
+    {
+      "text": "GLVEN",
+      "left": 35,
+      "bottom": 220,
+      "right": 571,
+      "top": 264,
+      "page": 0
+    },
+    {
+      "text": "RELIEF",
+      "left": 35,
+      "bottom": 220,
+      "right": 571,
+      "top": 264,
+      "page": 0
+    },
+    {
+      "text": "UNDER",
+      "left": 34,
+      "bottom": 188,
+      "right": 585,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "SECTION",
+      "left": 34,
+      "bottom": 188,
+      "right": 585,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "56(3)(B)",
+      "left": 34,
+      "bottom": 188,
+      "right": 585,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 34,
+      "bottom": 188,
+      "right": 585,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "ACT",
+      "left": 34,
+      "bottom": 188,
+      "right": 585,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "2014",
+      "left": 34,
+      "bottom": 188,
+      "right": 585,
+      "top": 229,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 33,
+      "bottom": 125,
+      "right": 522,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 33,
+      "bottom": 125,
+      "right": 522,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 33,
+      "bottom": 125,
+      "right": 522,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 33,
+      "bottom": 125,
+      "right": 522,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 33,
+      "bottom": 125,
+      "right": 522,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 33,
+      "bottom": 125,
+      "right": 522,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 235,
+      "bottom": 1124,
+      "right": 271,
+      "top": 1151,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 301,
+      "bottom": 1118,
+      "right": 414,
+      "top": 1151,
+      "page": 0
+    },
+    {
+      "text": "LITRE",
+      "left": 301,
+      "bottom": 1118,
+      "right": 414,
+      "top": 1151,
+      "page": 0
+    },
+    {
+      "text": "8994",
+      "left": 414,
+      "bottom": 285,
+      "right": 479,
+      "top": 315,
+      "page": 0
+    },
+    {
+      "text": "160",
+      "left": 511,
+      "bottom": 284,
+      "right": 557,
+      "top": 310,
+      "page": 0
+    }
+  ]
+}

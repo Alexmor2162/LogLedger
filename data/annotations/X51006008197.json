@@ -1,0 +1,432 @@
+{
+  "image_path": "train/X51006008197.jpg",
+  "text": "RELAIS TOTAL OULMES AUTOROUTE RABAT MEKNES 15000 KHEMISSET TEL. : 05.22.95.66.66 LE 30/03/2018 A 12:36 V201855892CAISSIER 1, C DESIGNATION P.U. QTE TOTAL CAFE CREME 12.00 2 24.00 CAFE EXPRESSO 10.00 2 20.00 CHOCOLAT CHAUD 12.00 1 12.00 TOTAL FACTURE : 56.00 DH REGLE PAR ESPECE 56.00 DH ****MERCI DE VOTRE VISITE**** PAT:37993027/RC:209031/IF:40132774 ICE:000081241000051",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "RELAIS",
+      "left": 244,
+      "bottom": 572,
+      "right": 515,
+      "top": 600,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 244,
+      "bottom": 572,
+      "right": 515,
+      "top": 600,
+      "page": 0
+    },
+    {
+      "text": "OULMES",
+      "left": 244,
+      "bottom": 572,
+      "right": 515,
+      "top": 600,
+      "page": 0
+    },
+    {
+      "text": "AUTOROUTE",
+      "left": 222,
+      "bottom": 537,
+      "right": 535,
+      "top": 565,
+      "page": 0
+    },
+    {
+      "text": "RABAT",
+      "left": 222,
+      "bottom": 537,
+      "right": 535,
+      "top": 565,
+      "page": 0
+    },
+    {
+      "text": "MEKNES",
+      "left": 222,
+      "bottom": 537,
+      "right": 535,
+      "top": 565,
+      "page": 0
+    },
+    {
+      "text": "15000",
+      "left": 276,
+      "bottom": 505,
+      "right": 486,
+      "top": 534,
+      "page": 0
+    },
+    {
+      "text": "KHEMISSET",
+      "left": 276,
+      "bottom": 505,
+      "right": 486,
+      "top": 534,
+      "page": 0
+    },
+    {
+      "text": "TEL.",
+      "left": 228,
+      "bottom": 470,
+      "right": 529,
+      "top": 501,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 228,
+      "bottom": 470,
+      "right": 529,
+      "top": 501,
+      "page": 0
+    },
+    {
+      "text": "05.22.95.66.66",
+      "left": 228,
+      "bottom": 470,
+      "right": 529,
+      "top": 501,
+      "page": 0
+    },
+    {
+      "text": "LE",
+      "left": 38,
+      "bottom": 435,
+      "right": 679,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "30/03/2018",
+      "left": 38,
+      "bottom": 435,
+      "right": 679,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "A",
+      "left": 38,
+      "bottom": 435,
+      "right": 679,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "12:36",
+      "left": 38,
+      "bottom": 435,
+      "right": 679,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "V201855892CAISSIER",
+      "left": 38,
+      "bottom": 435,
+      "right": 679,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "1,",
+      "left": 38,
+      "bottom": 435,
+      "right": 679,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "C",
+      "left": 38,
+      "bottom": 435,
+      "right": 679,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "DESIGNATION",
+      "left": 51,
+      "bottom": 402,
+      "right": 212,
+      "top": 431,
+      "page": 0
+    },
+    {
+      "text": "P.U.",
+      "left": 404,
+      "bottom": 402,
+      "right": 463,
+      "top": 432,
+      "page": 0
+    },
+    {
+      "text": "QTE",
+      "left": 517,
+      "bottom": 400,
+      "right": 566,
+      "top": 431,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 630,
+      "bottom": 400,
+      "right": 706,
+      "top": 429,
+      "page": 0
+    },
+    {
+      "text": "CAFE",
+      "left": 37,
+      "bottom": 369,
+      "right": 180,
+      "top": 397,
+      "page": 0
+    },
+    {
+      "text": "CREME",
+      "left": 37,
+      "bottom": 369,
+      "right": 180,
+      "top": 397,
+      "page": 0
+    },
+    {
+      "text": "12.00",
+      "left": 394,
+      "bottom": 368,
+      "right": 462,
+      "top": 396,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 533,
+      "bottom": 368,
+      "right": 551,
+      "top": 396,
+      "page": 0
+    },
+    {
+      "text": "24.00",
+      "left": 617,
+      "bottom": 367,
+      "right": 690,
+      "top": 397,
+      "page": 0
+    },
+    {
+      "text": "CAFE",
+      "left": 36,
+      "bottom": 336,
+      "right": 223,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "EXPRESSO",
+      "left": 36,
+      "bottom": 336,
+      "right": 223,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 393,
+      "bottom": 335,
+      "right": 463,
+      "top": 364,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 528,
+      "bottom": 334,
+      "right": 551,
+      "top": 363,
+      "page": 0
+    },
+    {
+      "text": "20.00",
+      "left": 617,
+      "bottom": 333,
+      "right": 691,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "CHOCOLAT",
+      "left": 38,
+      "bottom": 302,
+      "right": 239,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "CHAUD",
+      "left": 38,
+      "bottom": 302,
+      "right": 239,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "12.00",
+      "left": 393,
+      "bottom": 301,
+      "right": 463,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 535,
+      "bottom": 302,
+      "right": 545,
+      "top": 332,
+      "page": 0
+    },
+    {
+      "text": "12.00",
+      "left": 622,
+      "bottom": 300,
+      "right": 693,
+      "top": 329,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 38,
+      "bottom": 264,
+      "right": 718,
+      "top": 297,
+      "page": 0
+    },
+    {
+      "text": "FACTURE",
+      "left": 38,
+      "bottom": 264,
+      "right": 718,
+      "top": 297,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 38,
+      "bottom": 264,
+      "right": 718,
+      "top": 297,
+      "page": 0
+    },
+    {
+      "text": "56.00",
+      "left": 38,
+      "bottom": 264,
+      "right": 718,
+      "top": 297,
+      "page": 0
+    },
+    {
+      "text": "DH",
+      "left": 38,
+      "bottom": 264,
+      "right": 718,
+      "top": 297,
+      "page": 0
+    },
+    {
+      "text": "REGLE",
+      "left": 95,
+      "bottom": 233,
+      "right": 323,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "PAR",
+      "left": 95,
+      "bottom": 233,
+      "right": 323,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "ESPECE",
+      "left": 95,
+      "bottom": 233,
+      "right": 323,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "56.00",
+      "left": 547,
+      "bottom": 231,
+      "right": 663,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "DH",
+      "left": 547,
+      "bottom": 231,
+      "right": 663,
+      "top": 263,
+      "page": 0
+    },
+    {
+      "text": "****MERCI",
+      "left": 171,
+      "bottom": 176,
+      "right": 586,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "DE",
+      "left": 171,
+      "bottom": 176,
+      "right": 586,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "VOTRE",
+      "left": 171,
+      "bottom": 176,
+      "right": 586,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "VISITE****",
+      "left": 171,
+      "bottom": 176,
+      "right": 586,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "PAT:37993027/RC:209031/IF:40132774",
+      "left": 135,
+      "bottom": 117,
+      "right": 619,
+      "top": 172,
+      "page": 0
+    },
+    {
+      "text": "ICE:000081241000051",
+      "left": 109,
+      "bottom": 83,
+      "right": 640,
+      "top": 118,
+      "page": 0
+    }
+  ]
+}

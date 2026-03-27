@@ -1,0 +1,864 @@
+{
+  "image_path": "train/X51005337872.jpg",
+  "text": "SYL ROASTED DELIGHTS SDN. BHD. 1227039 75, JALAN SS 22/19, DAMANSARA JAYA, 47400 PJ, TEL : 03-7731 8169 GST ID : 002046390272 DOC NO. : SO00022185 TABLE A10 CASHIER USER DATE: 06/03/2018 SALESPERSON: TIME: 12:06:00 DESCRIPTION QTY PRICE AMOUNT (T02) BRAISED PORK 2.0 7.00 14.00 RICE WITH PEANUT T PORK - 1.0 12.00 12.00 SMALL (V02) SOUR & SPICY 1.0 12.00 12.00 MUSTARD (B03) JASMINE GREEN 2.0 2.30 4.60 TEA(HOT) (R05) ROAST PORK + 1.0 11.90 11.90 ROAST CHICKEN RICE TOTAL QTY: 7 51.42 TOTAL SALES (EXCLUDING GST) : 51.42 DISCOUNT : 0.00 TOTAL GST : 3.08 ROUNDING : 0.00 TOTAL SALES (INCLUSIVE OF GST) 54.50 (",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SYL",
+      "left": 63,
+      "bottom": 886,
+      "right": 553,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "ROASTED",
+      "left": 63,
+      "bottom": 886,
+      "right": 553,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "DELIGHTS",
+      "left": 63,
+      "bottom": 886,
+      "right": 553,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "SDN.",
+      "left": 63,
+      "bottom": 886,
+      "right": 553,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "BHD.",
+      "left": 63,
+      "bottom": 886,
+      "right": 553,
+      "top": 915,
+      "page": 0
+    },
+    {
+      "text": "1227039",
+      "left": 246,
+      "bottom": 853,
+      "right": 345,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "75,",
+      "left": 74,
+      "bottom": 823,
+      "right": 541,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 74,
+      "bottom": 823,
+      "right": 541,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "SS",
+      "left": 74,
+      "bottom": 823,
+      "right": 541,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "22/19,",
+      "left": 74,
+      "bottom": 823,
+      "right": 541,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA",
+      "left": 74,
+      "bottom": 823,
+      "right": 541,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 74,
+      "bottom": 823,
+      "right": 541,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "47400",
+      "left": 74,
+      "bottom": 823,
+      "right": 541,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "PJ,",
+      "left": 74,
+      "bottom": 823,
+      "right": 541,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 196,
+      "bottom": 796,
+      "right": 417,
+      "top": 820,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 196,
+      "bottom": 796,
+      "right": 417,
+      "top": 820,
+      "page": 0
+    },
+    {
+      "text": "03-7731",
+      "left": 196,
+      "bottom": 796,
+      "right": 417,
+      "top": 820,
+      "page": 0
+    },
+    {
+      "text": "8169",
+      "left": 196,
+      "bottom": 796,
+      "right": 417,
+      "top": 820,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 183,
+      "bottom": 758,
+      "right": 432,
+      "top": 781,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 183,
+      "bottom": 758,
+      "right": 432,
+      "top": 781,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 183,
+      "bottom": 758,
+      "right": 432,
+      "top": 781,
+      "page": 0
+    },
+    {
+      "text": "002046390272",
+      "left": 183,
+      "bottom": 758,
+      "right": 432,
+      "top": 781,
+      "page": 0
+    },
+    {
+      "text": "DOC",
+      "left": 30,
+      "bottom": 712,
+      "right": 135,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 30,
+      "bottom": 712,
+      "right": 135,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 30,
+      "bottom": 712,
+      "right": 135,
+      "top": 735,
+      "page": 0
+    },
+    {
+      "text": "SO00022185",
+      "left": 157,
+      "bottom": 711,
+      "right": 303,
+      "top": 733,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 362,
+      "bottom": 708,
+      "right": 444,
+      "top": 730,
+      "page": 0
+    },
+    {
+      "text": "A10",
+      "left": 472,
+      "bottom": 705,
+      "right": 518,
+      "top": 728,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 29,
+      "bottom": 678,
+      "right": 116,
+      "top": 701,
+      "page": 0
+    },
+    {
+      "text": "USER",
+      "left": 157,
+      "bottom": 678,
+      "right": 227,
+      "top": 699,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 364,
+      "bottom": 674,
+      "right": 423,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "06/03/2018",
+      "left": 460,
+      "bottom": 673,
+      "right": 587,
+      "top": 694,
+      "page": 0
+    },
+    {
+      "text": "SALESPERSON:",
+      "left": 30,
+      "bottom": 642,
+      "right": 175,
+      "top": 669,
+      "page": 0
+    },
+    {
+      "text": "TIME:",
+      "left": 363,
+      "bottom": 643,
+      "right": 424,
+      "top": 666,
+      "page": 0
+    },
+    {
+      "text": "12:06:00",
+      "left": 461,
+      "bottom": 641,
+      "right": 559,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 29,
+      "bottom": 590,
+      "right": 157,
+      "top": 616,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 336,
+      "bottom": 588,
+      "right": 374,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 418,
+      "bottom": 589,
+      "right": 475,
+      "top": 611,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 492,
+      "bottom": 586,
+      "right": 581,
+      "top": 611,
+      "page": 0
+    },
+    {
+      "text": "(T02)",
+      "left": 27,
+      "bottom": 562,
+      "right": 259,
+      "top": 586,
+      "page": 0
+    },
+    {
+      "text": "BRAISED",
+      "left": 27,
+      "bottom": 562,
+      "right": 259,
+      "top": 586,
+      "page": 0
+    },
+    {
+      "text": "PORK",
+      "left": 27,
+      "bottom": 562,
+      "right": 259,
+      "top": 586,
+      "page": 0
+    },
+    {
+      "text": "2.0",
+      "left": 337,
+      "bottom": 560,
+      "right": 371,
+      "top": 581,
+      "page": 0
+    },
+    {
+      "text": "7.00",
+      "left": 428,
+      "bottom": 560,
+      "right": 475,
+      "top": 581,
+      "page": 0
+    },
+    {
+      "text": "14.00",
+      "left": 523,
+      "bottom": 558,
+      "right": 580,
+      "top": 579,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 29,
+      "bottom": 537,
+      "right": 246,
+      "top": 561,
+      "page": 0
+    },
+    {
+      "text": "WITH",
+      "left": 29,
+      "bottom": 537,
+      "right": 246,
+      "top": 561,
+      "page": 0
+    },
+    {
+      "text": "PEANUT",
+      "left": 29,
+      "bottom": 537,
+      "right": 246,
+      "top": 561,
+      "page": 0
+    },
+    {
+      "text": "T",
+      "left": 154,
+      "bottom": 503,
+      "right": 254,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "PORK",
+      "left": 154,
+      "bottom": 503,
+      "right": 254,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 154,
+      "bottom": 503,
+      "right": 254,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "1.0",
+      "left": 337,
+      "bottom": 502,
+      "right": 371,
+      "top": 523,
+      "page": 0
+    },
+    {
+      "text": "12.00",
+      "left": 418,
+      "bottom": 501,
+      "right": 476,
+      "top": 521,
+      "page": 0
+    },
+    {
+      "text": "12.00",
+      "left": 525,
+      "bottom": 499,
+      "right": 580,
+      "top": 520,
+      "page": 0
+    },
+    {
+      "text": "SMALL",
+      "left": 29,
+      "bottom": 480,
+      "right": 102,
+      "top": 501,
+      "page": 0
+    },
+    {
+      "text": "(V02)",
+      "left": 27,
+      "bottom": 444,
+      "right": 249,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "SOUR",
+      "left": 27,
+      "bottom": 444,
+      "right": 249,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 27,
+      "bottom": 444,
+      "right": 249,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "SPICY",
+      "left": 27,
+      "bottom": 444,
+      "right": 249,
+      "top": 467,
+      "page": 0
+    },
+    {
+      "text": "1.0",
+      "left": 339,
+      "bottom": 442,
+      "right": 372,
+      "top": 463,
+      "page": 0
+    },
+    {
+      "text": "12.00",
+      "left": 416,
+      "bottom": 442,
+      "right": 474,
+      "top": 463,
+      "page": 0
+    },
+    {
+      "text": "12.00",
+      "left": 522,
+      "bottom": 441,
+      "right": 580,
+      "top": 460,
+      "page": 0
+    },
+    {
+      "text": "MUSTARD",
+      "left": 28,
+      "bottom": 421,
+      "right": 143,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "(B03)",
+      "left": 27,
+      "bottom": 386,
+      "right": 277,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "JASMINE",
+      "left": 27,
+      "bottom": 386,
+      "right": 277,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "GREEN",
+      "left": 27,
+      "bottom": 386,
+      "right": 277,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "2.0",
+      "left": 337,
+      "bottom": 385,
+      "right": 369,
+      "top": 407,
+      "page": 0
+    },
+    {
+      "text": "2.30",
+      "left": 426,
+      "bottom": 385,
+      "right": 474,
+      "top": 405,
+      "page": 0
+    },
+    {
+      "text": "4.60",
+      "left": 534,
+      "bottom": 384,
+      "right": 580,
+      "top": 405,
+      "page": 0
+    },
+    {
+      "text": "TEA(HOT)",
+      "left": 28,
+      "bottom": 359,
+      "right": 138,
+      "top": 385,
+      "page": 0
+    },
+    {
+      "text": "(R05)",
+      "left": 27,
+      "bottom": 329,
+      "right": 261,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "ROAST",
+      "left": 27,
+      "bottom": 329,
+      "right": 261,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "PORK",
+      "left": 27,
+      "bottom": 329,
+      "right": 261,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "+",
+      "left": 27,
+      "bottom": 329,
+      "right": 261,
+      "top": 350,
+      "page": 0
+    },
+    {
+      "text": "1.0",
+      "left": 338,
+      "bottom": 328,
+      "right": 371,
+      "top": 348,
+      "page": 0
+    },
+    {
+      "text": "11.90",
+      "left": 417,
+      "bottom": 327,
+      "right": 474,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "11.90",
+      "left": 524,
+      "bottom": 326,
+      "right": 580,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "ROAST",
+      "left": 27,
+      "bottom": 306,
+      "right": 275,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "CHICKEN",
+      "left": 27,
+      "bottom": 306,
+      "right": 275,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 27,
+      "bottom": 306,
+      "right": 275,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 164,
+      "bottom": 263,
+      "right": 272,
+      "top": 290,
+      "page": 0
+    },
+    {
+      "text": "QTY:",
+      "left": 164,
+      "bottom": 263,
+      "right": 272,
+      "top": 290,
+      "page": 0
+    },
+    {
+      "text": "7",
+      "left": 345,
+      "bottom": 267,
+      "right": 362,
+      "top": 287,
+      "page": 0
+    },
+    {
+      "text": "51.42",
+      "left": 516,
+      "bottom": 271,
+      "right": 578,
+      "top": 293,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 165,
+      "bottom": 200,
+      "right": 466,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 165,
+      "bottom": 200,
+      "right": 466,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "(EXCLUDING",
+      "left": 165,
+      "bottom": 200,
+      "right": 466,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 165,
+      "bottom": 200,
+      "right": 466,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 165,
+      "bottom": 200,
+      "right": 466,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "51.42",
+      "left": 523,
+      "bottom": 202,
+      "right": 581,
+      "top": 222,
+      "page": 0
+    },
+    {
+      "text": "DISCOUNT",
+      "left": 342,
+      "bottom": 162,
+      "right": 464,
+      "top": 185,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 342,
+      "bottom": 162,
+      "right": 464,
+      "top": 185,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 529,
+      "bottom": 160,
+      "right": 579,
+      "top": 183,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 342,
+      "bottom": 124,
+      "right": 466,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 342,
+      "bottom": 124,
+      "right": 466,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 342,
+      "bottom": 124,
+      "right": 466,
+      "top": 148,
+      "page": 0
+    },
+    {
+      "text": "3.08",
+      "left": 535,
+      "bottom": 123,
+      "right": 579,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 333,
+      "bottom": 81,
+      "right": 466,
+      "top": 108,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 333,
+      "bottom": 81,
+      "right": 466,
+      "top": 108,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 528,
+      "bottom": 83,
+      "right": 580,
+      "top": 104,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 116,
+      "bottom": 40,
+      "right": 461,
+      "top": 71,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 116,
+      "bottom": 40,
+      "right": 461,
+      "top": 71,
+      "page": 0
+    },
+    {
+      "text": "(INCLUSIVE",
+      "left": 116,
+      "bottom": 40,
+      "right": 461,
+      "top": 71,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 116,
+      "bottom": 40,
+      "right": 461,
+      "top": 71,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 116,
+      "bottom": 40,
+      "right": 461,
+      "top": 71,
+      "page": 0
+    },
+    {
+      "text": "54.50",
+      "left": 505,
+      "bottom": 41,
+      "right": 580,
+      "top": 66,
+      "page": 0
+    },
+    {
+      "text": "(",
+      "left": 27,
+      "bottom": 501,
+      "right": 37,
+      "top": 526,
+      "page": 0
+    }
+  ]
+}

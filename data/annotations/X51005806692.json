@@ -1,0 +1,1592 @@
+{
+  "image_path": "data/test/X51005806692.jpg",
+  "text": "TAX INVOICE GREAT ZONE HOUSEHOLD CENTRE SDN BHD (801049-U) 60 & 62. JALAN CIKU, 86000,KLUANG GST REG.: 001833082880 DOCUMENT NO. : DATE : DEBTOR : MEMBER : TERMINAL : CASHIER : KLG0201130227 18/02/2018 06:08:59 PM KLG0201 KLG2 DESC U.PRICE DISC AMOUNT TAX QTY RM RM CODE 200SHEET COMPACT SERVIETTES (NTE) 1 PC * 3.30 0.00 3.30 SR 1.5\" RUBBER BAND 1 200G * 3.60 0.00 3.60 SR PP 3X5 04 1 200G * 2.50 0.00 2.50 SR 18MMX90Y OPP TAPE 1 PC * 1.60 0.00 1.60 SR 911 TAPE DISPENSER 1 PC * 8.60 0.00 8.60 SR PSI-890 PENSONIC DRY IRON WITH SPRAY 1 PC * 49.90 0.00 49.90 SR AP-17 APRON PLAIN CLOTH 20 PC * 10.90 0.00 218.00 SR TALI UKURAN 1 PC * 1.00 0.00 1.00 SR CC-100 100PC CITE CANDLE 1 PC * 22.90 0.00 22.90 SR F1502 SCISSOR 08C (CH) (TLC) 6 PC * 6.00 0.00 36.00 SR 2KG HC KITCHEN SCALE 1 PC * 19.90 0.00 19.90 SR SUB TATAL (EXCLUSIVE GST) : GST 6% : SERVICE CHARGE : ROUNDING ADJUSTMENT : ROUNDED TOTAL (RM): 346.51 20.79 0.00 0.00 367.30 CREDIT CARD 367.30 GST SUMMARY AMOUNT(RM) TAX(RM) SR @ 6% 346.51 20.79",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TAX",
+      "left": 81,
+      "bottom": 2268,
+      "right": 313,
+      "top": 2304,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 81,
+      "bottom": 2268,
+      "right": 313,
+      "top": 2304,
+      "page": 0
+    },
+    {
+      "text": "GREAT",
+      "left": 84,
+      "bottom": 2185,
+      "right": 758,
+      "top": 2217,
+      "page": 0
+    },
+    {
+      "text": "ZONE",
+      "left": 84,
+      "bottom": 2185,
+      "right": 758,
+      "top": 2217,
+      "page": 0
+    },
+    {
+      "text": "HOUSEHOLD",
+      "left": 84,
+      "bottom": 2185,
+      "right": 758,
+      "top": 2217,
+      "page": 0
+    },
+    {
+      "text": "CENTRE",
+      "left": 84,
+      "bottom": 2185,
+      "right": 758,
+      "top": 2217,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 84,
+      "bottom": 2185,
+      "right": 758,
+      "top": 2217,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 84,
+      "bottom": 2185,
+      "right": 758,
+      "top": 2217,
+      "page": 0
+    },
+    {
+      "text": "(801049-U)",
+      "left": 84,
+      "bottom": 2140,
+      "right": 253,
+      "top": 2179,
+      "page": 0
+    },
+    {
+      "text": "60",
+      "left": 82,
+      "bottom": 2098,
+      "right": 331,
+      "top": 2133,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 82,
+      "bottom": 2098,
+      "right": 331,
+      "top": 2133,
+      "page": 0
+    },
+    {
+      "text": "62.",
+      "left": 82,
+      "bottom": 2098,
+      "right": 331,
+      "top": 2133,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 82,
+      "bottom": 2098,
+      "right": 331,
+      "top": 2133,
+      "page": 0
+    },
+    {
+      "text": "CIKU,",
+      "left": 82,
+      "bottom": 2098,
+      "right": 331,
+      "top": 2133,
+      "page": 0
+    },
+    {
+      "text": "86000,KLUANG",
+      "left": 81,
+      "bottom": 2062,
+      "right": 273,
+      "top": 2093,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 81,
+      "bottom": 1980,
+      "right": 400,
+      "top": 2014,
+      "page": 0
+    },
+    {
+      "text": "REG.:",
+      "left": 81,
+      "bottom": 1980,
+      "right": 400,
+      "top": 2014,
+      "page": 0
+    },
+    {
+      "text": "001833082880",
+      "left": 81,
+      "bottom": 1980,
+      "right": 400,
+      "top": 2014,
+      "page": 0
+    },
+    {
+      "text": "DOCUMENT",
+      "left": 82,
+      "bottom": 1927,
+      "right": 274,
+      "top": 1954,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 82,
+      "bottom": 1927,
+      "right": 274,
+      "top": 1954,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 82,
+      "bottom": 1927,
+      "right": 274,
+      "top": 1954,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 81,
+      "bottom": 1888,
+      "right": 157,
+      "top": 1912,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 81,
+      "bottom": 1888,
+      "right": 157,
+      "top": 1912,
+      "page": 0
+    },
+    {
+      "text": "DEBTOR",
+      "left": 80,
+      "bottom": 1844,
+      "right": 181,
+      "top": 1870,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 80,
+      "bottom": 1844,
+      "right": 181,
+      "top": 1870,
+      "page": 0
+    },
+    {
+      "text": "MEMBER",
+      "left": 80,
+      "bottom": 1801,
+      "right": 198,
+      "top": 1829,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 80,
+      "bottom": 1801,
+      "right": 198,
+      "top": 1829,
+      "page": 0
+    },
+    {
+      "text": "TERMINAL",
+      "left": 78,
+      "bottom": 1761,
+      "right": 204,
+      "top": 1790,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 78,
+      "bottom": 1761,
+      "right": 204,
+      "top": 1790,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 79,
+      "bottom": 1721,
+      "right": 188,
+      "top": 1748,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 79,
+      "bottom": 1721,
+      "right": 188,
+      "top": 1748,
+      "page": 0
+    },
+    {
+      "text": "KLG0201130227",
+      "left": 298,
+      "bottom": 1926,
+      "right": 504,
+      "top": 1952,
+      "page": 0
+    },
+    {
+      "text": "18/02/2018",
+      "left": 300,
+      "bottom": 1878,
+      "right": 611,
+      "top": 1910,
+      "page": 0
+    },
+    {
+      "text": "06:08:59",
+      "left": 300,
+      "bottom": 1878,
+      "right": 611,
+      "top": 1910,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 300,
+      "bottom": 1878,
+      "right": 611,
+      "top": 1910,
+      "page": 0
+    },
+    {
+      "text": "KLG0201",
+      "left": 297,
+      "bottom": 1759,
+      "right": 408,
+      "top": 1787,
+      "page": 0
+    },
+    {
+      "text": "KLG2",
+      "left": 296,
+      "bottom": 1720,
+      "right": 360,
+      "top": 1747,
+      "page": 0
+    },
+    {
+      "text": "DESC",
+      "left": 78,
+      "bottom": 1655,
+      "right": 148,
+      "top": 1680,
+      "page": 0
+    },
+    {
+      "text": "U.PRICE",
+      "left": 304,
+      "bottom": 1651,
+      "right": 416,
+      "top": 1678,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 491,
+      "bottom": 1649,
+      "right": 543,
+      "top": 1676,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 578,
+      "bottom": 1647,
+      "right": 691,
+      "top": 1674,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 697,
+      "bottom": 1649,
+      "right": 750,
+      "top": 1674,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 108,
+      "bottom": 1608,
+      "right": 164,
+      "top": 1639,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 376,
+      "bottom": 1609,
+      "right": 416,
+      "top": 1636,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 649,
+      "bottom": 1605,
+      "right": 688,
+      "top": 1633,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 699,
+      "bottom": 1613,
+      "right": 772,
+      "top": 1639,
+      "page": 0
+    },
+    {
+      "text": "200SHEET",
+      "left": 78,
+      "bottom": 1538,
+      "right": 585,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "COMPACT",
+      "left": 78,
+      "bottom": 1538,
+      "right": 585,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "SERVIETTES",
+      "left": 78,
+      "bottom": 1538,
+      "right": 585,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "(NTE)",
+      "left": 78,
+      "bottom": 1538,
+      "right": 585,
+      "top": 1574,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 163,
+      "bottom": 1505,
+      "right": 224,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 163,
+      "bottom": 1505,
+      "right": 224,
+      "top": 1535,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 264,
+      "bottom": 1515,
+      "right": 283,
+      "top": 1531,
+      "page": 0
+    },
+    {
+      "text": "3.30",
+      "left": 385,
+      "bottom": 1505,
+      "right": 443,
+      "top": 1530,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 490,
+      "bottom": 1501,
+      "right": 551,
+      "top": 1528,
+      "page": 0
+    },
+    {
+      "text": "3.30",
+      "left": 630,
+      "bottom": 1499,
+      "right": 732,
+      "top": 1527,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 630,
+      "bottom": 1499,
+      "right": 732,
+      "top": 1527,
+      "page": 0
+    },
+    {
+      "text": "1.5\"",
+      "left": 80,
+      "bottom": 1455,
+      "right": 320,
+      "top": 1484,
+      "page": 0
+    },
+    {
+      "text": "RUBBER",
+      "left": 80,
+      "bottom": 1455,
+      "right": 320,
+      "top": 1484,
+      "page": 0
+    },
+    {
+      "text": "BAND",
+      "left": 80,
+      "bottom": 1455,
+      "right": 320,
+      "top": 1484,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 164,
+      "bottom": 1411,
+      "right": 281,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "200G",
+      "left": 164,
+      "bottom": 1411,
+      "right": 281,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 164,
+      "bottom": 1411,
+      "right": 281,
+      "top": 1438,
+      "page": 0
+    },
+    {
+      "text": "3.60",
+      "left": 384,
+      "bottom": 1410,
+      "right": 441,
+      "top": 1436,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 492,
+      "bottom": 1406,
+      "right": 549,
+      "top": 1435,
+      "page": 0
+    },
+    {
+      "text": "3.60",
+      "left": 629,
+      "bottom": 1405,
+      "right": 731,
+      "top": 1432,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 629,
+      "bottom": 1405,
+      "right": 731,
+      "top": 1432,
+      "page": 0
+    },
+    {
+      "text": "PP",
+      "left": 77,
+      "bottom": 1362,
+      "right": 206,
+      "top": 1389,
+      "page": 0
+    },
+    {
+      "text": "3X5",
+      "left": 77,
+      "bottom": 1362,
+      "right": 206,
+      "top": 1389,
+      "page": 0
+    },
+    {
+      "text": "04",
+      "left": 77,
+      "bottom": 1362,
+      "right": 206,
+      "top": 1389,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 164,
+      "bottom": 1319,
+      "right": 281,
+      "top": 1347,
+      "page": 0
+    },
+    {
+      "text": "200G",
+      "left": 164,
+      "bottom": 1319,
+      "right": 281,
+      "top": 1347,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 164,
+      "bottom": 1319,
+      "right": 281,
+      "top": 1347,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 384,
+      "bottom": 1317,
+      "right": 441,
+      "top": 1344,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 491,
+      "bottom": 1315,
+      "right": 548,
+      "top": 1344,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 630,
+      "bottom": 1314,
+      "right": 731,
+      "top": 1339,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 630,
+      "bottom": 1314,
+      "right": 731,
+      "top": 1339,
+      "page": 0
+    },
+    {
+      "text": "18MMX90Y",
+      "left": 78,
+      "bottom": 1269,
+      "right": 345,
+      "top": 1299,
+      "page": 0
+    },
+    {
+      "text": "OPP",
+      "left": 78,
+      "bottom": 1269,
+      "right": 345,
+      "top": 1299,
+      "page": 0
+    },
+    {
+      "text": "TAPE",
+      "left": 78,
+      "bottom": 1269,
+      "right": 345,
+      "top": 1299,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 162,
+      "bottom": 1227,
+      "right": 219,
+      "top": 1254,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 162,
+      "bottom": 1227,
+      "right": 219,
+      "top": 1254,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 262,
+      "bottom": 1234,
+      "right": 283,
+      "top": 1254,
+      "page": 0
+    },
+    {
+      "text": "1.60",
+      "left": 385,
+      "bottom": 1222,
+      "right": 440,
+      "top": 1250,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 489,
+      "bottom": 1222,
+      "right": 548,
+      "top": 1250,
+      "page": 0
+    },
+    {
+      "text": "1.60",
+      "left": 630,
+      "bottom": 1218,
+      "right": 729,
+      "top": 1247,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 630,
+      "bottom": 1218,
+      "right": 729,
+      "top": 1247,
+      "page": 0
+    },
+    {
+      "text": "911",
+      "left": 75,
+      "bottom": 1175,
+      "right": 349,
+      "top": 1204,
+      "page": 0
+    },
+    {
+      "text": "TAPE",
+      "left": 75,
+      "bottom": 1175,
+      "right": 349,
+      "top": 1204,
+      "page": 0
+    },
+    {
+      "text": "DISPENSER",
+      "left": 75,
+      "bottom": 1175,
+      "right": 349,
+      "top": 1204,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 162,
+      "bottom": 1133,
+      "right": 221,
+      "top": 1160,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 162,
+      "bottom": 1133,
+      "right": 221,
+      "top": 1160,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 258,
+      "bottom": 1141,
+      "right": 283,
+      "top": 1162,
+      "page": 0
+    },
+    {
+      "text": "8.60",
+      "left": 381,
+      "bottom": 1131,
+      "right": 440,
+      "top": 1158,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 489,
+      "bottom": 1130,
+      "right": 546,
+      "top": 1157,
+      "page": 0
+    },
+    {
+      "text": "8.60",
+      "left": 629,
+      "bottom": 1127,
+      "right": 729,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 629,
+      "bottom": 1127,
+      "right": 729,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "PSI-890",
+      "left": 75,
+      "bottom": 1077,
+      "right": 619,
+      "top": 1113,
+      "page": 0
+    },
+    {
+      "text": "PENSONIC",
+      "left": 75,
+      "bottom": 1077,
+      "right": 619,
+      "top": 1113,
+      "page": 0
+    },
+    {
+      "text": "DRY",
+      "left": 75,
+      "bottom": 1077,
+      "right": 619,
+      "top": 1113,
+      "page": 0
+    },
+    {
+      "text": "IRON",
+      "left": 75,
+      "bottom": 1077,
+      "right": 619,
+      "top": 1113,
+      "page": 0
+    },
+    {
+      "text": "WITH",
+      "left": 75,
+      "bottom": 1077,
+      "right": 619,
+      "top": 1113,
+      "page": 0
+    },
+    {
+      "text": "SPRAY",
+      "left": 75,
+      "bottom": 1077,
+      "right": 619,
+      "top": 1113,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 162,
+      "bottom": 1041,
+      "right": 220,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 162,
+      "bottom": 1041,
+      "right": 220,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 260,
+      "bottom": 1049,
+      "right": 281,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "49.90",
+      "left": 368,
+      "bottom": 1039,
+      "right": 439,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 489,
+      "bottom": 1034,
+      "right": 546,
+      "top": 1064,
+      "page": 0
+    },
+    {
+      "text": "49.90",
+      "left": 613,
+      "bottom": 1032,
+      "right": 728,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 613,
+      "bottom": 1032,
+      "right": 728,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "AP-17",
+      "left": 73,
+      "bottom": 988,
+      "right": 419,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "APRON",
+      "left": 73,
+      "bottom": 988,
+      "right": 419,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "PLAIN",
+      "left": 73,
+      "bottom": 988,
+      "right": 419,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "CLOTH",
+      "left": 73,
+      "bottom": 988,
+      "right": 419,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "20",
+      "left": 144,
+      "bottom": 950,
+      "right": 219,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 144,
+      "bottom": 950,
+      "right": 219,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 258,
+      "bottom": 957,
+      "right": 282,
+      "top": 972,
+      "page": 0
+    },
+    {
+      "text": "10.90",
+      "left": 368,
+      "bottom": 946,
+      "right": 442,
+      "top": 973,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 489,
+      "bottom": 945,
+      "right": 548,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "218.00",
+      "left": 595,
+      "bottom": 940,
+      "right": 728,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 595,
+      "bottom": 940,
+      "right": 728,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "TALI",
+      "left": 72,
+      "bottom": 896,
+      "right": 243,
+      "top": 926,
+      "page": 0
+    },
+    {
+      "text": "UKURAN",
+      "left": 72,
+      "bottom": 896,
+      "right": 243,
+      "top": 926,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 160,
+      "bottom": 855,
+      "right": 219,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 160,
+      "bottom": 855,
+      "right": 219,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 259,
+      "bottom": 865,
+      "right": 279,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 382,
+      "bottom": 850,
+      "right": 440,
+      "top": 879,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 485,
+      "bottom": 848,
+      "right": 545,
+      "top": 877,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 629,
+      "bottom": 844,
+      "right": 728,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 629,
+      "bottom": 844,
+      "right": 728,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "CC-100",
+      "left": 72,
+      "bottom": 801,
+      "right": 428,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "100PC",
+      "left": 72,
+      "bottom": 801,
+      "right": 428,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "CITE",
+      "left": 72,
+      "bottom": 801,
+      "right": 428,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "CANDLE",
+      "left": 72,
+      "bottom": 801,
+      "right": 428,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 160,
+      "bottom": 762,
+      "right": 220,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 160,
+      "bottom": 762,
+      "right": 220,
+      "top": 789,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 257,
+      "bottom": 773,
+      "right": 277,
+      "top": 788,
+      "page": 0
+    },
+    {
+      "text": "22.90",
+      "left": 363,
+      "bottom": 758,
+      "right": 439,
+      "top": 786,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 487,
+      "bottom": 755,
+      "right": 544,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "22.90",
+      "left": 612,
+      "bottom": 751,
+      "right": 727,
+      "top": 780,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 612,
+      "bottom": 751,
+      "right": 727,
+      "top": 780,
+      "page": 0
+    },
+    {
+      "text": "F1502",
+      "left": 72,
+      "bottom": 700,
+      "right": 470,
+      "top": 740,
+      "page": 0
+    },
+    {
+      "text": "SCISSOR",
+      "left": 72,
+      "bottom": 700,
+      "right": 470,
+      "top": 740,
+      "page": 0
+    },
+    {
+      "text": "08C",
+      "left": 72,
+      "bottom": 700,
+      "right": 470,
+      "top": 740,
+      "page": 0
+    },
+    {
+      "text": "(CH)",
+      "left": 72,
+      "bottom": 700,
+      "right": 470,
+      "top": 740,
+      "page": 0
+    },
+    {
+      "text": "(TLC)",
+      "left": 72,
+      "bottom": 700,
+      "right": 470,
+      "top": 740,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 155,
+      "bottom": 668,
+      "right": 217,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 155,
+      "bottom": 668,
+      "right": 217,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 255,
+      "bottom": 678,
+      "right": 276,
+      "top": 694,
+      "page": 0
+    },
+    {
+      "text": "6.00",
+      "left": 379,
+      "bottom": 664,
+      "right": 438,
+      "top": 693,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 486,
+      "bottom": 662,
+      "right": 545,
+      "top": 690,
+      "page": 0
+    },
+    {
+      "text": "36.00",
+      "left": 612,
+      "bottom": 657,
+      "right": 726,
+      "top": 687,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 612,
+      "bottom": 657,
+      "right": 726,
+      "top": 687,
+      "page": 0
+    },
+    {
+      "text": "2KG",
+      "left": 71,
+      "bottom": 615,
+      "right": 377,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "HC",
+      "left": 71,
+      "bottom": 615,
+      "right": 377,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "KITCHEN",
+      "left": 71,
+      "bottom": 615,
+      "right": 377,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "SCALE",
+      "left": 71,
+      "bottom": 615,
+      "right": 377,
+      "top": 647,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 157,
+      "bottom": 575,
+      "right": 215,
+      "top": 603,
+      "page": 0
+    },
+    {
+      "text": "PC",
+      "left": 157,
+      "bottom": 575,
+      "right": 215,
+      "top": 603,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 257,
+      "bottom": 581,
+      "right": 278,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "19.90",
+      "left": 366,
+      "bottom": 570,
+      "right": 438,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 486,
+      "bottom": 569,
+      "right": 543,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "19.90",
+      "left": 611,
+      "bottom": 564,
+      "right": 725,
+      "top": 592,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 611,
+      "bottom": 564,
+      "right": 725,
+      "top": 592,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 106,
+      "bottom": 492,
+      "right": 439,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "TATAL",
+      "left": 106,
+      "bottom": 492,
+      "right": 439,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "(EXCLUSIVE",
+      "left": 106,
+      "bottom": 492,
+      "right": 439,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 106,
+      "bottom": 492,
+      "right": 439,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 106,
+      "bottom": 492,
+      "right": 439,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 319,
+      "bottom": 449,
+      "right": 438,
+      "top": 482,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 319,
+      "bottom": 449,
+      "right": 438,
+      "top": 482,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 319,
+      "bottom": 449,
+      "right": 438,
+      "top": 482,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 236,
+      "bottom": 403,
+      "right": 439,
+      "top": 440,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 236,
+      "bottom": 403,
+      "right": 439,
+      "top": 440,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 236,
+      "bottom": 403,
+      "right": 439,
+      "top": 440,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 155,
+      "bottom": 362,
+      "right": 440,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 155,
+      "bottom": 362,
+      "right": 440,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 155,
+      "bottom": 362,
+      "right": 440,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "ROUNDED",
+      "left": 89,
+      "bottom": 296,
+      "right": 440,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 89,
+      "bottom": 296,
+      "right": 440,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "(RM):",
+      "left": 89,
+      "bottom": 296,
+      "right": 440,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "346.51",
+      "left": 600,
+      "bottom": 493,
+      "right": 685,
+      "top": 521,
+      "page": 0
+    },
+    {
+      "text": "20.79",
+      "left": 614,
+      "bottom": 443,
+      "right": 690,
+      "top": 472,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 629,
+      "bottom": 403,
+      "right": 687,
+      "top": 430,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 629,
+      "bottom": 357,
+      "right": 687,
+      "top": 386,
+      "page": 0
+    },
+    {
+      "text": "367.30",
+      "left": 570,
+      "bottom": 296,
+      "right": 687,
+      "top": 330,
+      "page": 0
+    },
+    {
+      "text": "CREDIT",
+      "left": 122,
+      "bottom": 207,
+      "right": 265,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 122,
+      "bottom": 207,
+      "right": 265,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "367.30",
+      "left": 618,
+      "bottom": 194,
+      "right": 710,
+      "top": 225,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 98,
+      "bottom": 120,
+      "right": 275,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 98,
+      "bottom": 120,
+      "right": 275,
+      "top": 158,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 340,
+      "bottom": 114,
+      "right": 502,
+      "top": 153,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 600,
+      "bottom": 106,
+      "right": 710,
+      "top": 144,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 98,
+      "bottom": 69,
+      "right": 215,
+      "top": 100,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 98,
+      "bottom": 69,
+      "right": 215,
+      "top": 100,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 98,
+      "bottom": 69,
+      "right": 215,
+      "top": 100,
+      "page": 0
+    },
+    {
+      "text": "346.51",
+      "left": 413,
+      "bottom": 61,
+      "right": 503,
+      "top": 91,
+      "page": 0
+    },
+    {
+      "text": "20.79",
+      "left": 637,
+      "bottom": 56,
+      "right": 713,
+      "top": 84,
+      "page": 0
+    }
+  ]
+}

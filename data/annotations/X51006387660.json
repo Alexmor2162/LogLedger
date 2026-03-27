@@ -1,0 +1,816 @@
+{
+  "image_path": "data/test/X51006387660.jpg",
+  "text": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD CO. NO. 373665-A LOT F15, GIANT BANDAR PUTERI JALAN PUTERI 1/1, BDR PUTERI 47100 PUCHONG, SELANGOR 03-8060 4233 ( NO. ID GST: 002147033088 ) TAX INVOICE BILL: 29631 CASH1 #10-02 02/04/2017 21:20 B.CODE & DESC. QTY U/PRICE AMT 9555078906927 1 2.30 2.30S INK CHINESE KIN'S ASTAR 9556939330165 1 2.00 2.00S DOLPHIN PURE GOAT CHINESE SUB-TOTAL TOTAL GST(I) 4.30 0.24 TOTAL ITEM(S): 2 TOTAL QUANTITY(S): 2 TOTAL INCL GST PAY CASH 4.30 5.00 CHANGE RM 0.70 THANK YOU. PLEASE COME AGAIN. GOODS SOLD ARE NOT RETURNABLE. GST TAXABLE AMT S-SR(I) - 6% 4.06 0.24 GST AMT RM",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TANJONGMAS",
+      "left": 76,
+      "bottom": 1439,
+      "right": 572,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "BOOKCENTRE",
+      "left": 76,
+      "bottom": 1439,
+      "right": 572,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "(PJ)",
+      "left": 76,
+      "bottom": 1439,
+      "right": 572,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 76,
+      "bottom": 1439,
+      "right": 572,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 76,
+      "bottom": 1439,
+      "right": 572,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "CO.",
+      "left": 206,
+      "bottom": 1403,
+      "right": 444,
+      "top": 1433,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 206,
+      "bottom": 1403,
+      "right": 444,
+      "top": 1433,
+      "page": 0
+    },
+    {
+      "text": "373665-A",
+      "left": 206,
+      "bottom": 1403,
+      "right": 444,
+      "top": 1433,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 119,
+      "bottom": 1361,
+      "right": 531,
+      "top": 1395,
+      "page": 0
+    },
+    {
+      "text": "F15,",
+      "left": 119,
+      "bottom": 1361,
+      "right": 531,
+      "top": 1395,
+      "page": 0
+    },
+    {
+      "text": "GIANT",
+      "left": 119,
+      "bottom": 1361,
+      "right": 531,
+      "top": 1395,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 119,
+      "bottom": 1361,
+      "right": 531,
+      "top": 1395,
+      "page": 0
+    },
+    {
+      "text": "PUTERI",
+      "left": 119,
+      "bottom": 1361,
+      "right": 531,
+      "top": 1395,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 118,
+      "bottom": 1320,
+      "right": 527,
+      "top": 1353,
+      "page": 0
+    },
+    {
+      "text": "PUTERI",
+      "left": 118,
+      "bottom": 1320,
+      "right": 527,
+      "top": 1353,
+      "page": 0
+    },
+    {
+      "text": "1/1,",
+      "left": 118,
+      "bottom": 1320,
+      "right": 527,
+      "top": 1353,
+      "page": 0
+    },
+    {
+      "text": "BDR",
+      "left": 118,
+      "bottom": 1320,
+      "right": 527,
+      "top": 1353,
+      "page": 0
+    },
+    {
+      "text": "PUTERI",
+      "left": 118,
+      "bottom": 1320,
+      "right": 527,
+      "top": 1353,
+      "page": 0
+    },
+    {
+      "text": "47100",
+      "left": 150,
+      "bottom": 1278,
+      "right": 483,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": "PUCHONG,",
+      "left": 150,
+      "bottom": 1278,
+      "right": 483,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 150,
+      "bottom": 1278,
+      "right": 483,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": "03-8060",
+      "left": 235,
+      "bottom": 1242,
+      "right": 411,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "4233",
+      "left": 235,
+      "bottom": 1242,
+      "right": 411,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "(",
+      "left": 124,
+      "bottom": 1197,
+      "right": 523,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 124,
+      "bottom": 1197,
+      "right": 523,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 124,
+      "bottom": 1197,
+      "right": 523,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "GST:",
+      "left": 124,
+      "bottom": 1197,
+      "right": 523,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "002147033088",
+      "left": 124,
+      "bottom": 1197,
+      "right": 523,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": ")",
+      "left": 124,
+      "bottom": 1197,
+      "right": 523,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 149,
+      "bottom": 1121,
+      "right": 464,
+      "top": 1155,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 149,
+      "bottom": 1121,
+      "right": 464,
+      "top": 1155,
+      "page": 0
+    },
+    {
+      "text": "BILL:",
+      "left": 351,
+      "bottom": 1083,
+      "right": 510,
+      "top": 1111,
+      "page": 0
+    },
+    {
+      "text": "29631",
+      "left": 351,
+      "bottom": 1083,
+      "right": 510,
+      "top": 1111,
+      "page": 0
+    },
+    {
+      "text": "CASH1",
+      "left": 37,
+      "bottom": 1046,
+      "right": 213,
+      "top": 1077,
+      "page": 0
+    },
+    {
+      "text": "#10-02",
+      "left": 37,
+      "bottom": 1046,
+      "right": 213,
+      "top": 1077,
+      "page": 0
+    },
+    {
+      "text": "02/04/2017",
+      "left": 349,
+      "bottom": 1043,
+      "right": 581,
+      "top": 1073,
+      "page": 0
+    },
+    {
+      "text": "21:20",
+      "left": 349,
+      "bottom": 1043,
+      "right": 581,
+      "top": 1073,
+      "page": 0
+    },
+    {
+      "text": "B.CODE",
+      "left": 37,
+      "bottom": 967,
+      "right": 236,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 37,
+      "bottom": 967,
+      "right": 236,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "DESC.",
+      "left": 37,
+      "bottom": 967,
+      "right": 236,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 322,
+      "bottom": 963,
+      "right": 479,
+      "top": 994,
+      "page": 0
+    },
+    {
+      "text": "U/PRICE",
+      "left": 322,
+      "bottom": 963,
+      "right": 479,
+      "top": 994,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 548,
+      "bottom": 966,
+      "right": 594,
+      "top": 993,
+      "page": 0
+    },
+    {
+      "text": "9555078906927",
+      "left": 37,
+      "bottom": 928,
+      "right": 225,
+      "top": 959,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 324,
+      "bottom": 927,
+      "right": 336,
+      "top": 954,
+      "page": 0
+    },
+    {
+      "text": "2.30",
+      "left": 409,
+      "bottom": 925,
+      "right": 468,
+      "top": 953,
+      "page": 0
+    },
+    {
+      "text": "2.30S",
+      "left": 536,
+      "bottom": 923,
+      "right": 611,
+      "top": 953,
+      "page": 0
+    },
+    {
+      "text": "INK",
+      "left": 38,
+      "bottom": 887,
+      "right": 366,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "CHINESE",
+      "left": 38,
+      "bottom": 887,
+      "right": 366,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "KIN'S",
+      "left": 38,
+      "bottom": 887,
+      "right": 366,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "ASTAR",
+      "left": 38,
+      "bottom": 887,
+      "right": 366,
+      "top": 921,
+      "page": 0
+    },
+    {
+      "text": "9556939330165",
+      "left": 38,
+      "bottom": 850,
+      "right": 225,
+      "top": 880,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 323,
+      "bottom": 847,
+      "right": 336,
+      "top": 878,
+      "page": 0
+    },
+    {
+      "text": "2.00",
+      "left": 409,
+      "bottom": 846,
+      "right": 467,
+      "top": 875,
+      "page": 0
+    },
+    {
+      "text": "2.00S",
+      "left": 535,
+      "bottom": 845,
+      "right": 608,
+      "top": 877,
+      "page": 0
+    },
+    {
+      "text": "DOLPHIN",
+      "left": 35,
+      "bottom": 808,
+      "right": 396,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "PURE",
+      "left": 35,
+      "bottom": 808,
+      "right": 396,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "GOAT",
+      "left": 35,
+      "bottom": 808,
+      "right": 396,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "CHINESE",
+      "left": 35,
+      "bottom": 808,
+      "right": 396,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 37,
+      "bottom": 732,
+      "right": 168,
+      "top": 764,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 35,
+      "bottom": 690,
+      "right": 207,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "GST(I)",
+      "left": 35,
+      "bottom": 690,
+      "right": 207,
+      "top": 727,
+      "page": 0
+    },
+    {
+      "text": "4.30",
+      "left": 552,
+      "bottom": 730,
+      "right": 610,
+      "top": 758,
+      "page": 0
+    },
+    {
+      "text": "0.24",
+      "left": 549,
+      "bottom": 689,
+      "right": 611,
+      "top": 719,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 37,
+      "bottom": 614,
+      "right": 268,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "ITEM(S):",
+      "left": 37,
+      "bottom": 614,
+      "right": 268,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 37,
+      "bottom": 614,
+      "right": 268,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 36,
+      "bottom": 578,
+      "right": 325,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "QUANTITY(S):",
+      "left": 36,
+      "bottom": 578,
+      "right": 325,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 36,
+      "bottom": 578,
+      "right": 325,
+      "top": 612,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 37,
+      "bottom": 541,
+      "right": 238,
+      "top": 573,
+      "page": 0
+    },
+    {
+      "text": "INCL",
+      "left": 37,
+      "bottom": 541,
+      "right": 238,
+      "top": 573,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 37,
+      "bottom": 541,
+      "right": 238,
+      "top": 573,
+      "page": 0
+    },
+    {
+      "text": "PAY",
+      "left": 33,
+      "bottom": 505,
+      "right": 153,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 33,
+      "bottom": 505,
+      "right": 153,
+      "top": 536,
+      "page": 0
+    },
+    {
+      "text": "4.30",
+      "left": 481,
+      "bottom": 537,
+      "right": 596,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 482,
+      "bottom": 501,
+      "right": 597,
+      "top": 531,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 36,
+      "bottom": 430,
+      "right": 123,
+      "top": 459,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 264,
+      "bottom": 428,
+      "right": 298,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "0.70",
+      "left": 482,
+      "bottom": 429,
+      "right": 604,
+      "top": 457,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 34,
+      "bottom": 350,
+      "right": 454,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 34,
+      "bottom": 350,
+      "right": 454,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 34,
+      "bottom": 350,
+      "right": 454,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 34,
+      "bottom": 350,
+      "right": 454,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 34,
+      "bottom": 350,
+      "right": 454,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 37,
+      "bottom": 313,
+      "right": 466,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 37,
+      "bottom": 313,
+      "right": 466,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 37,
+      "bottom": 313,
+      "right": 466,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 37,
+      "bottom": 313,
+      "right": 466,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE.",
+      "left": 37,
+      "bottom": 313,
+      "right": 466,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 36,
+      "bottom": 273,
+      "right": 82,
+      "top": 303,
+      "page": 0
+    },
+    {
+      "text": "TAXABLE",
+      "left": 252,
+      "bottom": 271,
+      "right": 410,
+      "top": 302,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 252,
+      "bottom": 271,
+      "right": 410,
+      "top": 302,
+      "page": 0
+    },
+    {
+      "text": "S-SR(I)",
+      "left": 39,
+      "bottom": 191,
+      "right": 213,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 39,
+      "bottom": 191,
+      "right": 213,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 39,
+      "bottom": 191,
+      "right": 213,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "4.06",
+      "left": 352,
+      "bottom": 195,
+      "right": 408,
+      "top": 223,
+      "page": 0
+    },
+    {
+      "text": "0.24",
+      "left": 482,
+      "bottom": 195,
+      "right": 540,
+      "top": 223,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 439,
+      "bottom": 274,
+      "right": 541,
+      "top": 302,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 439,
+      "bottom": 274,
+      "right": 541,
+      "top": 302,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 264,
+      "bottom": 541,
+      "right": 296,
+      "top": 569,
+      "page": 0
+    }
+  ]
+}

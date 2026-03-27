@@ -1,0 +1,1048 @@
+{
+  "image_path": "train/X51006882603.jpg",
+  "text": "TAX INVOICE ECO-SHOP MARKETING SDN BHD GST REG. NO : 000313901056 COMPANY NO : 734055-M LOT F1-01, 6, JALAN 8/27A, SEKSYEN 5 WANGSA MAJU, 53300 KUALA LUMPUR, WILAYAH PERSEKUTUAN KUALA LUMPUR, MALAYSIA. INV NO # : BWMC02000047293 26/02/2018 17:31 CS : ROSSYAFIQAH ANIS BINTI RAMLI |BWM0034| STK QTY RM JT5501 - CHOPSTICK HOLDER PLIERS 6\"110G 120PCS(PELAYAR 771-2 MULTI PURPOSE FOOD TONGS LS301 SCALESCRAPER -LARGE PVC WALL PLUG 4'S 240/10-(PLUG 65045039@2.33 74020030@2.33 63065005@2.33 63165004@2.33 1 1 3 1 1 7 2.33 2.33 6.99 2.33 2.33 16.31 -0.01 16.30 17.00 0.70 15.40 0.00 0.91 0.00 TOTAL : ROUNDING ADJ : BALANCE DUE : PAYMENT (CASH) : CHANGE (CASH) : GST SUMMARY SR ZR PRODUCE BILL FOR EXCHANGE WITHIN 3 DAYS NO CASH REFUND THANK YOU PLEASE COME AGAIN 74065001@2.33 72/1 6% 0%",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TAX",
+      "left": 155,
+      "bottom": 1256,
+      "right": 309,
+      "top": 1278,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 155,
+      "bottom": 1256,
+      "right": 309,
+      "top": 1278,
+      "page": 0
+    },
+    {
+      "text": "ECO-SHOP",
+      "left": 87,
+      "bottom": 1224,
+      "right": 375,
+      "top": 1251,
+      "page": 0
+    },
+    {
+      "text": "MARKETING",
+      "left": 87,
+      "bottom": 1224,
+      "right": 375,
+      "top": 1251,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 87,
+      "bottom": 1224,
+      "right": 375,
+      "top": 1251,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 87,
+      "bottom": 1224,
+      "right": 375,
+      "top": 1251,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 80,
+      "bottom": 1196,
+      "right": 381,
+      "top": 1221,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 80,
+      "bottom": 1196,
+      "right": 381,
+      "top": 1221,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 80,
+      "bottom": 1196,
+      "right": 381,
+      "top": 1221,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 80,
+      "bottom": 1196,
+      "right": 381,
+      "top": 1221,
+      "page": 0
+    },
+    {
+      "text": "000313901056",
+      "left": 80,
+      "bottom": 1196,
+      "right": 381,
+      "top": 1221,
+      "page": 0
+    },
+    {
+      "text": "COMPANY",
+      "left": 107,
+      "bottom": 1169,
+      "right": 356,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 107,
+      "bottom": 1169,
+      "right": 356,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 107,
+      "bottom": 1169,
+      "right": 356,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "734055-M",
+      "left": 107,
+      "bottom": 1169,
+      "right": 356,
+      "top": 1194,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 99,
+      "bottom": 1144,
+      "right": 361,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "F1-01,",
+      "left": 99,
+      "bottom": 1144,
+      "right": 361,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "6,",
+      "left": 99,
+      "bottom": 1144,
+      "right": 361,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 99,
+      "bottom": 1144,
+      "right": 361,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "8/27A,",
+      "left": 99,
+      "bottom": 1144,
+      "right": 361,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "SEKSYEN",
+      "left": 106,
+      "bottom": 1115,
+      "right": 355,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 106,
+      "bottom": 1115,
+      "right": 355,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "WANGSA",
+      "left": 106,
+      "bottom": 1115,
+      "right": 355,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "MAJU,",
+      "left": 106,
+      "bottom": 1115,
+      "right": 355,
+      "top": 1139,
+      "page": 0
+    },
+    {
+      "text": "53300",
+      "left": 123,
+      "bottom": 1084,
+      "right": 335,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 123,
+      "bottom": 1084,
+      "right": 335,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR,",
+      "left": 123,
+      "bottom": 1084,
+      "right": 335,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "WILAYAH",
+      "left": 92,
+      "bottom": 1062,
+      "right": 364,
+      "top": 1084,
+      "page": 0
+    },
+    {
+      "text": "PERSEKUTUAN",
+      "left": 92,
+      "bottom": 1062,
+      "right": 364,
+      "top": 1084,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 92,
+      "bottom": 1062,
+      "right": 364,
+      "top": 1084,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR,",
+      "left": 139,
+      "bottom": 1036,
+      "right": 320,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "MALAYSIA.",
+      "left": 139,
+      "bottom": 1036,
+      "right": 320,
+      "top": 1059,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 51,
+      "bottom": 998,
+      "right": 368,
+      "top": 1020,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 51,
+      "bottom": 998,
+      "right": 368,
+      "top": 1020,
+      "page": 0
+    },
+    {
+      "text": "#",
+      "left": 51,
+      "bottom": 998,
+      "right": 368,
+      "top": 1020,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 51,
+      "bottom": 998,
+      "right": 368,
+      "top": 1020,
+      "page": 0
+    },
+    {
+      "text": "BWMC02000047293",
+      "left": 51,
+      "bottom": 998,
+      "right": 368,
+      "top": 1020,
+      "page": 0
+    },
+    {
+      "text": "26/02/2018",
+      "left": 53,
+      "bottom": 971,
+      "right": 244,
+      "top": 992,
+      "page": 0
+    },
+    {
+      "text": "17:31",
+      "left": 53,
+      "bottom": 971,
+      "right": 244,
+      "top": 992,
+      "page": 0
+    },
+    {
+      "text": "CS",
+      "left": 51,
+      "bottom": 940,
+      "right": 369,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 51,
+      "bottom": 940,
+      "right": 369,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "ROSSYAFIQAH",
+      "left": 51,
+      "bottom": 940,
+      "right": 369,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "ANIS",
+      "left": 51,
+      "bottom": 940,
+      "right": 369,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "BINTI",
+      "left": 51,
+      "bottom": 940,
+      "right": 369,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "RAMLI",
+      "left": 51,
+      "bottom": 917,
+      "right": 240,
+      "top": 939,
+      "page": 0
+    },
+    {
+      "text": "|BWM0034|",
+      "left": 51,
+      "bottom": 917,
+      "right": 240,
+      "top": 939,
+      "page": 0
+    },
+    {
+      "text": "STK",
+      "left": 51,
+      "bottom": 886,
+      "right": 94,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 267,
+      "bottom": 884,
+      "right": 308,
+      "top": 910,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 374,
+      "bottom": 888,
+      "right": 406,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "JT5501",
+      "left": 51,
+      "bottom": 853,
+      "right": 350,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 51,
+      "bottom": 853,
+      "right": 350,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "CHOPSTICK",
+      "left": 51,
+      "bottom": 853,
+      "right": 350,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "HOLDER",
+      "left": 51,
+      "bottom": 853,
+      "right": 350,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "PLIERS",
+      "left": 51,
+      "bottom": 771,
+      "right": 393,
+      "top": 794,
+      "page": 0
+    },
+    {
+      "text": "6\"110G",
+      "left": 51,
+      "bottom": 771,
+      "right": 393,
+      "top": 794,
+      "page": 0
+    },
+    {
+      "text": "120PCS(PELAYAR",
+      "left": 51,
+      "bottom": 771,
+      "right": 393,
+      "top": 794,
+      "page": 0
+    },
+    {
+      "text": "771-2",
+      "left": 51,
+      "bottom": 712,
+      "right": 345,
+      "top": 733,
+      "page": 0
+    },
+    {
+      "text": "MULTI",
+      "left": 51,
+      "bottom": 712,
+      "right": 345,
+      "top": 733,
+      "page": 0
+    },
+    {
+      "text": "PURPOSE",
+      "left": 51,
+      "bottom": 712,
+      "right": 345,
+      "top": 733,
+      "page": 0
+    },
+    {
+      "text": "FOOD",
+      "left": 51,
+      "bottom": 712,
+      "right": 345,
+      "top": 733,
+      "page": 0
+    },
+    {
+      "text": "TONGS",
+      "left": 50,
+      "bottom": 686,
+      "right": 127,
+      "top": 707,
+      "page": 0
+    },
+    {
+      "text": "LS301",
+      "left": 51,
+      "bottom": 630,
+      "right": 364,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "SCALESCRAPER",
+      "left": 51,
+      "bottom": 630,
+      "right": 364,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "-LARGE",
+      "left": 51,
+      "bottom": 630,
+      "right": 364,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "PVC",
+      "left": 51,
+      "bottom": 546,
+      "right": 399,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "WALL",
+      "left": 51,
+      "bottom": 546,
+      "right": 399,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "PLUG",
+      "left": 51,
+      "bottom": 546,
+      "right": 399,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "4'S",
+      "left": 51,
+      "bottom": 546,
+      "right": 399,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "240/10-(PLUG",
+      "left": 51,
+      "bottom": 546,
+      "right": 399,
+      "top": 569,
+      "page": 0
+    },
+    {
+      "text": "65045039@2.33",
+      "left": 51,
+      "bottom": 801,
+      "right": 218,
+      "top": 824,
+      "page": 0
+    },
+    {
+      "text": "74020030@2.33",
+      "left": 52,
+      "bottom": 742,
+      "right": 217,
+      "top": 764,
+      "page": 0
+    },
+    {
+      "text": "63065005@2.33",
+      "left": 51,
+      "bottom": 659,
+      "right": 218,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "63165004@2.33",
+      "left": 50,
+      "bottom": 577,
+      "right": 218,
+      "top": 601,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 296,
+      "bottom": 802,
+      "right": 308,
+      "top": 824,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 293,
+      "bottom": 744,
+      "right": 305,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 293,
+      "bottom": 659,
+      "right": 308,
+      "top": 683,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 295,
+      "bottom": 579,
+      "right": 308,
+      "top": 602,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 293,
+      "bottom": 519,
+      "right": 308,
+      "top": 540,
+      "page": 0
+    },
+    {
+      "text": "7",
+      "left": 292,
+      "bottom": 481,
+      "right": 310,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "2.33",
+      "left": 361,
+      "bottom": 802,
+      "right": 408,
+      "top": 825,
+      "page": 0
+    },
+    {
+      "text": "2.33",
+      "left": 360,
+      "bottom": 745,
+      "right": 408,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "6.99",
+      "left": 360,
+      "bottom": 662,
+      "right": 410,
+      "top": 683,
+      "page": 0
+    },
+    {
+      "text": "2.33",
+      "left": 359,
+      "bottom": 581,
+      "right": 409,
+      "top": 600,
+      "page": 0
+    },
+    {
+      "text": "2.33",
+      "left": 360,
+      "bottom": 520,
+      "right": 411,
+      "top": 541,
+      "page": 0
+    },
+    {
+      "text": "16.31",
+      "left": 348,
+      "bottom": 480,
+      "right": 407,
+      "top": 503,
+      "page": 0
+    },
+    {
+      "text": "-0.01",
+      "left": 353,
+      "bottom": 449,
+      "right": 408,
+      "top": 470,
+      "page": 0
+    },
+    {
+      "text": "16.30",
+      "left": 344,
+      "bottom": 412,
+      "right": 407,
+      "top": 435,
+      "page": 0
+    },
+    {
+      "text": "17.00",
+      "left": 349,
+      "bottom": 386,
+      "right": 407,
+      "top": 407,
+      "page": 0
+    },
+    {
+      "text": "0.70",
+      "left": 359,
+      "bottom": 357,
+      "right": 408,
+      "top": 380,
+      "page": 0
+    },
+    {
+      "text": "15.40",
+      "left": 250,
+      "bottom": 294,
+      "right": 308,
+      "top": 316,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 259,
+      "bottom": 263,
+      "right": 308,
+      "top": 284,
+      "page": 0
+    },
+    {
+      "text": "0.91",
+      "left": 357,
+      "bottom": 294,
+      "right": 403,
+      "top": 316,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 355,
+      "bottom": 263,
+      "right": 405,
+      "top": 285,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 164,
+      "bottom": 479,
+      "right": 228,
+      "top": 501,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 164,
+      "bottom": 479,
+      "right": 228,
+      "top": 501,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 82,
+      "bottom": 444,
+      "right": 228,
+      "top": 469,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 82,
+      "bottom": 444,
+      "right": 228,
+      "top": 469,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 82,
+      "bottom": 444,
+      "right": 228,
+      "top": 469,
+      "page": 0
+    },
+    {
+      "text": "BALANCE",
+      "left": 78,
+      "bottom": 410,
+      "right": 230,
+      "top": 434,
+      "page": 0
+    },
+    {
+      "text": "DUE",
+      "left": 78,
+      "bottom": 410,
+      "right": 230,
+      "top": 434,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 78,
+      "bottom": 410,
+      "right": 230,
+      "top": 434,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 56,
+      "bottom": 382,
+      "right": 229,
+      "top": 406,
+      "page": 0
+    },
+    {
+      "text": "(CASH)",
+      "left": 56,
+      "bottom": 382,
+      "right": 229,
+      "top": 406,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 56,
+      "bottom": 382,
+      "right": 229,
+      "top": 406,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 67,
+      "bottom": 354,
+      "right": 228,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "(CASH)",
+      "left": 67,
+      "bottom": 354,
+      "right": 228,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 67,
+      "bottom": 354,
+      "right": 228,
+      "top": 379,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 49,
+      "bottom": 317,
+      "right": 198,
+      "top": 343,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 49,
+      "bottom": 317,
+      "right": 198,
+      "top": 343,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 50,
+      "bottom": 292,
+      "right": 81,
+      "top": 316,
+      "page": 0
+    },
+    {
+      "text": "ZR",
+      "left": 50,
+      "bottom": 262,
+      "right": 81,
+      "top": 285,
+      "page": 0
+    },
+    {
+      "text": "PRODUCE",
+      "left": 103,
+      "bottom": 147,
+      "right": 356,
+      "top": 173,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 103,
+      "bottom": 147,
+      "right": 356,
+      "top": 173,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 103,
+      "bottom": 147,
+      "right": 356,
+      "top": 173,
+      "page": 0
+    },
+    {
+      "text": "EXCHANGE",
+      "left": 103,
+      "bottom": 147,
+      "right": 356,
+      "top": 173,
+      "page": 0
+    },
+    {
+      "text": "WITHIN",
+      "left": 78,
+      "bottom": 119,
+      "right": 383,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 78,
+      "bottom": 119,
+      "right": 383,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "DAYS",
+      "left": 78,
+      "bottom": 119,
+      "right": 383,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 78,
+      "bottom": 119,
+      "right": 383,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 78,
+      "bottom": 119,
+      "right": 383,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "REFUND",
+      "left": 78,
+      "bottom": 119,
+      "right": 383,
+      "top": 145,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 184,
+      "bottom": 93,
+      "right": 274,
+      "top": 116,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 184,
+      "bottom": 93,
+      "right": 274,
+      "top": 116,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 149,
+      "bottom": 65,
+      "right": 311,
+      "top": 87,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 149,
+      "bottom": 65,
+      "right": 311,
+      "top": 87,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 149,
+      "bottom": 65,
+      "right": 311,
+      "top": 87,
+      "page": 0
+    },
+    {
+      "text": "74065001@2.33",
+      "left": 52,
+      "bottom": 516,
+      "right": 218,
+      "top": 542,
+      "page": 0
+    },
+    {
+      "text": "72/1",
+      "left": 51,
+      "bottom": 826,
+      "right": 100,
+      "top": 848,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 95,
+      "bottom": 290,
+      "right": 136,
+      "top": 316,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 98,
+      "bottom": 262,
+      "right": 135,
+      "top": 285,
+      "page": 0
+    }
+  ]
+}

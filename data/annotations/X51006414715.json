@@ -1,0 +1,760 @@
+{
+  "image_path": "data/test/X51006414715.jpg",
+  "text": "SECRET RECIPE RESTAURANT (COMPANY NO 559208-M) LOT G16, PERMAS JAYA JUSCO TEL : 07-3889980 TABLE #11 BILL #1 ORDER #P3057498 COVERS #1 TAX INVOICE #P1176502 1 M/ROOM CHIC (RICE) 16.98 S 1 SP/TI MBALL CHK 18.87 S RM SUBTOTAL RM41.81 TOTAL RM41.81 2 ITEMS CASH 42.00 ROUNDING RM-0.01 CHANGE 0.20 SV CHG @ 10% SALES RM35.85 SV CHG @ 10% AMOUNT RM3.59 S = GST @ 6% SALES RM39.44 S = GST @ 6% INCLUDED RM2.37 * INDICATES TAXED ITEMS P1-286815 GST NO. 000260571136 THANK YOU. PLEASE COME AGAIN! FAX: 07-3889981 4/22/2018 08:10PM SV-WANI",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SECRET",
+      "left": 1816,
+      "bottom": 5455,
+      "right": 2680,
+      "top": 5591,
+      "page": 0
+    },
+    {
+      "text": "RECIPE",
+      "left": 1816,
+      "bottom": 5455,
+      "right": 2680,
+      "top": 5591,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANT",
+      "left": 1816,
+      "bottom": 5455,
+      "right": 2680,
+      "top": 5591,
+      "page": 0
+    },
+    {
+      "text": "(COMPANY",
+      "left": 1895,
+      "bottom": 5374,
+      "right": 2637,
+      "top": 5456,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 1895,
+      "bottom": 5374,
+      "right": 2637,
+      "top": 5456,
+      "page": 0
+    },
+    {
+      "text": "559208-M)",
+      "left": 1895,
+      "bottom": 5374,
+      "right": 2637,
+      "top": 5456,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 1773,
+      "bottom": 5289,
+      "right": 2719,
+      "top": 5371,
+      "page": 0
+    },
+    {
+      "text": "G16,",
+      "left": 1773,
+      "bottom": 5289,
+      "right": 2719,
+      "top": 5371,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 1773,
+      "bottom": 5289,
+      "right": 2719,
+      "top": 5371,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 1773,
+      "bottom": 5289,
+      "right": 2719,
+      "top": 5371,
+      "page": 0
+    },
+    {
+      "text": "JUSCO",
+      "left": 1773,
+      "bottom": 5289,
+      "right": 2719,
+      "top": 5371,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 1672,
+      "bottom": 5203,
+      "right": 2254,
+      "top": 5283,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1672,
+      "bottom": 5203,
+      "right": 2254,
+      "top": 5283,
+      "page": 0
+    },
+    {
+      "text": "07-3889980",
+      "left": 1672,
+      "bottom": 5203,
+      "right": 2254,
+      "top": 5283,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 1566,
+      "bottom": 4768,
+      "right": 1890,
+      "top": 4850,
+      "page": 0
+    },
+    {
+      "text": "#11",
+      "left": 1566,
+      "bottom": 4768,
+      "right": 1890,
+      "top": 4850,
+      "page": 0
+    },
+    {
+      "text": "BILL",
+      "left": 2332,
+      "bottom": 4757,
+      "right": 2493,
+      "top": 4842,
+      "page": 0
+    },
+    {
+      "text": "#1",
+      "left": 2578,
+      "bottom": 4760,
+      "right": 2682,
+      "top": 4848,
+      "page": 0
+    },
+    {
+      "text": "ORDER",
+      "left": 1571,
+      "bottom": 4677,
+      "right": 2103,
+      "top": 4757,
+      "page": 0
+    },
+    {
+      "text": "#P3057498",
+      "left": 1571,
+      "bottom": 4677,
+      "right": 2103,
+      "top": 4757,
+      "page": 0
+    },
+    {
+      "text": "COVERS",
+      "left": 2339,
+      "bottom": 4679,
+      "right": 2663,
+      "top": 4751,
+      "page": 0
+    },
+    {
+      "text": "#1",
+      "left": 2339,
+      "bottom": 4679,
+      "right": 2663,
+      "top": 4751,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 1566,
+      "bottom": 4592,
+      "right": 2321,
+      "top": 4672,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1566,
+      "bottom": 4592,
+      "right": 2321,
+      "top": 4672,
+      "page": 0
+    },
+    {
+      "text": "#P1176502",
+      "left": 1566,
+      "bottom": 4592,
+      "right": 2321,
+      "top": 4672,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1564,
+      "bottom": 4416,
+      "right": 1612,
+      "top": 4495,
+      "page": 0
+    },
+    {
+      "text": "M/ROOM",
+      "left": 1629,
+      "bottom": 4411,
+      "right": 2270,
+      "top": 4499,
+      "page": 0
+    },
+    {
+      "text": "CHIC",
+      "left": 1629,
+      "bottom": 4411,
+      "right": 2270,
+      "top": 4499,
+      "page": 0
+    },
+    {
+      "text": "(RICE)",
+      "left": 1629,
+      "bottom": 4411,
+      "right": 2270,
+      "top": 4499,
+      "page": 0
+    },
+    {
+      "text": "16.98",
+      "left": 2730,
+      "bottom": 4422,
+      "right": 2980,
+      "top": 4496,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 2730,
+      "bottom": 4422,
+      "right": 2980,
+      "top": 4496,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1563,
+      "bottom": 4334,
+      "right": 1606,
+      "top": 4414,
+      "page": 0
+    },
+    {
+      "text": "SP/TI",
+      "left": 1629,
+      "bottom": 4323,
+      "right": 2174,
+      "top": 4408,
+      "page": 0
+    },
+    {
+      "text": "MBALL",
+      "left": 1629,
+      "bottom": 4323,
+      "right": 2174,
+      "top": 4408,
+      "page": 0
+    },
+    {
+      "text": "CHK",
+      "left": 1629,
+      "bottom": 4323,
+      "right": 2174,
+      "top": 4408,
+      "page": 0
+    },
+    {
+      "text": "18.87",
+      "left": 2733,
+      "bottom": 4331,
+      "right": 2983,
+      "top": 4408,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 2733,
+      "bottom": 4331,
+      "right": 2983,
+      "top": 4408,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2826,
+      "bottom": 4241,
+      "right": 2916,
+      "top": 4318,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 1555,
+      "bottom": 3983,
+      "right": 1850,
+      "top": 4060,
+      "page": 0
+    },
+    {
+      "text": "RM41.81",
+      "left": 2648,
+      "bottom": 3984,
+      "right": 2905,
+      "top": 4063,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1555,
+      "bottom": 3896,
+      "right": 1909,
+      "top": 3970,
+      "page": 0
+    },
+    {
+      "text": "RM41.81",
+      "left": 2392,
+      "bottom": 3892,
+      "right": 2886,
+      "top": 3980,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 1550,
+      "bottom": 3805,
+      "right": 1821,
+      "top": 3885,
+      "page": 0
+    },
+    {
+      "text": "ITEMS",
+      "left": 1550,
+      "bottom": 3805,
+      "right": 1821,
+      "top": 3885,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 1547,
+      "bottom": 3635,
+      "right": 1712,
+      "top": 3712,
+      "page": 0
+    },
+    {
+      "text": "42.00",
+      "left": 2709,
+      "bottom": 3630,
+      "right": 2908,
+      "top": 3704,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 1547,
+      "bottom": 3548,
+      "right": 1850,
+      "top": 3622,
+      "page": 0
+    },
+    {
+      "text": "RM-0.01",
+      "left": 2642,
+      "bottom": 3542,
+      "right": 2897,
+      "top": 3619,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1547,
+      "bottom": 3367,
+      "right": 1781,
+      "top": 3449,
+      "page": 0
+    },
+    {
+      "text": "0.20",
+      "left": 2743,
+      "bottom": 3366,
+      "right": 2905,
+      "top": 3446,
+      "page": 0
+    },
+    {
+      "text": "SV",
+      "left": 1550,
+      "bottom": 3196,
+      "right": 2193,
+      "top": 3276,
+      "page": 0
+    },
+    {
+      "text": "CHG",
+      "left": 1550,
+      "bottom": 3196,
+      "right": 2193,
+      "top": 3276,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 1550,
+      "bottom": 3196,
+      "right": 2193,
+      "top": 3276,
+      "page": 0
+    },
+    {
+      "text": "10%",
+      "left": 1550,
+      "bottom": 3196,
+      "right": 2193,
+      "top": 3276,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 1550,
+      "bottom": 3196,
+      "right": 2193,
+      "top": 3276,
+      "page": 0
+    },
+    {
+      "text": "RM35.85",
+      "left": 2634,
+      "bottom": 3185,
+      "right": 2916,
+      "top": 3275,
+      "page": 0
+    },
+    {
+      "text": "SV",
+      "left": 1542,
+      "bottom": 3106,
+      "right": 2238,
+      "top": 3186,
+      "page": 0
+    },
+    {
+      "text": "CHG",
+      "left": 1542,
+      "bottom": 3106,
+      "right": 2238,
+      "top": 3186,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 1542,
+      "bottom": 3106,
+      "right": 2238,
+      "top": 3186,
+      "page": 0
+    },
+    {
+      "text": "10%",
+      "left": 1542,
+      "bottom": 3106,
+      "right": 2238,
+      "top": 3186,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 1542,
+      "bottom": 3106,
+      "right": 2238,
+      "top": 3186,
+      "page": 0
+    },
+    {
+      "text": "RM3.59",
+      "left": 2671,
+      "bottom": 3103,
+      "right": 2905,
+      "top": 3183,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 1544,
+      "bottom": 3012,
+      "right": 2210,
+      "top": 3094,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 1544,
+      "bottom": 3012,
+      "right": 2210,
+      "top": 3094,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1544,
+      "bottom": 3012,
+      "right": 2210,
+      "top": 3094,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 1544,
+      "bottom": 3012,
+      "right": 2210,
+      "top": 3094,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 1544,
+      "bottom": 3012,
+      "right": 2210,
+      "top": 3094,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 1544,
+      "bottom": 3012,
+      "right": 2210,
+      "top": 3094,
+      "page": 0
+    },
+    {
+      "text": "RM39.44",
+      "left": 2637,
+      "bottom": 3021,
+      "right": 2903,
+      "top": 3095,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 1542,
+      "bottom": 2930,
+      "right": 2300,
+      "top": 3010,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 1542,
+      "bottom": 2930,
+      "right": 2300,
+      "top": 3010,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1542,
+      "bottom": 2930,
+      "right": 2300,
+      "top": 3010,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 1542,
+      "bottom": 2930,
+      "right": 2300,
+      "top": 3010,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 1542,
+      "bottom": 2930,
+      "right": 2300,
+      "top": 3010,
+      "page": 0
+    },
+    {
+      "text": "INCLUDED",
+      "left": 1542,
+      "bottom": 2930,
+      "right": 2300,
+      "top": 3010,
+      "page": 0
+    },
+    {
+      "text": "RM2.37",
+      "left": 2668,
+      "bottom": 2927,
+      "right": 2906,
+      "top": 3007,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 1542,
+      "bottom": 2848,
+      "right": 2369,
+      "top": 2925,
+      "page": 0
+    },
+    {
+      "text": "INDICATES",
+      "left": 1542,
+      "bottom": 2848,
+      "right": 2369,
+      "top": 2925,
+      "page": 0
+    },
+    {
+      "text": "TAXED",
+      "left": 1542,
+      "bottom": 2848,
+      "right": 2369,
+      "top": 2925,
+      "page": 0
+    },
+    {
+      "text": "ITEMS",
+      "left": 1542,
+      "bottom": 2848,
+      "right": 2369,
+      "top": 2925,
+      "page": 0
+    },
+    {
+      "text": "P1-286815",
+      "left": 1677,
+      "bottom": 2670,
+      "right": 2015,
+      "top": 2747,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1961,
+      "bottom": 2499,
+      "right": 2690,
+      "top": 2575,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 1961,
+      "bottom": 2499,
+      "right": 2690,
+      "top": 2575,
+      "page": 0
+    },
+    {
+      "text": "000260571136",
+      "left": 1961,
+      "bottom": 2499,
+      "right": 2690,
+      "top": 2575,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 1818,
+      "bottom": 2402,
+      "right": 2844,
+      "top": 2492,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 1818,
+      "bottom": 2402,
+      "right": 2844,
+      "top": 2492,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 1818,
+      "bottom": 2402,
+      "right": 2844,
+      "top": 2492,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 1818,
+      "bottom": 2402,
+      "right": 2844,
+      "top": 2492,
+      "page": 0
+    },
+    {
+      "text": "AGAIN!",
+      "left": 1818,
+      "bottom": 2402,
+      "right": 2844,
+      "top": 2492,
+      "page": 0
+    },
+    {
+      "text": "FAX:",
+      "left": 2310,
+      "bottom": 5198,
+      "right": 2847,
+      "top": 5283,
+      "page": 0
+    },
+    {
+      "text": "07-3889981",
+      "left": 2310,
+      "bottom": 5198,
+      "right": 2847,
+      "top": 5283,
+      "page": 0
+    },
+    {
+      "text": "4/22/2018",
+      "left": 2071,
+      "bottom": 2664,
+      "right": 2964,
+      "top": 2752,
+      "page": 0
+    },
+    {
+      "text": "08:10PM",
+      "left": 2071,
+      "bottom": 2664,
+      "right": 2964,
+      "top": 2752,
+      "page": 0
+    },
+    {
+      "text": "SV-WANI",
+      "left": 2071,
+      "bottom": 2664,
+      "right": 2964,
+      "top": 2752,
+      "page": 0
+    }
+  ]
+}

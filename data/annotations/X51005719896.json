@@ -1,0 +1,944 @@
+{
+  "image_path": "train/X51005719896.jpg",
+  "text": "THE STORE (MALAYSIA) SDN BHD (8199K) WWW.TSTORE.COM.MY LOT 34817 JALAN BATU AMBAR TAMAN KOK LIAN 51200 KUALA LUMPUR, GST REG. NO : 000364929024 14-01-2018 (SUN) 16:02 RN : 1012-3001-0094 CASHIER:0009998 SANDIP RAO UNI WORKER'S CARD (1-31) 100'S 2000000430096 4@ 3.10 UNI A6 NOTE BOOK 120'S 2000001592021 18@ 1.30 12.40 S 23.40 S TOTAL ITEM TOTAL SALES INCLUSIVE GST TOTAL PAYABLE AMOUNT CASH CHANGE 22 35.80 35.80 50.00 14.20 GST SUMMARY S: GST 6% Z: GST 0% AMOUNT (RM) 33.82 0.00 33.82 TAX(RM) 1.98 0.00 1.98 MOHON KAD THE STORE DAN KUMPULKAN MATA GANJARAN HARI INI TERIMA KASIH KERANA MEMBELI BELAH DI THE STORE MARBLE COATING COOKWARE 24 NOVEMBER 2017 - 4 MARCH 2018 STICKER(S) = 1 3.10",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "THE",
+      "left": 73,
+      "bottom": 2412,
+      "right": 723,
+      "top": 2458,
+      "page": 0
+    },
+    {
+      "text": "STORE",
+      "left": 73,
+      "bottom": 2412,
+      "right": 723,
+      "top": 2458,
+      "page": 0
+    },
+    {
+      "text": "(MALAYSIA)",
+      "left": 73,
+      "bottom": 2412,
+      "right": 723,
+      "top": 2458,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 73,
+      "bottom": 2412,
+      "right": 723,
+      "top": 2458,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 73,
+      "bottom": 2412,
+      "right": 723,
+      "top": 2458,
+      "page": 0
+    },
+    {
+      "text": "(8199K)",
+      "left": 73,
+      "bottom": 2412,
+      "right": 723,
+      "top": 2458,
+      "page": 0
+    },
+    {
+      "text": "WWW.TSTORE.COM.MY",
+      "left": 233,
+      "bottom": 2315,
+      "right": 540,
+      "top": 2362,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 159,
+      "bottom": 2213,
+      "right": 637,
+      "top": 2262,
+      "page": 0
+    },
+    {
+      "text": "34817",
+      "left": 159,
+      "bottom": 2213,
+      "right": 637,
+      "top": 2262,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 159,
+      "bottom": 2213,
+      "right": 637,
+      "top": 2262,
+      "page": 0
+    },
+    {
+      "text": "BATU",
+      "left": 159,
+      "bottom": 2213,
+      "right": 637,
+      "top": 2262,
+      "page": 0
+    },
+    {
+      "text": "AMBAR",
+      "left": 159,
+      "bottom": 2213,
+      "right": 637,
+      "top": 2262,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 268,
+      "bottom": 2163,
+      "right": 523,
+      "top": 2212,
+      "page": 0
+    },
+    {
+      "text": "KOK",
+      "left": 268,
+      "bottom": 2163,
+      "right": 523,
+      "top": 2212,
+      "page": 0
+    },
+    {
+      "text": "LIAN",
+      "left": 268,
+      "bottom": 2163,
+      "right": 523,
+      "top": 2212,
+      "page": 0
+    },
+    {
+      "text": "51200",
+      "left": 217,
+      "bottom": 2115,
+      "right": 562,
+      "top": 2159,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 217,
+      "bottom": 2115,
+      "right": 562,
+      "top": 2159,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR,",
+      "left": 217,
+      "bottom": 2115,
+      "right": 562,
+      "top": 2159,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 163,
+      "bottom": 2063,
+      "right": 631,
+      "top": 2108,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 163,
+      "bottom": 2063,
+      "right": 631,
+      "top": 2108,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 163,
+      "bottom": 2063,
+      "right": 631,
+      "top": 2108,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 163,
+      "bottom": 2063,
+      "right": 631,
+      "top": 2108,
+      "page": 0
+    },
+    {
+      "text": "000364929024",
+      "left": 163,
+      "bottom": 2063,
+      "right": 631,
+      "top": 2108,
+      "page": 0
+    },
+    {
+      "text": "14-01-2018",
+      "left": 39,
+      "bottom": 1911,
+      "right": 443,
+      "top": 1957,
+      "page": 0
+    },
+    {
+      "text": "(SUN)",
+      "left": 39,
+      "bottom": 1911,
+      "right": 443,
+      "top": 1957,
+      "page": 0
+    },
+    {
+      "text": "16:02",
+      "left": 39,
+      "bottom": 1911,
+      "right": 443,
+      "top": 1957,
+      "page": 0
+    },
+    {
+      "text": "RN",
+      "left": 35,
+      "bottom": 1863,
+      "right": 384,
+      "top": 1911,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 35,
+      "bottom": 1863,
+      "right": 384,
+      "top": 1911,
+      "page": 0
+    },
+    {
+      "text": "1012-3001-0094",
+      "left": 35,
+      "bottom": 1863,
+      "right": 384,
+      "top": 1911,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:0009998",
+      "left": 39,
+      "bottom": 1814,
+      "right": 511,
+      "top": 1859,
+      "page": 0
+    },
+    {
+      "text": "SANDIP",
+      "left": 39,
+      "bottom": 1814,
+      "right": 511,
+      "top": 1859,
+      "page": 0
+    },
+    {
+      "text": "RAO",
+      "left": 39,
+      "bottom": 1814,
+      "right": 511,
+      "top": 1859,
+      "page": 0
+    },
+    {
+      "text": "UNI",
+      "left": 35,
+      "bottom": 1713,
+      "right": 582,
+      "top": 1762,
+      "page": 0
+    },
+    {
+      "text": "WORKER'S",
+      "left": 35,
+      "bottom": 1713,
+      "right": 582,
+      "top": 1762,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 35,
+      "bottom": 1713,
+      "right": 582,
+      "top": 1762,
+      "page": 0
+    },
+    {
+      "text": "(1-31)",
+      "left": 35,
+      "bottom": 1713,
+      "right": 582,
+      "top": 1762,
+      "page": 0
+    },
+    {
+      "text": "100'S",
+      "left": 35,
+      "bottom": 1713,
+      "right": 582,
+      "top": 1762,
+      "page": 0
+    },
+    {
+      "text": "2000000430096",
+      "left": 36,
+      "bottom": 1664,
+      "right": 278,
+      "top": 1709,
+      "page": 0
+    },
+    {
+      "text": "4@",
+      "left": 348,
+      "bottom": 1665,
+      "right": 385,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "3.10",
+      "left": 490,
+      "bottom": 1660,
+      "right": 567,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "UNI",
+      "left": 32,
+      "bottom": 1612,
+      "right": 436,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "A6",
+      "left": 32,
+      "bottom": 1612,
+      "right": 436,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "NOTE",
+      "left": 32,
+      "bottom": 1612,
+      "right": 436,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "BOOK",
+      "left": 32,
+      "bottom": 1612,
+      "right": 436,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "120'S",
+      "left": 32,
+      "bottom": 1612,
+      "right": 436,
+      "top": 1661,
+      "page": 0
+    },
+    {
+      "text": "2000001592021",
+      "left": 37,
+      "bottom": 1561,
+      "right": 274,
+      "top": 1610,
+      "page": 0
+    },
+    {
+      "text": "18@",
+      "left": 330,
+      "bottom": 1561,
+      "right": 387,
+      "top": 1609,
+      "page": 0
+    },
+    {
+      "text": "1.30",
+      "left": 491,
+      "bottom": 1558,
+      "right": 564,
+      "top": 1605,
+      "page": 0
+    },
+    {
+      "text": "12.40",
+      "left": 634,
+      "bottom": 1655,
+      "right": 765,
+      "top": 1704,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 634,
+      "bottom": 1655,
+      "right": 765,
+      "top": 1704,
+      "page": 0
+    },
+    {
+      "text": "23.40",
+      "left": 633,
+      "bottom": 1557,
+      "right": 763,
+      "top": 1603,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 633,
+      "bottom": 1557,
+      "right": 763,
+      "top": 1603,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 38,
+      "bottom": 1462,
+      "right": 225,
+      "top": 1509,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 38,
+      "bottom": 1462,
+      "right": 225,
+      "top": 1509,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 35,
+      "bottom": 1411,
+      "right": 489,
+      "top": 1461,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 35,
+      "bottom": 1411,
+      "right": 489,
+      "top": 1461,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 35,
+      "bottom": 1411,
+      "right": 489,
+      "top": 1461,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 35,
+      "bottom": 1411,
+      "right": 489,
+      "top": 1461,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 37,
+      "bottom": 1357,
+      "right": 403,
+      "top": 1407,
+      "page": 0
+    },
+    {
+      "text": "PAYABLE",
+      "left": 37,
+      "bottom": 1357,
+      "right": 403,
+      "top": 1407,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 37,
+      "bottom": 1357,
+      "right": 403,
+      "top": 1407,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 35,
+      "bottom": 1313,
+      "right": 115,
+      "top": 1354,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 40,
+      "bottom": 1259,
+      "right": 151,
+      "top": 1306,
+      "page": 0
+    },
+    {
+      "text": "22",
+      "left": 635,
+      "bottom": 1457,
+      "right": 673,
+      "top": 1503,
+      "page": 0
+    },
+    {
+      "text": "35.80",
+      "left": 632,
+      "bottom": 1408,
+      "right": 727,
+      "top": 1455,
+      "page": 0
+    },
+    {
+      "text": "35.80",
+      "left": 632,
+      "bottom": 1355,
+      "right": 729,
+      "top": 1401,
+      "page": 0
+    },
+    {
+      "text": "50.00",
+      "left": 632,
+      "bottom": 1307,
+      "right": 729,
+      "top": 1352,
+      "page": 0
+    },
+    {
+      "text": "14.20",
+      "left": 633,
+      "bottom": 1256,
+      "right": 731,
+      "top": 1303,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 35,
+      "bottom": 1161,
+      "right": 245,
+      "top": 1207,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 35,
+      "bottom": 1161,
+      "right": 245,
+      "top": 1207,
+      "page": 0
+    },
+    {
+      "text": "S:",
+      "left": 33,
+      "bottom": 1113,
+      "right": 208,
+      "top": 1161,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 33,
+      "bottom": 1113,
+      "right": 208,
+      "top": 1161,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 33,
+      "bottom": 1113,
+      "right": 208,
+      "top": 1161,
+      "page": 0
+    },
+    {
+      "text": "Z:",
+      "left": 38,
+      "bottom": 1063,
+      "right": 209,
+      "top": 1107,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 38,
+      "bottom": 1063,
+      "right": 209,
+      "top": 1107,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 38,
+      "bottom": 1063,
+      "right": 209,
+      "top": 1107,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 328,
+      "bottom": 1157,
+      "right": 513,
+      "top": 1207,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 328,
+      "bottom": 1157,
+      "right": 513,
+      "top": 1207,
+      "page": 0
+    },
+    {
+      "text": "33.82",
+      "left": 395,
+      "bottom": 1111,
+      "right": 496,
+      "top": 1158,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 420,
+      "bottom": 1060,
+      "right": 493,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "33.82",
+      "left": 400,
+      "bottom": 959,
+      "right": 495,
+      "top": 1005,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 619,
+      "bottom": 1157,
+      "right": 748,
+      "top": 1207,
+      "page": 0
+    },
+    {
+      "text": "1.98",
+      "left": 652,
+      "bottom": 1106,
+      "right": 726,
+      "top": 1151,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 650,
+      "bottom": 1057,
+      "right": 731,
+      "top": 1101,
+      "page": 0
+    },
+    {
+      "text": "1.98",
+      "left": 651,
+      "bottom": 954,
+      "right": 729,
+      "top": 1004,
+      "page": 0
+    },
+    {
+      "text": "MOHON",
+      "left": 89,
+      "bottom": 804,
+      "right": 695,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "KAD",
+      "left": 89,
+      "bottom": 804,
+      "right": 695,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 89,
+      "bottom": 804,
+      "right": 695,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "STORE",
+      "left": 89,
+      "bottom": 804,
+      "right": 695,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "DAN",
+      "left": 89,
+      "bottom": 804,
+      "right": 695,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "KUMPULKAN",
+      "left": 89,
+      "bottom": 804,
+      "right": 695,
+      "top": 854,
+      "page": 0
+    },
+    {
+      "text": "MATA",
+      "left": 197,
+      "bottom": 756,
+      "right": 595,
+      "top": 806,
+      "page": 0
+    },
+    {
+      "text": "GANJARAN",
+      "left": 197,
+      "bottom": 756,
+      "right": 595,
+      "top": 806,
+      "page": 0
+    },
+    {
+      "text": "HARI",
+      "left": 197,
+      "bottom": 756,
+      "right": 595,
+      "top": 806,
+      "page": 0
+    },
+    {
+      "text": "INI",
+      "left": 197,
+      "bottom": 756,
+      "right": 595,
+      "top": 806,
+      "page": 0
+    },
+    {
+      "text": "TERIMA",
+      "left": 93,
+      "bottom": 656,
+      "right": 693,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": "KASIH",
+      "left": 93,
+      "bottom": 656,
+      "right": 693,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": "KERANA",
+      "left": 93,
+      "bottom": 656,
+      "right": 693,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": "MEMBELI",
+      "left": 93,
+      "bottom": 656,
+      "right": 693,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": "BELAH",
+      "left": 93,
+      "bottom": 656,
+      "right": 693,
+      "top": 706,
+      "page": 0
+    },
+    {
+      "text": "DI",
+      "left": 289,
+      "bottom": 612,
+      "right": 509,
+      "top": 657,
+      "page": 0
+    },
+    {
+      "text": "THE",
+      "left": 289,
+      "bottom": 612,
+      "right": 509,
+      "top": 657,
+      "page": 0
+    },
+    {
+      "text": "STORE",
+      "left": 289,
+      "bottom": 612,
+      "right": 509,
+      "top": 657,
+      "page": 0
+    },
+    {
+      "text": "MARBLE",
+      "left": 181,
+      "bottom": 411,
+      "right": 598,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "COATING",
+      "left": 181,
+      "bottom": 411,
+      "right": 598,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "COOKWARE",
+      "left": 181,
+      "bottom": 411,
+      "right": 598,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "24",
+      "left": 107,
+      "bottom": 362,
+      "right": 676,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "NOVEMBER",
+      "left": 107,
+      "bottom": 362,
+      "right": 676,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "2017",
+      "left": 107,
+      "bottom": 362,
+      "right": 676,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 107,
+      "bottom": 362,
+      "right": 676,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 107,
+      "bottom": 362,
+      "right": 676,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "MARCH",
+      "left": 107,
+      "bottom": 362,
+      "right": 676,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "2018",
+      "left": 107,
+      "bottom": 362,
+      "right": 676,
+      "top": 409,
+      "page": 0
+    },
+    {
+      "text": "STICKER(S)",
+      "left": 267,
+      "bottom": 260,
+      "right": 527,
+      "top": 310,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 267,
+      "bottom": 260,
+      "right": 527,
+      "top": 310,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 267,
+      "bottom": 260,
+      "right": 527,
+      "top": 310,
+      "page": 0
+    },
+    {
+      "text": "3.10",
+      "left": 491,
+      "bottom": 1660,
+      "right": 564,
+      "top": 1702,
+      "page": 0
+    }
+  ]
+}

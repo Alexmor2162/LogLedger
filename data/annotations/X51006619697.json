@@ -1,0 +1,904 @@
+{
+  "image_path": "train/X51006619697.jpg",
+  "text": "OLD ASIA OWN BY: CHEF LEE SDN BHD CO.NO. (458592-T) LG226, LGF, 1 UTAMA SHOPPING CENTRE, LEBUH BANDAR UTAMA, 47800 PETALING JAYA. GST NO: 001406865408) TEL: 03-77100299 DUPLICATE RECEIPT MC #01 REG YENG LIN 13-02-2016 02:29 PM 088341 TABLE NO. 10 4CT SEAFOOD FRIED PRICE RM13.50 SR FISH HEAD RM11.50 SR FISH CAKE RM7.90 SR G. CRISPY CHIC RICE RM15.90 SR V. GRILL CHIC RICE RM16.50 SR W/MELON JUICE RM7.50 SR RIBENA RM5.90 SR 2X @ 1.90 ICED CHINESE TEA RM3.80 SR 9 NO SERV.CHG. 10% GST TA AMT GST 6% SUBTOTAL CASH YOUR CHANGE TAX INVOICE NO. RM8.25 RM90.75 RM5.45 RM96.20 RM100.00 RM3.80 039170 TAX INVOICE THANK YOU PLEASE COME AGAIN",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "OLD",
+      "left": 323,
+      "bottom": 2013,
+      "right": 628,
+      "top": 2058,
+      "page": 0
+    },
+    {
+      "text": "ASIA",
+      "left": 323,
+      "bottom": 2013,
+      "right": 628,
+      "top": 2058,
+      "page": 0
+    },
+    {
+      "text": "OWN",
+      "left": 246,
+      "bottom": 1965,
+      "right": 733,
+      "top": 2006,
+      "page": 0
+    },
+    {
+      "text": "BY:",
+      "left": 246,
+      "bottom": 1965,
+      "right": 733,
+      "top": 2006,
+      "page": 0
+    },
+    {
+      "text": "CHEF",
+      "left": 246,
+      "bottom": 1965,
+      "right": 733,
+      "top": 2006,
+      "page": 0
+    },
+    {
+      "text": "LEE",
+      "left": 246,
+      "bottom": 1965,
+      "right": 733,
+      "top": 2006,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 246,
+      "bottom": 1965,
+      "right": 733,
+      "top": 2006,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 246,
+      "bottom": 1965,
+      "right": 733,
+      "top": 2006,
+      "page": 0
+    },
+    {
+      "text": "CO.NO.",
+      "left": 406,
+      "bottom": 1913,
+      "right": 742,
+      "top": 1957,
+      "page": 0
+    },
+    {
+      "text": "(458592-T)",
+      "left": 406,
+      "bottom": 1913,
+      "right": 742,
+      "top": 1957,
+      "page": 0
+    },
+    {
+      "text": "LG226,",
+      "left": 118,
+      "bottom": 1813,
+      "right": 849,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "LGF,",
+      "left": 118,
+      "bottom": 1813,
+      "right": 849,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 118,
+      "bottom": 1813,
+      "right": 849,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 118,
+      "bottom": 1813,
+      "right": 849,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 118,
+      "bottom": 1813,
+      "right": 849,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "CENTRE,",
+      "left": 118,
+      "bottom": 1813,
+      "right": 849,
+      "top": 1857,
+      "page": 0
+    },
+    {
+      "text": "LEBUH",
+      "left": 84,
+      "bottom": 1763,
+      "right": 860,
+      "top": 1809,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 84,
+      "bottom": 1763,
+      "right": 860,
+      "top": 1809,
+      "page": 0
+    },
+    {
+      "text": "UTAMA,",
+      "left": 84,
+      "bottom": 1763,
+      "right": 860,
+      "top": 1809,
+      "page": 0
+    },
+    {
+      "text": "47800",
+      "left": 84,
+      "bottom": 1763,
+      "right": 860,
+      "top": 1809,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 84,
+      "bottom": 1763,
+      "right": 860,
+      "top": 1809,
+      "page": 0
+    },
+    {
+      "text": "JAYA.",
+      "left": 84,
+      "bottom": 1763,
+      "right": 860,
+      "top": 1809,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 362,
+      "bottom": 1710,
+      "right": 780,
+      "top": 1754,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 362,
+      "bottom": 1710,
+      "right": 780,
+      "top": 1754,
+      "page": 0
+    },
+    {
+      "text": "001406865408)",
+      "left": 362,
+      "bottom": 1710,
+      "right": 780,
+      "top": 1754,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 325,
+      "bottom": 1661,
+      "right": 649,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "03-77100299",
+      "left": 325,
+      "bottom": 1661,
+      "right": 649,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "DUPLICATE",
+      "left": 302,
+      "bottom": 1561,
+      "right": 652,
+      "top": 1605,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 302,
+      "bottom": 1561,
+      "right": 652,
+      "top": 1605,
+      "page": 0
+    },
+    {
+      "text": "MC",
+      "left": 643,
+      "bottom": 1462,
+      "right": 768,
+      "top": 1505,
+      "page": 0
+    },
+    {
+      "text": "#01",
+      "left": 643,
+      "bottom": 1462,
+      "right": 768,
+      "top": 1505,
+      "page": 0
+    },
+    {
+      "text": "REG",
+      "left": 87,
+      "bottom": 1414,
+      "right": 889,
+      "top": 1454,
+      "page": 0
+    },
+    {
+      "text": "YENG",
+      "left": 87,
+      "bottom": 1414,
+      "right": 889,
+      "top": 1454,
+      "page": 0
+    },
+    {
+      "text": "LIN",
+      "left": 87,
+      "bottom": 1414,
+      "right": 889,
+      "top": 1454,
+      "page": 0
+    },
+    {
+      "text": "13-02-2016",
+      "left": 87,
+      "bottom": 1414,
+      "right": 889,
+      "top": 1454,
+      "page": 0
+    },
+    {
+      "text": "02:29",
+      "left": 87,
+      "bottom": 1414,
+      "right": 889,
+      "top": 1454,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 87,
+      "bottom": 1414,
+      "right": 889,
+      "top": 1454,
+      "page": 0
+    },
+    {
+      "text": "088341",
+      "left": 87,
+      "bottom": 1414,
+      "right": 889,
+      "top": 1454,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 85,
+      "bottom": 1236,
+      "right": 349,
+      "top": 1316,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 85,
+      "bottom": 1236,
+      "right": 349,
+      "top": 1316,
+      "page": 0
+    },
+    {
+      "text": "10",
+      "left": 85,
+      "bottom": 1236,
+      "right": 349,
+      "top": 1316,
+      "page": 0
+    },
+    {
+      "text": "4CT",
+      "left": 635,
+      "bottom": 1242,
+      "right": 711,
+      "top": 1313,
+      "page": 0
+    },
+    {
+      "text": "SEAFOOD",
+      "left": 206,
+      "bottom": 1134,
+      "right": 588,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "FRIED",
+      "left": 206,
+      "bottom": 1134,
+      "right": 588,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 206,
+      "bottom": 1134,
+      "right": 588,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "RM13.50",
+      "left": 664,
+      "bottom": 1135,
+      "right": 887,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 664,
+      "bottom": 1135,
+      "right": 887,
+      "top": 1179,
+      "page": 0
+    },
+    {
+      "text": "FISH",
+      "left": 203,
+      "bottom": 1082,
+      "right": 391,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": "HEAD",
+      "left": 203,
+      "bottom": 1082,
+      "right": 391,
+      "top": 1126,
+      "page": 0
+    },
+    {
+      "text": "RM11.50",
+      "left": 662,
+      "bottom": 1083,
+      "right": 891,
+      "top": 1125,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 662,
+      "bottom": 1083,
+      "right": 891,
+      "top": 1125,
+      "page": 0
+    },
+    {
+      "text": "FISH",
+      "left": 207,
+      "bottom": 1027,
+      "right": 399,
+      "top": 1083,
+      "page": 0
+    },
+    {
+      "text": "CAKE",
+      "left": 207,
+      "bottom": 1027,
+      "right": 399,
+      "top": 1083,
+      "page": 0
+    },
+    {
+      "text": "RM7.90",
+      "left": 685,
+      "bottom": 1034,
+      "right": 893,
+      "top": 1074,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 685,
+      "bottom": 1034,
+      "right": 893,
+      "top": 1074,
+      "page": 0
+    },
+    {
+      "text": "G.",
+      "left": 207,
+      "bottom": 983,
+      "right": 580,
+      "top": 1029,
+      "page": 0
+    },
+    {
+      "text": "CRISPY",
+      "left": 207,
+      "bottom": 983,
+      "right": 580,
+      "top": 1029,
+      "page": 0
+    },
+    {
+      "text": "CHIC",
+      "left": 207,
+      "bottom": 983,
+      "right": 580,
+      "top": 1029,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 207,
+      "bottom": 983,
+      "right": 580,
+      "top": 1029,
+      "page": 0
+    },
+    {
+      "text": "RM15.90",
+      "left": 666,
+      "bottom": 983,
+      "right": 894,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 666,
+      "bottom": 983,
+      "right": 894,
+      "top": 1024,
+      "page": 0
+    },
+    {
+      "text": "V.",
+      "left": 209,
+      "bottom": 931,
+      "right": 550,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "GRILL",
+      "left": 209,
+      "bottom": 931,
+      "right": 550,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "CHIC",
+      "left": 209,
+      "bottom": 931,
+      "right": 550,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 209,
+      "bottom": 931,
+      "right": 550,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "RM16.50",
+      "left": 657,
+      "bottom": 933,
+      "right": 887,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 657,
+      "bottom": 933,
+      "right": 887,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "W/MELON",
+      "left": 197,
+      "bottom": 881,
+      "right": 488,
+      "top": 927,
+      "page": 0
+    },
+    {
+      "text": "JUICE",
+      "left": 197,
+      "bottom": 881,
+      "right": 488,
+      "top": 927,
+      "page": 0
+    },
+    {
+      "text": "RM7.50",
+      "left": 682,
+      "bottom": 882,
+      "right": 891,
+      "top": 926,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 682,
+      "bottom": 882,
+      "right": 891,
+      "top": 926,
+      "page": 0
+    },
+    {
+      "text": "RIBENA",
+      "left": 207,
+      "bottom": 833,
+      "right": 333,
+      "top": 875,
+      "page": 0
+    },
+    {
+      "text": "RM5.90",
+      "left": 683,
+      "bottom": 832,
+      "right": 891,
+      "top": 875,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 683,
+      "bottom": 832,
+      "right": 891,
+      "top": 875,
+      "page": 0
+    },
+    {
+      "text": "2X",
+      "left": 228,
+      "bottom": 785,
+      "right": 276,
+      "top": 826,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 562,
+      "bottom": 787,
+      "right": 595,
+      "top": 823,
+      "page": 0
+    },
+    {
+      "text": "1.90",
+      "left": 639,
+      "bottom": 787,
+      "right": 736,
+      "top": 825,
+      "page": 0
+    },
+    {
+      "text": "ICED",
+      "left": 208,
+      "bottom": 736,
+      "right": 536,
+      "top": 776,
+      "page": 0
+    },
+    {
+      "text": "CHINESE",
+      "left": 208,
+      "bottom": 736,
+      "right": 536,
+      "top": 776,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 208,
+      "bottom": 736,
+      "right": 536,
+      "top": 776,
+      "page": 0
+    },
+    {
+      "text": "RM3.80",
+      "left": 682,
+      "bottom": 733,
+      "right": 891,
+      "top": 779,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 682,
+      "bottom": 733,
+      "right": 891,
+      "top": 779,
+      "page": 0
+    },
+    {
+      "text": "9",
+      "left": 545,
+      "bottom": 688,
+      "right": 629,
+      "top": 726,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 545,
+      "bottom": 688,
+      "right": 629,
+      "top": 726,
+      "page": 0
+    },
+    {
+      "text": "SERV.CHG.",
+      "left": 209,
+      "bottom": 635,
+      "right": 453,
+      "top": 679,
+      "page": 0
+    },
+    {
+      "text": "10%",
+      "left": 209,
+      "bottom": 635,
+      "right": 453,
+      "top": 679,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 208,
+      "bottom": 585,
+      "right": 412,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "TA",
+      "left": 208,
+      "bottom": 585,
+      "right": 412,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 208,
+      "bottom": 585,
+      "right": 412,
+      "top": 628,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 208,
+      "bottom": 539,
+      "right": 337,
+      "top": 580,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 208,
+      "bottom": 539,
+      "right": 337,
+      "top": 580,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 208,
+      "bottom": 485,
+      "right": 393,
+      "top": 528,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 206,
+      "bottom": 439,
+      "right": 293,
+      "top": 481,
+      "page": 0
+    },
+    {
+      "text": "YOUR",
+      "left": 202,
+      "bottom": 388,
+      "right": 481,
+      "top": 439,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 202,
+      "bottom": 388,
+      "right": 481,
+      "top": 439,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 208,
+      "bottom": 339,
+      "right": 502,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 208,
+      "bottom": 339,
+      "right": 502,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 208,
+      "bottom": 339,
+      "right": 502,
+      "top": 383,
+      "page": 0
+    },
+    {
+      "text": "RM8.25",
+      "left": 685,
+      "bottom": 634,
+      "right": 812,
+      "top": 675,
+      "page": 0
+    },
+    {
+      "text": "RM90.75",
+      "left": 665,
+      "bottom": 587,
+      "right": 809,
+      "top": 626,
+      "page": 0
+    },
+    {
+      "text": "RM5.45",
+      "left": 685,
+      "bottom": 536,
+      "right": 810,
+      "top": 580,
+      "page": 0
+    },
+    {
+      "text": "RM96.20",
+      "left": 524,
+      "bottom": 483,
+      "right": 825,
+      "top": 529,
+      "page": 0
+    },
+    {
+      "text": "RM100.00",
+      "left": 647,
+      "bottom": 438,
+      "right": 814,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "RM3.80",
+      "left": 685,
+      "bottom": 386,
+      "right": 815,
+      "top": 429,
+      "page": 0
+    },
+    {
+      "text": "039170",
+      "left": 685,
+      "bottom": 340,
+      "right": 810,
+      "top": 385,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 269,
+      "bottom": 232,
+      "right": 690,
+      "top": 293,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 269,
+      "bottom": 232,
+      "right": 690,
+      "top": 293,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 208,
+      "bottom": 140,
+      "right": 753,
+      "top": 184,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 208,
+      "bottom": 140,
+      "right": 753,
+      "top": 184,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 208,
+      "bottom": 140,
+      "right": 753,
+      "top": 184,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 208,
+      "bottom": 140,
+      "right": 753,
+      "top": 184,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 208,
+      "bottom": 140,
+      "right": 753,
+      "top": 184,
+      "page": 0
+    }
+  ]
+}

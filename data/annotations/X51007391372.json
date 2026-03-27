@@ -1,0 +1,840 @@
+{
+  "image_path": "train/X51007391372.jpg",
+  "text": "FY EAGLE ENTERPRISE 002065464-X NO. 42, JALAN PBS 14/11, TAMAN PERINDUSTRIAN BUKIT SERDANG, 43300 SERI KEMBANGAN, SELANGOR TEL: 03-89433143 FAX: 03-89433143 GST NO: 001663156224 TAX INVOICE RECEIPT #: CS00040529 DATE: 24/05/2018 SALESPERSON : TIME: 09:21:00 CASHIER : USER ITEM QTY U/P AMOUNT (RM) (RM) 15894 1 22.00 22.00 SR:8PCS AA ENERGIZER(BP.ME)WF 15895 1 22.00 22.00 SR:8PCS AAA ENERGIZER(BP.SC)WF 12139 1 8.00 8.00 SR:EVEREADY SHD AA 4PC 1215BP4(YO.PM)-WF TOTAL QUANTITY 3 SUB-TOTAL DISC GST ROUNDING TOTAL CASH CHANGE 49.06 0.00 2.94 0.00 52.00 52.00 0.00 GST SUMMARY CODE AMOUNT % TAX/AMT SR 49.06 6 2.94 TAX TOTAL: 2.94 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "FY",
+      "left": 59,
+      "bottom": 1548,
+      "right": 540,
+      "top": 1578,
+      "page": 0
+    },
+    {
+      "text": "EAGLE",
+      "left": 59,
+      "bottom": 1548,
+      "right": 540,
+      "top": 1578,
+      "page": 0
+    },
+    {
+      "text": "ENTERPRISE",
+      "left": 59,
+      "bottom": 1548,
+      "right": 540,
+      "top": 1578,
+      "page": 0
+    },
+    {
+      "text": "002065464-X",
+      "left": 225,
+      "bottom": 1527,
+      "right": 367,
+      "top": 1549,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 147,
+      "bottom": 1498,
+      "right": 447,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "42,",
+      "left": 147,
+      "bottom": 1498,
+      "right": 447,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 147,
+      "bottom": 1498,
+      "right": 447,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "PBS",
+      "left": 147,
+      "bottom": 1498,
+      "right": 447,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "14/11,",
+      "left": 147,
+      "bottom": 1498,
+      "right": 447,
+      "top": 1524,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 87,
+      "bottom": 1474,
+      "right": 511,
+      "top": 1500,
+      "page": 0
+    },
+    {
+      "text": "PERINDUSTRIAN",
+      "left": 87,
+      "bottom": 1474,
+      "right": 511,
+      "top": 1500,
+      "page": 0
+    },
+    {
+      "text": "BUKIT",
+      "left": 87,
+      "bottom": 1474,
+      "right": 511,
+      "top": 1500,
+      "page": 0
+    },
+    {
+      "text": "SERDANG,",
+      "left": 87,
+      "bottom": 1474,
+      "right": 511,
+      "top": 1500,
+      "page": 0
+    },
+    {
+      "text": "43300",
+      "left": 169,
+      "bottom": 1451,
+      "right": 428,
+      "top": 1474,
+      "page": 0
+    },
+    {
+      "text": "SERI",
+      "left": 169,
+      "bottom": 1451,
+      "right": 428,
+      "top": 1474,
+      "page": 0
+    },
+    {
+      "text": "KEMBANGAN,",
+      "left": 169,
+      "bottom": 1451,
+      "right": 428,
+      "top": 1474,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 246,
+      "bottom": 1427,
+      "right": 348,
+      "top": 1449,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 92,
+      "bottom": 1400,
+      "right": 506,
+      "top": 1424,
+      "page": 0
+    },
+    {
+      "text": "03-89433143",
+      "left": 92,
+      "bottom": 1400,
+      "right": 506,
+      "top": 1424,
+      "page": 0
+    },
+    {
+      "text": "FAX:",
+      "left": 92,
+      "bottom": 1400,
+      "right": 506,
+      "top": 1424,
+      "page": 0
+    },
+    {
+      "text": "03-89433143",
+      "left": 92,
+      "bottom": 1400,
+      "right": 506,
+      "top": 1424,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 171,
+      "bottom": 1372,
+      "right": 427,
+      "top": 1398,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 171,
+      "bottom": 1372,
+      "right": 427,
+      "top": 1398,
+      "page": 0
+    },
+    {
+      "text": "001663156224",
+      "left": 171,
+      "bottom": 1372,
+      "right": 427,
+      "top": 1398,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 45,
+      "bottom": 1299,
+      "right": 185,
+      "top": 1322,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 45,
+      "bottom": 1299,
+      "right": 185,
+      "top": 1322,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT",
+      "left": 45,
+      "bottom": 1250,
+      "right": 524,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "#:",
+      "left": 45,
+      "bottom": 1250,
+      "right": 524,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "CS00040529",
+      "left": 45,
+      "bottom": 1250,
+      "right": 524,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 45,
+      "bottom": 1250,
+      "right": 524,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "24/05/2018",
+      "left": 45,
+      "bottom": 1250,
+      "right": 524,
+      "top": 1272,
+      "page": 0
+    },
+    {
+      "text": "SALESPERSON",
+      "left": 45,
+      "bottom": 1226,
+      "right": 209,
+      "top": 1248,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 45,
+      "bottom": 1226,
+      "right": 209,
+      "top": 1248,
+      "page": 0
+    },
+    {
+      "text": "TIME:",
+      "left": 320,
+      "bottom": 1227,
+      "right": 495,
+      "top": 1248,
+      "page": 0
+    },
+    {
+      "text": "09:21:00",
+      "left": 320,
+      "bottom": 1227,
+      "right": 495,
+      "top": 1248,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 45,
+      "bottom": 1201,
+      "right": 223,
+      "top": 1223,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 45,
+      "bottom": 1201,
+      "right": 223,
+      "top": 1223,
+      "page": 0
+    },
+    {
+      "text": "USER",
+      "left": 45,
+      "bottom": 1201,
+      "right": 223,
+      "top": 1223,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 46,
+      "bottom": 1150,
+      "right": 100,
+      "top": 1173,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 270,
+      "bottom": 1151,
+      "right": 309,
+      "top": 1174,
+      "page": 0
+    },
+    {
+      "text": "U/P",
+      "left": 369,
+      "bottom": 1154,
+      "right": 408,
+      "top": 1175,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 442,
+      "bottom": 1151,
+      "right": 524,
+      "top": 1176,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 358,
+      "bottom": 1123,
+      "right": 407,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 471,
+      "bottom": 1123,
+      "right": 521,
+      "top": 1148,
+      "page": 0
+    },
+    {
+      "text": "15894",
+      "left": 47,
+      "bottom": 1078,
+      "right": 109,
+      "top": 1098,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 268,
+      "bottom": 1077,
+      "right": 284,
+      "top": 1099,
+      "page": 0
+    },
+    {
+      "text": "22.00",
+      "left": 344,
+      "bottom": 1077,
+      "right": 411,
+      "top": 1101,
+      "page": 0
+    },
+    {
+      "text": "22.00",
+      "left": 453,
+      "bottom": 1074,
+      "right": 520,
+      "top": 1101,
+      "page": 0
+    },
+    {
+      "text": "SR:8PCS",
+      "left": 47,
+      "bottom": 1050,
+      "right": 407,
+      "top": 1073,
+      "page": 0
+    },
+    {
+      "text": "AA",
+      "left": 47,
+      "bottom": 1050,
+      "right": 407,
+      "top": 1073,
+      "page": 0
+    },
+    {
+      "text": "ENERGIZER(BP.ME)WF",
+      "left": 47,
+      "bottom": 1050,
+      "right": 407,
+      "top": 1073,
+      "page": 0
+    },
+    {
+      "text": "15895",
+      "left": 45,
+      "bottom": 1025,
+      "right": 112,
+      "top": 1050,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 263,
+      "bottom": 1025,
+      "right": 285,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "22.00",
+      "left": 345,
+      "bottom": 1025,
+      "right": 409,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "22.00",
+      "left": 456,
+      "bottom": 1026,
+      "right": 522,
+      "top": 1047,
+      "page": 0
+    },
+    {
+      "text": "SR:8PCS",
+      "left": 45,
+      "bottom": 999,
+      "right": 421,
+      "top": 1022,
+      "page": 0
+    },
+    {
+      "text": "AAA",
+      "left": 45,
+      "bottom": 999,
+      "right": 421,
+      "top": 1022,
+      "page": 0
+    },
+    {
+      "text": "ENERGIZER(BP.SC)WF",
+      "left": 45,
+      "bottom": 999,
+      "right": 421,
+      "top": 1022,
+      "page": 0
+    },
+    {
+      "text": "12139",
+      "left": 47,
+      "bottom": 975,
+      "right": 107,
+      "top": 996,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 272,
+      "bottom": 975,
+      "right": 282,
+      "top": 995,
+      "page": 0
+    },
+    {
+      "text": "8.00",
+      "left": 358,
+      "bottom": 975,
+      "right": 408,
+      "top": 997,
+      "page": 0
+    },
+    {
+      "text": "8.00",
+      "left": 469,
+      "bottom": 975,
+      "right": 522,
+      "top": 996,
+      "page": 0
+    },
+    {
+      "text": "SR:EVEREADY",
+      "left": 42,
+      "bottom": 948,
+      "right": 548,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "SHD",
+      "left": 42,
+      "bottom": 948,
+      "right": 548,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "AA",
+      "left": 42,
+      "bottom": 948,
+      "right": 548,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "4PC",
+      "left": 42,
+      "bottom": 948,
+      "right": 548,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "1215BP4(YO.PM)-WF",
+      "left": 42,
+      "bottom": 948,
+      "right": 548,
+      "top": 975,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 47,
+      "bottom": 901,
+      "right": 221,
+      "top": 925,
+      "page": 0
+    },
+    {
+      "text": "QUANTITY",
+      "left": 47,
+      "bottom": 901,
+      "right": 221,
+      "top": 925,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 358,
+      "bottom": 902,
+      "right": 373,
+      "top": 923,
+      "page": 0
+    },
+    {
+      "text": "SUB-TOTAL",
+      "left": 312,
+      "bottom": 829,
+      "right": 425,
+      "top": 851,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 312,
+      "bottom": 803,
+      "right": 364,
+      "top": 826,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 313,
+      "bottom": 779,
+      "right": 347,
+      "top": 800,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 312,
+      "bottom": 752,
+      "right": 414,
+      "top": 776,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 76,
+      "bottom": 726,
+      "right": 202,
+      "top": 751,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 78,
+      "bottom": 702,
+      "right": 177,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 78,
+      "bottom": 676,
+      "right": 227,
+      "top": 699,
+      "page": 0
+    },
+    {
+      "text": "49.06",
+      "left": 485,
+      "bottom": 827,
+      "right": 549,
+      "top": 849,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 498,
+      "bottom": 804,
+      "right": 550,
+      "top": 825,
+      "page": 0
+    },
+    {
+      "text": "2.94",
+      "left": 498,
+      "bottom": 779,
+      "right": 550,
+      "top": 800,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 500,
+      "bottom": 754,
+      "right": 551,
+      "top": 775,
+      "page": 0
+    },
+    {
+      "text": "52.00",
+      "left": 427,
+      "bottom": 727,
+      "right": 550,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "52.00",
+      "left": 426,
+      "bottom": 700,
+      "right": 551,
+      "top": 724,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 451,
+      "bottom": 677,
+      "right": 551,
+      "top": 698,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 411,
+      "bottom": 625,
+      "right": 555,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 411,
+      "bottom": 625,
+      "right": 555,
+      "top": 652,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 64,
+      "bottom": 576,
+      "right": 116,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 260,
+      "bottom": 576,
+      "right": 340,
+      "top": 602,
+      "page": 0
+    },
+    {
+      "text": "%",
+      "left": 398,
+      "bottom": 576,
+      "right": 416,
+      "top": 599,
+      "page": 0
+    },
+    {
+      "text": "TAX/AMT",
+      "left": 461,
+      "bottom": 575,
+      "right": 549,
+      "top": 600,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 62,
+      "bottom": 526,
+      "right": 91,
+      "top": 552,
+      "page": 0
+    },
+    {
+      "text": "49.06",
+      "left": 275,
+      "bottom": 529,
+      "right": 339,
+      "top": 550,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 399,
+      "bottom": 528,
+      "right": 415,
+      "top": 549,
+      "page": 0
+    },
+    {
+      "text": "2.94",
+      "left": 499,
+      "bottom": 525,
+      "right": 552,
+      "top": 550,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 299,
+      "bottom": 452,
+      "right": 424,
+      "top": 476,
+      "page": 0
+    },
+    {
+      "text": "TOTAL:",
+      "left": 299,
+      "bottom": 452,
+      "right": 424,
+      "top": 476,
+      "page": 0
+    },
+    {
+      "text": "2.94",
+      "left": 498,
+      "bottom": 451,
+      "right": 552,
+      "top": 475,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 112,
+      "bottom": 304,
+      "right": 489,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 112,
+      "bottom": 304,
+      "right": 489,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 112,
+      "bottom": 304,
+      "right": 489,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 112,
+      "bottom": 304,
+      "right": 489,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE,",
+      "left": 112,
+      "bottom": 304,
+      "right": 489,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 238,
+      "bottom": 281,
+      "right": 364,
+      "top": 304,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 238,
+      "bottom": 281,
+      "right": 364,
+      "top": 304,
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,960 @@
+{
+  "image_path": "data/test/X51006388081.jpg",
+  "text": "KING'S CONFECTIONERY S/B 273500-U (KJ1) NO. 20-A1, JALAN SS6/3, KELANA JAYA, 47301 PETALING JAYA SELANGOR D.E. TEL/FAX :- 03 - 78800732 (GST ID : 000294060032) TAX INVOICE INV NO :KJ130674721 DATE:21/05/17 13:14 TEL:0122144371 CASHIER:FW1254 CTR :01 CODE DESC QTY RM D% AMT 221128 S/R COFFE 221127 S/R CHOCO 221131 S/R PANDA 221132 S/R VANIL 27.50 30.50 CHANGE 3.00 POSTED (TOTAL INCLUDED GST @ 6% : 1.55) GOODS SOLD NOT RETURNABLE/EXCHANGEABLE! TERIMA KASIH SILA DATANG LAGI!TQ 1 2 1 1 5.50 5.50 5.50 5.50 0 0 0 0 5.50 S 11.00 S 5.50 S 5.50 S TASTY BAKING HEALTY NATION!! ==VISIT US ONLINE AT WWW.KINGS.COM.MY== 3.00 CHANGE QTY 5 27.50 EXTRA DISC% - ROUNDING ADJ - 0.00 0.00 DUE PAY",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "KING'S",
+      "left": 32,
+      "bottom": 1320,
+      "right": 618,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "CONFECTIONERY",
+      "left": 32,
+      "bottom": 1320,
+      "right": 618,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "S/B",
+      "left": 32,
+      "bottom": 1320,
+      "right": 618,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "273500-U",
+      "left": 32,
+      "bottom": 1320,
+      "right": 618,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "(KJ1)",
+      "left": 32,
+      "bottom": 1320,
+      "right": 618,
+      "top": 1357,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 34,
+      "bottom": 1283,
+      "right": 577,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "20-A1,",
+      "left": 34,
+      "bottom": 1283,
+      "right": 577,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 34,
+      "bottom": 1283,
+      "right": 577,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "SS6/3,",
+      "left": 34,
+      "bottom": 1283,
+      "right": 577,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "KELANA",
+      "left": 34,
+      "bottom": 1283,
+      "right": 577,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "JAYA,",
+      "left": 34,
+      "bottom": 1283,
+      "right": 577,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "47301",
+      "left": 32,
+      "bottom": 1244,
+      "right": 320,
+      "top": 1276,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 32,
+      "bottom": 1244,
+      "right": 320,
+      "top": 1276,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 32,
+      "bottom": 1244,
+      "right": 320,
+      "top": 1276,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 32,
+      "bottom": 1203,
+      "right": 229,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "D.E.",
+      "left": 32,
+      "bottom": 1203,
+      "right": 229,
+      "top": 1235,
+      "page": 0
+    },
+    {
+      "text": "TEL/FAX",
+      "left": 36,
+      "bottom": 1168,
+      "right": 396,
+      "top": 1196,
+      "page": 0
+    },
+    {
+      "text": ":-",
+      "left": 36,
+      "bottom": 1168,
+      "right": 396,
+      "top": 1196,
+      "page": 0
+    },
+    {
+      "text": "03",
+      "left": 36,
+      "bottom": 1168,
+      "right": 396,
+      "top": 1196,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 36,
+      "bottom": 1168,
+      "right": 396,
+      "top": 1196,
+      "page": 0
+    },
+    {
+      "text": "78800732",
+      "left": 36,
+      "bottom": 1168,
+      "right": 396,
+      "top": 1196,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 38,
+      "bottom": 1123,
+      "right": 378,
+      "top": 1158,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 38,
+      "bottom": 1123,
+      "right": 378,
+      "top": 1158,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 38,
+      "bottom": 1123,
+      "right": 378,
+      "top": 1158,
+      "page": 0
+    },
+    {
+      "text": "000294060032)",
+      "left": 38,
+      "bottom": 1123,
+      "right": 378,
+      "top": 1158,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 144,
+      "bottom": 1088,
+      "right": 537,
+      "top": 1116,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 144,
+      "bottom": 1088,
+      "right": 537,
+      "top": 1116,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 39,
+      "bottom": 1049,
+      "right": 126,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 39,
+      "bottom": 1049,
+      "right": 126,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": ":KJ130674721",
+      "left": 144,
+      "bottom": 1047,
+      "right": 321,
+      "top": 1077,
+      "page": 0
+    },
+    {
+      "text": "DATE:21/05/17",
+      "left": 352,
+      "bottom": 1050,
+      "right": 639,
+      "top": 1080,
+      "page": 0
+    },
+    {
+      "text": "13:14",
+      "left": 352,
+      "bottom": 1050,
+      "right": 639,
+      "top": 1080,
+      "page": 0
+    },
+    {
+      "text": "TEL:0122144371",
+      "left": 425,
+      "bottom": 1170,
+      "right": 634,
+      "top": 1200,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:FW1254",
+      "left": 35,
+      "bottom": 1010,
+      "right": 245,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "CTR",
+      "left": 349,
+      "bottom": 1012,
+      "right": 394,
+      "top": 1037,
+      "page": 0
+    },
+    {
+      "text": ":01",
+      "left": 411,
+      "bottom": 1011,
+      "right": 453,
+      "top": 1038,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 47,
+      "bottom": 931,
+      "right": 110,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "DESC",
+      "left": 185,
+      "bottom": 932,
+      "right": 244,
+      "top": 957,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 320,
+      "bottom": 925,
+      "right": 365,
+      "top": 958,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 408,
+      "bottom": 933,
+      "right": 442,
+      "top": 961,
+      "page": 0
+    },
+    {
+      "text": "D%",
+      "left": 470,
+      "bottom": 932,
+      "right": 500,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 544,
+      "bottom": 934,
+      "right": 591,
+      "top": 960,
+      "page": 0
+    },
+    {
+      "text": "221128",
+      "left": 50,
+      "bottom": 849,
+      "right": 292,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "S/R",
+      "left": 50,
+      "bottom": 849,
+      "right": 292,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "COFFE",
+      "left": 50,
+      "bottom": 849,
+      "right": 292,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "221127",
+      "left": 53,
+      "bottom": 811,
+      "right": 293,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "S/R",
+      "left": 53,
+      "bottom": 811,
+      "right": 293,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "CHOCO",
+      "left": 53,
+      "bottom": 811,
+      "right": 293,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "221131",
+      "left": 50,
+      "bottom": 774,
+      "right": 292,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "S/R",
+      "left": 50,
+      "bottom": 774,
+      "right": 292,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "PANDA",
+      "left": 50,
+      "bottom": 774,
+      "right": 292,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "221132",
+      "left": 52,
+      "bottom": 732,
+      "right": 292,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "S/R",
+      "left": 52,
+      "bottom": 732,
+      "right": 292,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "VANIL",
+      "left": 52,
+      "bottom": 732,
+      "right": 292,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "27.50",
+      "left": 531,
+      "bottom": 499,
+      "right": 610,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "30.50",
+      "left": 530,
+      "bottom": 458,
+      "right": 605,
+      "top": 489,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 305,
+      "bottom": 374,
+      "right": 395,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": "3.00",
+      "left": 543,
+      "bottom": 378,
+      "right": 609,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": "POSTED",
+      "left": 21,
+      "bottom": 586,
+      "right": 247,
+      "top": 644,
+      "page": 0
+    },
+    {
+      "text": "(TOTAL",
+      "left": 96,
+      "bottom": 294,
+      "right": 589,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "INCLUDED",
+      "left": 96,
+      "bottom": 294,
+      "right": 589,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 96,
+      "bottom": 294,
+      "right": 589,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 96,
+      "bottom": 294,
+      "right": 589,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 96,
+      "bottom": 294,
+      "right": 589,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 96,
+      "bottom": 294,
+      "right": 589,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "1.55)",
+      "left": 96,
+      "bottom": 294,
+      "right": 589,
+      "top": 328,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 38,
+      "bottom": 261,
+      "right": 622,
+      "top": 290,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 38,
+      "bottom": 261,
+      "right": 622,
+      "top": 290,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 38,
+      "bottom": 261,
+      "right": 622,
+      "top": 290,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE/EXCHANGEABLE!",
+      "left": 38,
+      "bottom": 261,
+      "right": 622,
+      "top": 290,
+      "page": 0
+    },
+    {
+      "text": "TERIMA",
+      "left": 36,
+      "bottom": 220,
+      "right": 517,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "KASIH",
+      "left": 36,
+      "bottom": 220,
+      "right": 517,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "SILA",
+      "left": 36,
+      "bottom": 220,
+      "right": 517,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "DATANG",
+      "left": 36,
+      "bottom": 220,
+      "right": 517,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "LAGI!TQ",
+      "left": 36,
+      "bottom": 220,
+      "right": 517,
+      "top": 250,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 320,
+      "bottom": 853,
+      "right": 333,
+      "top": 880,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 322,
+      "bottom": 812,
+      "right": 338,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 322,
+      "bottom": 772,
+      "right": 333,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 324,
+      "bottom": 731,
+      "right": 338,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 382,
+      "bottom": 852,
+      "right": 439,
+      "top": 880,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 379,
+      "bottom": 813,
+      "right": 441,
+      "top": 841,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 377,
+      "bottom": 773,
+      "right": 440,
+      "top": 802,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 382,
+      "bottom": 733,
+      "right": 441,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 469,
+      "bottom": 854,
+      "right": 487,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 472,
+      "bottom": 815,
+      "right": 487,
+      "top": 842,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 470,
+      "bottom": 775,
+      "right": 485,
+      "top": 801,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 472,
+      "bottom": 735,
+      "right": 487,
+      "top": 761,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 543,
+      "bottom": 854,
+      "right": 636,
+      "top": 885,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 543,
+      "bottom": 854,
+      "right": 636,
+      "top": 885,
+      "page": 0
+    },
+    {
+      "text": "11.00",
+      "left": 535,
+      "bottom": 816,
+      "right": 641,
+      "top": 842,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 535,
+      "bottom": 816,
+      "right": 641,
+      "top": 842,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 545,
+      "bottom": 775,
+      "right": 636,
+      "top": 804,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 545,
+      "bottom": 775,
+      "right": 636,
+      "top": 804,
+      "page": 0
+    },
+    {
+      "text": "5.50",
+      "left": 546,
+      "bottom": 732,
+      "right": 638,
+      "top": 764,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 546,
+      "bottom": 732,
+      "right": 638,
+      "top": 764,
+      "page": 0
+    },
+    {
+      "text": "TASTY",
+      "left": 39,
+      "bottom": 182,
+      "right": 455,
+      "top": 212,
+      "page": 0
+    },
+    {
+      "text": "BAKING",
+      "left": 39,
+      "bottom": 182,
+      "right": 455,
+      "top": 212,
+      "page": 0
+    },
+    {
+      "text": "HEALTY",
+      "left": 39,
+      "bottom": 182,
+      "right": 455,
+      "top": 212,
+      "page": 0
+    },
+    {
+      "text": "NATION!!",
+      "left": 39,
+      "bottom": 182,
+      "right": 455,
+      "top": 212,
+      "page": 0
+    },
+    {
+      "text": "==VISIT",
+      "left": 33,
+      "bottom": 135,
+      "right": 624,
+      "top": 169,
+      "page": 0
+    },
+    {
+      "text": "US",
+      "left": 33,
+      "bottom": 135,
+      "right": 624,
+      "top": 169,
+      "page": 0
+    },
+    {
+      "text": "ONLINE",
+      "left": 33,
+      "bottom": 135,
+      "right": 624,
+      "top": 169,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 33,
+      "bottom": 135,
+      "right": 624,
+      "top": 169,
+      "page": 0
+    },
+    {
+      "text": "WWW.KINGS.COM.MY==",
+      "left": 33,
+      "bottom": 135,
+      "right": 624,
+      "top": 169,
+      "page": 0
+    },
+    {
+      "text": "3.00",
+      "left": 544,
+      "bottom": 380,
+      "right": 608,
+      "top": 407,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 303,
+      "bottom": 373,
+      "right": 395,
+      "top": 408,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 185,
+      "bottom": 649,
+      "right": 233,
+      "top": 685,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 323,
+      "bottom": 653,
+      "right": 341,
+      "top": 683,
+      "page": 0
+    },
+    {
+      "text": "27.50",
+      "left": 534,
+      "bottom": 655,
+      "right": 612,
+      "top": 685,
+      "page": 0
+    },
+    {
+      "text": "EXTRA",
+      "left": 305,
+      "bottom": 614,
+      "right": 471,
+      "top": 645,
+      "page": 0
+    },
+    {
+      "text": "DISC%",
+      "left": 305,
+      "bottom": 614,
+      "right": 471,
+      "top": 645,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 500,
+      "bottom": 625,
+      "right": 518,
+      "top": 637,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 307,
+      "bottom": 571,
+      "right": 488,
+      "top": 606,
+      "page": 0
+    },
+    {
+      "text": "ADJ",
+      "left": 307,
+      "bottom": 571,
+      "right": 488,
+      "top": 606,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 503,
+      "bottom": 584,
+      "right": 517,
+      "top": 598,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 548,
+      "bottom": 619,
+      "right": 606,
+      "top": 644,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 546,
+      "bottom": 575,
+      "right": 610,
+      "top": 605,
+      "page": 0
+    },
+    {
+      "text": "DUE",
+      "left": 306,
+      "bottom": 497,
+      "right": 354,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "PAY",
+      "left": 305,
+      "bottom": 452,
+      "right": 350,
+      "top": 486,
+      "page": 0
+    }
+  ]
+}

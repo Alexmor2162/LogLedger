@@ -1,0 +1,640 @@
+{
+  "image_path": "train/X51008128052.jpg",
+  "text": "PANDAH INDAH PULAU KETAM RESTAURANT M4-A-8, JALAN PANDAH INDAH 4/1A, PANDAH INDAH, 55100 KUALA LUMPUR, TEL:012-2673122 / 010-2022293 * GUEST CHECK * TABLE 6 CHECK #: 113355 PAX(S): 0 DATE : 30-04-2018 19:50:14 SERVER : CASHIER 1 KUO POH (C) (2 PAX) 6.00 2 TEA EXTRA PERSON (1 PAX) 2.00 1 TONG HOU 10.00 1 MUTTAN SLICE 15.00 1 SOUP 0.00 1 TOM YUM 0.00 3 NO. OF HEAD (2 SET ABOVE) 60.00 SUBTOTAL : 93.00 TOTAL : 93.00",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "PANDAH",
+      "left": 68,
+      "bottom": 1483,
+      "right": 689,
+      "top": 1520,
+      "page": 0
+    },
+    {
+      "text": "INDAH",
+      "left": 68,
+      "bottom": 1483,
+      "right": 689,
+      "top": 1520,
+      "page": 0
+    },
+    {
+      "text": "PULAU",
+      "left": 68,
+      "bottom": 1483,
+      "right": 689,
+      "top": 1520,
+      "page": 0
+    },
+    {
+      "text": "KETAM",
+      "left": 68,
+      "bottom": 1483,
+      "right": 689,
+      "top": 1520,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANT",
+      "left": 68,
+      "bottom": 1483,
+      "right": 689,
+      "top": 1520,
+      "page": 0
+    },
+    {
+      "text": "M4-A-8,",
+      "left": 104,
+      "bottom": 1439,
+      "right": 667,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 104,
+      "bottom": 1439,
+      "right": 667,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "PANDAH",
+      "left": 104,
+      "bottom": 1439,
+      "right": 667,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "INDAH",
+      "left": 104,
+      "bottom": 1439,
+      "right": 667,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "4/1A,",
+      "left": 104,
+      "bottom": 1439,
+      "right": 667,
+      "top": 1476,
+      "page": 0
+    },
+    {
+      "text": "PANDAH",
+      "left": 104,
+      "bottom": 1395,
+      "right": 685,
+      "top": 1434,
+      "page": 0
+    },
+    {
+      "text": "INDAH,",
+      "left": 104,
+      "bottom": 1395,
+      "right": 685,
+      "top": 1434,
+      "page": 0
+    },
+    {
+      "text": "55100",
+      "left": 104,
+      "bottom": 1395,
+      "right": 685,
+      "top": 1434,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 104,
+      "bottom": 1395,
+      "right": 685,
+      "top": 1434,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR,",
+      "left": 104,
+      "bottom": 1395,
+      "right": 685,
+      "top": 1434,
+      "page": 0
+    },
+    {
+      "text": "TEL:012-2673122",
+      "left": 140,
+      "bottom": 1353,
+      "right": 654,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 140,
+      "bottom": 1353,
+      "right": 654,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "010-2022293",
+      "left": 140,
+      "bottom": 1353,
+      "right": 654,
+      "top": 1390,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 138,
+      "bottom": 1237,
+      "right": 671,
+      "top": 1302,
+      "page": 0
+    },
+    {
+      "text": "GUEST",
+      "left": 138,
+      "bottom": 1237,
+      "right": 671,
+      "top": 1302,
+      "page": 0
+    },
+    {
+      "text": "CHECK",
+      "left": 138,
+      "bottom": 1237,
+      "right": 671,
+      "top": 1302,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 138,
+      "bottom": 1237,
+      "right": 671,
+      "top": 1302,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 36,
+      "bottom": 1122,
+      "right": 281,
+      "top": 1190,
+      "page": 0
+    },
+    {
+      "text": "6",
+      "left": 36,
+      "bottom": 1122,
+      "right": 281,
+      "top": 1190,
+      "page": 0
+    },
+    {
+      "text": "CHECK",
+      "left": 33,
+      "bottom": 1040,
+      "right": 172,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "#:",
+      "left": 33,
+      "bottom": 1040,
+      "right": 172,
+      "top": 1076,
+      "page": 0
+    },
+    {
+      "text": "113355",
+      "left": 216,
+      "bottom": 1044,
+      "right": 318,
+      "top": 1077,
+      "page": 0
+    },
+    {
+      "text": "PAX(S):",
+      "left": 492,
+      "bottom": 1039,
+      "right": 655,
+      "top": 1078,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 492,
+      "bottom": 1039,
+      "right": 655,
+      "top": 1078,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 33,
+      "bottom": 1000,
+      "right": 105,
+      "top": 1033,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 162,
+      "bottom": 1000,
+      "right": 533,
+      "top": 1034,
+      "page": 0
+    },
+    {
+      "text": "30-04-2018",
+      "left": 162,
+      "bottom": 1000,
+      "right": 533,
+      "top": 1034,
+      "page": 0
+    },
+    {
+      "text": "19:50:14",
+      "left": 162,
+      "bottom": 1000,
+      "right": 533,
+      "top": 1034,
+      "page": 0
+    },
+    {
+      "text": "SERVER",
+      "left": 33,
+      "bottom": 957,
+      "right": 141,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 163,
+      "bottom": 956,
+      "right": 319,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 163,
+      "bottom": 956,
+      "right": 319,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 38,
+      "bottom": 871,
+      "right": 51,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "KUO",
+      "left": 120,
+      "bottom": 867,
+      "right": 456,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "POH",
+      "left": 120,
+      "bottom": 867,
+      "right": 456,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "(C)",
+      "left": 120,
+      "bottom": 867,
+      "right": 456,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "(2",
+      "left": 120,
+      "bottom": 867,
+      "right": 456,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "PAX)",
+      "left": 120,
+      "bottom": 867,
+      "right": 456,
+      "top": 906,
+      "page": 0
+    },
+    {
+      "text": "6.00",
+      "left": 668,
+      "bottom": 871,
+      "right": 744,
+      "top": 905,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 33,
+      "bottom": 786,
+      "right": 55,
+      "top": 820,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 123,
+      "bottom": 782,
+      "right": 545,
+      "top": 821,
+      "page": 0
+    },
+    {
+      "text": "EXTRA",
+      "left": 123,
+      "bottom": 782,
+      "right": 545,
+      "top": 821,
+      "page": 0
+    },
+    {
+      "text": "PERSON",
+      "left": 123,
+      "bottom": 782,
+      "right": 545,
+      "top": 821,
+      "page": 0
+    },
+    {
+      "text": "(1",
+      "left": 123,
+      "bottom": 782,
+      "right": 545,
+      "top": 821,
+      "page": 0
+    },
+    {
+      "text": "PAX)",
+      "left": 123,
+      "bottom": 782,
+      "right": 545,
+      "top": 821,
+      "page": 0
+    },
+    {
+      "text": "2.00",
+      "left": 670,
+      "bottom": 786,
+      "right": 741,
+      "top": 818,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 38,
+      "bottom": 702,
+      "right": 51,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "TONG",
+      "left": 122,
+      "bottom": 701,
+      "right": 264,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "HOU",
+      "left": 122,
+      "bottom": 701,
+      "right": 264,
+      "top": 737,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 657,
+      "bottom": 700,
+      "right": 742,
+      "top": 734,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 36,
+      "bottom": 617,
+      "right": 51,
+      "top": 651,
+      "page": 0
+    },
+    {
+      "text": "MUTTAN",
+      "left": 121,
+      "bottom": 617,
+      "right": 335,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "SLICE",
+      "left": 121,
+      "bottom": 617,
+      "right": 335,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "15.00",
+      "left": 656,
+      "bottom": 613,
+      "right": 743,
+      "top": 649,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 39,
+      "bottom": 531,
+      "right": 53,
+      "top": 566,
+      "page": 0
+    },
+    {
+      "text": "SOUP",
+      "left": 122,
+      "bottom": 530,
+      "right": 194,
+      "top": 566,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 669,
+      "bottom": 531,
+      "right": 742,
+      "top": 564,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 39,
+      "bottom": 448,
+      "right": 51,
+      "top": 480,
+      "page": 0
+    },
+    {
+      "text": "TOM",
+      "left": 121,
+      "bottom": 445,
+      "right": 249,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "YUM",
+      "left": 121,
+      "bottom": 445,
+      "right": 249,
+      "top": 483,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 668,
+      "bottom": 445,
+      "right": 744,
+      "top": 479,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 33,
+      "bottom": 365,
+      "right": 52,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 122,
+      "bottom": 360,
+      "right": 562,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 122,
+      "bottom": 360,
+      "right": 562,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "HEAD",
+      "left": 122,
+      "bottom": 360,
+      "right": 562,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "(2",
+      "left": 122,
+      "bottom": 360,
+      "right": 562,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "SET",
+      "left": 122,
+      "bottom": 360,
+      "right": 562,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "ABOVE)",
+      "left": 122,
+      "bottom": 360,
+      "right": 562,
+      "top": 398,
+      "page": 0
+    },
+    {
+      "text": "60.00",
+      "left": 651,
+      "bottom": 360,
+      "right": 743,
+      "top": 394,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 33,
+      "bottom": 234,
+      "right": 208,
+      "top": 270,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 33,
+      "bottom": 234,
+      "right": 208,
+      "top": 270,
+      "page": 0
+    },
+    {
+      "text": "93.00",
+      "left": 652,
+      "bottom": 233,
+      "right": 740,
+      "top": 267,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 35,
+      "bottom": 115,
+      "right": 238,
+      "top": 183,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 35,
+      "bottom": 115,
+      "right": 238,
+      "top": 183,
+      "page": 0
+    },
+    {
+      "text": "93.00",
+      "left": 562,
+      "bottom": 116,
+      "right": 739,
+      "top": 180,
+      "page": 0
+    }
+  ]
+}

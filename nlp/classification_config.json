@@ -1,0 +1,28 @@
+{
+  "model": {
+    "default": "distilbert-base-uncased",
+    "finetuned_path": "nlp/training/checkpoints/best_model",
+    "use_finetuned": true
+  },
+  "labels": {
+    "invoice": 0,
+    "receipt": 1,
+    "shipping_label": 2,
+    "bill_of_lading": 3,
+    "purchase_order": 4,
+    "delivery_note": 5,
+    "other": 6
+  },
+  "label_names": [
+    "invoice",
+    "receipt",
+    "shipping_label",
+    "bill_of_lading",
+    "purchase_order",
+    "delivery_note",
+    "other"
+  ],
+  "confidence_threshold": 0.5,
+  "max_length": 512,
+  "batch_size": 16
+}

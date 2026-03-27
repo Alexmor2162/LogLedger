@@ -1,0 +1,736 @@
+{
+  "image_path": "train/X51006913068.jpg",
+  "text": "GERBANG ALAF RESTAURANTS SDN BHD (65351-M) LICENSEE OF MCDONALD'S LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETA ING JAYA SELANGOR (GST ID NO: 000504664064) MCDONALD'S PERMAS JAYA (#096) TEL NO. TAX INVOICE MFY SIDE 1 INV# 000960100030435 ORD #69 -REG #1- 25/05/2018 18:12:50 QTY ITEM TOTAL 1 L FILETOFISH 11.10 1 L COKE 1 L FRIES EAT-IN TOTAL (INCL GST) 11.10 TOTAL ROUNDED 11.10 CASH TENDERED 21.10 CHANGE 10.00 TOTAL INCLUDES 6% GST 0.63 THANK YOU AND PLEASE COME AGAIN. GUEST RELATIONS CENTER : 1300-13-1300 07 - 3865 879",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "GERBANG",
+      "left": 1594,
+      "bottom": 5436,
+      "right": 2736,
+      "top": 5541,
+      "page": 0
+    },
+    {
+      "text": "ALAF",
+      "left": 1594,
+      "bottom": 5436,
+      "right": 2736,
+      "top": 5541,
+      "page": 0
+    },
+    {
+      "text": "RESTAURANTS",
+      "left": 1594,
+      "bottom": 5436,
+      "right": 2736,
+      "top": 5541,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 1594,
+      "bottom": 5436,
+      "right": 2736,
+      "top": 5541,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 1594,
+      "bottom": 5436,
+      "right": 2736,
+      "top": 5541,
+      "page": 0
+    },
+    {
+      "text": "(65351-M)",
+      "left": 2020,
+      "bottom": 5360,
+      "right": 2356,
+      "top": 5443,
+      "page": 0
+    },
+    {
+      "text": "LICENSEE",
+      "left": 1779,
+      "bottom": 5270,
+      "right": 2562,
+      "top": 5360,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 1779,
+      "bottom": 5270,
+      "right": 2562,
+      "top": 5360,
+      "page": 0
+    },
+    {
+      "text": "MCDONALD'S",
+      "left": 1779,
+      "bottom": 5270,
+      "right": 2562,
+      "top": 5360,
+      "page": 0
+    },
+    {
+      "text": "LEVEL",
+      "left": 1501,
+      "bottom": 5172,
+      "right": 2875,
+      "top": 5278,
+      "page": 0
+    },
+    {
+      "text": "6,",
+      "left": 1501,
+      "bottom": 5172,
+      "right": 2875,
+      "top": 5278,
+      "page": 0
+    },
+    {
+      "text": "BANGUNAN",
+      "left": 1501,
+      "bottom": 5172,
+      "right": 2875,
+      "top": 5278,
+      "page": 0
+    },
+    {
+      "text": "TH,",
+      "left": 1501,
+      "bottom": 5172,
+      "right": 2875,
+      "top": 5278,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA",
+      "left": 1501,
+      "bottom": 5172,
+      "right": 2875,
+      "top": 5278,
+      "page": 0
+    },
+    {
+      "text": "UPTOWN3",
+      "left": 1501,
+      "bottom": 5172,
+      "right": 2875,
+      "top": 5278,
+      "page": 0
+    },
+    {
+      "text": "NO.3,",
+      "left": 1498,
+      "bottom": 5086,
+      "right": 2878,
+      "top": 5186,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 1498,
+      "bottom": 5086,
+      "right": 2878,
+      "top": 5186,
+      "page": 0
+    },
+    {
+      "text": "SS21/39,47400",
+      "left": 1498,
+      "bottom": 5086,
+      "right": 2878,
+      "top": 5186,
+      "page": 0
+    },
+    {
+      "text": "PETA",
+      "left": 1498,
+      "bottom": 5086,
+      "right": 2878,
+      "top": 5186,
+      "page": 0
+    },
+    {
+      "text": "ING",
+      "left": 1498,
+      "bottom": 5086,
+      "right": 2878,
+      "top": 5186,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 1498,
+      "bottom": 5086,
+      "right": 2878,
+      "top": 5186,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 2023,
+      "bottom": 5010,
+      "right": 2312,
+      "top": 5082,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 1748,
+      "bottom": 4909,
+      "right": 2637,
+      "top": 5006,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 1748,
+      "bottom": 4909,
+      "right": 2637,
+      "top": 5006,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 1748,
+      "bottom": 4909,
+      "right": 2637,
+      "top": 5006,
+      "page": 0
+    },
+    {
+      "text": "000504664064)",
+      "left": 1748,
+      "bottom": 4909,
+      "right": 2637,
+      "top": 5006,
+      "page": 0
+    },
+    {
+      "text": "MCDONALD'S",
+      "left": 1680,
+      "bottom": 4822,
+      "right": 2698,
+      "top": 4919,
+      "page": 0
+    },
+    {
+      "text": "PERMAS",
+      "left": 1680,
+      "bottom": 4822,
+      "right": 2698,
+      "top": 4919,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 1680,
+      "bottom": 4822,
+      "right": 2698,
+      "top": 4919,
+      "page": 0
+    },
+    {
+      "text": "(#096)",
+      "left": 1680,
+      "bottom": 4822,
+      "right": 2698,
+      "top": 4919,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 1784,
+      "bottom": 4739,
+      "right": 2031,
+      "top": 4816,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 1784,
+      "bottom": 4739,
+      "right": 2031,
+      "top": 4816,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 1995,
+      "bottom": 4651,
+      "right": 2390,
+      "top": 4732,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 1995,
+      "bottom": 4651,
+      "right": 2390,
+      "top": 4732,
+      "page": 0
+    },
+    {
+      "text": "MFY",
+      "left": 2035,
+      "bottom": 4480,
+      "right": 2395,
+      "top": 4553,
+      "page": 0
+    },
+    {
+      "text": "SIDE",
+      "left": 2035,
+      "bottom": 4480,
+      "right": 2395,
+      "top": 4553,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 2035,
+      "bottom": 4480,
+      "right": 2395,
+      "top": 4553,
+      "page": 0
+    },
+    {
+      "text": "INV#",
+      "left": 1512,
+      "bottom": 4287,
+      "right": 2224,
+      "top": 4374,
+      "page": 0
+    },
+    {
+      "text": "000960100030435",
+      "left": 1512,
+      "bottom": 4287,
+      "right": 2224,
+      "top": 4374,
+      "page": 0
+    },
+    {
+      "text": "ORD",
+      "left": 1512,
+      "bottom": 4200,
+      "right": 2787,
+      "top": 4303,
+      "page": 0
+    },
+    {
+      "text": "#69",
+      "left": 1512,
+      "bottom": 4200,
+      "right": 2787,
+      "top": 4303,
+      "page": 0
+    },
+    {
+      "text": "-REG",
+      "left": 1512,
+      "bottom": 4200,
+      "right": 2787,
+      "top": 4303,
+      "page": 0
+    },
+    {
+      "text": "#1-",
+      "left": 1512,
+      "bottom": 4200,
+      "right": 2787,
+      "top": 4303,
+      "page": 0
+    },
+    {
+      "text": "25/05/2018",
+      "left": 1512,
+      "bottom": 4200,
+      "right": 2787,
+      "top": 4303,
+      "page": 0
+    },
+    {
+      "text": "18:12:50",
+      "left": 1512,
+      "bottom": 4200,
+      "right": 2787,
+      "top": 4303,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1512,
+      "bottom": 4111,
+      "right": 1804,
+      "top": 4187,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 1512,
+      "bottom": 4111,
+      "right": 1804,
+      "top": 4187,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 2716,
+      "bottom": 4146,
+      "right": 2894,
+      "top": 4217,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1588,
+      "bottom": 4025,
+      "right": 2087,
+      "top": 4114,
+      "page": 0
+    },
+    {
+      "text": "L",
+      "left": 1588,
+      "bottom": 4025,
+      "right": 2087,
+      "top": 4114,
+      "page": 0
+    },
+    {
+      "text": "FILETOFISH",
+      "left": 1588,
+      "bottom": 4025,
+      "right": 2087,
+      "top": 4114,
+      "page": 0
+    },
+    {
+      "text": "11.10",
+      "left": 2715,
+      "bottom": 4051,
+      "right": 2901,
+      "top": 4132,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1652,
+      "bottom": 3943,
+      "right": 1944,
+      "top": 4012,
+      "page": 0
+    },
+    {
+      "text": "L",
+      "left": 1652,
+      "bottom": 3943,
+      "right": 1944,
+      "top": 4012,
+      "page": 0
+    },
+    {
+      "text": "COKE",
+      "left": 1652,
+      "bottom": 3943,
+      "right": 1944,
+      "top": 4012,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 1659,
+      "bottom": 3856,
+      "right": 1983,
+      "top": 3925,
+      "page": 0
+    },
+    {
+      "text": "L",
+      "left": 1659,
+      "bottom": 3856,
+      "right": 1983,
+      "top": 3925,
+      "page": 0
+    },
+    {
+      "text": "FRIES",
+      "left": 1659,
+      "bottom": 3856,
+      "right": 1983,
+      "top": 3925,
+      "page": 0
+    },
+    {
+      "text": "EAT-IN",
+      "left": 1522,
+      "bottom": 3670,
+      "right": 2329,
+      "top": 3760,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1522,
+      "bottom": 3670,
+      "right": 2329,
+      "top": 3760,
+      "page": 0
+    },
+    {
+      "text": "(INCL",
+      "left": 1522,
+      "bottom": 3670,
+      "right": 2329,
+      "top": 3760,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 1522,
+      "bottom": 3670,
+      "right": 2329,
+      "top": 3760,
+      "page": 0
+    },
+    {
+      "text": "11.10",
+      "left": 2723,
+      "bottom": 3705,
+      "right": 2902,
+      "top": 3773,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1524,
+      "bottom": 3583,
+      "right": 1995,
+      "top": 3664,
+      "page": 0
+    },
+    {
+      "text": "ROUNDED",
+      "left": 1524,
+      "bottom": 3583,
+      "right": 1995,
+      "top": 3664,
+      "page": 0
+    },
+    {
+      "text": "11.10",
+      "left": 2720,
+      "bottom": 3621,
+      "right": 2909,
+      "top": 3690,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 1525,
+      "bottom": 3492,
+      "right": 1990,
+      "top": 3581,
+      "page": 0
+    },
+    {
+      "text": "TENDERED",
+      "left": 1525,
+      "bottom": 3492,
+      "right": 1990,
+      "top": 3581,
+      "page": 0
+    },
+    {
+      "text": "21.10",
+      "left": 2715,
+      "bottom": 3526,
+      "right": 2904,
+      "top": 3597,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 1512,
+      "bottom": 3405,
+      "right": 1743,
+      "top": 3479,
+      "page": 0
+    },
+    {
+      "text": "10.00",
+      "left": 2729,
+      "bottom": 3442,
+      "right": 2900,
+      "top": 3510,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1525,
+      "bottom": 3234,
+      "right": 2272,
+      "top": 3321,
+      "page": 0
+    },
+    {
+      "text": "INCLUDES",
+      "left": 1525,
+      "bottom": 3234,
+      "right": 2272,
+      "top": 3321,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 1525,
+      "bottom": 3234,
+      "right": 2272,
+      "top": 3321,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1525,
+      "bottom": 3234,
+      "right": 2272,
+      "top": 3321,
+      "page": 0
+    },
+    {
+      "text": "0.63",
+      "left": 2754,
+      "bottom": 3258,
+      "right": 2902,
+      "top": 3334,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 1638,
+      "bottom": 2975,
+      "right": 2755,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 1638,
+      "bottom": 2975,
+      "right": 2755,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "AND",
+      "left": 1638,
+      "bottom": 2975,
+      "right": 2755,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 1638,
+      "bottom": 2975,
+      "right": 2755,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 1638,
+      "bottom": 2975,
+      "right": 2755,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "AGAIN.",
+      "left": 1638,
+      "bottom": 2975,
+      "right": 2755,
+      "top": 3070,
+      "page": 0
+    },
+    {
+      "text": "GUEST",
+      "left": 1566,
+      "bottom": 2880,
+      "right": 2880,
+      "top": 2983,
+      "page": 0
+    },
+    {
+      "text": "RELATIONS",
+      "left": 1566,
+      "bottom": 2880,
+      "right": 2880,
+      "top": 2983,
+      "page": 0
+    },
+    {
+      "text": "CENTER",
+      "left": 1566,
+      "bottom": 2880,
+      "right": 2880,
+      "top": 2983,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1566,
+      "bottom": 2880,
+      "right": 2880,
+      "top": 2983,
+      "page": 0
+    },
+    {
+      "text": "1300-13-1300",
+      "left": 1566,
+      "bottom": 2880,
+      "right": 2880,
+      "top": 2983,
+      "page": 0
+    },
+    {
+      "text": "07",
+      "left": 2100,
+      "bottom": 4743,
+      "right": 2571,
+      "top": 4827,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 2100,
+      "bottom": 4743,
+      "right": 2571,
+      "top": 4827,
+      "page": 0
+    },
+    {
+      "text": "3865",
+      "left": 2100,
+      "bottom": 4743,
+      "right": 2571,
+      "top": 4827,
+      "page": 0
+    },
+    {
+      "text": "879",
+      "left": 2100,
+      "bottom": 4743,
+      "right": 2571,
+      "top": 4827,
+      "page": 0
+    }
+  ]
+}

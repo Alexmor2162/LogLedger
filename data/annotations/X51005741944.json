@@ -1,0 +1,808 @@
+{
+  "image_path": "train/X51005741944.jpg",
+  "text": "TAX INVOICE BHPETROL SUBANG AIRPORT JALAN LAPANGAN TERBANG SUBANG 47200 SUBANG SELANGOR D'ROSH SERVPORT CO. REG. NO: 000948487-V GST REG. NO: 000768122880 18-01-2018 15:44:46 CASHIER: 888 INVOICE NO: 1-916166 ITEM U\\PRICE QNTY AMOUNT INFINITI 97 E4MP3 2.570 16.32 41.95 S TOTAL SALES 41.95 TOTAL AMOUNT PAYABLE 41.95 EDC MASTER 41.95 GST SUMMARY AMOUNT RM TAX RM S: STANDARD 6% 39.58 2.37 ECARD WONG TAI CHIN CARD NUMBER 7897139011685960 MERCHANT NUMBER 000001020138429 REFERENCE NUMBER 199258579655 AWARD BALANCE 412 EARNED 41 NEW BALANCE 453 EPOINTS EXPIRY 24 31/10/2020 136 30/11/2020 THANK YOU FOR SHOPPING AT SHPETROMART CUSTOMER SERVICE 1-300-22-2828 RM RM RM",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TAX",
+      "left": 203,
+      "bottom": 1666,
+      "right": 552,
+      "top": 1710,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 203,
+      "bottom": 1666,
+      "right": 552,
+      "top": 1710,
+      "page": 0
+    },
+    {
+      "text": "BHPETROL",
+      "left": 187,
+      "bottom": 1586,
+      "right": 554,
+      "top": 1628,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 187,
+      "bottom": 1586,
+      "right": 554,
+      "top": 1628,
+      "page": 0
+    },
+    {
+      "text": "AIRPORT",
+      "left": 187,
+      "bottom": 1586,
+      "right": 554,
+      "top": 1628,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 140,
+      "bottom": 1546,
+      "right": 602,
+      "top": 1586,
+      "page": 0
+    },
+    {
+      "text": "LAPANGAN",
+      "left": 140,
+      "bottom": 1546,
+      "right": 602,
+      "top": 1586,
+      "page": 0
+    },
+    {
+      "text": "TERBANG",
+      "left": 140,
+      "bottom": 1546,
+      "right": 602,
+      "top": 1586,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 140,
+      "bottom": 1546,
+      "right": 602,
+      "top": 1586,
+      "page": 0
+    },
+    {
+      "text": "47200",
+      "left": 283,
+      "bottom": 1505,
+      "right": 475,
+      "top": 1539,
+      "page": 0
+    },
+    {
+      "text": "SUBANG",
+      "left": 283,
+      "bottom": 1505,
+      "right": 475,
+      "top": 1539,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 315,
+      "bottom": 1466,
+      "right": 444,
+      "top": 1500,
+      "page": 0
+    },
+    {
+      "text": "D'ROSH",
+      "left": 250,
+      "bottom": 1391,
+      "right": 492,
+      "top": 1422,
+      "page": 0
+    },
+    {
+      "text": "SERVPORT",
+      "left": 250,
+      "bottom": 1391,
+      "right": 492,
+      "top": 1422,
+      "page": 0
+    },
+    {
+      "text": "CO.",
+      "left": 187,
+      "bottom": 1350,
+      "right": 571,
+      "top": 1391,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 187,
+      "bottom": 1350,
+      "right": 571,
+      "top": 1391,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 187,
+      "bottom": 1350,
+      "right": 571,
+      "top": 1391,
+      "page": 0
+    },
+    {
+      "text": "000948487-V",
+      "left": 187,
+      "bottom": 1350,
+      "right": 571,
+      "top": 1391,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 170,
+      "bottom": 1312,
+      "right": 572,
+      "top": 1350,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 170,
+      "bottom": 1312,
+      "right": 572,
+      "top": 1350,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 170,
+      "bottom": 1312,
+      "right": 572,
+      "top": 1350,
+      "page": 0
+    },
+    {
+      "text": "000768122880",
+      "left": 170,
+      "bottom": 1312,
+      "right": 572,
+      "top": 1350,
+      "page": 0
+    },
+    {
+      "text": "18-01-2018",
+      "left": 46,
+      "bottom": 1231,
+      "right": 347,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "15:44:46",
+      "left": 46,
+      "bottom": 1231,
+      "right": 347,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 395,
+      "bottom": 1233,
+      "right": 585,
+      "top": 1270,
+      "page": 0
+    },
+    {
+      "text": "888",
+      "left": 395,
+      "bottom": 1233,
+      "right": 585,
+      "top": 1270,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 45,
+      "bottom": 1193,
+      "right": 364,
+      "top": 1224,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 45,
+      "bottom": 1193,
+      "right": 364,
+      "top": 1224,
+      "page": 0
+    },
+    {
+      "text": "1-916166",
+      "left": 45,
+      "bottom": 1193,
+      "right": 364,
+      "top": 1224,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 44,
+      "bottom": 1115,
+      "right": 108,
+      "top": 1144,
+      "page": 0
+    },
+    {
+      "text": "U\\PRICE",
+      "left": 316,
+      "bottom": 1111,
+      "right": 426,
+      "top": 1145,
+      "page": 0
+    },
+    {
+      "text": "QNTY",
+      "left": 489,
+      "bottom": 1115,
+      "right": 556,
+      "top": 1147,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 569,
+      "bottom": 1120,
+      "right": 666,
+      "top": 1156,
+      "page": 0
+    },
+    {
+      "text": "INFINITI",
+      "left": 48,
+      "bottom": 1035,
+      "right": 318,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "97",
+      "left": 48,
+      "bottom": 1035,
+      "right": 318,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "E4MP3",
+      "left": 48,
+      "bottom": 1035,
+      "right": 318,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "2.570",
+      "left": 346,
+      "bottom": 1038,
+      "right": 427,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "16.32",
+      "left": 478,
+      "bottom": 1038,
+      "right": 554,
+      "top": 1070,
+      "page": 0
+    },
+    {
+      "text": "41.95",
+      "left": 586,
+      "bottom": 1043,
+      "right": 697,
+      "top": 1081,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 586,
+      "bottom": 1043,
+      "right": 697,
+      "top": 1081,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 268,
+      "bottom": 957,
+      "right": 442,
+      "top": 988,
+      "page": 0
+    },
+    {
+      "text": "SALES",
+      "left": 268,
+      "bottom": 957,
+      "right": 442,
+      "top": 988,
+      "page": 0
+    },
+    {
+      "text": "41.95",
+      "left": 586,
+      "bottom": 962,
+      "right": 663,
+      "top": 996,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 268,
+      "bottom": 879,
+      "right": 585,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 268,
+      "bottom": 879,
+      "right": 585,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "PAYABLE",
+      "left": 268,
+      "bottom": 879,
+      "right": 585,
+      "top": 912,
+      "page": 0
+    },
+    {
+      "text": "41.95",
+      "left": 583,
+      "bottom": 845,
+      "right": 665,
+      "top": 876,
+      "page": 0
+    },
+    {
+      "text": "EDC",
+      "left": 268,
+      "bottom": 802,
+      "right": 428,
+      "top": 831,
+      "page": 0
+    },
+    {
+      "text": "MASTER",
+      "left": 268,
+      "bottom": 802,
+      "right": 428,
+      "top": 831,
+      "page": 0
+    },
+    {
+      "text": "41.95",
+      "left": 582,
+      "bottom": 805,
+      "right": 664,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 44,
+      "bottom": 723,
+      "right": 219,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 44,
+      "bottom": 723,
+      "right": 219,
+      "top": 755,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 378,
+      "bottom": 724,
+      "right": 522,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 378,
+      "bottom": 724,
+      "right": 522,
+      "top": 753,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 567,
+      "bottom": 730,
+      "right": 665,
+      "top": 758,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 567,
+      "bottom": 730,
+      "right": 665,
+      "top": 758,
+      "page": 0
+    },
+    {
+      "text": "S:",
+      "left": 59,
+      "bottom": 685,
+      "right": 284,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "STANDARD",
+      "left": 59,
+      "bottom": 685,
+      "right": 284,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 59,
+      "bottom": 685,
+      "right": 284,
+      "top": 713,
+      "page": 0
+    },
+    {
+      "text": "39.58",
+      "left": 442,
+      "bottom": 685,
+      "right": 520,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "2.37",
+      "left": 598,
+      "bottom": 689,
+      "right": 665,
+      "top": 718,
+      "page": 0
+    },
+    {
+      "text": "ECARD",
+      "left": 45,
+      "bottom": 605,
+      "right": 123,
+      "top": 636,
+      "page": 0
+    },
+    {
+      "text": "WONG",
+      "left": 60,
+      "bottom": 567,
+      "right": 267,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "TAI",
+      "left": 60,
+      "bottom": 567,
+      "right": 267,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "CHIN",
+      "left": 60,
+      "bottom": 567,
+      "right": 267,
+      "top": 596,
+      "page": 0
+    },
+    {
+      "text": "CARD",
+      "left": 57,
+      "bottom": 527,
+      "right": 234,
+      "top": 556,
+      "page": 0
+    },
+    {
+      "text": "NUMBER",
+      "left": 57,
+      "bottom": 527,
+      "right": 234,
+      "top": 556,
+      "page": 0
+    },
+    {
+      "text": "7897139011685960",
+      "left": 393,
+      "bottom": 528,
+      "right": 649,
+      "top": 559,
+      "page": 0
+    },
+    {
+      "text": "MERCHANT",
+      "left": 60,
+      "bottom": 487,
+      "right": 298,
+      "top": 518,
+      "page": 0
+    },
+    {
+      "text": "NUMBER",
+      "left": 60,
+      "bottom": 487,
+      "right": 298,
+      "top": 518,
+      "page": 0
+    },
+    {
+      "text": "000001020138429",
+      "left": 409,
+      "bottom": 489,
+      "right": 646,
+      "top": 522,
+      "page": 0
+    },
+    {
+      "text": "REFERENCE",
+      "left": 62,
+      "bottom": 446,
+      "right": 314,
+      "top": 481,
+      "page": 0
+    },
+    {
+      "text": "NUMBER",
+      "left": 62,
+      "bottom": 446,
+      "right": 314,
+      "top": 481,
+      "page": 0
+    },
+    {
+      "text": "199258579655",
+      "left": 459,
+      "bottom": 453,
+      "right": 649,
+      "top": 482,
+      "page": 0
+    },
+    {
+      "text": "AWARD",
+      "left": 61,
+      "bottom": 412,
+      "right": 298,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "BALANCE",
+      "left": 61,
+      "bottom": 412,
+      "right": 298,
+      "top": 442,
+      "page": 0
+    },
+    {
+      "text": "412",
+      "left": 598,
+      "bottom": 416,
+      "right": 650,
+      "top": 444,
+      "page": 0
+    },
+    {
+      "text": "EARNED",
+      "left": 188,
+      "bottom": 372,
+      "right": 286,
+      "top": 403,
+      "page": 0
+    },
+    {
+      "text": "41",
+      "left": 611,
+      "bottom": 375,
+      "right": 646,
+      "top": 407,
+      "page": 0
+    },
+    {
+      "text": "NEW",
+      "left": 187,
+      "bottom": 335,
+      "right": 361,
+      "top": 364,
+      "page": 0
+    },
+    {
+      "text": "BALANCE",
+      "left": 187,
+      "bottom": 335,
+      "right": 361,
+      "top": 364,
+      "page": 0
+    },
+    {
+      "text": "453",
+      "left": 597,
+      "bottom": 336,
+      "right": 650,
+      "top": 365,
+      "page": 0
+    },
+    {
+      "text": "EPOINTS",
+      "left": 59,
+      "bottom": 292,
+      "right": 283,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "EXPIRY",
+      "left": 59,
+      "bottom": 292,
+      "right": 283,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "24",
+      "left": 407,
+      "bottom": 297,
+      "right": 442,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "31/10/2020",
+      "left": 486,
+      "bottom": 297,
+      "right": 646,
+      "top": 326,
+      "page": 0
+    },
+    {
+      "text": "136",
+      "left": 395,
+      "bottom": 256,
+      "right": 442,
+      "top": 287,
+      "page": 0
+    },
+    {
+      "text": "30/11/2020",
+      "left": 485,
+      "bottom": 255,
+      "right": 651,
+      "top": 288,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 74,
+      "bottom": 136,
+      "right": 661,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 74,
+      "bottom": 136,
+      "right": 661,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 74,
+      "bottom": 136,
+      "right": 661,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 74,
+      "bottom": 136,
+      "right": 661,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 74,
+      "bottom": 136,
+      "right": 661,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "SHPETROMART",
+      "left": 74,
+      "bottom": 136,
+      "right": 661,
+      "top": 171,
+      "page": 0
+    },
+    {
+      "text": "CUSTOMER",
+      "left": 138,
+      "bottom": 100,
+      "right": 614,
+      "top": 132,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 138,
+      "bottom": 100,
+      "right": 614,
+      "top": 132,
+      "page": 0
+    },
+    {
+      "text": "1-300-22-2828",
+      "left": 138,
+      "bottom": 100,
+      "right": 614,
+      "top": 132,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 522,
+      "bottom": 962,
+      "right": 555,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 520,
+      "bottom": 843,
+      "right": 554,
+      "top": 872,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 522,
+      "bottom": 802,
+      "right": 555,
+      "top": 834,
+      "page": 0
+    }
+  ]
+}

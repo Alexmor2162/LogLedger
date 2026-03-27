@@ -1,0 +1,864 @@
+{
+  "image_path": "train/X51005719856.jpg",
+  "text": "BASKIN BR ROBBINS DESA PARK CITY GOLDEN SCOOP SDN BHD (169609-A) A--16-1, TOWER A, NORTHPOINT OFFICE, MID VALLEY CITY, NO1, MEDAN SYED PUTRA UTARA KUALA LUMPUR MALAYSIA GST ID: 001513148416 OUTLET TEL: (603) 6280 7131 TAX INVOICE INVOICE NO POS NO CASHIER DATE & TIME : DPC11 53409-001-0006 : DPC11 : DPC1PT1 : 16/02/2018 12:04:58 DESCRIPTION QTY U.PRICE TOTAL (RM) DOUBLE RG. CUP COLOUR RICE 1 1 20.00 1.50 20.00 SR 1.50 SR SUB TOTAL ROUNDING ADJ. TOTAL (INCL.GST) CASH (MYR) CASH CHANGE: 21.50 0 21.50 22.00 0.50 GST SUMMARY SR TAX RATE SALE (RM) 6.0% 20.28 TAX (RM) 1.22 THANK YOU ! PLEASE COME AGAIN! WWW.BASKINROBBINS.COM.MY",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "BASKIN",
+      "left": 191,
+      "bottom": 1883,
+      "right": 764,
+      "top": 1975,
+      "page": 0
+    },
+    {
+      "text": "BR",
+      "left": 191,
+      "bottom": 1883,
+      "right": 764,
+      "top": 1975,
+      "page": 0
+    },
+    {
+      "text": "ROBBINS",
+      "left": 191,
+      "bottom": 1883,
+      "right": 764,
+      "top": 1975,
+      "page": 0
+    },
+    {
+      "text": "DESA",
+      "left": 334,
+      "bottom": 1758,
+      "right": 613,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "PARK",
+      "left": 334,
+      "bottom": 1758,
+      "right": 613,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "CITY",
+      "left": 334,
+      "bottom": 1758,
+      "right": 613,
+      "top": 1803,
+      "page": 0
+    },
+    {
+      "text": "GOLDEN",
+      "left": 151,
+      "bottom": 1706,
+      "right": 800,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "SCOOP",
+      "left": 151,
+      "bottom": 1706,
+      "right": 800,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 151,
+      "bottom": 1706,
+      "right": 800,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 151,
+      "bottom": 1706,
+      "right": 800,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "(169609-A)",
+      "left": 151,
+      "bottom": 1706,
+      "right": 800,
+      "top": 1751,
+      "page": 0
+    },
+    {
+      "text": "A--16-1,",
+      "left": 53,
+      "bottom": 1658,
+      "right": 907,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "TOWER",
+      "left": 53,
+      "bottom": 1658,
+      "right": 907,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "A,",
+      "left": 53,
+      "bottom": 1658,
+      "right": 907,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "NORTHPOINT",
+      "left": 53,
+      "bottom": 1658,
+      "right": 907,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "OFFICE,",
+      "left": 53,
+      "bottom": 1658,
+      "right": 907,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "MID",
+      "left": 53,
+      "bottom": 1658,
+      "right": 907,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "VALLEY",
+      "left": 53,
+      "bottom": 1658,
+      "right": 907,
+      "top": 1705,
+      "page": 0
+    },
+    {
+      "text": "CITY,",
+      "left": 94,
+      "bottom": 1607,
+      "right": 865,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "NO1,",
+      "left": 94,
+      "bottom": 1607,
+      "right": 865,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "MEDAN",
+      "left": 94,
+      "bottom": 1607,
+      "right": 865,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "SYED",
+      "left": 94,
+      "bottom": 1607,
+      "right": 865,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "PUTRA",
+      "left": 94,
+      "bottom": 1607,
+      "right": 865,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "UTARA",
+      "left": 94,
+      "bottom": 1607,
+      "right": 865,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 94,
+      "bottom": 1607,
+      "right": 865,
+      "top": 1650,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR",
+      "left": 401,
+      "bottom": 1559,
+      "right": 548,
+      "top": 1600,
+      "page": 0
+    },
+    {
+      "text": "MALAYSIA",
+      "left": 386,
+      "bottom": 1510,
+      "right": 556,
+      "top": 1549,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 257,
+      "bottom": 1463,
+      "right": 692,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "ID:",
+      "left": 257,
+      "bottom": 1463,
+      "right": 692,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "001513148416",
+      "left": 257,
+      "bottom": 1463,
+      "right": 692,
+      "top": 1497,
+      "page": 0
+    },
+    {
+      "text": "OUTLET",
+      "left": 228,
+      "bottom": 1405,
+      "right": 731,
+      "top": 1447,
+      "page": 0
+    },
+    {
+      "text": "TEL:",
+      "left": 228,
+      "bottom": 1405,
+      "right": 731,
+      "top": 1447,
+      "page": 0
+    },
+    {
+      "text": "(603)",
+      "left": 228,
+      "bottom": 1405,
+      "right": 731,
+      "top": 1447,
+      "page": 0
+    },
+    {
+      "text": "6280",
+      "left": 228,
+      "bottom": 1405,
+      "right": 731,
+      "top": 1447,
+      "page": 0
+    },
+    {
+      "text": "7131",
+      "left": 228,
+      "bottom": 1405,
+      "right": 731,
+      "top": 1447,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 360,
+      "bottom": 1327,
+      "right": 594,
+      "top": 1370,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 360,
+      "bottom": 1327,
+      "right": 594,
+      "top": 1370,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 52,
+      "bottom": 1278,
+      "right": 248,
+      "top": 1315,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 52,
+      "bottom": 1278,
+      "right": 248,
+      "top": 1315,
+      "page": 0
+    },
+    {
+      "text": "POS",
+      "left": 54,
+      "bottom": 1227,
+      "right": 208,
+      "top": 1266,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 54,
+      "bottom": 1227,
+      "right": 208,
+      "top": 1266,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 51,
+      "bottom": 1177,
+      "right": 199,
+      "top": 1219,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 52,
+      "bottom": 1126,
+      "right": 278,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 52,
+      "bottom": 1126,
+      "right": 278,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": "TIME",
+      "left": 52,
+      "bottom": 1126,
+      "right": 278,
+      "top": 1167,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 348,
+      "bottom": 1280,
+      "right": 819,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "DPC11",
+      "left": 348,
+      "bottom": 1280,
+      "right": 819,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": "53409-001-0006",
+      "left": 348,
+      "bottom": 1280,
+      "right": 819,
+      "top": 1319,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 348,
+      "bottom": 1229,
+      "right": 508,
+      "top": 1270,
+      "page": 0
+    },
+    {
+      "text": "DPC11",
+      "left": 348,
+      "bottom": 1229,
+      "right": 508,
+      "top": 1270,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 348,
+      "bottom": 1180,
+      "right": 556,
+      "top": 1219,
+      "page": 0
+    },
+    {
+      "text": "DPC1PT1",
+      "left": 348,
+      "bottom": 1180,
+      "right": 556,
+      "top": 1219,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 347,
+      "bottom": 1130,
+      "right": 755,
+      "top": 1168,
+      "page": 0
+    },
+    {
+      "text": "16/02/2018",
+      "left": 347,
+      "bottom": 1130,
+      "right": 755,
+      "top": 1168,
+      "page": 0
+    },
+    {
+      "text": "12:04:58",
+      "left": 347,
+      "bottom": 1130,
+      "right": 755,
+      "top": 1168,
+      "page": 0
+    },
+    {
+      "text": "DESCRIPTION",
+      "left": 52,
+      "bottom": 1025,
+      "right": 285,
+      "top": 1063,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 384,
+      "bottom": 1023,
+      "right": 455,
+      "top": 1066,
+      "page": 0
+    },
+    {
+      "text": "U.PRICE",
+      "left": 509,
+      "bottom": 1025,
+      "right": 654,
+      "top": 1071,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 711,
+      "bottom": 1028,
+      "right": 903,
+      "top": 1070,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 711,
+      "bottom": 1028,
+      "right": 903,
+      "top": 1070,
+      "page": 0
+    },
+    {
+      "text": "DOUBLE",
+      "left": 56,
+      "bottom": 975,
+      "right": 344,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "RG.",
+      "left": 56,
+      "bottom": 975,
+      "right": 344,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "CUP",
+      "left": 56,
+      "bottom": 975,
+      "right": 344,
+      "top": 1018,
+      "page": 0
+    },
+    {
+      "text": "COLOUR",
+      "left": 54,
+      "bottom": 926,
+      "right": 270,
+      "top": 965,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 54,
+      "bottom": 926,
+      "right": 270,
+      "top": 965,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 429,
+      "bottom": 981,
+      "right": 446,
+      "top": 1014,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 431,
+      "bottom": 930,
+      "right": 449,
+      "top": 964,
+      "page": 0
+    },
+    {
+      "text": "20.00",
+      "left": 554,
+      "bottom": 978,
+      "right": 657,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "1.50",
+      "left": 577,
+      "bottom": 931,
+      "right": 661,
+      "top": 968,
+      "page": 0
+    },
+    {
+      "text": "20.00",
+      "left": 734,
+      "bottom": 982,
+      "right": 904,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 734,
+      "bottom": 982,
+      "right": 904,
+      "top": 1019,
+      "page": 0
+    },
+    {
+      "text": "1.50",
+      "left": 761,
+      "bottom": 932,
+      "right": 909,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 761,
+      "bottom": 932,
+      "right": 909,
+      "top": 970,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 54,
+      "bottom": 829,
+      "right": 252,
+      "top": 867,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 54,
+      "bottom": 829,
+      "right": 252,
+      "top": 867,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 55,
+      "bottom": 770,
+      "right": 306,
+      "top": 817,
+      "page": 0
+    },
+    {
+      "text": "ADJ.",
+      "left": 55,
+      "bottom": 770,
+      "right": 306,
+      "top": 817,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 54,
+      "bottom": 720,
+      "right": 373,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "(INCL.GST)",
+      "left": 54,
+      "bottom": 720,
+      "right": 373,
+      "top": 766,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 54,
+      "bottom": 670,
+      "right": 286,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "(MYR)",
+      "left": 54,
+      "bottom": 670,
+      "right": 286,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 55,
+      "bottom": 622,
+      "right": 316,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "CHANGE:",
+      "left": 55,
+      "bottom": 622,
+      "right": 316,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "21.50",
+      "left": 799,
+      "bottom": 829,
+      "right": 904,
+      "top": 868,
+      "page": 0
+    },
+    {
+      "text": "0",
+      "left": 881,
+      "bottom": 775,
+      "right": 903,
+      "top": 820,
+      "page": 0
+    },
+    {
+      "text": "21.50",
+      "left": 801,
+      "bottom": 731,
+      "right": 902,
+      "top": 770,
+      "page": 0
+    },
+    {
+      "text": "22.00",
+      "left": 797,
+      "bottom": 682,
+      "right": 906,
+      "top": 715,
+      "page": 0
+    },
+    {
+      "text": "0.50",
+      "left": 822,
+      "bottom": 630,
+      "right": 906,
+      "top": 669,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 118,
+      "bottom": 478,
+      "right": 206,
+      "top": 516,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 63,
+      "bottom": 424,
+      "right": 261,
+      "top": 465,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 135,
+      "bottom": 377,
+      "right": 197,
+      "top": 415,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 296,
+      "bottom": 452,
+      "right": 699,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "RATE",
+      "left": 296,
+      "bottom": 452,
+      "right": 699,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "SALE",
+      "left": 296,
+      "bottom": 452,
+      "right": 699,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 296,
+      "bottom": 452,
+      "right": 699,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "6.0%",
+      "left": 386,
+      "bottom": 383,
+      "right": 480,
+      "top": 417,
+      "page": 0
+    },
+    {
+      "text": "20.28",
+      "left": 585,
+      "bottom": 382,
+      "right": 698,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 720,
+      "bottom": 455,
+      "right": 910,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 720,
+      "bottom": 455,
+      "right": 910,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "1.22",
+      "left": 825,
+      "bottom": 386,
+      "right": 904,
+      "top": 421,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 186,
+      "bottom": 273,
+      "right": 770,
+      "top": 320,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 186,
+      "bottom": 273,
+      "right": 770,
+      "top": 320,
+      "page": 0
+    },
+    {
+      "text": "!",
+      "left": 186,
+      "bottom": 273,
+      "right": 770,
+      "top": 320,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 186,
+      "bottom": 273,
+      "right": 770,
+      "top": 320,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 186,
+      "bottom": 273,
+      "right": 770,
+      "top": 320,
+      "page": 0
+    },
+    {
+      "text": "AGAIN!",
+      "left": 186,
+      "bottom": 273,
+      "right": 770,
+      "top": 320,
+      "page": 0
+    },
+    {
+      "text": "WWW.BASKINROBBINS.COM.MY",
+      "left": 219,
+      "bottom": 226,
+      "right": 737,
+      "top": 267,
+      "page": 0
+    }
+  ]
+}

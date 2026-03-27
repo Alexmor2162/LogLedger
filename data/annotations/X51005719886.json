@@ -1,0 +1,480 @@
+{
+  "image_path": "train/X51005719886.jpg",
+  "text": "SUNFISH <484297-M> 22 LRG PERUSAHAAN 4 KIMPAL INDS.PARK B . CAVES TEL : 03-61855688 NO TABLE 10256 12 SALTED F . RICE EFRIED EGG NASI LEMAK DRUMSTICK SOYA CINCAU LARGE / ICE TEA 8.50 1.80 9.80 4.30 4.30 SUBTOTAL RM CASH CHANGE 28.70 100.000 71.30 INC 6% GST 1.62 TAX INVOICE #001-001-0934-0001 05/01/2018 13:30-R GST : 002008047616 THANK YOU",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "SUNFISH",
+      "left": 310,
+      "bottom": 1471,
+      "right": 591,
+      "top": 1510,
+      "page": 0
+    },
+    {
+      "text": "<484297-M>",
+      "left": 353,
+      "bottom": 1420,
+      "right": 550,
+      "top": 1460,
+      "page": 0
+    },
+    {
+      "text": "22",
+      "left": 253,
+      "bottom": 1369,
+      "right": 633,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "LRG",
+      "left": 253,
+      "bottom": 1369,
+      "right": 633,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "PERUSAHAAN",
+      "left": 253,
+      "bottom": 1369,
+      "right": 633,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 253,
+      "bottom": 1369,
+      "right": 633,
+      "top": 1411,
+      "page": 0
+    },
+    {
+      "text": "KIMPAL",
+      "left": 212,
+      "bottom": 1317,
+      "right": 695,
+      "top": 1360,
+      "page": 0
+    },
+    {
+      "text": "INDS.PARK",
+      "left": 212,
+      "bottom": 1317,
+      "right": 695,
+      "top": 1360,
+      "page": 0
+    },
+    {
+      "text": "B",
+      "left": 212,
+      "bottom": 1317,
+      "right": 695,
+      "top": 1360,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 212,
+      "bottom": 1317,
+      "right": 695,
+      "top": 1360,
+      "page": 0
+    },
+    {
+      "text": "CAVES",
+      "left": 212,
+      "bottom": 1317,
+      "right": 695,
+      "top": 1360,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 271,
+      "bottom": 1269,
+      "right": 612,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 271,
+      "bottom": 1269,
+      "right": 612,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": "03-61855688",
+      "left": 271,
+      "bottom": 1269,
+      "right": 612,
+      "top": 1312,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 52,
+      "bottom": 1123,
+      "right": 96,
+      "top": 1160,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 54,
+      "bottom": 1037,
+      "right": 156,
+      "top": 1110,
+      "page": 0
+    },
+    {
+      "text": "10256",
+      "left": 753,
+      "bottom": 1119,
+      "right": 852,
+      "top": 1155,
+      "page": 0
+    },
+    {
+      "text": "12",
+      "left": 815,
+      "bottom": 1030,
+      "right": 852,
+      "top": 1106,
+      "page": 0
+    },
+    {
+      "text": "SALTED",
+      "left": 52,
+      "bottom": 939,
+      "right": 313,
+      "top": 982,
+      "page": 0
+    },
+    {
+      "text": "F",
+      "left": 52,
+      "bottom": 939,
+      "right": 313,
+      "top": 982,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 52,
+      "bottom": 939,
+      "right": 313,
+      "top": 982,
+      "page": 0
+    },
+    {
+      "text": "RICE",
+      "left": 52,
+      "bottom": 939,
+      "right": 313,
+      "top": 982,
+      "page": 0
+    },
+    {
+      "text": "EFRIED",
+      "left": 52,
+      "bottom": 890,
+      "right": 256,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "EGG",
+      "left": 52,
+      "bottom": 890,
+      "right": 256,
+      "top": 932,
+      "page": 0
+    },
+    {
+      "text": "NASI",
+      "left": 55,
+      "bottom": 843,
+      "right": 453,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "LEMAK",
+      "left": 55,
+      "bottom": 843,
+      "right": 453,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "DRUMSTICK",
+      "left": 55,
+      "bottom": 843,
+      "right": 453,
+      "top": 882,
+      "page": 0
+    },
+    {
+      "text": "SOYA",
+      "left": 52,
+      "bottom": 791,
+      "right": 276,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "CINCAU",
+      "left": 52,
+      "bottom": 791,
+      "right": 276,
+      "top": 832,
+      "page": 0
+    },
+    {
+      "text": "LARGE",
+      "left": 54,
+      "bottom": 742,
+      "right": 354,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "/",
+      "left": 54,
+      "bottom": 742,
+      "right": 354,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "ICE",
+      "left": 54,
+      "bottom": 742,
+      "right": 354,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "TEA",
+      "left": 54,
+      "bottom": 742,
+      "right": 354,
+      "top": 782,
+      "page": 0
+    },
+    {
+      "text": "8.50",
+      "left": 750,
+      "bottom": 940,
+      "right": 831,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "1.80",
+      "left": 754,
+      "bottom": 888,
+      "right": 833,
+      "top": 926,
+      "page": 0
+    },
+    {
+      "text": "9.80",
+      "left": 748,
+      "bottom": 839,
+      "right": 832,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "4.30",
+      "left": 748,
+      "bottom": 789,
+      "right": 834,
+      "top": 827,
+      "page": 0
+    },
+    {
+      "text": "4.30",
+      "left": 750,
+      "bottom": 740,
+      "right": 834,
+      "top": 778,
+      "page": 0
+    },
+    {
+      "text": "SUBTOTAL",
+      "left": 48,
+      "bottom": 611,
+      "right": 375,
+      "top": 686,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 50,
+      "bottom": 565,
+      "right": 315,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 50,
+      "bottom": 565,
+      "right": 315,
+      "top": 609,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 52,
+      "bottom": 519,
+      "right": 176,
+      "top": 560,
+      "page": 0
+    },
+    {
+      "text": "28.70",
+      "left": 630,
+      "bottom": 607,
+      "right": 830,
+      "top": 680,
+      "page": 0
+    },
+    {
+      "text": "100.000",
+      "left": 716,
+      "bottom": 558,
+      "right": 855,
+      "top": 600,
+      "page": 0
+    },
+    {
+      "text": "71.30",
+      "left": 729,
+      "bottom": 514,
+      "right": 831,
+      "top": 555,
+      "page": 0
+    },
+    {
+      "text": "INC",
+      "left": 53,
+      "bottom": 419,
+      "right": 253,
+      "top": 462,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 53,
+      "bottom": 419,
+      "right": 253,
+      "top": 462,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 53,
+      "bottom": 419,
+      "right": 253,
+      "top": 462,
+      "page": 0
+    },
+    {
+      "text": "1.62",
+      "left": 753,
+      "bottom": 414,
+      "right": 835,
+      "top": 454,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 331,
+      "bottom": 317,
+      "right": 555,
+      "top": 361,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 331,
+      "bottom": 317,
+      "right": 555,
+      "top": 361,
+      "page": 0
+    },
+    {
+      "text": "#001-001-0934-0001",
+      "left": 72,
+      "bottom": 268,
+      "right": 815,
+      "top": 311,
+      "page": 0
+    },
+    {
+      "text": "05/01/2018",
+      "left": 72,
+      "bottom": 268,
+      "right": 815,
+      "top": 311,
+      "page": 0
+    },
+    {
+      "text": "13:30-R",
+      "left": 72,
+      "bottom": 268,
+      "right": 815,
+      "top": 311,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 271,
+      "bottom": 170,
+      "right": 634,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 271,
+      "bottom": 170,
+      "right": 634,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "002008047616",
+      "left": 271,
+      "bottom": 170,
+      "right": 634,
+      "top": 210,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 273,
+      "bottom": 119,
+      "right": 610,
+      "top": 164,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 273,
+      "bottom": 119,
+      "right": 610,
+      "top": 164,
+      "page": 0
+    }
+  ]
+}

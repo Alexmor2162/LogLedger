@@ -1,0 +1,1320 @@
+{
+  "image_path": "data/test/X51005663307.jpg",
+  "text": "TAX INVOICE LA STATIONERY SDN BHD (640899-P) NO.8, JALAN 46/26, TAMAN SRI RAMPAI. 53300 KUALA LUMPUR. TEL NO. : 03-4023 0088 GST REG. : 001542721536 INVOICE NO. : T01-006194 DATE: 09/02/2018 09:21:19AM TERMINAL : T01 CASHIER : VICKIE DESC U. PRICE DISC AMOUNT TAX QTY RM RM CODE GELPEN REFILL PILOT G2 0.5 BLACK 5 PCS * 2.86 0.00 14.30 SR GELPEN REFILL PILOT G2 0.5 BLUE 5 PCS * 2.86 0.00 14.30 SR GELPEN REFILL PILOT G2 0.5 RED 2 PCS * 2.86 0.00 5.72 SR GLUE - CLEAR GLUE 1000ML 1 BTL * 7.42 0.00 7.42 SR LIQUID PAPER - PAPERMATE NP10 7ML. 2 PCS * 3.71 0.00 7.42 SR PERMANENT MARKER SHARPIE FINE BLACK 30051 1 PCS * 2.33 0.00 2.33 SR BALLPEN PILOT FRIXION 0.5 BLACK 1 PCS * 5.30 0.00 5.30 SR SUB TOTAL(INCLUSIVE GST) : 56.80 ROUNDING ADJUSTMENT : 0.01 ROUNDED TOTAL (RM): 56.80 CASH CASH CHANGE 43.20 100.00 GST SUMMARY AMOUNT(RM) TAX(RM) SR @ 6% 53.58 3.21",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "TAX",
+      "left": 47,
+      "bottom": 2021,
+      "right": 330,
+      "top": 2073,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 47,
+      "bottom": 2021,
+      "right": 330,
+      "top": 2073,
+      "page": 0
+    },
+    {
+      "text": "LA",
+      "left": 45,
+      "bottom": 1940,
+      "right": 815,
+      "top": 1995,
+      "page": 0
+    },
+    {
+      "text": "STATIONERY",
+      "left": 45,
+      "bottom": 1940,
+      "right": 815,
+      "top": 1995,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 45,
+      "bottom": 1940,
+      "right": 815,
+      "top": 1995,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 45,
+      "bottom": 1940,
+      "right": 815,
+      "top": 1995,
+      "page": 0
+    },
+    {
+      "text": "(640899-P)",
+      "left": 45,
+      "bottom": 1940,
+      "right": 815,
+      "top": 1995,
+      "page": 0
+    },
+    {
+      "text": "NO.8,",
+      "left": 44,
+      "bottom": 1883,
+      "right": 351,
+      "top": 1922,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 44,
+      "bottom": 1883,
+      "right": 351,
+      "top": 1922,
+      "page": 0
+    },
+    {
+      "text": "46/26,",
+      "left": 44,
+      "bottom": 1883,
+      "right": 351,
+      "top": 1922,
+      "page": 0
+    },
+    {
+      "text": "TAMAN",
+      "left": 46,
+      "bottom": 1833,
+      "right": 365,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "SRI",
+      "left": 46,
+      "bottom": 1833,
+      "right": 365,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "RAMPAI.",
+      "left": 46,
+      "bottom": 1833,
+      "right": 365,
+      "top": 1875,
+      "page": 0
+    },
+    {
+      "text": "53300",
+      "left": 44,
+      "bottom": 1789,
+      "right": 403,
+      "top": 1828,
+      "page": 0
+    },
+    {
+      "text": "KUALA",
+      "left": 44,
+      "bottom": 1789,
+      "right": 403,
+      "top": 1828,
+      "page": 0
+    },
+    {
+      "text": "LUMPUR.",
+      "left": 44,
+      "bottom": 1789,
+      "right": 403,
+      "top": 1828,
+      "page": 0
+    },
+    {
+      "text": "TEL",
+      "left": 42,
+      "bottom": 1737,
+      "right": 447,
+      "top": 1771,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 42,
+      "bottom": 1737,
+      "right": 447,
+      "top": 1771,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 42,
+      "bottom": 1737,
+      "right": 447,
+      "top": 1771,
+      "page": 0
+    },
+    {
+      "text": "03-4023",
+      "left": 42,
+      "bottom": 1737,
+      "right": 447,
+      "top": 1771,
+      "page": 0
+    },
+    {
+      "text": "0088",
+      "left": 42,
+      "bottom": 1737,
+      "right": 447,
+      "top": 1771,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 46,
+      "bottom": 1684,
+      "right": 443,
+      "top": 1726,
+      "page": 0
+    },
+    {
+      "text": "REG.",
+      "left": 46,
+      "bottom": 1684,
+      "right": 443,
+      "top": 1726,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 46,
+      "bottom": 1684,
+      "right": 443,
+      "top": 1726,
+      "page": 0
+    },
+    {
+      "text": "001542721536",
+      "left": 46,
+      "bottom": 1684,
+      "right": 443,
+      "top": 1726,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 44,
+      "bottom": 1602,
+      "right": 242,
+      "top": 1638,
+      "page": 0
+    },
+    {
+      "text": "NO.",
+      "left": 44,
+      "bottom": 1602,
+      "right": 242,
+      "top": 1638,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 44,
+      "bottom": 1602,
+      "right": 242,
+      "top": 1638,
+      "page": 0
+    },
+    {
+      "text": "T01-006194",
+      "left": 306,
+      "bottom": 1605,
+      "right": 501,
+      "top": 1641,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 46,
+      "bottom": 1553,
+      "right": 145,
+      "top": 1592,
+      "page": 0
+    },
+    {
+      "text": "09/02/2018",
+      "left": 310,
+      "bottom": 1555,
+      "right": 697,
+      "top": 1589,
+      "page": 0
+    },
+    {
+      "text": "09:21:19AM",
+      "left": 310,
+      "bottom": 1555,
+      "right": 697,
+      "top": 1589,
+      "page": 0
+    },
+    {
+      "text": "TERMINAL",
+      "left": 47,
+      "bottom": 1502,
+      "right": 200,
+      "top": 1536,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 47,
+      "bottom": 1502,
+      "right": 200,
+      "top": 1536,
+      "page": 0
+    },
+    {
+      "text": "T01",
+      "left": 307,
+      "bottom": 1502,
+      "right": 375,
+      "top": 1539,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 44,
+      "bottom": 1456,
+      "right": 179,
+      "top": 1490,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 44,
+      "bottom": 1456,
+      "right": 179,
+      "top": 1490,
+      "page": 0
+    },
+    {
+      "text": "VICKIE",
+      "left": 312,
+      "bottom": 1456,
+      "right": 421,
+      "top": 1487,
+      "page": 0
+    },
+    {
+      "text": "DESC",
+      "left": 46,
+      "bottom": 1357,
+      "right": 144,
+      "top": 1394,
+      "page": 0
+    },
+    {
+      "text": "U.",
+      "left": 319,
+      "bottom": 1361,
+      "right": 465,
+      "top": 1394,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 319,
+      "bottom": 1361,
+      "right": 465,
+      "top": 1394,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 551,
+      "bottom": 1360,
+      "right": 618,
+      "top": 1394,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 655,
+      "bottom": 1361,
+      "right": 866,
+      "top": 1394,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 655,
+      "bottom": 1361,
+      "right": 866,
+      "top": 1394,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 85,
+      "bottom": 1304,
+      "right": 158,
+      "top": 1345,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 411,
+      "bottom": 1310,
+      "right": 463,
+      "top": 1347,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 741,
+      "bottom": 1311,
+      "right": 897,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 741,
+      "bottom": 1311,
+      "right": 897,
+      "top": 1358,
+      "page": 0
+    },
+    {
+      "text": "GELPEN",
+      "left": 46,
+      "bottom": 1224,
+      "right": 608,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "REFILL",
+      "left": 46,
+      "bottom": 1224,
+      "right": 608,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "PILOT",
+      "left": 46,
+      "bottom": 1224,
+      "right": 608,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "G2",
+      "left": 46,
+      "bottom": 1224,
+      "right": 608,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "0.5",
+      "left": 46,
+      "bottom": 1224,
+      "right": 608,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "BLACK",
+      "left": 46,
+      "bottom": 1224,
+      "right": 608,
+      "top": 1263,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 153,
+      "bottom": 1174,
+      "right": 246,
+      "top": 1215,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 153,
+      "bottom": 1174,
+      "right": 246,
+      "top": 1215,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 283,
+      "bottom": 1185,
+      "right": 299,
+      "top": 1206,
+      "page": 0
+    },
+    {
+      "text": "2.86",
+      "left": 423,
+      "bottom": 1178,
+      "right": 495,
+      "top": 1212,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 551,
+      "bottom": 1175,
+      "right": 627,
+      "top": 1212,
+      "page": 0
+    },
+    {
+      "text": "14.30",
+      "left": 709,
+      "bottom": 1177,
+      "right": 849,
+      "top": 1211,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 709,
+      "bottom": 1177,
+      "right": 849,
+      "top": 1211,
+      "page": 0
+    },
+    {
+      "text": "GELPEN",
+      "left": 47,
+      "bottom": 1121,
+      "right": 590,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "REFILL",
+      "left": 47,
+      "bottom": 1121,
+      "right": 590,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "PILOT",
+      "left": 47,
+      "bottom": 1121,
+      "right": 590,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "G2",
+      "left": 47,
+      "bottom": 1121,
+      "right": 590,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "0.5",
+      "left": 47,
+      "bottom": 1121,
+      "right": 590,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "BLUE",
+      "left": 47,
+      "bottom": 1121,
+      "right": 590,
+      "top": 1154,
+      "page": 0
+    },
+    {
+      "text": "5",
+      "left": 151,
+      "bottom": 1069,
+      "right": 250,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 151,
+      "bottom": 1069,
+      "right": 250,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 278,
+      "bottom": 1075,
+      "right": 302,
+      "top": 1098,
+      "page": 0
+    },
+    {
+      "text": "2.86",
+      "left": 423,
+      "bottom": 1072,
+      "right": 498,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 553,
+      "bottom": 1072,
+      "right": 626,
+      "top": 1103,
+      "page": 0
+    },
+    {
+      "text": "14.30",
+      "left": 710,
+      "bottom": 1071,
+      "right": 850,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 710,
+      "bottom": 1071,
+      "right": 850,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "GELPEN",
+      "left": 46,
+      "bottom": 1013,
+      "right": 569,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "REFILL",
+      "left": 46,
+      "bottom": 1013,
+      "right": 569,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "PILOT",
+      "left": 46,
+      "bottom": 1013,
+      "right": 569,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "G2",
+      "left": 46,
+      "bottom": 1013,
+      "right": 569,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "0.5",
+      "left": 46,
+      "bottom": 1013,
+      "right": 569,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "RED",
+      "left": 46,
+      "bottom": 1013,
+      "right": 569,
+      "top": 1046,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 153,
+      "bottom": 967,
+      "right": 251,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 153,
+      "bottom": 967,
+      "right": 251,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 281,
+      "bottom": 977,
+      "right": 301,
+      "top": 993,
+      "page": 0
+    },
+    {
+      "text": "2.86",
+      "left": 426,
+      "bottom": 965,
+      "right": 501,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 554,
+      "bottom": 966,
+      "right": 627,
+      "top": 999,
+      "page": 0
+    },
+    {
+      "text": "5.72",
+      "left": 722,
+      "bottom": 967,
+      "right": 852,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 722,
+      "bottom": 967,
+      "right": 852,
+      "top": 1001,
+      "page": 0
+    },
+    {
+      "text": "GLUE",
+      "left": 44,
+      "bottom": 910,
+      "right": 483,
+      "top": 944,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 44,
+      "bottom": 910,
+      "right": 483,
+      "top": 944,
+      "page": 0
+    },
+    {
+      "text": "CLEAR",
+      "left": 44,
+      "bottom": 910,
+      "right": 483,
+      "top": 944,
+      "page": 0
+    },
+    {
+      "text": "GLUE",
+      "left": 44,
+      "bottom": 910,
+      "right": 483,
+      "top": 944,
+      "page": 0
+    },
+    {
+      "text": "1000ML",
+      "left": 44,
+      "bottom": 910,
+      "right": 483,
+      "top": 944,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 154,
+      "bottom": 858,
+      "right": 245,
+      "top": 894,
+      "page": 0
+    },
+    {
+      "text": "BTL",
+      "left": 154,
+      "bottom": 858,
+      "right": 245,
+      "top": 894,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 281,
+      "bottom": 869,
+      "right": 299,
+      "top": 889,
+      "page": 0
+    },
+    {
+      "text": "7.42",
+      "left": 423,
+      "bottom": 859,
+      "right": 496,
+      "top": 895,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 553,
+      "bottom": 861,
+      "right": 631,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "7.42",
+      "left": 723,
+      "bottom": 858,
+      "right": 848,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 723,
+      "bottom": 858,
+      "right": 848,
+      "top": 892,
+      "page": 0
+    },
+    {
+      "text": "LIQUID",
+      "left": 42,
+      "bottom": 803,
+      "right": 655,
+      "top": 840,
+      "page": 0
+    },
+    {
+      "text": "PAPER",
+      "left": 42,
+      "bottom": 803,
+      "right": 655,
+      "top": 840,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 42,
+      "bottom": 803,
+      "right": 655,
+      "top": 840,
+      "page": 0
+    },
+    {
+      "text": "PAPERMATE",
+      "left": 42,
+      "bottom": 803,
+      "right": 655,
+      "top": 840,
+      "page": 0
+    },
+    {
+      "text": "NP10",
+      "left": 42,
+      "bottom": 803,
+      "right": 655,
+      "top": 840,
+      "page": 0
+    },
+    {
+      "text": "7ML.",
+      "left": 42,
+      "bottom": 803,
+      "right": 655,
+      "top": 840,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 151,
+      "bottom": 755,
+      "right": 247,
+      "top": 788,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 151,
+      "bottom": 755,
+      "right": 247,
+      "top": 788,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 275,
+      "bottom": 765,
+      "right": 304,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "3.71",
+      "left": 426,
+      "bottom": 755,
+      "right": 496,
+      "top": 786,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 556,
+      "bottom": 752,
+      "right": 628,
+      "top": 785,
+      "page": 0
+    },
+    {
+      "text": "7.42",
+      "left": 727,
+      "bottom": 752,
+      "right": 851,
+      "top": 788,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 727,
+      "bottom": 752,
+      "right": 851,
+      "top": 788,
+      "page": 0
+    },
+    {
+      "text": "PERMANENT",
+      "left": 42,
+      "bottom": 695,
+      "right": 825,
+      "top": 731,
+      "page": 0
+    },
+    {
+      "text": "MARKER",
+      "left": 42,
+      "bottom": 695,
+      "right": 825,
+      "top": 731,
+      "page": 0
+    },
+    {
+      "text": "SHARPIE",
+      "left": 42,
+      "bottom": 695,
+      "right": 825,
+      "top": 731,
+      "page": 0
+    },
+    {
+      "text": "FINE",
+      "left": 42,
+      "bottom": 695,
+      "right": 825,
+      "top": 731,
+      "page": 0
+    },
+    {
+      "text": "BLACK",
+      "left": 42,
+      "bottom": 695,
+      "right": 825,
+      "top": 731,
+      "page": 0
+    },
+    {
+      "text": "30051",
+      "left": 42,
+      "bottom": 695,
+      "right": 825,
+      "top": 731,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 159,
+      "bottom": 647,
+      "right": 250,
+      "top": 681,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 159,
+      "bottom": 647,
+      "right": 250,
+      "top": 681,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 276,
+      "bottom": 661,
+      "right": 305,
+      "top": 679,
+      "page": 0
+    },
+    {
+      "text": "2.33",
+      "left": 424,
+      "bottom": 648,
+      "right": 496,
+      "top": 681,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 551,
+      "bottom": 651,
+      "right": 627,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "2.33",
+      "left": 722,
+      "bottom": 646,
+      "right": 849,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 722,
+      "bottom": 646,
+      "right": 849,
+      "top": 682,
+      "page": 0
+    },
+    {
+      "text": "BALLPEN",
+      "left": 44,
+      "bottom": 592,
+      "right": 597,
+      "top": 629,
+      "page": 0
+    },
+    {
+      "text": "PILOT",
+      "left": 44,
+      "bottom": 592,
+      "right": 597,
+      "top": 629,
+      "page": 0
+    },
+    {
+      "text": "FRIXION",
+      "left": 44,
+      "bottom": 592,
+      "right": 597,
+      "top": 629,
+      "page": 0
+    },
+    {
+      "text": "0.5",
+      "left": 44,
+      "bottom": 592,
+      "right": 597,
+      "top": 629,
+      "page": 0
+    },
+    {
+      "text": "BLACK",
+      "left": 44,
+      "bottom": 592,
+      "right": 597,
+      "top": 629,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 156,
+      "bottom": 541,
+      "right": 247,
+      "top": 577,
+      "page": 0
+    },
+    {
+      "text": "PCS",
+      "left": 156,
+      "bottom": 541,
+      "right": 247,
+      "top": 577,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 280,
+      "bottom": 555,
+      "right": 301,
+      "top": 570,
+      "page": 0
+    },
+    {
+      "text": "5.30",
+      "left": 427,
+      "bottom": 544,
+      "right": 497,
+      "top": 577,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 554,
+      "bottom": 542,
+      "right": 629,
+      "top": 575,
+      "page": 0
+    },
+    {
+      "text": "5.30",
+      "left": 722,
+      "bottom": 543,
+      "right": 849,
+      "top": 580,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 722,
+      "bottom": 543,
+      "right": 849,
+      "top": 580,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 96,
+      "bottom": 463,
+      "right": 501,
+      "top": 500,
+      "page": 0
+    },
+    {
+      "text": "TOTAL(INCLUSIVE",
+      "left": 96,
+      "bottom": 463,
+      "right": 501,
+      "top": 500,
+      "page": 0
+    },
+    {
+      "text": "GST)",
+      "left": 96,
+      "bottom": 463,
+      "right": 501,
+      "top": 500,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 96,
+      "bottom": 463,
+      "right": 501,
+      "top": 500,
+      "page": 0
+    },
+    {
+      "text": "56.80",
+      "left": 715,
+      "bottom": 466,
+      "right": 804,
+      "top": 500,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 153,
+      "bottom": 401,
+      "right": 502,
+      "top": 437,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 153,
+      "bottom": 401,
+      "right": 502,
+      "top": 437,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 153,
+      "bottom": 401,
+      "right": 502,
+      "top": 437,
+      "page": 0
+    },
+    {
+      "text": "0.01",
+      "left": 728,
+      "bottom": 404,
+      "right": 800,
+      "top": 437,
+      "page": 0
+    },
+    {
+      "text": "ROUNDED",
+      "left": 76,
+      "bottom": 325,
+      "right": 503,
+      "top": 375,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 76,
+      "bottom": 325,
+      "right": 503,
+      "top": 375,
+      "page": 0
+    },
+    {
+      "text": "(RM):",
+      "left": 76,
+      "bottom": 325,
+      "right": 503,
+      "top": 375,
+      "page": 0
+    },
+    {
+      "text": "56.80",
+      "left": 688,
+      "bottom": 336,
+      "right": 808,
+      "top": 373,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 88,
+      "bottom": 240,
+      "right": 166,
+      "top": 276,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 86,
+      "bottom": 188,
+      "right": 292,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 86,
+      "bottom": 188,
+      "right": 292,
+      "top": 224,
+      "page": 0
+    },
+    {
+      "text": "43.20",
+      "left": 707,
+      "bottom": 193,
+      "right": 801,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "100.00",
+      "left": 694,
+      "bottom": 243,
+      "right": 801,
+      "top": 274,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 88,
+      "bottom": 123,
+      "right": 306,
+      "top": 164,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 88,
+      "bottom": 123,
+      "right": 306,
+      "top": 164,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 380,
+      "bottom": 122,
+      "right": 578,
+      "top": 164,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 696,
+      "bottom": 120,
+      "right": 833,
+      "top": 161,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 89,
+      "bottom": 59,
+      "right": 243,
+      "top": 93,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 89,
+      "bottom": 59,
+      "right": 243,
+      "top": 93,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 89,
+      "bottom": 59,
+      "right": 243,
+      "top": 93,
+      "page": 0
+    },
+    {
+      "text": "53.58",
+      "left": 494,
+      "bottom": 58,
+      "right": 585,
+      "top": 94,
+      "page": 0
+    },
+    {
+      "text": "3.21",
+      "left": 762,
+      "bottom": 58,
+      "right": 832,
+      "top": 92,
+      "page": 0
+    }
+  ]
+}

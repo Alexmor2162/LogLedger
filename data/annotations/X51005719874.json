@@ -1,0 +1,664 @@
+{
+  "image_path": "train/X51005719874.jpg",
+  "text": "NADEJE PRESTIGE SDN BHD LOT NO . : G1 . 116A , GROUND FLOOR , SUNWAY PYRAMID , NO . 3 , JALAN PJS 11/15 , BANDAR SUNWAY , 47500 PETALING JAYA . (1198447-X) GST ID : 000182431744 TAX INVOICE INVOICE : 000-074020 DATE : 2018/02/22 13 : 34 : 14 TAKE OUT ORIGINAL SLICE DOUBLECHOC SLICE 2 1 RM26.00 RM13.00 GRAND TOTAL RM39.00 (BILL INCLUSIVE OF 6% GST : RM2.21) CASH CHANGE RM50.00 RM11.00 001-2018/02/22 13:34:27 MYO TUN (1) 000-074020 [1]",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "NADEJE",
+      "left": 192,
+      "bottom": 1160,
+      "right": 634,
+      "top": 1195,
+      "page": 0
+    },
+    {
+      "text": "PRESTIGE",
+      "left": 192,
+      "bottom": 1160,
+      "right": 634,
+      "top": 1195,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 192,
+      "bottom": 1160,
+      "right": 634,
+      "top": 1195,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 192,
+      "bottom": 1160,
+      "right": 634,
+      "top": 1195,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "G1",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "116A",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "GROUND",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "FLOOR",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 138,
+      "bottom": 1112,
+      "right": 689,
+      "top": 1150,
+      "page": 0
+    },
+    {
+      "text": "SUNWAY",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "PYRAMID",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "3",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "PJS",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "11/15",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 78,
+      "bottom": 1065,
+      "right": 763,
+      "top": 1105,
+      "page": 0
+    },
+    {
+      "text": "BANDAR",
+      "left": 99,
+      "bottom": 1024,
+      "right": 745,
+      "top": 1060,
+      "page": 0
+    },
+    {
+      "text": "SUNWAY",
+      "left": 99,
+      "bottom": 1024,
+      "right": 745,
+      "top": 1060,
+      "page": 0
+    },
+    {
+      "text": ",",
+      "left": 99,
+      "bottom": 1024,
+      "right": 745,
+      "top": 1060,
+      "page": 0
+    },
+    {
+      "text": "47500",
+      "left": 99,
+      "bottom": 1024,
+      "right": 745,
+      "top": 1060,
+      "page": 0
+    },
+    {
+      "text": "PETALING",
+      "left": 99,
+      "bottom": 1024,
+      "right": 745,
+      "top": 1060,
+      "page": 0
+    },
+    {
+      "text": "JAYA",
+      "left": 99,
+      "bottom": 1024,
+      "right": 745,
+      "top": 1060,
+      "page": 0
+    },
+    {
+      "text": ".",
+      "left": 99,
+      "bottom": 1024,
+      "right": 745,
+      "top": 1060,
+      "page": 0
+    },
+    {
+      "text": "(1198447-X)",
+      "left": 312,
+      "bottom": 974,
+      "right": 515,
+      "top": 1015,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 232,
+      "bottom": 933,
+      "right": 596,
+      "top": 969,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 232,
+      "bottom": 933,
+      "right": 596,
+      "top": 969,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 232,
+      "bottom": 933,
+      "right": 596,
+      "top": 969,
+      "page": 0
+    },
+    {
+      "text": "000182431744",
+      "left": 232,
+      "bottom": 933,
+      "right": 596,
+      "top": 969,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 309,
+      "bottom": 845,
+      "right": 520,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 309,
+      "bottom": 845,
+      "right": 520,
+      "top": 881,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 42,
+      "bottom": 670,
+      "right": 403,
+      "top": 703,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 42,
+      "bottom": 670,
+      "right": 403,
+      "top": 703,
+      "page": 0
+    },
+    {
+      "text": "000-074020",
+      "left": 42,
+      "bottom": 670,
+      "right": 403,
+      "top": 703,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 41,
+      "bottom": 622,
+      "right": 520,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 41,
+      "bottom": 622,
+      "right": 520,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "2018/02/22",
+      "left": 41,
+      "bottom": 622,
+      "right": 520,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "13",
+      "left": 41,
+      "bottom": 622,
+      "right": 520,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 41,
+      "bottom": 622,
+      "right": 520,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "34",
+      "left": 41,
+      "bottom": 622,
+      "right": 520,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 41,
+      "bottom": 622,
+      "right": 520,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "14",
+      "left": 41,
+      "bottom": 622,
+      "right": 520,
+      "top": 660,
+      "page": 0
+    },
+    {
+      "text": "TAKE",
+      "left": 652,
+      "bottom": 669,
+      "right": 806,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "OUT",
+      "left": 652,
+      "bottom": 669,
+      "right": 806,
+      "top": 704,
+      "page": 0
+    },
+    {
+      "text": "ORIGINAL",
+      "left": 40,
+      "bottom": 532,
+      "right": 309,
+      "top": 574,
+      "page": 0
+    },
+    {
+      "text": "SLICE",
+      "left": 40,
+      "bottom": 532,
+      "right": 309,
+      "top": 574,
+      "page": 0
+    },
+    {
+      "text": "DOUBLECHOC",
+      "left": 40,
+      "bottom": 491,
+      "right": 348,
+      "top": 528,
+      "page": 0
+    },
+    {
+      "text": "SLICE",
+      "left": 40,
+      "bottom": 491,
+      "right": 348,
+      "top": 528,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 594,
+      "bottom": 536,
+      "right": 618,
+      "top": 571,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 599,
+      "bottom": 495,
+      "right": 613,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "RM26.00",
+      "left": 674,
+      "bottom": 537,
+      "right": 806,
+      "top": 573,
+      "page": 0
+    },
+    {
+      "text": "RM13.00",
+      "left": 673,
+      "bottom": 493,
+      "right": 807,
+      "top": 526,
+      "page": 0
+    },
+    {
+      "text": "GRAND",
+      "left": 346,
+      "bottom": 371,
+      "right": 553,
+      "top": 410,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 346,
+      "bottom": 371,
+      "right": 553,
+      "top": 410,
+      "page": 0
+    },
+    {
+      "text": "RM39.00",
+      "left": 576,
+      "bottom": 373,
+      "right": 801,
+      "top": 437,
+      "page": 0
+    },
+    {
+      "text": "(BILL",
+      "left": 46,
+      "bottom": 283,
+      "right": 707,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 46,
+      "bottom": 283,
+      "right": 707,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "OF",
+      "left": 46,
+      "bottom": 283,
+      "right": 707,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 46,
+      "bottom": 283,
+      "right": 707,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 46,
+      "bottom": 283,
+      "right": 707,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 46,
+      "bottom": 283,
+      "right": 707,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "RM2.21)",
+      "left": 46,
+      "bottom": 283,
+      "right": 707,
+      "top": 327,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 480,
+      "bottom": 201,
+      "right": 558,
+      "top": 238,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 444,
+      "bottom": 151,
+      "right": 555,
+      "top": 193,
+      "page": 0
+    },
+    {
+      "text": "RM50.00",
+      "left": 673,
+      "bottom": 201,
+      "right": 804,
+      "top": 236,
+      "page": 0
+    },
+    {
+      "text": "RM11.00",
+      "left": 673,
+      "bottom": 153,
+      "right": 806,
+      "top": 190,
+      "page": 0
+    },
+    {
+      "text": "001-2018/02/22",
+      "left": 42,
+      "bottom": 76,
+      "right": 347,
+      "top": 103,
+      "page": 0
+    },
+    {
+      "text": "13:34:27",
+      "left": 42,
+      "bottom": 76,
+      "right": 347,
+      "top": 103,
+      "page": 0
+    },
+    {
+      "text": "MYO",
+      "left": 373,
+      "bottom": 74,
+      "right": 501,
+      "top": 103,
+      "page": 0
+    },
+    {
+      "text": "TUN",
+      "left": 373,
+      "bottom": 74,
+      "right": 501,
+      "top": 103,
+      "page": 0
+    },
+    {
+      "text": "(1)",
+      "left": 373,
+      "bottom": 74,
+      "right": 501,
+      "top": 103,
+      "page": 0
+    },
+    {
+      "text": "000-074020",
+      "left": 529,
+      "bottom": 75,
+      "right": 718,
+      "top": 104,
+      "page": 0
+    },
+    {
+      "text": "[1]",
+      "left": 529,
+      "bottom": 75,
+      "right": 718,
+      "top": 104,
+      "page": 0
+    }
+  ]
+}

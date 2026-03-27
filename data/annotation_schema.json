@@ -1,0 +1,83 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Logistics Document Annotation Schema",
+  "description": "Schema for annotating logistics documents (invoices, receipts, etc.)",
+  "type": "object",
+  "required": ["image_path", "document_type"],
+  "properties": {
+    "image_path": {
+      "type": "string",
+      "description": "Relative path to the image file from data root"
+    },
+    "text": {
+      "type": "string",
+      "description": "Ground truth text extracted from the document (full text)"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": ["invoice", "receipt", "shipping_label", "bill_of_lading", "purchase_order", "delivery_note", "other"],
+      "description": "Type of logistics document"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional metadata about the document",
+      "properties": {
+        "invoice_number": {
+          "type": "string",
+          "description": "Invoice or receipt number if applicable"
+        },
+        "date": {
+          "type": "string",
+          "description": "Document date (ISO format: YYYY-MM-DD or original format)"
+        },
+        "total_amount": {
+          "type": "number",
+          "description": "Total amount on the document"
+        },
+        "currency": {
+          "type": "string",
+          "description": "Currency code (USD, EUR, GBP, etc.)"
+        },
+        "vendor_name": {
+          "type": "string",
+          "description": "Name of the vendor/seller"
+        },
+        "customer_name": {
+          "type": "string",
+          "description": "Name of the customer/buyer"
+        },
+        "items": {
+          "type": "array",
+          "description": "List of items/products on the document",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": {"type": "string"},
+              "quantity": {"type": "number"},
+              "price": {"type": "number"},
+              "total": {"type": "number"}
+            }
+          }
+        },
+        "quality_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Quality score of the image/document (0-1)"
+        },
+        "annotator": {
+          "type": "string",
+          "description": "Name or ID of the person who annotated this document"
+        },
+        "annotation_date": {
+          "type": "string",
+          "description": "Date when annotation was created (ISO format)"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Additional notes about the document or annotation"
+        }
+      }
+    }
+  }
+}

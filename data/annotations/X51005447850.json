@@ -1,0 +1,784 @@
+{
+  "image_path": "train/X51005447850.jpg",
+  "text": "PASARAYA BORONG PINTAR SDN BHD BR NO.: (124525-H) NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845. GST NO.: 04/03/2018 15:41:52 TAX INVOICE TRN: CR0007636 COUNTER 4 CASHIER: 11 QTY UOM UNIT AMT EXC. AMT INC. GST PRICE TAX TAX CODE POKKA COFFEE VANILLA MILK COFFEE 1 WALK 3.20 3.20 3.20 ZRL *TOTAL QTY: 1.00 3.20 TOTAL INCLUDES GST 0% 3.20 CUSTOMER'S PAYMENT CASH 5.20 CHANGE 2.00 GST SUMMARY AMOUNT (RM) TAX (RM) ZRL = 0% 3.20 0.00 *GOODS SOLD ARE NOT RETURNABLE THANK YOU FOR SHOPPING AT PASARAYA BORONG PINTAR SDN BHD",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "PASARAYA",
+      "left": 136,
+      "bottom": 1537,
+      "right": 830,
+      "top": 1588,
+      "page": 0
+    },
+    {
+      "text": "BORONG",
+      "left": 136,
+      "bottom": 1537,
+      "right": 830,
+      "top": 1588,
+      "page": 0
+    },
+    {
+      "text": "PINTAR",
+      "left": 136,
+      "bottom": 1537,
+      "right": 830,
+      "top": 1588,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 366,
+      "bottom": 1479,
+      "right": 597,
+      "top": 1523,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 366,
+      "bottom": 1479,
+      "right": 597,
+      "top": 1523,
+      "page": 0
+    },
+    {
+      "text": "BR",
+      "left": 321,
+      "bottom": 1423,
+      "right": 657,
+      "top": 1464,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 321,
+      "bottom": 1423,
+      "right": 657,
+      "top": 1464,
+      "page": 0
+    },
+    {
+      "text": "(124525-H)",
+      "left": 321,
+      "bottom": 1423,
+      "right": 657,
+      "top": 1464,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 128,
+      "bottom": 1381,
+      "right": 844,
+      "top": 1421,
+      "page": 0
+    },
+    {
+      "text": "19-G&",
+      "left": 128,
+      "bottom": 1381,
+      "right": 844,
+      "top": 1421,
+      "page": 0
+    },
+    {
+      "text": "19-1&",
+      "left": 128,
+      "bottom": 1381,
+      "right": 844,
+      "top": 1421,
+      "page": 0
+    },
+    {
+      "text": "19-2",
+      "left": 128,
+      "bottom": 1381,
+      "right": 844,
+      "top": 1421,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 128,
+      "bottom": 1381,
+      "right": 844,
+      "top": 1421,
+      "page": 0
+    },
+    {
+      "text": "TASIK",
+      "left": 128,
+      "bottom": 1381,
+      "right": 844,
+      "top": 1421,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 128,
+      "bottom": 1381,
+      "right": 844,
+      "top": 1421,
+      "page": 0
+    },
+    {
+      "text": "4,",
+      "left": 128,
+      "bottom": 1381,
+      "right": 844,
+      "top": 1421,
+      "page": 0
+    },
+    {
+      "text": "MEDAN",
+      "left": 250,
+      "bottom": 1347,
+      "right": 708,
+      "top": 1383,
+      "page": 0
+    },
+    {
+      "text": "NIAGA",
+      "left": 250,
+      "bottom": 1347,
+      "right": 708,
+      "top": 1383,
+      "page": 0
+    },
+    {
+      "text": "TASIK",
+      "left": 250,
+      "bottom": 1347,
+      "right": 708,
+      "top": 1383,
+      "page": 0
+    },
+    {
+      "text": "DAMAI",
+      "left": 250,
+      "bottom": 1347,
+      "right": 708,
+      "top": 1383,
+      "page": 0
+    },
+    {
+      "text": "016-5498845.",
+      "left": 370,
+      "bottom": 1291,
+      "right": 600,
+      "top": 1325,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 409,
+      "bottom": 1235,
+      "right": 560,
+      "top": 1269,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 409,
+      "bottom": 1235,
+      "right": 560,
+      "top": 1269,
+      "page": 0
+    },
+    {
+      "text": "04/03/2018",
+      "left": 309,
+      "bottom": 1151,
+      "right": 657,
+      "top": 1185,
+      "page": 0
+    },
+    {
+      "text": "15:41:52",
+      "left": 309,
+      "bottom": 1151,
+      "right": 657,
+      "top": 1185,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 277,
+      "bottom": 1076,
+      "right": 690,
+      "top": 1135,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 277,
+      "bottom": 1076,
+      "right": 690,
+      "top": 1135,
+      "page": 0
+    },
+    {
+      "text": "TRN:",
+      "left": 96,
+      "bottom": 1015,
+      "right": 506,
+      "top": 1063,
+      "page": 0
+    },
+    {
+      "text": "CR0007636",
+      "left": 96,
+      "bottom": 1015,
+      "right": 506,
+      "top": 1063,
+      "page": 0
+    },
+    {
+      "text": "COUNTER",
+      "left": 97,
+      "bottom": 948,
+      "right": 341,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "4",
+      "left": 97,
+      "bottom": 948,
+      "right": 341,
+      "top": 990,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 610,
+      "bottom": 949,
+      "right": 870,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "11",
+      "left": 610,
+      "bottom": 949,
+      "right": 870,
+      "top": 991,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 98,
+      "bottom": 874,
+      "right": 268,
+      "top": 905,
+      "page": 0
+    },
+    {
+      "text": "UOM",
+      "left": 98,
+      "bottom": 874,
+      "right": 268,
+      "top": 905,
+      "page": 0
+    },
+    {
+      "text": "UNIT",
+      "left": 360,
+      "bottom": 871,
+      "right": 766,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 360,
+      "bottom": 871,
+      "right": 766,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "EXC.",
+      "left": 360,
+      "bottom": 871,
+      "right": 766,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "AMT",
+      "left": 360,
+      "bottom": 871,
+      "right": 766,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "INC.",
+      "left": 360,
+      "bottom": 871,
+      "right": 766,
+      "top": 908,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 794,
+      "bottom": 872,
+      "right": 867,
+      "top": 907,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 360,
+      "bottom": 828,
+      "right": 445,
+      "top": 862,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 554,
+      "bottom": 828,
+      "right": 610,
+      "top": 864,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 716,
+      "bottom": 827,
+      "right": 866,
+      "top": 864,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 716,
+      "bottom": 827,
+      "right": 866,
+      "top": 864,
+      "page": 0
+    },
+    {
+      "text": "POKKA",
+      "left": 93,
+      "bottom": 762,
+      "right": 854,
+      "top": 798,
+      "page": 0
+    },
+    {
+      "text": "COFFEE",
+      "left": 93,
+      "bottom": 762,
+      "right": 854,
+      "top": 798,
+      "page": 0
+    },
+    {
+      "text": "VANILLA",
+      "left": 93,
+      "bottom": 762,
+      "right": 854,
+      "top": 798,
+      "page": 0
+    },
+    {
+      "text": "MILK",
+      "left": 93,
+      "bottom": 762,
+      "right": 854,
+      "top": 798,
+      "page": 0
+    },
+    {
+      "text": "COFFEE",
+      "left": 93,
+      "bottom": 762,
+      "right": 854,
+      "top": 798,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 112,
+      "bottom": 717,
+      "right": 129,
+      "top": 745,
+      "page": 0
+    },
+    {
+      "text": "WALK",
+      "left": 180,
+      "bottom": 713,
+      "right": 292,
+      "top": 748,
+      "page": 0
+    },
+    {
+      "text": "3.20",
+      "left": 371,
+      "bottom": 715,
+      "right": 447,
+      "top": 745,
+      "page": 0
+    },
+    {
+      "text": "3.20",
+      "left": 535,
+      "bottom": 715,
+      "right": 606,
+      "top": 746,
+      "page": 0
+    },
+    {
+      "text": "3.20",
+      "left": 695,
+      "bottom": 716,
+      "right": 769,
+      "top": 747,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 794,
+      "bottom": 716,
+      "right": 865,
+      "top": 747,
+      "page": 0
+    },
+    {
+      "text": "*TOTAL",
+      "left": 96,
+      "bottom": 616,
+      "right": 376,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "QTY:",
+      "left": 96,
+      "bottom": 616,
+      "right": 376,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 96,
+      "bottom": 616,
+      "right": 376,
+      "top": 664,
+      "page": 0
+    },
+    {
+      "text": "3.20",
+      "left": 783,
+      "bottom": 625,
+      "right": 869,
+      "top": 659,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 95,
+      "bottom": 554,
+      "right": 551,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "INCLUDES",
+      "left": 95,
+      "bottom": 554,
+      "right": 551,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 95,
+      "bottom": 554,
+      "right": 551,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 95,
+      "bottom": 554,
+      "right": 551,
+      "top": 594,
+      "page": 0
+    },
+    {
+      "text": "3.20",
+      "left": 782,
+      "bottom": 557,
+      "right": 867,
+      "top": 593,
+      "page": 0
+    },
+    {
+      "text": "CUSTOMER'S",
+      "left": 92,
+      "bottom": 492,
+      "right": 481,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "PAYMENT",
+      "left": 92,
+      "bottom": 492,
+      "right": 481,
+      "top": 532,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 95,
+      "bottom": 430,
+      "right": 196,
+      "top": 472,
+      "page": 0
+    },
+    {
+      "text": "5.20",
+      "left": 782,
+      "bottom": 434,
+      "right": 865,
+      "top": 470,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 100,
+      "bottom": 370,
+      "right": 243,
+      "top": 412,
+      "page": 0
+    },
+    {
+      "text": "2.00",
+      "left": 785,
+      "bottom": 376,
+      "right": 868,
+      "top": 411,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 100,
+      "bottom": 304,
+      "right": 350,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 100,
+      "bottom": 304,
+      "right": 350,
+      "top": 346,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 430,
+      "bottom": 301,
+      "right": 658,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 430,
+      "bottom": 301,
+      "right": 658,
+      "top": 341,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 706,
+      "bottom": 304,
+      "right": 862,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "(RM)",
+      "left": 706,
+      "bottom": 304,
+      "right": 862,
+      "top": 344,
+      "page": 0
+    },
+    {
+      "text": "ZRL",
+      "left": 93,
+      "bottom": 251,
+      "right": 256,
+      "top": 284,
+      "page": 0
+    },
+    {
+      "text": "=",
+      "left": 93,
+      "bottom": 251,
+      "right": 256,
+      "top": 284,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 93,
+      "bottom": 251,
+      "right": 256,
+      "top": 284,
+      "page": 0
+    },
+    {
+      "text": "3.20",
+      "left": 589,
+      "bottom": 250,
+      "right": 659,
+      "top": 284,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 792,
+      "bottom": 252,
+      "right": 862,
+      "top": 281,
+      "page": 0
+    },
+    {
+      "text": "*GOODS",
+      "left": 192,
+      "bottom": 186,
+      "right": 780,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 192,
+      "bottom": 186,
+      "right": 780,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 192,
+      "bottom": 186,
+      "right": 780,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 192,
+      "bottom": 186,
+      "right": 780,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE",
+      "left": 192,
+      "bottom": 186,
+      "right": 780,
+      "top": 226,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 123,
+      "bottom": 131,
+      "right": 850,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 123,
+      "bottom": 131,
+      "right": 850,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "FOR",
+      "left": 123,
+      "bottom": 131,
+      "right": 850,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "SHOPPING",
+      "left": 123,
+      "bottom": 131,
+      "right": 850,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "AT",
+      "left": 123,
+      "bottom": 131,
+      "right": 850,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "PASARAYA",
+      "left": 123,
+      "bottom": 131,
+      "right": 850,
+      "top": 179,
+      "page": 0
+    },
+    {
+      "text": "BORONG",
+      "left": 213,
+      "bottom": 93,
+      "right": 754,
+      "top": 127,
+      "page": 0
+    },
+    {
+      "text": "PINTAR",
+      "left": 213,
+      "bottom": 93,
+      "right": 754,
+      "top": 127,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 213,
+      "bottom": 93,
+      "right": 754,
+      "top": 127,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 213,
+      "bottom": 93,
+      "right": 754,
+      "top": 127,
+      "page": 0
+    }
+  ]
+}

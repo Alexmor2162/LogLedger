@@ -1,0 +1,640 @@
+{
+  "image_path": "train/X51005441402.jpg",
+  "text": "THREE STOOGES BISTRO & CAFE 109, SS21/1A, DAMANSARA UTAMA GST ID : 001661886464 TAX INVOICE TABLE : G7 INV NO: POS01/00012379 INV DATE: 03/03/2018 CASHIER: CASHIER INV DT: 03/03/2018 10:58:51 PM RM QTY ITEM AMOUNT 1 HH GUINESS 12 GLASSES 150.00 SVC 1 SUB TOTAL 150.00 SERVICE CHARGE 10% 15.00 GST 6% NET TOTAL 174.90 CASH 200.00 CHANGE 25.10 TAX SUMMARY AMOUNT TAX SVC SERVICE CHARGE 10 150.00 15.00 SR 165.00 9.90 THANK YOU. PLZ COME AGAIN GST 6%",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "THREE",
+      "left": 64,
+      "bottom": 1006,
+      "right": 370,
+      "top": 1031,
+      "page": 0
+    },
+    {
+      "text": "STOOGES",
+      "left": 64,
+      "bottom": 1006,
+      "right": 370,
+      "top": 1031,
+      "page": 0
+    },
+    {
+      "text": "BISTRO",
+      "left": 170,
+      "bottom": 979,
+      "right": 325,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 170,
+      "bottom": 979,
+      "right": 325,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "CAFE",
+      "left": 170,
+      "bottom": 979,
+      "right": 325,
+      "top": 1002,
+      "page": 0
+    },
+    {
+      "text": "109,",
+      "left": 172,
+      "bottom": 949,
+      "right": 323,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "SS21/1A,",
+      "left": 172,
+      "bottom": 949,
+      "right": 323,
+      "top": 976,
+      "page": 0
+    },
+    {
+      "text": "DAMANSARA",
+      "left": 160,
+      "bottom": 923,
+      "right": 338,
+      "top": 946,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 160,
+      "bottom": 923,
+      "right": 338,
+      "top": 946,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 124,
+      "bottom": 894,
+      "right": 373,
+      "top": 918,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 124,
+      "bottom": 894,
+      "right": 373,
+      "top": 918,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 124,
+      "bottom": 894,
+      "right": 373,
+      "top": 918,
+      "page": 0
+    },
+    {
+      "text": "001661886464",
+      "left": 124,
+      "bottom": 894,
+      "right": 373,
+      "top": 918,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 182,
+      "bottom": 837,
+      "right": 315,
+      "top": 862,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 182,
+      "bottom": 837,
+      "right": 315,
+      "top": 862,
+      "page": 0
+    },
+    {
+      "text": "TABLE",
+      "left": 18,
+      "bottom": 811,
+      "right": 78,
+      "top": 834,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 103,
+      "bottom": 809,
+      "right": 171,
+      "top": 834,
+      "page": 0
+    },
+    {
+      "text": "G7",
+      "left": 103,
+      "bottom": 809,
+      "right": 171,
+      "top": 834,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 17,
+      "bottom": 751,
+      "right": 444,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "NO:",
+      "left": 17,
+      "bottom": 751,
+      "right": 444,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "POS01/00012379",
+      "left": 17,
+      "bottom": 751,
+      "right": 444,
+      "top": 777,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 20,
+      "bottom": 726,
+      "right": 256,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "DATE:",
+      "left": 20,
+      "bottom": 726,
+      "right": 256,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "03/03/2018",
+      "left": 20,
+      "bottom": 726,
+      "right": 256,
+      "top": 750,
+      "page": 0
+    },
+    {
+      "text": "CASHIER:",
+      "left": 17,
+      "bottom": 699,
+      "right": 207,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 17,
+      "bottom": 699,
+      "right": 207,
+      "top": 723,
+      "page": 0
+    },
+    {
+      "text": "INV",
+      "left": 17,
+      "bottom": 670,
+      "right": 375,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "DT:",
+      "left": 17,
+      "bottom": 670,
+      "right": 375,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "03/03/2018",
+      "left": 17,
+      "bottom": 670,
+      "right": 375,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "10:58:51",
+      "left": 17,
+      "bottom": 670,
+      "right": 375,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 17,
+      "bottom": 670,
+      "right": 375,
+      "top": 697,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 464,
+      "bottom": 670,
+      "right": 490,
+      "top": 694,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 18,
+      "bottom": 615,
+      "right": 114,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "ITEM",
+      "left": 18,
+      "bottom": 615,
+      "right": 114,
+      "top": 639,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 417,
+      "bottom": 614,
+      "right": 490,
+      "top": 637,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 18,
+      "bottom": 559,
+      "right": 30,
+      "top": 583,
+      "page": 0
+    },
+    {
+      "text": "HH",
+      "left": 52,
+      "bottom": 559,
+      "right": 303,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "GUINESS",
+      "left": 52,
+      "bottom": 559,
+      "right": 303,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "12",
+      "left": 52,
+      "bottom": 559,
+      "right": 303,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "GLASSES",
+      "left": 52,
+      "bottom": 559,
+      "right": 303,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "150.00",
+      "left": 372,
+      "bottom": 558,
+      "right": 491,
+      "top": 583,
+      "page": 0
+    },
+    {
+      "text": "SVC",
+      "left": 372,
+      "bottom": 558,
+      "right": 491,
+      "top": 583,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 18,
+      "bottom": 505,
+      "right": 29,
+      "top": 525,
+      "page": 0
+    },
+    {
+      "text": "SUB",
+      "left": 52,
+      "bottom": 504,
+      "right": 161,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 52,
+      "bottom": 504,
+      "right": 161,
+      "top": 527,
+      "page": 0
+    },
+    {
+      "text": "150.00",
+      "left": 419,
+      "bottom": 502,
+      "right": 491,
+      "top": 524,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 52,
+      "bottom": 474,
+      "right": 267,
+      "top": 499,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 52,
+      "bottom": 474,
+      "right": 267,
+      "top": 499,
+      "page": 0
+    },
+    {
+      "text": "10%",
+      "left": 52,
+      "bottom": 474,
+      "right": 267,
+      "top": 499,
+      "page": 0
+    },
+    {
+      "text": "15.00",
+      "left": 430,
+      "bottom": 474,
+      "right": 491,
+      "top": 497,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 52,
+      "bottom": 447,
+      "right": 125,
+      "top": 471,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 52,
+      "bottom": 447,
+      "right": 125,
+      "top": 471,
+      "page": 0
+    },
+    {
+      "text": "NET",
+      "left": 54,
+      "bottom": 372,
+      "right": 162,
+      "top": 396,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 54,
+      "bottom": 372,
+      "right": 162,
+      "top": 396,
+      "page": 0
+    },
+    {
+      "text": "174.90",
+      "left": 419,
+      "bottom": 370,
+      "right": 491,
+      "top": 412,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 52,
+      "bottom": 345,
+      "right": 103,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "200.00",
+      "left": 418,
+      "bottom": 345,
+      "right": 491,
+      "top": 367,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 52,
+      "bottom": 298,
+      "right": 126,
+      "top": 324,
+      "page": 0
+    },
+    {
+      "text": "25.10",
+      "left": 429,
+      "bottom": 297,
+      "right": 492,
+      "top": 339,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 19,
+      "bottom": 215,
+      "right": 150,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 19,
+      "bottom": 215,
+      "right": 150,
+      "top": 241,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 311,
+      "bottom": 216,
+      "right": 384,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 453,
+      "bottom": 216,
+      "right": 491,
+      "top": 240,
+      "page": 0
+    },
+    {
+      "text": "SVC",
+      "left": 18,
+      "bottom": 189,
+      "right": 267,
+      "top": 213,
+      "page": 0
+    },
+    {
+      "text": "SERVICE",
+      "left": 18,
+      "bottom": 189,
+      "right": 267,
+      "top": 213,
+      "page": 0
+    },
+    {
+      "text": "CHARGE",
+      "left": 18,
+      "bottom": 189,
+      "right": 267,
+      "top": 213,
+      "page": 0
+    },
+    {
+      "text": "10",
+      "left": 18,
+      "bottom": 189,
+      "right": 267,
+      "top": 213,
+      "page": 0
+    },
+    {
+      "text": "150.00",
+      "left": 315,
+      "bottom": 189,
+      "right": 385,
+      "top": 211,
+      "page": 0
+    },
+    {
+      "text": "15.00",
+      "left": 433,
+      "bottom": 188,
+      "right": 492,
+      "top": 211,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 19,
+      "bottom": 160,
+      "right": 43,
+      "top": 185,
+      "page": 0
+    },
+    {
+      "text": "165.00",
+      "left": 315,
+      "bottom": 160,
+      "right": 385,
+      "top": 185,
+      "page": 0
+    },
+    {
+      "text": "9.90",
+      "left": 442,
+      "bottom": 160,
+      "right": 492,
+      "top": 182,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 100,
+      "bottom": 104,
+      "right": 398,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "YOU.",
+      "left": 100,
+      "bottom": 104,
+      "right": 398,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "PLZ",
+      "left": 100,
+      "bottom": 104,
+      "right": 398,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 100,
+      "bottom": 104,
+      "right": 398,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 100,
+      "bottom": 104,
+      "right": 398,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 65,
+      "bottom": 161,
+      "right": 139,
+      "top": 185,
+      "page": 0
+    },
+    {
+      "text": "6%",
+      "left": 65,
+      "bottom": 161,
+      "right": 139,
+      "top": 185,
+      "page": 0
+    }
+  ]
+}

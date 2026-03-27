@@ -1,0 +1,664 @@
+{
+  "image_path": "data/test/X51007103610.jpg",
+  "text": "MR. D.I.Y. (M) SDN BHD (CO.REG :860671-D) LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR (GST ID NO :000306020352) (IOI PUCHONG) -TAX INVOICE- MEN SOCKS *S JC11/2 - 12/360 9033392 2 X 2.50 5.00 ITEM(S) : 1 QTY(S) : 2 TOTAL INCL. GST@6% RM 5.00 CASH RM 5.00 GST @6% INCLUDED IN TOTAL RM 0.28 14-04-18 17:49 SH01 ZJ86 T1 R000117052 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND.",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "MR.",
+      "left": 174,
+      "bottom": 933,
+      "right": 556,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "D.I.Y.",
+      "left": 174,
+      "bottom": 933,
+      "right": 556,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "(M)",
+      "left": 174,
+      "bottom": 933,
+      "right": 556,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 174,
+      "bottom": 933,
+      "right": 556,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 174,
+      "bottom": 933,
+      "right": 556,
+      "top": 971,
+      "page": 0
+    },
+    {
+      "text": "(CO.REG",
+      "left": 217,
+      "bottom": 899,
+      "right": 515,
+      "top": 936,
+      "page": 0
+    },
+    {
+      "text": ":860671-D)",
+      "left": 217,
+      "bottom": 899,
+      "right": 515,
+      "top": 936,
+      "page": 0
+    },
+    {
+      "text": "LOT",
+      "left": 84,
+      "bottom": 860,
+      "right": 629,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "1851-A",
+      "left": 84,
+      "bottom": 860,
+      "right": 629,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 84,
+      "bottom": 860,
+      "right": 629,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "1851-B,",
+      "left": 84,
+      "bottom": 860,
+      "right": 629,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 84,
+      "bottom": 860,
+      "right": 629,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "KPB",
+      "left": 84,
+      "bottom": 860,
+      "right": 629,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "6,",
+      "left": 84,
+      "bottom": 860,
+      "right": 629,
+      "top": 909,
+      "page": 0
+    },
+    {
+      "text": "KAWASAN",
+      "left": 104,
+      "bottom": 830,
+      "right": 616,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "PERINDUSTRIAN",
+      "left": 104,
+      "bottom": 830,
+      "right": 616,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "BALAKONG,",
+      "left": 104,
+      "bottom": 830,
+      "right": 616,
+      "top": 871,
+      "page": 0
+    },
+    {
+      "text": "43300",
+      "left": 119,
+      "bottom": 794,
+      "right": 621,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "SERI",
+      "left": 119,
+      "bottom": 794,
+      "right": 621,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "KEMBANGAN,",
+      "left": 119,
+      "bottom": 794,
+      "right": 621,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "SELANGOR",
+      "left": 119,
+      "bottom": 794,
+      "right": 621,
+      "top": 838,
+      "page": 0
+    },
+    {
+      "text": "(GST",
+      "left": 160,
+      "bottom": 762,
+      "right": 571,
+      "top": 804,
+      "page": 0
+    },
+    {
+      "text": "ID",
+      "left": 160,
+      "bottom": 762,
+      "right": 571,
+      "top": 804,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 160,
+      "bottom": 762,
+      "right": 571,
+      "top": 804,
+      "page": 0
+    },
+    {
+      "text": ":000306020352)",
+      "left": 160,
+      "bottom": 762,
+      "right": 571,
+      "top": 804,
+      "page": 0
+    },
+    {
+      "text": "(IOI",
+      "left": 259,
+      "bottom": 730,
+      "right": 473,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "PUCHONG)",
+      "left": 259,
+      "bottom": 730,
+      "right": 473,
+      "top": 765,
+      "page": 0
+    },
+    {
+      "text": "-TAX",
+      "left": 258,
+      "bottom": 699,
+      "right": 477,
+      "top": 732,
+      "page": 0
+    },
+    {
+      "text": "INVOICE-",
+      "left": 258,
+      "bottom": 699,
+      "right": 477,
+      "top": 732,
+      "page": 0
+    },
+    {
+      "text": "MEN",
+      "left": 41,
+      "bottom": 624,
+      "right": 200,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "SOCKS",
+      "left": 41,
+      "bottom": 624,
+      "right": 200,
+      "top": 653,
+      "page": 0
+    },
+    {
+      "text": "*S",
+      "left": 673,
+      "bottom": 647,
+      "right": 711,
+      "top": 677,
+      "page": 0
+    },
+    {
+      "text": "JC11/2",
+      "left": 48,
+      "bottom": 588,
+      "right": 305,
+      "top": 624,
+      "page": 0
+    },
+    {
+      "text": "-",
+      "left": 48,
+      "bottom": 588,
+      "right": 305,
+      "top": 624,
+      "page": 0
+    },
+    {
+      "text": "12/360",
+      "left": 48,
+      "bottom": 588,
+      "right": 305,
+      "top": 624,
+      "page": 0
+    },
+    {
+      "text": "9033392",
+      "left": 50,
+      "bottom": 556,
+      "right": 171,
+      "top": 584,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 414,
+      "bottom": 569,
+      "right": 464,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "X",
+      "left": 414,
+      "bottom": 569,
+      "right": 464,
+      "top": 597,
+      "page": 0
+    },
+    {
+      "text": "2.50",
+      "left": 495,
+      "bottom": 571,
+      "right": 564,
+      "top": 603,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 610,
+      "bottom": 577,
+      "right": 681,
+      "top": 608,
+      "page": 0
+    },
+    {
+      "text": "ITEM(S)",
+      "left": 53,
+      "bottom": 487,
+      "right": 238,
+      "top": 519,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 53,
+      "bottom": 487,
+      "right": 238,
+      "top": 519,
+      "page": 0
+    },
+    {
+      "text": "1",
+      "left": 53,
+      "bottom": 487,
+      "right": 238,
+      "top": 519,
+      "page": 0
+    },
+    {
+      "text": "QTY(S)",
+      "left": 548,
+      "bottom": 506,
+      "right": 720,
+      "top": 540,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 548,
+      "bottom": 506,
+      "right": 720,
+      "top": 540,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 548,
+      "bottom": 506,
+      "right": 720,
+      "top": 540,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 57,
+      "bottom": 422,
+      "right": 359,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "INCL.",
+      "left": 57,
+      "bottom": 422,
+      "right": 359,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "GST@6%",
+      "left": 57,
+      "bottom": 422,
+      "right": 359,
+      "top": 458,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 602,
+      "bottom": 443,
+      "right": 719,
+      "top": 475,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 602,
+      "bottom": 443,
+      "right": 719,
+      "top": 475,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 56,
+      "bottom": 387,
+      "right": 125,
+      "top": 419,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 601,
+      "bottom": 406,
+      "right": 721,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "5.00",
+      "left": 601,
+      "bottom": 406,
+      "right": 721,
+      "top": 441,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 60,
+      "bottom": 319,
+      "right": 478,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "@6%",
+      "left": 60,
+      "bottom": 319,
+      "right": 478,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "INCLUDED",
+      "left": 60,
+      "bottom": 319,
+      "right": 478,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "IN",
+      "left": 60,
+      "bottom": 319,
+      "right": 478,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 60,
+      "bottom": 319,
+      "right": 478,
+      "top": 362,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 554,
+      "bottom": 338,
+      "right": 676,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "0.28",
+      "left": 554,
+      "bottom": 338,
+      "right": 676,
+      "top": 369,
+      "page": 0
+    },
+    {
+      "text": "14-04-18",
+      "left": 64,
+      "bottom": 257,
+      "right": 466,
+      "top": 295,
+      "page": 0
+    },
+    {
+      "text": "17:49",
+      "left": 64,
+      "bottom": 257,
+      "right": 466,
+      "top": 295,
+      "page": 0
+    },
+    {
+      "text": "SH01",
+      "left": 64,
+      "bottom": 257,
+      "right": 466,
+      "top": 295,
+      "page": 0
+    },
+    {
+      "text": "ZJ86",
+      "left": 64,
+      "bottom": 257,
+      "right": 466,
+      "top": 295,
+      "page": 0
+    },
+    {
+      "text": "T1",
+      "left": 510,
+      "bottom": 269,
+      "right": 728,
+      "top": 304,
+      "page": 0
+    },
+    {
+      "text": "R000117052",
+      "left": 510,
+      "bottom": 269,
+      "right": 728,
+      "top": 304,
+      "page": 0
+    },
+    {
+      "text": "OPERATOR",
+      "left": 62,
+      "bottom": 218,
+      "right": 461,
+      "top": 261,
+      "page": 0
+    },
+    {
+      "text": "TRAINEE",
+      "left": 62,
+      "bottom": 218,
+      "right": 461,
+      "top": 261,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 62,
+      "bottom": 218,
+      "right": 461,
+      "top": 261,
+      "page": 0
+    },
+    {
+      "text": "EXCHANGE",
+      "left": 166,
+      "bottom": 155,
+      "right": 616,
+      "top": 200,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 166,
+      "bottom": 155,
+      "right": 616,
+      "top": 200,
+      "page": 0
+    },
+    {
+      "text": "ALLOWED",
+      "left": 166,
+      "bottom": 155,
+      "right": 616,
+      "top": 200,
+      "page": 0
+    },
+    {
+      "text": "WITHIN",
+      "left": 166,
+      "bottom": 155,
+      "right": 616,
+      "top": 200,
+      "page": 0
+    },
+    {
+      "text": "7",
+      "left": 233,
+      "bottom": 127,
+      "right": 548,
+      "top": 163,
+      "page": 0
+    },
+    {
+      "text": "DAY",
+      "left": 233,
+      "bottom": 127,
+      "right": 548,
+      "top": 163,
+      "page": 0
+    },
+    {
+      "text": "WITH",
+      "left": 233,
+      "bottom": 127,
+      "right": 548,
+      "top": 163,
+      "page": 0
+    },
+    {
+      "text": "RECEIPT.",
+      "left": 233,
+      "bottom": 127,
+      "right": 548,
+      "top": 163,
+      "page": 0
+    },
+    {
+      "text": "STRICTLY",
+      "left": 200,
+      "bottom": 89,
+      "right": 601,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "NO",
+      "left": 200,
+      "bottom": 89,
+      "right": 601,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 200,
+      "bottom": 89,
+      "right": 601,
+      "top": 130,
+      "page": 0
+    },
+    {
+      "text": "REFUND.",
+      "left": 200,
+      "bottom": 89,
+      "right": 601,
+      "top": 130,
+      "page": 0
+    }
+  ]
+}

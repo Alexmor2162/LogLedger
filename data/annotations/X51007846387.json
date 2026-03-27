@@ -1,0 +1,816 @@
+{
+  "image_path": "data/test/X51007846387.jpg",
+  "text": "BOOK TALK (MUTIARA RINI) SDN BHD 1203399-T NO.53 & 55, JALAN UTAMA 34, MUTIARA RINI, SKUDAI, JOHOR. GST REG.: 000445296640 DOCUMENT NO.: MR-T01105105 DATE : CASHIER : MEMBER : MR-T01105105 21/6/2018 9:14:08 PM CASHIER1 TAX INVOICE CODE/DESC QTY PRICE RM DISC AMOUNT TAX RM CODE 9555047308127 2 UNIT * S DC812 XTRA DOCUMENT CASE A4 4.650000 0.00 9.30 SR TOTAL INCLUSIVE GST 0% : ROUNDING ADJUSTMENT : ROUNDED TOTAL (RM): CASH CHANGE 9.30 0.00 9.30 10.30 1.00 GST SUMMARY AMOUNT(RM) TAX(RM) SR @ 0% 9.30 0.00 GOODS SOLD ARE NOT RETURNABLE OR EXCHANGEABLE *** *** THANK YOU PLEASE COME AGAIN !",
+  "document_type": "invoice",
+  "metadata": {},
+  "boxes": [
+    {
+      "text": "BOOK",
+      "left": 1666,
+      "bottom": 5829,
+      "right": 3094,
+      "top": 5916,
+      "page": 0
+    },
+    {
+      "text": "TALK",
+      "left": 1666,
+      "bottom": 5829,
+      "right": 3094,
+      "top": 5916,
+      "page": 0
+    },
+    {
+      "text": "(MUTIARA",
+      "left": 1666,
+      "bottom": 5829,
+      "right": 3094,
+      "top": 5916,
+      "page": 0
+    },
+    {
+      "text": "RINI)",
+      "left": 1666,
+      "bottom": 5829,
+      "right": 3094,
+      "top": 5916,
+      "page": 0
+    },
+    {
+      "text": "SDN",
+      "left": 1666,
+      "bottom": 5829,
+      "right": 3094,
+      "top": 5916,
+      "page": 0
+    },
+    {
+      "text": "BHD",
+      "left": 1666,
+      "bottom": 5829,
+      "right": 3094,
+      "top": 5916,
+      "page": 0
+    },
+    {
+      "text": "1203399-T",
+      "left": 2221,
+      "bottom": 5723,
+      "right": 2571,
+      "top": 5804,
+      "page": 0
+    },
+    {
+      "text": "NO.53",
+      "left": 1911,
+      "bottom": 5627,
+      "right": 2876,
+      "top": 5704,
+      "page": 0
+    },
+    {
+      "text": "&",
+      "left": 1911,
+      "bottom": 5627,
+      "right": 2876,
+      "top": 5704,
+      "page": 0
+    },
+    {
+      "text": "55,",
+      "left": 1911,
+      "bottom": 5627,
+      "right": 2876,
+      "top": 5704,
+      "page": 0
+    },
+    {
+      "text": "JALAN",
+      "left": 1911,
+      "bottom": 5627,
+      "right": 2876,
+      "top": 5704,
+      "page": 0
+    },
+    {
+      "text": "UTAMA",
+      "left": 1911,
+      "bottom": 5627,
+      "right": 2876,
+      "top": 5704,
+      "page": 0
+    },
+    {
+      "text": "34,",
+      "left": 1911,
+      "bottom": 5627,
+      "right": 2876,
+      "top": 5704,
+      "page": 0
+    },
+    {
+      "text": "MUTIARA",
+      "left": 2155,
+      "bottom": 5534,
+      "right": 2626,
+      "top": 5604,
+      "page": 0
+    },
+    {
+      "text": "RINI,",
+      "left": 2155,
+      "bottom": 5534,
+      "right": 2626,
+      "top": 5604,
+      "page": 0
+    },
+    {
+      "text": "SKUDAI,",
+      "left": 2249,
+      "bottom": 5437,
+      "right": 2512,
+      "top": 5513,
+      "page": 0
+    },
+    {
+      "text": "JOHOR.",
+      "left": 2262,
+      "bottom": 5355,
+      "right": 2502,
+      "top": 5421,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1982,
+      "bottom": 5259,
+      "right": 2751,
+      "top": 5332,
+      "page": 0
+    },
+    {
+      "text": "REG.:",
+      "left": 1982,
+      "bottom": 5259,
+      "right": 2751,
+      "top": 5332,
+      "page": 0
+    },
+    {
+      "text": "000445296640",
+      "left": 1982,
+      "bottom": 5259,
+      "right": 2751,
+      "top": 5332,
+      "page": 0
+    },
+    {
+      "text": "DOCUMENT",
+      "left": 1590,
+      "bottom": 4855,
+      "right": 2590,
+      "top": 4931,
+      "page": 0
+    },
+    {
+      "text": "NO.:",
+      "left": 1590,
+      "bottom": 4855,
+      "right": 2590,
+      "top": 4931,
+      "page": 0
+    },
+    {
+      "text": "MR-T01105105",
+      "left": 1590,
+      "bottom": 4855,
+      "right": 2590,
+      "top": 4931,
+      "page": 0
+    },
+    {
+      "text": "DATE",
+      "left": 1591,
+      "bottom": 4742,
+      "right": 1775,
+      "top": 4803,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1591,
+      "bottom": 4742,
+      "right": 1775,
+      "top": 4803,
+      "page": 0
+    },
+    {
+      "text": "CASHIER",
+      "left": 1588,
+      "bottom": 4645,
+      "right": 1854,
+      "top": 4703,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1588,
+      "bottom": 4645,
+      "right": 1854,
+      "top": 4703,
+      "page": 0
+    },
+    {
+      "text": "MEMBER",
+      "left": 1582,
+      "bottom": 4543,
+      "right": 1877,
+      "top": 4601,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1582,
+      "bottom": 4543,
+      "right": 1877,
+      "top": 4601,
+      "page": 0
+    },
+    {
+      "text": "MR-T01105105",
+      "left": 2126,
+      "bottom": 4858,
+      "right": 2594,
+      "top": 4925,
+      "page": 0
+    },
+    {
+      "text": "21/6/2018",
+      "left": 2041,
+      "bottom": 4726,
+      "right": 2728,
+      "top": 4805,
+      "page": 0
+    },
+    {
+      "text": "9:14:08",
+      "left": 2041,
+      "bottom": 4726,
+      "right": 2728,
+      "top": 4805,
+      "page": 0
+    },
+    {
+      "text": "PM",
+      "left": 2041,
+      "bottom": 4726,
+      "right": 2728,
+      "top": 4805,
+      "page": 0
+    },
+    {
+      "text": "CASHIER1",
+      "left": 2041,
+      "bottom": 4642,
+      "right": 2357,
+      "top": 4709,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 2079,
+      "bottom": 4379,
+      "right": 2640,
+      "top": 4458,
+      "page": 0
+    },
+    {
+      "text": "INVOICE",
+      "left": 2079,
+      "bottom": 4379,
+      "right": 2640,
+      "top": 4458,
+      "page": 0
+    },
+    {
+      "text": "CODE/DESC",
+      "left": 1538,
+      "bottom": 4194,
+      "right": 1921,
+      "top": 4276,
+      "page": 0
+    },
+    {
+      "text": "QTY",
+      "left": 1646,
+      "bottom": 4098,
+      "right": 1786,
+      "top": 4177,
+      "page": 0
+    },
+    {
+      "text": "PRICE",
+      "left": 2170,
+      "bottom": 4203,
+      "right": 2363,
+      "top": 4267,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2260,
+      "bottom": 4104,
+      "right": 2359,
+      "top": 4168,
+      "page": 0
+    },
+    {
+      "text": "DISC",
+      "left": 2471,
+      "bottom": 4203,
+      "right": 2600,
+      "top": 4267,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT",
+      "left": 2674,
+      "bottom": 4196,
+      "right": 2951,
+      "top": 4269,
+      "page": 0
+    },
+    {
+      "text": "TAX",
+      "left": 3003,
+      "bottom": 4195,
+      "right": 3140,
+      "top": 4259,
+      "page": 0
+    },
+    {
+      "text": "RM",
+      "left": 2829,
+      "bottom": 4097,
+      "right": 2931,
+      "top": 4166,
+      "page": 0
+    },
+    {
+      "text": "CODE",
+      "left": 2986,
+      "bottom": 4112,
+      "right": 3161,
+      "top": 4189,
+      "page": 0
+    },
+    {
+      "text": "9555047308127",
+      "left": 1648,
+      "bottom": 3954,
+      "right": 2081,
+      "top": 4023,
+      "page": 0
+    },
+    {
+      "text": "2",
+      "left": 1691,
+      "bottom": 3842,
+      "right": 1981,
+      "top": 3903,
+      "page": 0
+    },
+    {
+      "text": "UNIT",
+      "left": 1691,
+      "bottom": 3842,
+      "right": 1981,
+      "top": 3903,
+      "page": 0
+    },
+    {
+      "text": "*",
+      "left": 1691,
+      "bottom": 3842,
+      "right": 1981,
+      "top": 3903,
+      "page": 0
+    },
+    {
+      "text": "S",
+      "left": 1733,
+      "bottom": 3761,
+      "right": 1782,
+      "top": 3818,
+      "page": 0
+    },
+    {
+      "text": "DC812",
+      "left": 2137,
+      "bottom": 3954,
+      "right": 3091,
+      "top": 4023,
+      "page": 0
+    },
+    {
+      "text": "XTRA",
+      "left": 2137,
+      "bottom": 3954,
+      "right": 3091,
+      "top": 4023,
+      "page": 0
+    },
+    {
+      "text": "DOCUMENT",
+      "left": 2137,
+      "bottom": 3954,
+      "right": 3091,
+      "top": 4023,
+      "page": 0
+    },
+    {
+      "text": "CASE",
+      "left": 2137,
+      "bottom": 3954,
+      "right": 3091,
+      "top": 4023,
+      "page": 0
+    },
+    {
+      "text": "A4",
+      "left": 2137,
+      "bottom": 3954,
+      "right": 3091,
+      "top": 4023,
+      "page": 0
+    },
+    {
+      "text": "4.650000",
+      "left": 2079,
+      "bottom": 3835,
+      "right": 2369,
+      "top": 3901,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 2467,
+      "bottom": 3834,
+      "right": 2613,
+      "top": 3895,
+      "page": 0
+    },
+    {
+      "text": "9.30",
+      "left": 2807,
+      "bottom": 3834,
+      "right": 2948,
+      "top": 3895,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 3024,
+      "bottom": 3837,
+      "right": 3109,
+      "top": 3890,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1760,
+      "bottom": 3597,
+      "right": 2504,
+      "top": 3669,
+      "page": 0
+    },
+    {
+      "text": "INCLUSIVE",
+      "left": 1760,
+      "bottom": 3597,
+      "right": 2504,
+      "top": 3669,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1760,
+      "bottom": 3597,
+      "right": 2504,
+      "top": 3669,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 1760,
+      "bottom": 3597,
+      "right": 2504,
+      "top": 3669,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1760,
+      "bottom": 3597,
+      "right": 2504,
+      "top": 3669,
+      "page": 0
+    },
+    {
+      "text": "ROUNDING",
+      "left": 1818,
+      "bottom": 3464,
+      "right": 2509,
+      "top": 3544,
+      "page": 0
+    },
+    {
+      "text": "ADJUSTMENT",
+      "left": 1818,
+      "bottom": 3464,
+      "right": 2509,
+      "top": 3544,
+      "page": 0
+    },
+    {
+      "text": ":",
+      "left": 1818,
+      "bottom": 3464,
+      "right": 2509,
+      "top": 3544,
+      "page": 0
+    },
+    {
+      "text": "ROUNDED",
+      "left": 1656,
+      "bottom": 3318,
+      "right": 2507,
+      "top": 3414,
+      "page": 0
+    },
+    {
+      "text": "TOTAL",
+      "left": 1656,
+      "bottom": 3318,
+      "right": 2507,
+      "top": 3414,
+      "page": 0
+    },
+    {
+      "text": "(RM):",
+      "left": 1656,
+      "bottom": 3318,
+      "right": 2507,
+      "top": 3414,
+      "page": 0
+    },
+    {
+      "text": "CASH",
+      "left": 2148,
+      "bottom": 3172,
+      "right": 2294,
+      "top": 3245,
+      "page": 0
+    },
+    {
+      "text": "CHANGE",
+      "left": 2145,
+      "bottom": 3071,
+      "right": 2411,
+      "top": 3140,
+      "page": 0
+    },
+    {
+      "text": "9.30",
+      "left": 2972,
+      "bottom": 3595,
+      "right": 3113,
+      "top": 3659,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 2962,
+      "bottom": 3477,
+      "right": 3104,
+      "top": 3542,
+      "page": 0
+    },
+    {
+      "text": "9.30",
+      "left": 2925,
+      "bottom": 3327,
+      "right": 3108,
+      "top": 3408,
+      "page": 0
+    },
+    {
+      "text": "10.30",
+      "left": 2929,
+      "bottom": 3147,
+      "right": 3096,
+      "top": 3216,
+      "page": 0
+    },
+    {
+      "text": "1.00",
+      "left": 2962,
+      "bottom": 3070,
+      "right": 3104,
+      "top": 3139,
+      "page": 0
+    },
+    {
+      "text": "GST",
+      "left": 1493,
+      "bottom": 2685,
+      "right": 1932,
+      "top": 2761,
+      "page": 0
+    },
+    {
+      "text": "SUMMARY",
+      "left": 1493,
+      "bottom": 2685,
+      "right": 1932,
+      "top": 2761,
+      "page": 0
+    },
+    {
+      "text": "AMOUNT(RM)",
+      "left": 2135,
+      "bottom": 2672,
+      "right": 2520,
+      "top": 2760,
+      "page": 0
+    },
+    {
+      "text": "TAX(RM)",
+      "left": 2711,
+      "bottom": 2675,
+      "right": 2979,
+      "top": 2755,
+      "page": 0
+    },
+    {
+      "text": "SR",
+      "left": 1513,
+      "bottom": 2560,
+      "right": 1814,
+      "top": 2630,
+      "page": 0
+    },
+    {
+      "text": "@",
+      "left": 1513,
+      "bottom": 2560,
+      "right": 1814,
+      "top": 2630,
+      "page": 0
+    },
+    {
+      "text": "0%",
+      "left": 1513,
+      "bottom": 2560,
+      "right": 1814,
+      "top": 2630,
+      "page": 0
+    },
+    {
+      "text": "9.30",
+      "left": 2351,
+      "bottom": 2545,
+      "right": 2502,
+      "top": 2618,
+      "page": 0
+    },
+    {
+      "text": "0.00",
+      "left": 2844,
+      "bottom": 2557,
+      "right": 2995,
+      "top": 2618,
+      "page": 0
+    },
+    {
+      "text": "GOODS",
+      "left": 1648,
+      "bottom": 2396,
+      "right": 2871,
+      "top": 2473,
+      "page": 0
+    },
+    {
+      "text": "SOLD",
+      "left": 1648,
+      "bottom": 2396,
+      "right": 2871,
+      "top": 2473,
+      "page": 0
+    },
+    {
+      "text": "ARE",
+      "left": 1648,
+      "bottom": 2396,
+      "right": 2871,
+      "top": 2473,
+      "page": 0
+    },
+    {
+      "text": "NOT",
+      "left": 1648,
+      "bottom": 2396,
+      "right": 2871,
+      "top": 2473,
+      "page": 0
+    },
+    {
+      "text": "RETURNABLE",
+      "left": 1648,
+      "bottom": 2396,
+      "right": 2871,
+      "top": 2473,
+      "page": 0
+    },
+    {
+      "text": "OR",
+      "left": 1648,
+      "bottom": 2396,
+      "right": 2871,
+      "top": 2473,
+      "page": 0
+    },
+    {
+      "text": "EXCHANGEABLE",
+      "left": 2014,
+      "bottom": 2318,
+      "right": 2514,
+      "top": 2395,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 1831,
+      "bottom": 2231,
+      "right": 2684,
+      "top": 2311,
+      "page": 0
+    },
+    {
+      "text": "***",
+      "left": 1794,
+      "bottom": 2146,
+      "right": 2679,
+      "top": 2234,
+      "page": 0
+    },
+    {
+      "text": "THANK",
+      "left": 2063,
+      "bottom": 2008,
+      "right": 2432,
+      "top": 2072,
+      "page": 0
+    },
+    {
+      "text": "YOU",
+      "left": 2063,
+      "bottom": 2008,
+      "right": 2432,
+      "top": 2072,
+      "page": 0
+    },
+    {
+      "text": "PLEASE",
+      "left": 1914,
+      "bottom": 1918,
+      "right": 2592,
+      "top": 1992,
+      "page": 0
+    },
+    {
+      "text": "COME",
+      "left": 1914,
+      "bottom": 1918,
+      "right": 2592,
+      "top": 1992,
+      "page": 0
+    },
+    {
+      "text": "AGAIN",
+      "left": 1914,
+      "bottom": 1918,
+      "right": 2592,
+      "top": 1992,
+      "page": 0
+    },
+    {
+      "text": "!",
+      "left": 1914,
+      "bottom": 1918,
+      "right": 2592,
+      "top": 1992,
+      "page": 0
+    }
+  ]
+}

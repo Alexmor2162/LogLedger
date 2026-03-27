@@ -1,0 +1,35 @@
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project
+*.faiss
+frontend/uploads/
+
+# Tesseract LSTM training (generated; can be large)
+ocr/training/line_crops/
+ocr/training/outputs/
+ocr/training/tessdata_best/
