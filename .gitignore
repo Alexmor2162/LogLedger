@@ -28,8 +28,26 @@ Thumbs.db
 # Project
 *.faiss
 frontend/uploads/
+frontend/react/dist/
+
+# Local runtime data (keep schema/code, ignore heavy data artifacts)
+data/annotations/
+data/exports/
+data/ledger/
+!data/ledger/images/.gitkeep
+
+# Local OCR/Tesseract source or binaries
+tesseract-ocr-tesseract-*/
+tesseract/
+Tesseract-OCR/
+tesseract.exe
 
 # Tesseract LSTM training (generated; can be large)
 ocr/training/line_crops/
 ocr/training/outputs/
 ocr/training/tessdata_best/
+
+# Deployment/runtime artifacts
+backups/
+*.log
+deploy/*.local
