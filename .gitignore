@@ -40,6 +40,11 @@ data/exports/
 data/ledger/
 !data/ledger/images/.gitkeep
 
+# SROIE-style splits (large JPEGs; keep local only — not required for app runtime)
+data/train/
+data/test/
+data/val/
+
 # Local OCR/Tesseract source or binaries
 tesseract-ocr-tesseract-*/
 tesseract/
