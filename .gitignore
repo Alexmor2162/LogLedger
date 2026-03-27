@@ -29,6 +29,10 @@ Thumbs.db
 *.faiss
 frontend/uploads/
 frontend/react/dist/
+frontend/react/node_modules/
+
+# Receipt/invoice research dataset + downloaded model weights (large; keep local only)
+Invoices_Receipts/
 
 # Local runtime data (keep schema/code, ignore heavy data artifacts)
 data/annotations/
