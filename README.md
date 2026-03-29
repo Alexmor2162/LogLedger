@@ -48,6 +48,7 @@ python3 cli.py ledger list
 | [docs/FINANCIAL_LEDGER.md](docs/FINANCIAL_LEDGER.md) | Ledger model, API, CLI |
 | [docs/USER_GUIDE.md](docs/USER_GUIDE.md) | Run stack, workflow, troubleshooting |
 | [docs/RESEARCH_HITL_GOVERNANCE.md](docs/RESEARCH_HITL_GOVERNANCE.md) | HITL + governance narrative |
+| [docs/EVALUATION_CLASSIFIER.md](docs/EVALUATION_CLASSIFIER.md) | Fine-tune DistilBERT + weak labels + metrics for thesis |
 | [docs/DEPLOYMENT_EDGE.md](docs/DEPLOYMENT_EDGE.md) | Edge / resource methodology |
 | [scripts/measure_resources.py](scripts/measure_resources.py) | Latency + disk profiling CLI |
 

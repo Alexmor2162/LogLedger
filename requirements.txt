@@ -1,6 +1,8 @@
 pytesseract>=0.3.10
 transformers>=4.20.0
+datasets>=2.14.0
 torch>=1.12.0
+accelerate>=0.26.0
 sentence-transformers>=2.2.0
 numpy>=1.21.0
 faiss-cpu>=1.7.0

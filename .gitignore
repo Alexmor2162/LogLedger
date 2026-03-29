@@ -51,6 +51,10 @@ tesseract/
 Tesseract-OCR/
 tesseract.exe
 
+# Fine-tuned classifier weights (large; regenerate with nlp/training/train_classifier.py)
+nlp/training/checkpoints/
+nlp/training/runs/
+
 # Tesseract LSTM training (generated; can be large)
 ocr/training/line_crops/
 ocr/training/outputs/

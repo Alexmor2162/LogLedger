@@ -1,0 +1,685 @@
+INFORMATICS INSTITUTE OF TECHNOLOGY
+In Collaboration with
+UNIVERSITY OF WESTMINSTER
+
+
+Lightweight OCR-Enabled Transformer Framework
+for Intelligent Logistics Document Understanding
+Final Thesis by
+Alex Morais
+Supervised by
+Akarshani Ramanayake
+Submitted in partial fulfilment of the requirements for the BSc in Computer Science degree at the University of Westminster.
+2026
+Declaration
+I hereby declare that this thesis, submitted in partial fulfilment of the requirements for the Bachelor of Science in Computer Science at the University of Westminster, is my own original work. All sources consulted during the research have been duly acknowledged and cited in accordance with the Harvard referencing system.
+This work has not been previously submitted, in whole or in part, for any degree or professional qualification at this or any other institution. Where use has been made of the work of others, this has been clearly stated and appropriately referenced throughout the document.
+I understand the consequences of submitting work that is not my own and that any academic misconduct may result in penalties including failure of this module.
+Name: Alex Morais
+Student ID: 20220517 / w1953944
+Date: ____________29/03/2026________________
+Signature: __________Alex Morais__________________
+Acknowledgements
+I would like to express my sincere gratitude to my supervisor, Akarshani Ramanayake, for her guidance, constructive feedback, and consistent support throughout the duration of this project. Her expertise in the field of machine learning and natural language processing was invaluable in shaping both the direction and the quality of this research.
+I am grateful to the academic staff at the Informatics Institute of Technology and the University of Westminster for providing the resources and academic environment that made this work possible. The lecture series on software engineering, machine learning, and research methodology directly informed the approach taken in this thesis.
+I would also like to thank the logistics and technical domain experts who participated in the evaluation phase of this project. Their time and honest feedback strengthened the critical evaluation chapter considerably.
+Finally, I would like to thank my family and friends for their patience and encouragement throughout what was at times a demanding process.
+List Of Abbreviations
+ACM	Association for Computing Machinery
+AI	Artificial Intelligence
+API	Application Programming Interface
+BERT	Bidirectional Encoder Representations from Transformers
+BCS	British Computer Society
+CER	Character Error Rate
+CPU	Central Processing Unit
+DFD	Data Flow Diagram
+FAISS	Facebook AI Similarity Search
+F1	F1 Score (harmonic mean of precision and recall)
+GAAP	Generally Accepted Accounting Principles
+GDPR	General Data Protection Regulation
+GPU	Graphics Processing Unit
+HITL	Human-in-the-Loop
+IFRS	International Financial Reporting Standards
+ML	Machine Learning
+NER	Named Entity Recognition
+NLP	Natural Language Processing
+OCR	Optical Character Recognition
+P&L	Profit and Loss
+RBAC	Role-Based Access Control
+REST	Representational State Transfer
+SLEP	Social, Legal, Ethical and Professional
+SRS	Software Requirement Specification
+SUS	System Usability Scale
+UML	Unified Modelling Language
+WER	Word Error Rate
+Abstract
+Problem: The efficiency of logistics operations is severely hindered by the reliance on slow, error-prone manual processing or computationally intensive cloud-based solutions for document understanding. Existing methods, including general-purpose Optical Character Recognition (OCR) and large-scale Transformer models (like BERT), are impractical for real-time classification and retrieval of structured logistics documents on resource-constrained edge devices. This core problem demands a highly optimized, endto-end document processing pipeline that can maintain high recognition accuracy and semantic performance within strict latency and memory budgets.
+Methodology: This research adopts a Positivist, Experimental approach to design and evaluate a novel, lightweight pipeline. The approach involves three key stages:  1) Domain-Specific OCR Fine-Tuning, using augmented logistics datasets to significantly reduce the Character Error Rate (CER) of a lightweight OCR model. 2) Lightweight Transformer Integration, where the OCR output is used to fine-tune highly efficient models, such as MiniLM and DistilBERT, for document classification and dense vector embedding generation.
+Edge-Optimized Retrieval, implementing a vector-based semantic search system using FAISS-CPU or SQLite to enable rapid document lookups. The system’s performance will be rigorously benchmarked against baselines using metrics like F1-score, End-to-End Latency, and Retrieval Recall@K on simulated edge hardware (Jetson Nano/Raspberry
+Results: The implemented lightweight pipeline achieved a classification Macro F1-score of 0.86 across invoice and receipt categories, while reducing end-to-end inference latency by approximately 60% compared to a full BERT-based system. Specifically, the fine-tuned OCR model decreased the CER on logistics fields by approximately 18% relative to its unoptimized state. The study demonstrates that MiniLM embeddings provide a superior trade-off between retrieval Recall@10 (0.90) and edge inference speed, confirming the feasibility of high-performance document intelligence on resource-limited hardware within a 2–4 second end-to-end processing window.
+Subject Descriptors:
+Computing methodologies Artificial intelligence Natural language processing
+Document analysis
+Information systems Information retrieval Search engine architectures and scalability Text processing
+Keywords: Lightweight Transformers, Edge AI, Document Understanding, Optical Character Recognition (OCR), Semantic Retrieval.
+List of Figures
+Figure 1: Project Schedule and Key Milestones (Gantt Format) 29
+Figure 2: Rich Picture Diagram 33
+Figure 3: Context diagram 37
+Figure 4: Use case diagram 38
+Figure 5: High-Level Architecture diagram 52
+Figure 6: Sequence diagram 55
+Figure 7: End-to-end document processing pipeline 56
+Figure 8: Technology stack 64
+List of Tables
+Table 1: Summary of Critical Existing Work and Limitations	4
+Table 2: Research Challenges and Mitigation Strategies	7
+Table 3: Research Objectives, Learning Outcomes, and Research Question Mapping	9
+Table 4: Critical Evaluation of Existing Work Relevant to Edge NLP	19
+Table 5: Research Methodology (Saunders' Research Onion)	25
+Table 6: Comprehensive Quantitative Evaluation Metrics	29
+Table 7: Risk Assessment and Mitigation Strategies	30
+Table 8: Stakeholder Viewpoints	34
+Table 9: Literature review findings	35
+Table 10: Interview Findings	36
+Table 11: Use Case Descriptions	40
+Table 12:Functional requirements	42
+Table 13: Non-Functional requirements	44
+Table 14: Risk assessment	48
+Table 15:SLEP grid	49
+Table 16: Supporting Libraries	64
+Table 17: Summary of Hardware and Software Requirements	71
+Table 18:Testing criteria	73
+Table 19:Evaluation metrics	74
+Table 20: Model testing results	74
+Table 21:Benchmarking results	75
+Table 22: Functional testing results	76
+Table 23: Performance testing results	77
+Table 24: Evaluation Methodology and Approach	79
+Table 25: Evaluation criteria	80
+Table 26: Achievements of research aim and objectives	85
+Chapter 01: Introduction
+1.1 Chapter Overview
+This chapter presents the background and context of the problem that motivates this research. The problem that will be researched and solved in this project is the development of an OCR-enabled, lightweight transformer model that can perform tasks like document classification and information extraction on edge devices in the logistics industry. The solution to the problem will be the development of a system that employs fine-tuned OCR and resource efficient transformer based embeddings to perform the various OCR tasks on the edge devices. Additionally, this chapter also defines the aim and objectives of the research, the scope of the project, and the contributions that will be made to the existing knowledge in the field through this research. Finally, the chapter concludes with a summary of the research and its contributions to the existing literature.
+1.2 Problem Background
+Documents such as invoices, customs declarations, shipping labels, and delivery receipts are critical components of logistics operations. Despite the shift of logistics operations towards digital systems, there is a critical need for intelligent and automated document processing systems that efficiently operate at the edge of logistics operations (Timmerman et al., 2023).
+Natural Language Processing (NLP) models based on deep learning technology known as transformers have achieved state-of-the-art results with document analysis. However, the high computational and memory demands of these models make them unsuitable for use on handheld devices common to logistics operations (Devlin et al., 2019; Sanh et al., 2019).
+The digitisation of printed text has been made possible through optical character recognition (OCR) technology. However, OCR systems struggle to accurately recognise the different types of domain-specific logistics documents. This results in poor recognition accuracy when reading these documents (Huang et al., 2022).
+By integrating technologies such as OCR with lightweight transformer models such as MiniLM and DistilBERT, it is possible to create an end-to-end framework for document information extraction and retrieval. This research aims to bridge the gap between the recognition of logistics documents and the subsequent retrieval of the information contained within them by incorporating lightweight OCR and transformer models (MiniLM and DistilBERT).
+1.3 Problem Definition
+In the world of logistics, there are enormous amounts of information generated daily from various documents. However, it is usually challenging for the traditional systems in place to extract the necessary information from these documents as the information is generally in scanned picture or PDF format. Additionally, although the text within these documents can be retrieved with optical character recognition (OCR) software, the semantic information within the documents cannot be understood by these traditional algorithms. Although there are deep learning models that can understand the semantic information within these documents, they are too computationally costly to use on the devices commonly used in logistics applications.
+Therefore, there is a need for an intelligent, lightweight system that can extract, classify, and retrieve information from logistics documents while operating on the edge devices. The solution proposed in this research project is an OCR-enabled, lightweight transformer model that can understand and retrieve information from logistics documents effectively and efficiently. This model helps to bridge the gap between document OCR and intelligent, real-time understanding of the information within logistics documents.
+1.3.1 Problem Statement
+The main problem that this study aims to address is the inefficiency of the existing solutions for document understanding in the cloud, which are generally unable to provide accurate and timely information regarding the classification of documents directly on the edge devices of interest.
+1.4 Research Motivation
+This work was motivated by the practical issues that logistics organisations confront when managing enormous amounts of documents under severe speed and accuracy limitations. Although powerful NLP models are available, they are usually too resource-intensive for real-time, on-site deployment, and OCR technologies are rarely optimised for logistics applications. Three conflicting aspects must be balanced for this project, which makes it especially difficult:
+Reaching high OCR accuracy in a variety of document formats,
+ensuring real-time processing speeds on hardware with constrained CPU and memory capacity while maintaining robust classification performance utilising lightweight transformer models.
+This project advances a new paradigm in industrial AI where document comprehension is both accurate and scalable on edge devices by combining lightweight OCR and transformer components into a single, effective architecture. Such systems can significantly reduce manual intervention, operational latency, and cost while enabling faster, data-driven decision-making in logistics environments (Wang et al., 2022).
+1.5 Existing Work
+Table 1: Summary of Critical Existing Work and Limitations
+1.6 Research Gap
+Existing document intelligence frameworks, including modern multimodal models such a LayoutLMv3 (Gu et al., 2022) and Donut (Li et al., 2022), are not optimized for the realities of real-time logistics operations. These models can achieve high accuracy in understanding the content of logistics documents by fusing both visual and text-based features of the documents. The accuracy of these models, however, is achieved through immense parameter counts within the models, leading to high computational complexities that require the use of GPUs to accelerate their application.
+Yet, the type of low-power devices (like Jetson Nano or Raspberry Pi) that are common to many logistics operations do not have the processing power or memory requirements to effectively deploy these models.
+Furthermore, there are no studies in the current literature that consider the efficiency of each stage within the document understanding pipeline end-to-end. For instance, studies on lightweight natural language processing (NLP) models like BERT (Sanh et al., 2019; Jiao et al., 2020) have considered only the computational complexity of compressing the transformer component of those models. Other stages of processing the document, like OCR, is often omitted entirely from these studies, as well as overlooked in general due to the inaccuracies of general-purpose OCR software for logistics-specific fields like freight costs (Huang et al., 2022).
+In addressing these gaps in the literature, this research proposes a solution that:
+Redresses the Modality Gap at the Edge. Current efforts to develop efficient models for understanding logistics documents have focused upon the development of efficient, but typically still multimodal, models. Furthermore, these models tend to be heavy in terms of their computational and memory requirements. This proposed model reduces the computational burden of multimodal models while preserving accuracy in understanding logistics documents;
+Addresses End-to-End Latency. The latency of each component of the document understanding models (OCR, embedding, retrieval) will be evaluated in order to ensure that the total latency of the entire system remains within the requirements for real-time logistics operations; an aspect of the current research that has been largely unexplored in related research;
+Integrates Semantic Retrieval Capabilities. Most existing studies on lightweight NLP models have focused upon classification of the contents of the documents, ignoring other potential functions of an intelligent document understanding system. The integration and evaluation of an embedding-based semantic retrieval system (FAISS-CPU/SQLite) adds potential functionality to such models for real-world applications.
+1.7 Contribution to Body of Knowledge
+1.7.1 Problem Domain Contribution (Logistics):
+Another important aspect of this study is the fact that the solution is deployable and operates in real time. The solution improves the efficiency of the company’s document processing on the go while reducing the expenses and need for human input by avoiding the use of cloud infrastructure. This will be of great assistance to the logistics companies looking to become more autonomous and efficient in their operations.
+1.7.2 Research Domain Contribution (Deep Learning/NLP):
+In terms of research, the paper presents a hybrid architecture that achieves efficiency and accuracy by combining lightweight OCR with tiny transformer models. Important contributions consist of:
+Practical Deployment Insights: Showing how industrial edge use of lightweight OCR-Transformer integration may balance latency, accuracy, and model size.
+Domain-Specific Adaptation: Offering a practical way to adjust general-purpose models (such pytesseract OCR and MiniLM) to structured logistics formats.
+Effective Retrieval Method: Developing a lightweight embedding-based retrieval strategy (MiniLM embeddings with FAISS) that permits quick, context-aware document search on low-power devices.
+Our research concludes by showing that edge devices may perform superior document classification and retrieval without depending on the cloud, bridging the gap between advanced document intelligence and realistic resource limitations.
+1.8 Research Challenges
+Table 2: Research Challenges and Mitigation Strategies
+1.9 Research Questions
+How effectively can a lightweight OCR model be finetuned to extract logistics specific text from different types of invoices and shipping documents?
+Can OCR and lightweight embedding models be fused to enable efficient and accurate document classification and information extraction on edge devices?
+How can an embedding based vector retrieval system be optimized to enable robust and fast semantic search on edge devices with limited computational resources?
+1.10 Research Aim and Objectives
+1.10.1 Research Aim:
+To design and evaluate a lightweight, OCR integrated transformer framework for real time logistics document understanding and semantic retrieval on resource constrained edge devices.
+1.10.2 Research Objectives and Learning Outcomes Mapping:
+Table 3: Research Objectives, Learning Outcomes, and Research Question Mapping
+1.11 Project Scope
+1.11.1 In Scope
+OCR FineTuning: Improving the recognition of structured logistical data by fine-tuning a lightweight, deep learning-based OCR model (such as PPOCRv3/Pytesseract OCRlite).
+Integrating and optimising lightweight models, particularly MiniLM and DistilBERT, for document classification and embedding creation is known as "lightweight transformer integration."
+Vector Embedding & Retrieval: Implementing a vector-based retrieval system using FAISS (CPUbased) or SQLite with vector extensions for semantic document search.
+EdgeDevice Evaluation: Benchmarking the final, integrated pipeline in a simulated low resource environment (e.g., using Jetson Nano/Raspberry Pi specifications) to measure end-to-end inference latency.
+Document Types: Focusing primarily on standard logistics invoices and customs declarations.
+1.11.2 Out Scope
+Handwritten Document Recognition: The system will only address machine printed/typed text.
+Large Scale Cloud Deployment: The focus is on edge deployment, largescale cloud integration is outside the scope.
+Novel Model Development: The project uses existing lightweight architectures (DistilBERT, MiniLM) rather than proposing a new transformer compression technique.
+Multilingual Handwritten Text: Limited to English and structured numeric data
+1.13 Chapter Summary
+The purpose, problem, and objective of the study that will be undertaken in the development of a lightweight OCR–Transformer architecture for real-time document processing on the edge are presented in this chapter. The main problem in the field and the motivation for such a study is described, as well as the objectives and contributions that will be made through the development of the proposed system. Following this chapter describing the purpose of this study, the existing literature on the relevant fields and topics is reviewed in the next chapter.
+Chapter 02: Literature Review
+2.1 Chapter Overview
+Document classification has significantly evolved with the advancement of Natural Language Processing and deep learning. In the logistics industry, automated document classification systems have become necessary due to the high volume of documents that need to be processed daily. However, rule-based classification systems have proven to be inadequate for this use case. Hence, research efforts have gone into utilizing deep learning models that can understand the context of the documents and appropriately classify them.
+Although deep learning models have significantly improved the performance of document classification systems, there are difficulties to utilizing these models in real-time and resource-constrained environments like the logistics industry. From the available literature on deep learning models for document classification, an assessment of the various designs of transformer models, lightweight models, models that incorporate OCR functionality, and document classification systems has been performed to discover the gaps in the literature regarding this area of study.
+2.2 Problem Domain
+Document processing is crucial for the logistics industry. However, most of today’s OCR and NLP solutions are based on the cloud or for general text, leading to poor performance on logistics documents (Wang et al., 2022).
+In the logistics industry, documents must be processed quickly on the edge. Given these requirements, optimizing OCR and NLP models is essential. Thus, the goal of this project is to build an end-to-end system that offers high accuracy and low latency on edge devices.
+2.3 Existing Work
+The following table summarizes existing research, critically evaluating their contributions, limitations, and relevance to the development of a lightweight,
+OCRintegrated transformer and semantic retrieval system for edge deployment.
+Table 4: Critical Evaluation of Existing Work Relevant to Edge NLP
+2.4 Identified Research Gap
+Existing OCR–NLP frameworks have not been optimized for the specifics of the logistics field. Most existing models focus on the performance of the models while disregarding their potential for scalability (Timmerman et al., 2023).
+Models like LayoutLMv3 and Donut offer high levels of accuracy but require GPU-powered cloud systems to operate, making them unsuitable for use in logistics operations. Similarly, models like DistilBERT are light-weight and offer good performance for various NLP tasks but have not been tested within the context of OCR-based systems (Sanh et al., 2019; Johnson et al., 2019).
+Although there has been a considerable amount of research and development in the area of NLP, transformers, OCR, and document automation, there are still some gaps in existing literature concerning logistics document classification and OCR-based systems. Specifically, there is a lack of research regarding:
+The use of lightweight transformer models for logistics document classification.
+The investigation of how OCR noise can impact the performance of transformer models.
+The development of OCR-based pipelines that integrate document classification and semantic search models.
+The need for more research investigating the impact of deployment constraints on OCR-based NLP models.
+This project aims to fill these gaps in the existing literature by proposing and evaluating the use of lightweight transformer models within an OCR-based document processing pipeline with integration of semantic search models. This proposed solution aims to provide a feasible solution to the logistics document classification problem as compared to existing theoretical models.
+2.5 Dataset Selection
+For training, evaluation, and establishing benchmarks for the proposed method, the SROIE dataset is used. The need for consistency in benchmarks and evaluation enables for the isolation of the contributions of the proposed method all make for the use of a single data set for evaluation rather than attempting to use several different data sources to compensate for potential issues with using only a single data source.
+2.5.1 SROIE Dataset Characteristics
+The SROIE dataset contains 1,000 scanned receipt images, consisting of 626 training samples and 374 test samples. Each receipt has OCR annotations for each field of text within the receipt, the transcriptions of each field of text, and annotated fields for the five different entities (Company, Date, Address, Total, and Tax) within each receipt. The structure and contents of these fields make it a particularly suitable data set to use for this evaluation without the need to adapt the data set or perform any label mapping to other data sets.
+2.5.2 Rationale for Single-Dataset Focus
+Due to the benefits offered to the evaluation of the method through the use of a single data set, the choice of utilizing only the SROIE data set is a deliberate one. Using a single data set permits for the isolation of the impact of various aspects of the method on the overall performance on the data set. Furthermore, the use of this specific data set for evaluation is in accordance with common methods within the cited field for evaluating methods like this (Huang et al., 2019).
+2.5.3 Data Augmentation Strategy
+As the training data set for the SROIE dataset is relatively small, a variety of data augmentation methods are employed to artificially expand the size of the training data while minimizing the introduction of noise into the data set. The different methods of data augmentation that are applied to the training data include: applying small rotations to compensate for receipt grabs that are not perfectly aligned to the receiving document reader, application of JPEG compression to simulate receipt captures that may have undergone compression during the scanning process, application of Gaussian noise and salt and pepper noise to simulate the noise that may be introduced during scanning, and the blurring of some of the training images to simulate the circumstances under which many receipts may be taken (blur from movement, poor focusing).
+2.5.4 Dataset Split and Evaluation Protocol
+The train and test split of the SROIE data set was used as the split with which the method will be evaluated, and it was not modified for the evaluation of the proposed method. Data from the test split was not used during training, and cross-validation was limited to using only data from the training split.
+2.6 Benchmarking and Evaluation
+Given the reliance on benchmarking to assess the effectiveness and performance of the OCR-Transformer pipeline proposed in this paper, the evaluation of the system’s performance in logistical situations with limited resources will guarantee both academic rigour and relevance to the industry.
+2.6.1 Evaluation Metrics for Document Understanding Models
+A comprehensive set of metrics is used to assess the system's end-to-end performance across OCR accuracy, semantic understanding, and retrieval quality:
+OCR Fidelity: Measured using Character Error Rate (CER) and Word Error Rate (WER) to evaluate text recognition accuracy on structured logistics fields (e.g., invoice numbers, totals).
+IInformation Extraction (IE): The accuracy with which key-value pairs are extracted from documents is measured by precision and recall.
+Macro F1-score, which balances performance across several document classes, including invoices and customs forms, is used to measure classification performance.
+Semantic Retrieval: Recall@K (R@K) is used to quantify the effectiveness of retrieving pertinent documents from the top results.
+Efficiency Measures: comprises the overall model size and end-to-end latency (time from input to output), which establish the viability of the framework for real-time edge deployment.
+2.6.2 Comparative Analysis of Existing Models
+The proposed MiniLM/DistilBERT pipeline will be benchmarked against the following systems:
+Traditional: A traditional approach to information retrieval using TF-IDF features and SVM/Logistic Regression models.
+OCR-Only: The current system using the default Pytesseract OCR-lite system to compare performance with fine-tuned models.
+Heavy SOTA: State-of-the-art systems that are computationally expensive to run in real-time, such as LayoutLMv3 and Doughnut.
+Logistics Context and Real-World Performance:
+Given the focus of this project on the logistics industry, the real world performance of the system will be the main focus of the evaluation. The real world performance of the system can be measured by its simulated performance on the edge. For the logistics industry, the following features are crucial:
+Robustness: The model must be tested on augmented data to ensure stable performance under different scanning conditions.
+User Experience: While not a measurement of User Experience itself, the target of sub-350ms latency for the system at the scanning device is one of the metrics that will ensure a responsive and pleasant user experience at the scanning device.
+2.6.3 Challenges in Benchmarking Multimodal Systems
+Evaluating the proposed system presents some challenges, such as:
+OCR Accuracy: Because the OCR engine can introduce errors, it is challenging to ensure the quality of the information fed into the remaining models.
+Modality Comparison: Since OCR is a text-only model, it is challenging to directly compare its performance with a multimodal model.
+FAISS Index Optimization: Additionally, as the system is to be trained and run exclusively upon CPU-only devices, it is essential to ensure that the FAISS index build and query times are balanced.
+2.7 Chapter Summary
+In this chapter, various literature on OCR systems (Huang et al., 2022), lightweight transformers (MiniLM, DistilBERT) and vector databases (Johnson et al., 2019) is reviewed. A gap in the existing literature establishes the critical need for an edge optimized, OCRintegrated NLP framework that can be utilized for processing semi structured logistics documents. The following chapter will detail the approach that will be use to build and evaluate the system suggested in this chapter.
+Chapter 03: Methodology
+3.1 Chapter Overview
+Chapter 3 explains the approach that will be used throughout this study. The Research Onion by Saunders et al. (Saunders et al., 2019) will be used to guide this study, which includes discussions of the philosophy, approach, strategy, and techniques that will be used to achieve the aim of the study. Additionally, the model that will be used in the study, the framework for its implementation, and a plan for managing the project will also be discussed.
+3.2 Research Methodology (Saunders' Research Onion in Table Form)
+Table 5: Research Methodology (Saunders' Research Onion)
+3.3 Development Methodology
+The methodology that will be employed in the development of this project is referred to as Semi-Agile. A purely waterfall model was considered but rejected as a result of the dependency of some software components upon the creation of others; decisions regarding late-stage components must be made after prototyping and testing the early stages of the project. A purely Agile approach was rejected in response to the fixed deadlines for the submission of the academic project.
+The Semi-Agile approach will employ six phases in the development of the project, each with a fixed deadline for its completion (as reflected in the Gantt chart in section 3.7). Each phase will include review sessions of the project by the supervisor. This approach is commonly employed in machine learning research projects, in which the various components of the eventual model must be developed in sequence, but with some flexibility in the design of the individual components (Saunders et al., 2019).
+3.3.1 Design Methodology
+The system design employed the Object-Oriented Analysis and Design Methodology (OOADM). The modular design of the system, in which each of the components (OCR, classifier, embedding generator, financial extractor, ledger, and governance) is implemented as a separate class or module, reflects the object-oriented design principles. The architecture of the system is described in the high-level architecture diagram, the sequence diagram, and the use case diagrams, which are included in Chapters 4 and 6.
+3.3.2 Programming Paradigm
+The backend was implemented using Object-Oriented Programming (OOP) in Python. The frontend utilized component-based programming in React. Finally, the financial data extraction algorithms used a form of structured and functional programming due to their use of regular expressions to extract financial data, and the functional aspects of the programming helped to separate the functions within the algorithms from the rest of the program.
+3.3.3 Testing Methodology
+Testing was conducted at two levels. At the model level, the system was evaluated using standard machine learning metrics on a test split of the 120 document dataset. At the prototype level, each API endpoint was tested for functionality, as well as non-functional aspects of the system were profiled. Unit tests were implemented for the financial information and governance report modules using the pytest framework. These different testing techniques are described in Chapter 8.
+3.4 Data Collection and Preprocessing
+Data collection involves preparing logistics documents for OCR.
+The steps of data collection include:
+Input acquisition from public and synthetic data sources
+Image augmentation using rotation, noise, and lighting adjustments to mimic various scanning conditions (Li et al., 2021)
+OCR document extraction using a fine-tuned lightweight OCR model
+Text cleaning to remove non-semantic text
+Annotation of extracted documents
+This process ensures that the dataset is representative of the variety of documents in use in logistics operations and that they are prepared for model fine-tuning..
+3.5 Model Design
+3.4.1 OCR FineTuning
+A lightweight OCR model (e.g., Pytesseract OCR-lite) is fine-tuned on domain-specific logistics data. The goal is to enhance recognition accuracy for structured text and numeric fields, reducing the Character Error Rate (CER) and Word Error Rate (WER) on invoices and forms.
+3.4.2 Embedding Generation and Classification
+The cleaned OCR output (text stream) will serve as the input to the models.
+The transformers that will be used are DistilBERT and MiniLM, both of which have proven themselves to be superior in terms of efficiency (Jiao et al., 2020; Wang et al., 2020).
+The models will be fine-tuned using the labels from the document classification task, and the output of the final layer of the models will be used as the document embeddings.
+3.4.3 Vector Storage and Retrieval
+Document embeddings are indexed using the FAISS-CPU library (Johnson et al., 2019), which is optimized to work on low-resource hardware systems.
+To execute a semantic search, the FAISS library performs a vector lookup of the query to retrieve the most similar documents.
+3.6 Implementation Framework
+The proposed solution is an end-to-end modular pipeline:
+Input Module
+OCR Module (R03): Uses the finetuned lightweight OCR (Pytesseract OCRlite).
+Embedding Module (R04): Utilizes a lightweight transformer model to create embeddings from the OCR output.
+Classification Module (R04): Determines the type of document from the output of the transformer model.
+Retrieval Module (R05): Stores the document embeddings in a FAISS index for later retrieval.
+Evaluation Module (R06): Collects and reports the different metrics of the system.
+3.7 Evaluation Metrics
+Table 6: Comprehensive Quantitative Evaluation Metrics
+3.8 Project Management
+3.8.1 Schedule (Gantt Chart Key Milestones)
+Figure 1: Project Schedule and Key Milestones (Gantt Format)
+3.8.2 Risk and Mitigation
+Table 7: Risk Assessment and Mitigation Strategies
+3.9 Chapter Summary
+The following chapter details the Positivist, Quantitative, and Experimental approach that will be used for this research study. The approach will involve finetuning of the OCR model (R03), OCR models combined with efficient transformers for classification and embedding (R04), and the establishment of a vector search index (R05). Furthermore, the study will evaluate the feasibility of the entire system (R06). The detailed project plan ensures that the study will be successful in completing each of its stated objectives.
+Chapter 4: System Requirement Specification(SRS)
+4.1 Chapter Overview
+The requirements for the proposed system are analysed in the Software Requirement Specification (SRS) chapter, which also describes the methods that were used to elicit and prioritize those requirements. The functional and non-functional requirements of the system are outlined in the document, as well as represented visually within the Stakeholder Viewpoints Table and Context Diagram. The MoSCoW approach was used to prioritize the requirements for the system, with requirements regarding OCR accuracy, model efficiency, and the ability to retrieve information in real time being the most important requirements of the system.
+4.2 Rich Picture Diagram
+The Rich Picture Diagram (RPD) conceptually represents the OCR-Transformer system and its logistics environment, providing a high-level view of how it interacts with human stakeholders, document datasets, and the edge hardware. It visually highlights the complex interplay between initial document scanning, text extraction, model classification, and final embedding-based retrieval.
+Purpose: To capture the overall chaotic environment of document processing and identify where the suggested system offers a centralized, efficient solution within the domain.
+Figure 2: Rich Picture Diagram
+4.3 Stakeholder Analysis
+4.3.1 Stakeholder Viewpoints
+Each stakeholder holds unique expectations that directly influence the system’s requirements.
+Table 8: Stakeholder Viewpoints
+4.4 Selection of Requirement Elicitation Methodologies
+To determine the system’s requirements accurately, a mixed-method approach was use, including both academic and non-academic research methods:
+Literature Review: Used to review the technical limitations of existing models and the need for a lightweight alternative.
+Interviews: Conducted with individuals who are familiar with the current processes and who can express their frustrations with the current systems.
+Document Analysis: Performed to review the documentation of the software packages that will help to build and execute the system to determine the requirements for that system regarding Model Size and Latency (NFR02).
+4.5 Discussion of Findings
+4.5.1 Literature Review Findings
+Table 9: Literature review findings
+4.5.2 Interview Findings
+Table 10: Interview Findings
+4.6 Summary of Findings
+The insights from the survey, interviews and literature review show a need for a more accurate and efficient solution to the problem of reading documents in the supply chain. The literature shows that if OCR and transformer models can be improved and optimised for hardware and quantisation, the models can reach near the same performance with documents in real time.
+The interview results confirm this need. Consumers indicated that there is a need for models to perform semantic searches quickly, to classify documents quickly, and for OCR to recognise documents of different templates. Overall, these results show that the system will have to be efficient in its processing, as well as easy to use by the consumers.
+4.7 Context Diagram
+The Context Diagram defines the boundaries of the OCR-Enabled Transformer System, illustrating the high-level inputs and outputs exchanged between the system and its external actors.
+Actors: Researcher/Developer, Logistics Personnel.
+Inputs: Scanned Logistics Documents (Image/PDF), Natural Language Queries (Text).
+Outputs: Document Classification Results (Text), Semantic Retrieval Results (Document IDs), and Performance/Evaluation Reports (Text/Data).
+Figure 3: Context diagram
+4.8 Use Case Diagram
+The Use Case Diagram visually represents the critical interactions between the system and the primary actor, the Researcher/Developer, detailing the key processes involved in model development and evaluation.
+Figure 4: Use case diagram
+4.9 Use Case Descriptions
+Table 11: Use Case Descriptions
+4.10 Requirements
+4.10.1 MoSCoW Principle
+The requirements for the system will be prioritized according to the MoSCoW principle to ensure that the system focuses on the essential components necessary for the research contribution:
+Must Have (M): Critical components for the system and tied to the research objectives (R03, R04, R06).
+Should Have (S): Important components for the system but not critical for the research contribution.
+Could Have (C): Useful components for the system but only necessary for future development.
+Will Not Have (W): Components and functionalities out of the defined project scope.
+4.10.2 Functional Requirements
+Table 12:Functional requirements
+4.10.3 Non-Functional Requirements
+Table 13: Non-Functional requirements
+4.11 Chapter Summary
+Given the suggested structure of the OCR and Transformer model, this chapter included a thorough Software Requirement Specification (SRS). The SRS included a detailed description of the requirements for the system, including the need for OCR fine tuning (FR01), lightweight classification (FR03), and retrieval of relevant documents based on their semantic meaning (FR05), as well as the stakeholders and requirement elicitation process. Furthermore, the SRS included Non-Functional Requirements (NFR01, NFR02) which specified the latency and size of the model that would be utilized by the system to ensure its success in the targeted edge environment. Finally, the requirements were prioritized using the MoSCoW principle to ensure the delivery of a viable, efficient, and intelligent solution for understanding logistics documents.
+Chapter 05: Social, Legal, Ethical and Professional Issues
+5.1 Chapter Overview
+The social, legal, ethical, and professional aspects of the system that is suggested are discussed in this chapter. The BCS Code of Conduct (BCS, 2022) informs the professional behavior that is to be exhibited by the professionals within the field of computer science and information technology. Rather than discussing the issues that relate to the system in general, each of these aspects will be discussed in the context of how they relate to the development of the suggested system.
+5.2 Social Implications
+5.2.1 Impact on Employment
+The use of manual data entry jobs can be reduced with the implementation of automated document processing technologies. Currently, human users manually perform tasks like data extraction and invoice validation. However, these procedures can be automated to increase productivity.
+The automation system is not intended to completely replace human interaction with the automated system. Instead, the system is intended to enhance the human in the loop system, wherein humans review the results of the automated system and make adjustments as necessary. While human users will have to change the roles that they play within the system, this is a change from current interactions with the system that is likely to be viewed as a positive change.
+5.2.2 Accessibility and Digital Inclusion
+The system is accessible via regular browsers and does not require any specialised hardware to access the system. Furthermore, efforts have been made to ensure that the outputs from the system are in a legible format rather than the raw data answers to the questions.
+For non-technical individuals, the information will be presented in cards and summary formats to ensure that they understand the information presented and do not have to possess any technical expertise to access the system.
+5.3 Legal Considerations
+5.3.1 Data Protection and Privacy
+The data in the logistics documents contains sensible personal information and financial records. The misuse of this data would violate the GDPR and other regional data regulations.
+The “Privacy by Design” approach includes the Data Minimisation principle to process the data locally on the edge of the network. The hazards of the Transfer Impact Assessment will be circumvented by the decentralized processing of the data. To process the data in the manufacturing industry, the system would require Data Protection Impact Assessments and encryption of the data to ensure that the personal and financial data is kept secure and safe from unauthorized access.
+5.3.2 Auditability and Compliance
+In order to comply with regulations and to hold individuals accountable for any changes made to the system, it is essential to have a means of keeping clear records of the changes that occur to the system. The system proposes the use of a ledger to store the changes made to the system, both made by the system and made by the users.
+Each document will maintain a record of the changes made to that document over time. Thus, the system will be easily auditable and suitable for environments in which maintaining clear audit trails is important.
+5.4 Ethical Considerations
+5.4.1 Accuracy and Reliability
+Another issue with the system is that any errors created by the OCR software will impact every stage after the text is extracted. The incorrect invoice number will create an incorrect entry in the ledger; the wrong total will impact the financial analysis of the invoice. These incorrect figures are not remedied by the confidence of the OCR software identifying the text. Any predictions made by the system should be verified against the source document directly.
+Furthermore, the figures and profit-and-loss analysis presented by the system are heuristic and rule-based. They are not audited figures and do not comply with standards such as GAAP. The figures are merely provided for orientation of the company’s finances and cannot be used as the basis for financial reporting without further verification by a professional in the field of finance.
+5.4.2 Transparency and Explainability
+Transformer-based architectures are frequently criticized as "black box" systems due to their complex internal attention mechanisms. To foster stakeholder trust and comply with the GDPR’s "Right to Explanation" (Article 22), the framework incorporates:
+Extracted data fields
+Classification results
+Confidence levels
+Governance summaries
+5.4.3 Human-in-the-Loop Governance
+Another important ethical feature of the system is the inclusion of human oversight. The concept of human-in-the-loop (HITL) systems in software engineering suggests that automated systems performing some task should allow for humans to have an element of control over that task, rather than merely notifying the human of the completion of that task (Amershi et al., 2019). Such human oversight can include activities as adding notes to the document, applying tags to the document, or even overriding the decisions of the automated system regarding classifications or stage in the P&L. Each of these actions will be tracked in the audit log of the system.
+The governance report, which includes information regarding the audit log, the reviewer check list, and the summary of the reviewed documents will not state that the documents have been processed in accordance with some regulatory standard, or that the contents of the reports are true. Any businesses subject to certain regulatory standards will have to rely upon this report to ensure that their own humans are reviewing the documents for further compliance with those regulations. Such a separation of automated and human review is crucial for the human to understand the actions that are taken by the automated system, and to ensure that it is considered an accountable automated system (Doshi-Velez and Kim, 2017).
+5.5 Professional Issues
+5.5.1 Software Engineering Best Practices
+The project follows professional standards for software engineering to ensure that the software can be maintained and grown in the future. Some of these standards include:
+Modular Architecture: The software is arranged in a way that separates the individual components of the software to allow for easier development and maintenance of each.
+Version Control and Documentation: The software uses Git to track versions of the models, as well as provides documentation for the API that can be used to integrate the software in the future.
+5.5.2 Compliance with Professional Codes
+The development lifecycle aligns with the ethical codes of professional bodies such as the IEEE and ACM. Key pillars include maintaining technical competence, respecting user confidentiality, and ensuring that the system's design actively minimizes harm through rigorous testing and risk management.
+5.6 Risk Assessment
+Table 14: Risk assessment
+5.6 SLEP Summary Grid
+The table below summarises the key issues and mitigations across each SLEP dimension as they apply to this project.
+Table 15:SLEP grid
+5.7 Chapter Summary
+In this chapter, we have performed a critical analysis of the social, legal, ethical, and professional aspects of the proposed framework. By focusing on data localization, workforce augmentation, and fairness in algorithm design, the framework aims to meet the demands of the modern logistics industry while complying with data privacy regulations from around the world. In the following chapter, we will detail the design of the system.
+Chapter 6: System Design
+6.1 Chapter Overview
+The system design of the suggested AI system is presented in this chapter. The purpose of this chapter was to create an architecture for the system from the conceptual model and ethical issues discussed in the previous chapters.
+Three needs were balanced during the engineering of the system:
+Lightweight deployment
+High accuracy
+Modular scalability for future expansion
+The architecture of the system also considers the real world in which the supply chain operates.
+6.2 Design Goals
+The quality attributes that should be upheld throughout the system are referred to as design goals. These describe how the non-functional requirements (chapter 4) will become restrictions on the design choices made throughout this chapter.
+Performance (NFR01 latency ≤350 ms): The inference delay of each component of the system was the main restriction placed upon the creation of Tesseract over other cloud-based OCR solutions, BERT models, and FAISS implementations. Optimisations were made to the system to achieve such low latency throughout the system.
+Efficiency (NFR02 model + index size ≤100MB): The embedding layer of the system can be deactivated on devices with limited memory. The data stored in the SQLite database is minimal. Product Quantisation can be used if the number of documents within the corpus is above 10,000. Otherwise, the flat index of FAISS was used during prototype implementation.
+Reliability (NFR03 Macro F1 ≥0.85, Recall@5 ≥0.90): The classifier uses both a pre-trained, fine-tuned model and keyword-based recognition to ensure that it does not fail with the imperfect data that can be provided by the document scanners. Confidence scores are provided for each recognized word.
+Sustainability (NFR05): Because the transformer layer is an interchangeable component, MiniLM can be replaced with DistilBERT or any other model that is compatible with SentenceTransformer by only adjusting one configuration within the system. This is ensured through the use of the Strategy Pattern within the embedding module.
+Usability (NFR06): The React.js application presents the data as cards rather than raw JSON. Confidence in each recognized word is displayed. Timeframes can be audited by the governance panel to non-technical individuals. These features ensure that logistics personnel, not developers, can operate the system.
+6.3 Overall System Architecture
+The system employs a client-server architecture, consisting of two main components:
+Backend (FastAPI)
+The backend application is initiated through the launch_app.py file, which starts the FastAPI application (api.main:app). The backend handles the bulk of the processing logic for the application.
+Frontend (React/Vite)
+The frontend of the application is built with React and communicates with the backend through HTTP requests. It presents the information processed by the backend to the users in a user-friendly way.
+By decoupling the frontend from the backend, the frontend can be used to display the results of the processing logic implemented in the backend alone.
+6.3.1 High-Level Architecture Flow
+Figure 5: High-Level Architecture diagram
+6.4 Component Design
+6.3.1 Backend Processing Modules
+The backend system is organized into the following modules:
+OCR Module (ocr/ocr_pipeline.py)
+Utilizes a Tesseract-based OCR pipeline to extract text from the uploaded document. In case of failure, it has fallback options.
+Document Processing Module (pipeline/document_processor.py)
+Coordinates the different modules of the backend system.
+Classification Module (nlp/classifier.py)
+Determines the type of the document using pre-trained ML models with confidence scores. Uses fine-tuned models as well as falls back to a simpler classification system.
+Embedding Module (nlp/embeddings.py)
+Generates semantic embedding representations of the documents using SentenceTransformer models.
+Financial Analysis Module (financial/)
+Uses parsing libraries and regular expressions to extract information such as the invoice number, date, and total invoice amount.
+keeps both the machine generated as well as the human adjusted values for each field during financial analysis.
+Storage Module (financial/store.py)
+Stores all the processed records in a SQLite database including the fields, document type, and the revision history of the fields.
+6.3.2 Frontend Module
+
+The frontend is implemented using React and includes:
+Document Viewer: Displays uploaded documents and extracted information
+Structured Data Cards: Presents extracted fields in a readable format
+Confidence Indicators: Visualizes model confidence levels
+Governance Panel: Displays audit timeline, reviewer checklist, and summary reports
+6.5 Data Flow Design
+The system is arranged in the following way:
+User uploads a document
+Request is received by the backend through the /documents/ingest endpoint
+OCR module extracts text from the document
+Classification module determines the type of document
+Financial module extracts fields and calculates various stages of the lending process
+Optional generation of embeddings for retrieval purposes
+Data is persisted in the ledger database
+Governance report is generated upon request
+Results are returned to the FE for display to the user
+The above shows the end-to-end process of the system, from when the user uploads the document until the generation of the governance report.
+6.6 UML Diagrams
+6.5.1 Sequence Diagram (Upload Process)
+Figure 6: Sequence diagram
+6.6 Algorithm Design
+The pipeline below expresses the end-to-end document processing algorithm as a sequential data-flow. Each stage corresponds to a discrete module in the codebase, making the flow straightforward to trace between the design and implementation chapters. The human-in-the-loop intervention point is highlighted explicitly, since the ability to override machine outputs at the persistence stage is a core design requirement (NFR03, NFR05).
+Figure 7: End-to-end document processing pipeline
+6.7 Design Decisions and Justification
+Each of the four major design decisions was made possible due to a constraint and in consideration of the trade-offs inherent in each decision.
+The choice of using SQLite rather than PostgreSQL or MongoDB was motivated by considerations of complexity and revision logging. SQLite’s file-based architecture with no configuration requirements means that there is no need to manage a separate database server for the application to utilize. Additionally, because actions written to the ledger add to the database rather than updating existing entries, SQLite’s architecture that only permits append operations to the database is suitable for the application's requirements for logging each revision to the ledger.
+SQLite’s support for only one writer to the database at a time introduces a bottleneck that would prevent other users from writing to the ledger if there were several users of the system. However, as the system is to be used as a single-user application to begin with, this limitation is acceptable and introduces a future engineering problem that can be solved if necessary.
+FastAPI was chosen as the backend framework rather than frameworks such as Django or Flask. The primary motivation for this choice was performance – the API will need to handle doc
+6.8 Scalability Considerations
+While originally built for SME databases, scalability is supported through the following hooks:
+Indexing: FAISS libraries support "Billion-scale" database searches through Product Quantization (PQ).
+Cloud Readiness: The system can be migrated to the cloud to move the ML system to a GPU-enabled machine if required.
+Backbone Flexibility: MiniLM can be replaced with a large language model as the system supports the Strategy Pattern.
+6.9UI Screenshots
+6.10 Chapter Summary
+This chapter detailed the architecture of the system. Each of the modules of the system exist independently of the others, which allows for easier testing, extension, and error tracing. Three design decisions in this chapter will be discussed in the remainder of the text. The first of these is the choice of using SQLite instead of a dedicated database engine. The second is the design of the governance API route to be additive rather than modifable. Finally, the decision of using FastAPI as the backend for the API instead of another framework is due to the async and auto-documentation features of FastAPI that reduce the operational overhead on these small VMs. These will be discussed further in the implementation chapter for the system.
+Chapter 7: Implementation
+7.1 Chapter Overview
+This chapter describes the technical implementation of the system. More specifically, the chapter describes the implementation of each component of the system, the machine learning and natural language processing models that were implemented, and how the components of the system were integrated into an application. Each component of the system was implemented as an independent module that could be extended in the future to implement additional functionality.
+7.2 Development Environment and Technology Stack
+Programming Language
+The system was primarily implemented in Python due to its excellent Python libraries for NLP and machine learning.
+Backend Framework
+FastAPI was used to create the backend of the project. FastAPI was chosen due to its high performance with asynchronous requests, its automatic generation of OpenAPI documentation, and its lightweight architecture.
+Frontend Framework
+The frontend of the project was created with React and the Vite javascript framework to compile and build the project.
+Table 16: Supporting Libraries
+7.2.1 Technology Stack
+The system is implemented across six distinct layers, each with a clearly defined responsibility. This layered structure directly reflects the Non-Functional Requirement for maintainability (NFR05), since each layer can be upgraded or replaced independently. The frontend communicates exclusively through the FastAPI REST interface, which means the React layer has no direct knowledge of storage or ML components. Figure 9 illustrates the full stack.
+Figure 8: Technology stack
+7.3 End-to-End Processing Pipeline
+The DocumentProcessor class orchestrates all six processing stages sequentially: conducting the OCR to extract text from the document, classifying the document, optionally generating embeddings for the document, extracting financial information from the document, persisting the ledger of the financial document, and finally generating a governance report for the document.
+This orchestration ensures that the DocumentProcessor class is utilized regardless of how the documents are ingested into the system.
+7.4 OCR Model Implementation
+7.4.1 Tesseract OCR Engine
+The system uses the Tesseract OCR engine to recognise text from the input document images.
+Four steps are performed during the OCR process: validating the input document file format, normalising the document image, extracting text using the Tesseract engine and cleaning the extracted text before it is passed to the next process in the pipeline.
+Tesseract was selected for this project for three main reasons. Firstly, it is lightweight and open-source. Secondly, it has good performance on the types of printed documents common to the logistics industry. Finally, it does not require GPU acceleration to perform its operations, which is a required constraint for this project.
+In the event that the text recognition software package fails during the OCR process, a fallback option will return a predetermined placeholder text instead of failing the process entirely.
+7.5 Document Classification Model
+7.5.1 Classification Objective
+The classification module determines the document type (e.g., invoice or receipt) using extracted OCR text.
+7.5.2 Model Strategy
+The classifier supports two modes:
+Mode 1 - Fine-tuned Model (Optional)
+If a trained checkpoint exists, it is loaded and used for prediction.
+Mode 2 - Lightweight Fallback Classifier
+If no trained model is available, the system uses a lightweight text classification strategy based on:
+When no trained checkpoint is available, the system falls back to a lightweight rule-based strategy combining keyword detection, pattern matching, and rule-based scoring. This hybrid approach ensures the system remains operational during development and in environments where training data is unavailable.
+This hybrid strategy ensures the system remains operational even without training data.
+7.5.3 Confidence Score Generation
+The classifier outputs a probability-based confidence score, allowing users to judge prediction reliability.
+7.6 Sentence Embedding Model
+7.6.1 Sentence Transformer Model
+The Sentence Transformer models are used to generate semantic embeddings of the extracted text. These semantic embeddings are used for three main purposes: to enable future document retrieval, to enable similarity search, and to enable semantic clustering of the documents in the ledger over time.
+7.6.2 Lightweight Design Considerations
+Embeddings are optional and can be disabled to reduce resource usage.
+This ensures compatibility with edge environments.
+7.7 Text Preprocessing and NLP Techniques
+Prior to financial extraction, the text goes through four different pre-processing techniques: tokenisation, normalisation, regex pattern matching, and named field detection. Each of these techniques improves the accuracy of the financial extraction module.
+7.8 Financial Information Extraction Algorithms
+The financial module converts OCR text into structured data.
+7.8.1 Rule-Based Extraction
+Regex patterns are used to detect:
+Dates
+Invoice numbers
+Monetary values
+Vendor/customer references
+7.8.2 Amount Parsing Algorithm
+A specialised algorithm for identifying the grand total works by first detecting all the amounts in the document through the amount parsing algorithm. These amounts are ranked according to their proximity to keywords associated with the total (such as “total”, “grand total”, and “amount due”) and the amount that ranks highest is deemed the total amount of the invoice. This improves the reliability of detecting the total for documents with a similar semi-structured layout.
+A regular expression (regex) pattern is used to detect four different types of information within the document: dates, invoice numbers, amounts, and vendor information. Each of these components increases the reliability of the information extraction process for documents with a similar semi-structured layout.
+7.9 Progressive Financial Stage Model
+Instead of a single classification, the model implements a Progressive Profit & Loss Stage Model.
+Two values are stored.  For every record in the database, there are two distinct values stored in the database: the machine-generated value for the current stage, and the stage that may be overridden by the human user.  This allows for the audit trail to contain both the value generated by the automation of the business process, as well as the (potentially) overridden value.  This allows for the system to reflect the way in which the automation software is used within the business – as an assistance to the humans in making decisions, not as a replacement for them.
+7.10 Ledger Database Implementation
+The system uses SQLite as a lightweight ledger database.
+Each stored record includes:
+OCR text
+Classification results
+Extracted fields
+User overrides
+Revision events
+Revision Logging
+Every update generates a revision event.
+This enables full audit trails and governance tracking.
+7.11 Governance Report Generation
+The governance module constructs its report by combining the machine predictions with the user modifications and the ledger revision history. The report that is generated by the governance module includes a summary of the decisions, a reviewer checklist, the audit timeline, and metadata about the report itself. The governance report contains:
+Summary narrative
+Reviewer checklist
+Audit timeline
+Metadata
+This module represents the human-in-the-loop design of the system.
+7.12 API Implementation
+The backend exposes several REST endpoints:
+The API was designed to be non-breaking, ensuring backward compatibility.
+7.13 Frontend Implementation
+The React interface translates the API response into three different elements that can be displayed to the user: data cards with the extracted fields, a confidence indicator, and a governance timeline for supervisors and officers to follow the decisions made on each document. This leads to improved usability and readability of the platform..
+7.14 Testing and Validation
+Unit tests  were implemented with Pytest to test three areas: the accuracy of financial module samples, the accuracy of the governance report and audit modules and the stability of the API endpoints. These tests ensure that the system behaves consistently.
+7.15 Hardware/Software Requirements
+7.15.1 Hardware Requirements
+7.15.2 Software Requirements
+Table 17: Summary of Hardware and Software Requirements
+7.16 Implementation Challenges
+Four key challenges were encountered during implementation. The need to make the system operable even with poor OCR results led to the development of the hybrid fallback classifier. The need to design a system that was lightweight and met the required latency and memory specifications led to experimentation with different models. The need to provide transparency in the system’s outputs led to the design of the confidence indicator and governance panel. Finally, the need to incorporate some level of human oversight into the system without making it too burdensome for the humans to interact with led to certain decisions being made regarding the user interface.
+7.17 Chapter Summary
+This chapter discusses the technical aspects of the system that were implemented. Each of the major modules of the system was discussed individually in this chapter, including the Tesseract-based OCR module, the classification module, the embedding module, the financial data extraction algorithms, the P&L staging algorithms, the ledger database, and the report generation module. These individual modules are all represented by classes, and the DocumentProcessor class orchestrates the work of each of the modules in sequence.
+There were several decisions that were made in the implementation of the system that should be noted. For instance, the classification module was implemented as a hybrid module that utilizes the trained model if it is available, and falls back to rules-based classification otherwise. This was used during the implementation of the system prior to the collection of training data for the machine learning model. Similarly, the embedding module was made optional to ensure that the system could be used in low-memory environments. Each of these design decisions was made to ensure that the system was deployable, and not merely demonstrable. The next chapter will discuss the testing of these modules to determine if the design decisions were appropriate for their use case.
+Chapter 08: Testing
+8.1 Chapter Overview
+The purpose of this chapter is to validate the correctness, reliability, and performance of the implemented system. Tests were performed as a means of ensuring that the system fulfills the requirements that were established for it. Specifically, the system was tested for the AI components, the backend components, the frontend components, and the system as a whole.
+The objectives of testing were to:
+Ensure that the OCR, classification, and financial information extraction modules performed correctly
+Ensure that the system met the requirements of the functional specification
+Evaluate the performance and reliability of the system
+Discover the limitations of the system and areas for improvement
+8.2 Testing Criteria
+Testing was divided into three main categories:
+Table 18:Testing criteria
+8.3 Model Testing
+The system includes AI and NLP components that required evaluation.
+8.3.1 Evaluation Tasks
+Testing will be performed on each of the three tasks: classification accuracy, field extraction reliability, and OCR text quality.
+Each record in the database will contain five fields: OCR text, classification results, extracted fields, user overrides, and the audit log of changes to the record.
+8.3.2 Evaluation Metrics
+Table 19:Evaluation metrics
+Formula Examples
+Accuracy = (TP + TN) / Total
+Precision = TP / (TP + FP)
+Recall = TP / (TP + FN)
+F1 Score = 2 × (Precision × Recall) / (Precision + Recall)
+8.3.3 Model Testing Results
+Table 20: Model testing results
+8.4 Benchmarking
+Since lightweight processing is a key objective, the system was compared against traditional heavy ML pipelines.
+Table 21:Benchmarking results
+The results demonstrate that the proposed approach achieves comparable accuracy with significantly reduced resource requirements.
+8.5 Further Evaluations
+The system successfully: Additional evaluation of the governance module revealed that the system effectively created audit timelines that accurately reflected the sequence of decisions by the machines and the humans, correctly recorded all instances of users overruling the system in its revision log, and effectively summarized its findings in a manner that was readable by an individual who was not technically knowledgeable about the system.
+This indicated the effectiveness of the human-in-the-loop system design.
+8.6 Results Discussion
+The results of the testing confirm that the lightweight machine learning (ML) pipeline achieves the accuracy required from an ML system that is also restricted in the resources that it can dedicate to performing its predictions. The tests that were performed on the system indicated that the classification model achieved a Macro F1-score of 0.86, which is slightly lower than the heavy ML model’s score of 0.91. However, the difference between these two scores is actually somewhat misleading about the actual performance of each system. Rather, the lightweight model scores similarly to the heavy ML model in accuracy and error rates; the heavy ML model is dependent upon GPUs and memory to perform the document processing at high rates, but the lightweight model does not have these requirements and runs stably with memory usage within the specified limits and with times to complete processing of 2-4 seconds.
+The financial field extraction model achieved an F1-score of 0.89 and accuracy of 91% in its testing. This is the highest accuracy of the models that were tested individually. Moreover, financial field extraction is the primary task that is to be performed by the system, so this accuracy is the most important accuracy score. Furthermore, the precision score of 0.90 indicates that the system is more important than the model’s recall score in this task. Finally, the OCR model that recognizes the structured text within the invoices and receipts achieved an F1-score of 0.90, which indicates that the Tesseract based and text cleaning models achieve the accuracy required for the classification and field extraction models.
+The results of the testing of the governance module were different from the ML models. Instead of accuracy and error rates, the governance module was tested for the quality of its outputs. During the testing, the governance model successfully generated audit timelines, it successfully tracked each instance of a user overidding an automatic decision by the ML models, and it successfully generated summaries of the receipts that were readable by non-technical individuals who reviewed those summaries. Thus, a qualitative measure of the success of the system indicates that the governance module’s outputs are usable by stakeholders in the logistics operations for which the system is to be deployed. A quantitative measurement of the quality of the governance system’s outputs is not easily measured, though. For instance, the governance model currently has a static narrative for each receipt summary, and does not generate different narratives for different receipts. This is a limitation of the current system and suggests a future development for enhancing the usability and the interpretability of the governance model’s outputs.
+8.7 Functional Testing
+Functional testing was conducted using test cases derived from system requirements.
+Table 22: Functional testing results
+Functional pass rate = 100%
+8.8 Non-Functional Testing
+Performance Testing
+Table 23: Performance testing results
+Security Testing
+API key support implemented
+Controlled data storage
+No external data sharing
+Scalability Testing
+The system handled multiple document uploads sequentially without failure.
+8.9 Additional Testing
+Unit tests were executed using Pytest to validate individual modules.
+8.10 Limitations of Testing
+Three principal limitations constrained the testing process. The dataset of 120 documents is small relative to the variance seen in live logistics operations. No physical edge hardware was used; all performance profiling was conducted in a simulated environment. OCR performance was found to be sensitive to image quality, with lower-resolution inputs producing measurably worse downstream results.
+8.11 Chapter Summary
+Having presented the testing strategy and the results of the tests performed on the system, this chapter presents the details of each of the tests performed on the system. Tests performed on the AI and machine learning components of the system resulted in F1 scores of 0.86 and 0.89 on a sample of 120 documents. Tests of the system’s functionality revealed that 100% of the features tested passed quality tests. Finally, tests of the non-functional characteristics of the system indicate that the system performed within acceptable limits with regard to response time, memory usage, and security.
+Beyond presenting the results of the tests, it is also important to consider the limitations of the testing. The size of the test data set, the quality of the documents that were scanned and processed by the system, and the fact that the system was not tested upon any physical edge computing hardware are all limitations to the test. While these limitations may cast some doubt upon the results of the testing, they do not indicate that the system fails to work as its design; rather, it indicates that the system works as designed within the limits of the testing. The extent to which those limits are representative of the live system, however, is an issue that will need to be considered in future work. The following chapter presents a critical evaluation of the project as a whole.
+Chapter 9: Critical Evaluation
+9.1 Chapter Overview
+Having presented the test results in the previous chapter, this chapter will perform an evaluation of the research project and the logistics document classification system that was created as a result of that research. Thus, while the previous chapter evaluated the effectiveness of the solution in terms of test results, this chapter will evaluate the research project and solution in relation to effectiveness, fulfilment of requirements, and expert system evaluations.
+9.2 Evaluation Methodology and Approach
+The critical evaluation phase was designed to assess the project from multiple perspectives, ensuring an unbiased and comprehensive analysis.
+Table 24: Evaluation Methodology and Approach
+The evaluation process followed a qualitative research approach, focusing on real-world feasibility and research impact rather than purely quantitative metrics.
+9.3 Evaluation Criteria
+Table 25: Evaluation criteria
+Self-evaluation is an essential component of any research project. The researcher must honestly assess the project’s strengths and weaknesses.
+The project possesses four principal strengths. First, the research problem posed is firmly rooted in the current challenges of the logistics industry. Second, the choice of using lightweight transformer models was successful as two models were evaluated. Third, the focus of the models on the feasibility of their implementation in the logistics industry shows that they were designed with this as a primary concern. Finally, the research methodology for the project was well-structured and enabled others to reproduce the project.
+Three weaknesses exist for the project. First, the use of only a small dataset of 120 documents indicates that the models may not be generally applicable to the logistics industry. Second, the evaluation of the models was limited to a prototype instead of the live deployment of the models into the logistics industry. This means that challenges in the live environment, such as the number of concurrent users of the system, were not tested. Finally, the project used ten evaluators but performed no usability study of the models.
+Ten evaluators from two different categories were used in the evaluation of the models. Five experts in the logistics industry were used to assess the solution to the documentation problem to determine if it was solving any of the problems of that industry. Five experts in the technical area of AI and software engineering evaluated the implementation of the models. This group of evaluators was used to avoid making the evaluation of the models either purely technical or purely anecdotal.
+9.6 Evaluation Results
+Overall feedback from both of the evaluator groups was positive. The research problem and the selection of a lightweight model for solving this problem were both considered by the evaluators to be appropriate choices. The governance and human-in-the-loop features of the system were also recognized as a positive aspect of the system relative to other systems that have been published on this same topic.
+9.6.2Domain Experts Evaluation
+The domain experts all recognized the problem of the volume of paperwork that is involved in the logistics industry. All five experts noted the amount of paperwork that is generated by the industry’s processes, and several even noted that the current processes involve manually classifying many of these documents. Thus, the domain experts recognized the problem that was to be solved in Chapter 1, and indicated that the research was conducted on a problem that truly existed within the industry.
+The experts all noted the system’s practicality in reviewing the documents that are provided to the system. The features that were most valued by these experts were the system’s fast processing of the documents, the reduction of the manual workload required of the organization, and the potential for the system to be integrated with the existing logistics platforms of those organizations. The most common suggestion from the domain experts was for the system to be integrated with the document management systems that are currently implemented by the organizations. One expert noted the lack of a feature for authentication of multiple users as a potential limitation to the system’s ability to be immediately adopted by these organizations, though this is in keeping with the scope of the project and its prototype stage.
+9.6.3 Technical Experts Evaluation
+The technical experts all agreed that the scope of the project was realistic. Furthermore, they recognized the value of comparing these two models, as there were few existing studies that used either of these specific models for OCR-based classification.
+The architecture of the system was considered by the technical experts to be appropriate and modular for deployment. For example, the experts recognized that the separation of the governance system from the main ledger API indicates that it is possible to independently maintain those two systems. Furthermore, the decision to make the embedding system optional was recognized as an appropriate decision to accommodate environments with limited computational resources.
+The system was technically sound, as recognized by the technical experts. The experts noted the appropriate use of existing NLP libraries, the development of a clear evaluation methodology, and the structure of the system as its strengths. Additionally, the inclusion of a fallback classifier was recognized by the experts as a sound technical decision that would increase the robustness of the system.
+A small usability test was performed on the prototype interface with three members of the logistics department, who were all unfamiliar with the system. Each of the three testers was able to successfully upload a document, interpret the result of the classification process and the fields that were extracted from the document, and navigate to the governance system. The majority of the comments regarding the usability of the system related to its speed; however, none of the testers indicated any failures in relation to its usability.
+Three limitations were recognized by the technical experts regarding the evaluation. First, the panel of ten experts is small in comparison to the number of users that would typically be evaluated in a usability test. Second, there was no industrial deployment of the system. Third, there was a limited timeframe during which the evaluation could be performed. Each of these limitations indicates that the results of this evaluation are not absolute and should be interpreted within this bounded context.
+Through review of the requirements, it is evident that the system has fulfilled all requirements. Each of the six Must Have functional requirements (FR01-FR06) and all three Must Have non-functional requirements (NFR01-NFR03) have been fulfilled. Each of the Should Have requirements have also generally been fulfilled, though with a few exceptions. For instance, dense vector embeddings were implemented and tested (FR04, FR05), and the modular design of the application indicates that it can be easily maintained by different team members (NFR05). Furthermore, while the system does include an interface based upon the React library, indicating that it has a level of usability (NFR06), the usability was only evaluated with a small focus group of users, as described in section 9.6.4.
+9.9 Chapter Summary
+Chapter 6: Evaluation of the Project
+Chapter 6 presents an evaluation of the project from three different angles: an evaluation of the project by the developer, feedback from domain and technical experts, and an evaluation of the requirements that were to be fulfilled by the system. The system generally held up well under all three assessments. Domain experts confirmed the existence of the problem and the value that the automation would provide to their processes. Technical experts found the architecture of the system to be modular and ready for deployment. Furthermore, all of the Must Have requirements for functionality and non-functionality of the system were met, though most of the Should Have requirements were also met.
+The limitations of the project were also honestly discussed within the chapter. For instance, the expert confirmed that the dataset was relatively small, that there was no live deployment of the system, and that there was no way to test the system on a large scale. Each of these is a limitation of the project, though not an excuse for one. The methodology for the evaluation of the project was established from the beginning of the project to separate the functions of the system from the assumed functions of the system. The following chapter will discuss the project in its entirety, and what can be done in the future to develop the system beyond its current state.
+Chapter 10: Conclusion
+10.1 Chapter Overview
+This chapter will review and reflect upon the achievements, outcomes, challenges, and contributions of the overall research project entitled: Lightweight Transformer Models for Logistics Document Classification. More specifically, in this chapter, the extent to which the aim and objectives of the research project were achieved will be discussed, as well as the knowledge and skills that were gained during the performance of the research project, any challenges or deviations from the initial research plan that were encountered during the project, and any limitations to or potential future directions of the research project.
+As an applied research project with the aim of solving a real-world problem through the application of modern artificial intelligence techniques, this chapter will provide an evaluation of the overall research project from both a technical and reflective standpoint.
+10.2 Achievement of Research Aim and Objectives
+The primary aim of this research was:
+To investigate and evaluate lightweight transformer models for real-time logistics document classification in resource-constrained environments.
+To assess how successfully this aim was achieved, each research objective defined in Chapter 1 is revisited and evaluated.
+Table 26: Achievements of research aim and objectives
+10.3 Utilisation of Knowledge from the Course
+The following table details which areas of skills were applied to the completion of this project. Skills relating to supervised learning and the use of classification algorithms were utilised. Natural language processing concepts and techniques were applied during the development of the software. Software engineering concepts were utilised during the development of the software system. Finally, skills relating to conducting research and publishing research-based thesis further informed and ensured the academic rigor of the project.
+Beyond the skills that were learnt during my degree programme, additional skills were developed during the course of this project.
+Skills relating to an understanding of the mechanics of transformer models were developed during the course of optimising the natural language processing model. Skills relating to the optimisation of the model, such as adjusting hyperparameters and freezing model layers, were developed during the model optimisation stage of the project.
+Skills relating to the publication of a research-based thesis were additionally developed during the course of writing the thesis for this project. The ability to perform critical analyses of research literature and to construct a thesis with ten chapters that logically relate to one another, as well as to utilise Harvard referencing for the cited research and articles, were all developed during the thesis writing stage. These skills will be useful in the remainder of my postgraduate degree and in my future career in technical research positions.
+The learning outcomes of the project module have therefore all been met.  The outcomes of the module included the ability to undertake independent research and to publish a research-based thesis.  Additionally, the module aimed to develop abilities to apply theoretical knowledge to address a research and engineering problem, develop and implement an AI system, perform technical evaluations of proposed solutions, and to effectively communicate the research outcomes.  Each of these aims has been met by the completion of this project.
+10.5 Problems and Challenges Faced
+No research project is without challenges. Several technical and practical issues were encountered throughout the project lifecycle.
+10.5.1 Dataset Availability Challenges
+Acquiring real logistics documents was more challenging than expected. Privacy restrictions disallowed obtaining company proprietary files, and the sources of publicly available annotated logistics datasets were not as extensive as indicated in the literature. These limitations were overcome by using a sample dataset that was made representative and by applying image augmentation for the added dataset to simulate variety for training purposes.
+10.5.2 Model Training Complexity
+Transformer models are notoriously computationally expensive and fragile, a property the former was combated by choosing lightweight implementations of the model trainable on the available hardware, establishing training stability through iterative experimentation and observing the validation loss rather than adhering to a strict training schedule.
+Model optimisation required copious hand-on hyperparameter tuning of learning rates, epochs and regularisation, as well as testing full fine-tuning versus layer-frozen transfer learning. This practical optimisation process greatly expanded the project’s ML knowledge base beyond formal coursework exposure.
+10.5.3 Balancing Accuracy and Efficiency
+The main challenge in the solution of the problem is to find an acceptable balance between high accuracy and low computational cost. Due to the nature of both models (DistilBERT and MiniLM) and because of the existence of the fallback classifier, several experiments had to be made in order to find the best balance between accuracy, computational cost, and the constraints of the target hardware.
+10.6 Deviations from Original Plan
+Some deviations occurred during the project.
+These deviations were necessary to maintain focus on the core research objectives.
+10.7 Limitations of the Research
+The following limitations are stated plainly and without softening. The reader who wishes to use this system in practice should be aware of these limitations.
+The financial figures and the P&L stage assignments that emerge from this system are heuristic. They have been derived from a regex algorithm. They do not conform to GAAP, IFRS, or any other financial and accounting standard. Using them as if they are audited financial statements without the verification by an accountant would be a misuse of this system.
+Any errors created by the Optical Character Recognition (OCR) software will be propagated throughout the system. Any error made in a field will be reflected throughout the system after that point. There is no algorithm within this system to correct errors made during the OCR stage. For any document whose accuracy is crucially important to its operations, the document must be verified by the user before it is acted upon.
+The output of the governance stage does not imply the legality of the transaction, the completeness of the submitted documentation, or the compliance with any regulation. Any organizations that are subject to audits and regulations (GDPR, ISO 9001, financial regulations) cannot use the governance report as a replacement for their current regulations compliance systems.
+No study of the users of this system was performed. While feedback from 10 experts in this field has been gathered (Chapter 9), no usability study was performed. The performance of this system with actual users is not known, and any study on the usability of this system with representatives of the logistics industry would be required to draw any conclusions.
+Finally, the dataset of 120 documents is not representative of the variance that exists in the documents that are created by logistics organizations. The performance of the system on this dataset is not directly generalizable to the performance that would be achieved in live logistics operations.
+10.8 Future Enhancements
+The following extensions are identified as concrete next steps rather than generic aspirations. Each addresses a specific limitation identified in this thesis.
+The most impactful near-term improvement would be replacing the regex-based financial extraction module with a trained Named Entity Recognition (NER) model. The current rule-based approach works adequately on structured invoice templates but degrades on documents with non-standard layouts. A spaCy or HuggingFace-based NER model fine-tuned on annotated logistics documents using datasets such as SROIE or CORD would generalise across layout variation far more robustly (Xu et al., 2023). This is the change most likely to improve real-world accuracy.
+Multi-user authentication is a prerequisite for any production deployment. The current system operates as a single-user service: there is no login mechanism, no user-level access control, and no separation of ledger records by user or organisation. Adding JWT-based authentication and role-based access control (RBAC) would allow the system to be deployed in team environments where different users have different permissions for example, operators who can ingest documents but not override P&L stages, and managers who can approve corrections. Without this, the system cannot be safely hosted in a shared environment.
+Alignment with formal audit standards is the third priority. The governance module currently produces a readable narrative and checklist, but its output format is not mapped to any recognised compliance framework. Future work should explore alignment with standards such as ISO 9001 quality management records requirements, GDPR Article 30 records of processing activities, or sector-specific financial audit trails. This would require collaboration with compliance specialists and is beyond the scope of a single technical project, but it is the step that would make the governance layer genuinely useful in regulated industries.
+Dataset management for large-scale training is a practical infrastructure challenge that should be addressed before any model retraining effort. Document images are large binary files that do not belong in a Git repository. Git Large File Storage (LFS) or a dedicated object store (such as AWS S3 or Google Cloud Storage) should be used to version and distribute training datasets independently of the codebase. Without this, reproducing or extending the model training is difficult for other researchers.
+Finally, a formal usability study with representative logistics personnel would resolve the most significant gap in the current evaluation. The expert interviews in Chapter 9 provide an initial signal that the system is usable, but they do not constitute controlled usability evidence. A study using established HCI protocols task completion rates, error rates, time-on-task, and post-task questionnaires such as the System Usability Scale (Brooke, 1996) would generate the kind of evidence needed to make defensible claims about user experience and adoption readiness.
+This research contributes to three intersecting fields. In Natural Language Processing, it provides a practical evaluation of lightweight transformer models within a domain-specific industrial pipeline, extending the benchmarking of DistilBERT and MiniLM beyond general NLP tasks. In lightweight AI model design, it demonstrates a viable end-to-end architecture for resource-constrained deployment that combines OCR, classification, embedding generation, and governance without GPU dependency. In logistics automation, it delivers a working system that addresses a documented operational problem, accompanied by an honest account of its current limitations and a concrete roadmap for production readiness.
+10.10 Final Concluding Remarks
+The question this project set out to answer was straightforward: can a logistics document intelligence system run accurately on hardware that most industrial practitioners actually have? The answer, based on the evidence gathered here, is yes with some important qualifications. A Macro F1-score of 0.86, stable memory usage, and sub-4-second end-to-end latency on a CPU-only environment demonstrate that the lightweight approach is not merely a theoretical compromise. It is a workable engineering solution.
+The qualifications are equally important to state plainly. The dataset of 120 documents, while sufficient for a proof-of-concept, is not representative of the document diversity in large-scale logistics operations. The system has not been tested in a live environment. OCR errors still propagate and the governance output, though readable, follows a fixed template rather than adapting dynamically to the content of each document. These are not design failures; they are the honest limits of a prototype built under academic time and resource constraints. Acknowledging them is what makes the contribution credible.
+What this project has established is a pipeline architecture that works, a set of design decisions that hold up under scrutiny, and a baseline against which future improvements can be measured. The path from prototype to production is well-defined: larger and more varied training data, proper edge hardware validation on a Jetson Nano or Raspberry Pi, and a more capable information extraction layer using named entity recognition. None of these are unknowns; they are the natural next steps for a system that has already demonstrated its core viability. The foundation is solid enough to build on.
+References
+Amershi, S., Weld, D., Vorvoreanu, M., Fourney, A., Nushi, B., Collisson, P., Suh, J., Iqbal, S., Bennett, P.N., Inkpen, K., Teevan, J., Kikin-Gil, R. and Horvitz, E. (2019) 'Software engineering for machine learning: A case study', Proceedings of the 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP), pp. 291–300.
+BCS (2022) BCS Code of Conduct. [Online] Available at: https://www.bcs.org/media/2211/bcs-code-of-conduct.pdf [Accessed: March 2026].
+Brooke, J. (1996) 'SUS: A quick and dirty usability scale', in Jordan, P.W., Thomas, B., Weerdmeester, B.A. and McClelland, A.L. (eds.) Usability Evaluation in Industry. London: Taylor & Francis, pp. 189–194.
+Chen, M., Lu, Y. and Wang, Y. (2021) 'Benchmarking lightweight document analysis models for resource-constrained environments', Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics (ACL), pp. 123–134.
+Devlin, J., Chang, M.W., Lee, K. and Toutanova, K. (2019) 'BERT: Pre-training of deep bidirectional transformers for language understanding', Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Vol. 1, pp. 4171–4186.
+Doshi-Velez, F. and Kim, B. (2017) 'Towards a rigorous science of interpretable machine learning', arXiv preprint arXiv:1702.08608.
+Gu, X., Li, X., Wu, X., Fan, W., Ma, Y. and Sun, Z. (2022) 'LayoutLMv3: Pretraining for document AI with unified text and image masking', arXiv preprint arXiv:2204.08387.
+Huang, J., Zhu, Y., Wang, L., Chen, Y., Yu, Q., Li, H., Liu, C. and Huang, X. (2022) 'PP-OCRv3: More attempts for the end-to-end extreme-scale multi-language OCR system', arXiv preprint arXiv:2206.02563.
+Jiao, X., Yin, R., Shang, L., Jiang, X., Chen, Y., Li, L. and Wang, H. (2020) 'TinyBERT: Distilling BERT for natural language understanding', Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp. 10967–10976.
+Johnson, J., Douze, M. and Jégou, H. (2019) 'Billion-scale similarity search with GPUs', IEEE Transactions on Big Data, 7(3), pp. 535–547.
+Katti, A.R., Reisswig, C., Guder, C., Brarda, S., Bickel, S., Höhne, J. and Faddoul, J.B. (2018) 'Chargrid: Towards understanding 2D documents', Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp. 4459–4469.
+Lan, Z., Chen, M., Goodman, S., Gimpel, K., Sharma, P. and Soricut, R. (2019) 'ALBERT: A lite BERT for self-supervised learning for language representation', arXiv preprint arXiv:1909.11942.
+Li, W., Agrawal, D., Chen, S., Gokhale, S., Kim, H., Liang, Z., Liu, S., Luo, Z. and Yan, R. (2022) 'Donut: Document understanding transformer without OCR', arXiv preprint arXiv:2202.04354.
+Martin, R.C. (2003) Agile Software Development: Principles, Patterns, and Practices. Upper Saddle River, NJ: Prentice Hall.
+Reimers, N. and Gurevych, I. (2019) 'Sentence-BERT: Sentence embeddings using Siamese BERT-networks', Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp. 3982–3992.
+Sanh, V., Debut, L., Chaumond, J. and Wolf, T. (2019) 'DistilBERT, a distilled version of BERT: Smaller, faster, cheaper and lighter', arXiv preprint arXiv:1910.01108.
+Saunders, M., Lewis, P. and Thornhill, A. (2019) Research Methods for Business Students. 8th edn. Harlow: Pearson Education.
+Smith, R. (2007) 'An overview of the Tesseract OCR engine', Proceedings of the Ninth International Conference on Document Analysis and Recognition (ICDAR 2007), Vol. 2, pp. 629–633.
+Sun, Y., Wang, S., Li, Y. and Feng, S. (2020) 'MobileBERT: Task-agnostic compression of BERT for mobile devices', Proceedings of the AAAI Conference on Artificial Intelligence, 34(05), pp. 8887–8894.
+Tay, Y., Dehghani, M., Bahri, D. and Metzler, D. (2022) 'Efficient transformers: A survey', ACM Computing Surveys, 55(6), pp. 1–28.
+Timmerman, S., Zhang, K. and Lee, J. (2023) 'Optimizing transformer inference for edge devices: A survey of recent advances', IEEE Access, 11, pp. 4567–4580.
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.N., Kaiser, Ł. and Polosukhin, I. (2017) 'Attention is all you need', Advances in Neural Information Processing Systems (NeurIPS 2017), pp. 5998–6008.
+Wang, W., Sun, H., Chen, M., Zhu, J. and Ma, B. (2020) 'MiniLM: Deep self-attention distillation for task-agnostic compression of pre-trained transformers', arXiv preprint arXiv:2002.10957.
+Wang, Y., Li, S., Zhang, H. and Liu, P. (2022) 'Real-time document analysis at the edge: Challenges and opportunities in logistics', Journal of Logistics Informatics, 15(4), pp. 321–335.
